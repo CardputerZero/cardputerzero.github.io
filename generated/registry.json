@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T04:38:22+08:00",
+  "generated_at": "2026-11-29T05:05:34+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9311,8 +9311,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-11-29T04:38:22+08:00",
-      "updated_at": "2026-11-29T04:38:22+08:00",
+      "published_at": "2026-11-29T05:05:34+08:00",
+      "updated_at": "2026-11-29T05:05:34+08:00",
       "review": {
         "status": "approved"
       },
@@ -16118,7 +16118,7 @@
       "share_code": "ZRED",
       "title": "zread",
       "summary": "A lightweight, distraction-free TUI e-reader written in Rust",
-      "description": "A lightweight, distraction-free TUI e-reader written in Rust (ratatui + crossterm) for the M5Stack Cardputer Zero (aarch64 Linux, 320×170 display) and other small-screen handhelds. Retains reading settings and location.",
+      "description": "A lightweight, distraction-free TUI e-reader written in Rust (ratatui + crossterm) for the M5Stack Cardputer Zero (aarch64 Linux, 320×170 display) and other small-screen handhelds. Retains reading settings and location. Search Gutenberg.org and Standard Ebooks by default with a fallback to the Internet Archive to try and find the book you are looking for.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -16129,9 +16129,9 @@
         "display_name": "JazzplayerL9",
         "github": "JazzplayerL9"
       },
-      "version": "0.2.1-1",
+      "version": "0.2.2-1",
       "published_at": "2026-11-22T03:39:42+00:00",
-      "updated_at": "2026-11-26T00:23:15+00:00",
+      "updated_at": "2026-11-28T21:03:17+00:00",
       "review": {
         "status": "approved"
       },
@@ -16140,10 +16140,10 @@
       "download": {
         "type": "deb",
         "package": "zread",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zread_0.2.1-1_arm64.deb",
-        "md5": "db64d048a74612aebe27882ca2ff4ca4",
-        "sha256": "be7131472afeb689cad887e43cf8ce82a8a50188d06381d49a89267ad1fae925",
-        "size": 619678
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zread_0.2.2-1_arm64.deb",
+        "md5": "43c60a181f6a1f9ab94731a94b78aa35",
+        "sha256": "6525762e797b73f41fcb6fb9541576d0916ebfba252fa7c00f2b2bb63b8f89a4",
+        "size": 619738
       },
       "depends": "curl",
       "permissions": {
