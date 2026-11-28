@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T06:36:18+08:00",
+  "generated_at": "2026-11-29T07:35:37+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9311,8 +9311,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-11-29T06:36:18+08:00",
-      "updated_at": "2026-11-29T06:36:18+08:00",
+      "published_at": "2026-11-29T07:35:37+08:00",
+      "updated_at": "2026-11-29T07:35:37+08:00",
       "review": {
         "status": "approved"
       },
@@ -16118,7 +16118,7 @@
       "share_code": "ZRED",
       "title": "zread",
       "summary": "A lightweight, distraction-free TUI e-reader written in Rust",
-      "description": "A lightweight, distraction-free TUI e-reader written in Rust (ratatui + crossterm) for the M5Stack Cardputer Zero (aarch64 Linux, 320×170 display) and other small-screen handhelds. Retains reading settings and location. Search Gutenberg.org and Standard Ebooks by default with a fallback to the Internet Archive to try and find the book you are looking for.",
+      "description": "zread is a lightweight, distraction-free TUI e-reader written in Rust (ratatui + crossterm) for the M5Stack Cardputer Zero (320×170 display) and other small-screen handhelds.\r\n\r\nRead EPUB 2/3, Markdown, and plain-text books with styled headings, indented quotes, preserved poetry line breaks, hyphen-aware word wrapping, and 4 low-glare color themes. Designed around the Cardputer's keypad (f/x/z/c) with a one-handed Reader Quick Menu (Enter), it includes a Table of Contents, sub-paragraph bookmarks, Go-to page/% jumping, jump-back history, full-text search, quick Markdown notes, and pinned-ORP RSVP speed-reading—automatically saving your display preferences (theme, margins, compact paragraphs, zen mode) and exact reading position.\r\n\r\nGet books directly on the device by searching Standard Ebooks and Project Gutenberg in parallel (with an Internet Archive fallback), or open the built-in Wi-Fi Upload Portal (u) to drag and drop .epub, .md, and .txt files straight from any phone or PC browser.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -16129,9 +16129,9 @@
         "display_name": "JazzplayerL9",
         "github": "JazzplayerL9"
       },
-      "version": "0.2.2-1",
+      "version": "0.3.0-1",
       "published_at": "2026-11-22T03:39:42+00:00",
-      "updated_at": "2026-11-28T21:03:17+00:00",
+      "updated_at": "2026-11-28T23:33:31+00:00",
       "review": {
         "status": "approved"
       },
@@ -16140,10 +16140,10 @@
       "download": {
         "type": "deb",
         "package": "zread",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zread_0.2.2-1_arm64.deb",
-        "md5": "43c60a181f6a1f9ab94731a94b78aa35",
-        "sha256": "6525762e797b73f41fcb6fb9541576d0916ebfba252fa7c00f2b2bb63b8f89a4",
-        "size": 619738
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zread_0.3.0-1_arm64.deb",
+        "md5": "b2d4375e2168fe76c221a06f133fbffb",
+        "sha256": "7279cda1c0c4eb999b1215b3e2f4be9749003069d6c3846f3a3603d1bd2b3ba2",
+        "size": 680446
       },
       "depends": "curl",
       "permissions": {
