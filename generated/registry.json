@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T07:35:37+08:00",
+  "generated_at": "2026-11-29T07:53:38+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9311,8 +9311,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-11-29T07:35:37+08:00",
-      "updated_at": "2026-11-29T07:35:37+08:00",
+      "published_at": "2026-11-29T07:53:38+08:00",
+      "updated_at": "2026-11-29T07:53:38+08:00",
       "review": {
         "status": "approved"
       },
@@ -16129,9 +16129,9 @@
         "display_name": "JazzplayerL9",
         "github": "JazzplayerL9"
       },
-      "version": "0.3.0-1",
+      "version": "0.3.1-1",
       "published_at": "2026-11-22T03:39:42+00:00",
-      "updated_at": "2026-11-28T23:33:31+00:00",
+      "updated_at": "2026-11-28T23:51:37+00:00",
       "review": {
         "status": "approved"
       },
@@ -16140,10 +16140,10 @@
       "download": {
         "type": "deb",
         "package": "zread",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zread_0.3.0-1_arm64.deb",
-        "md5": "b2d4375e2168fe76c221a06f133fbffb",
-        "sha256": "7279cda1c0c4eb999b1215b3e2f4be9749003069d6c3846f3a3603d1bd2b3ba2",
-        "size": 680446
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zread_0.3.1-1_arm64.deb",
+        "md5": "8669d1632e0d1726f0531159345d951f",
+        "sha256": "b08e75794e5d072056269bb68d293744ed1c90c711b78c0ef0a0605b19c574af",
+        "size": 687788
       },
       "depends": "curl",
       "permissions": {
