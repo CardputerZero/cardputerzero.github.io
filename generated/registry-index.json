@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T04:13:47+08:00",
+  "generated_at": "2026-11-30T04:31:15+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9310,8 +9310,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-11-30T04:13:47+08:00",
-      "updated_at": "2026-11-30T04:13:47+08:00",
+      "published_at": "2026-11-30T04:31:15+08:00",
+      "updated_at": "2026-11-30T04:31:15+08:00",
       "review": {
         "status": "approved"
       },
@@ -10282,7 +10282,7 @@
       },
       "version": "0.2.10",
       "published_at": "2026-11-23T02:54:22+00:00",
-      "updated_at": "2026-11-29T02:54:27+00:00",
+      "updated_at": "2026-11-29T20:29:24+00:00",
       "review": {
         "status": "approved"
       },
@@ -10298,30 +10298,30 @@
       },
       "depends": "libc6 (>= 2.34), libhamlib-utils",
       "permissions": {
-        "camera": false,
-        "microphone": false,
-        "imu": false,
-        "network": true,
         "additional_hardware": true,
         "background_service": false,
-        "external_display": true
+        "camera": false,
+        "external_display": true,
+        "imu": false,
+        "microphone": true,
+        "network": true
       },
       "risk_flags": [],
       "assets": {
-        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/icon-256.png",
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/qso-zero_icon.png",
         "screenshots": [
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-ft8.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-js8.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-wspr.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-setup.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-3.png"
         ]
       },
-      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/icon-256.png",
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/qso-zero_icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-ft8.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-js8.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-wspr.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-setup.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-3.png"
       ]
     },
     {
