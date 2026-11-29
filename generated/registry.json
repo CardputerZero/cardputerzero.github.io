@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T09:29:01+08:00",
+  "generated_at": "2026-11-29T09:50:20+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9310,8 +9310,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-11-29T09:29:01+08:00",
-      "updated_at": "2026-11-29T09:29:01+08:00",
+      "published_at": "2026-11-29T09:50:20+08:00",
+      "updated_at": "2026-11-29T09:50:20+08:00",
       "review": {
         "status": "approved"
       },
@@ -13447,7 +13447,7 @@
       "share_code": "ZIMX",
       "title": "Zero IMX",
       "summary": "Photo network for CardputerZero: shoot, edit, post, follow and message.",
-      "description": "Zero IMX is a photo-sharing app made only for the CardputerZero. Every photo on it was taken with the device's own IMX219 camera.\n\n- Camera: a fast viewfinder with a timer, then an editor with brightness, contrast, colour, warmth and ready-made looks (cyberpunk, landscape, portrait, night, mono, vintage, vivid).\n- Feed: flip through photos with left and right, open the details, like, comment, zoom.\n- People: search, follow, and see only the people you follow if you want.\n- Messages: private messages with people who follow you. Block and report are built in.\n- Codes: show your own QR code to add a friend, or scan one. Scan the code on the website to sign in there without typing a key.\n- Badges and name colours, including badges for Kickstarter units.\n\nThere is also a website for looking at the feed from a phone or PC. Posting is only possible from a CardputerZero.\n\nZero IMX is run by one person as a hobby project. Photos are checked against the rules in the app, and anything reported is reviewed. The app needs a network connection and uses curl.",
+      "description": "Zero IMX is a photo-sharing app made only for the CardputerZero. Every photo on it was taken with the device's own IMX219 camera.\n\n- Camera: a fast viewfinder with a timer, then an editor with brightness, contrast, colour, warmth and ready-made looks (cyberpunk, landscape, portrait, night, mono, vintage, vivid).\n- Feed: flip through photos with left and right, open the details, like, comment, zoom.\n- People: search, follow, and see only the people you follow if you want.\n- Messages: private messages with people who follow you. Block and report are built in.\n- Codes: show your own QR code to add a friend, or scan one. Scan the code on the website to sign in there without typing a key.\n- Badges and name colours, including badges for Kickstarter units.\n- Daily drop: open a free case every day (more with BITS, earned by posting 3 photos a day) and collect 34 animated pixel badges in five tiers. Wear one next to your name.\n\nThere is also a website for looking at the feed from a phone or PC. Posting is only possible from a CardputerZero.\n\nZero IMX is run by one person as a hobby project. Photos are checked against the rules in the app, and anything reported is reviewed. The app needs a network connection and uses curl.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -13458,9 +13458,9 @@
         "github": "zedward856-spec",
         "display_name": "sl01220"
       },
-      "version": "0.10.6",
+      "version": "0.12.3",
       "published_at": "2026-11-26T23:01:33+00:00",
-      "updated_at": "2026-11-28T02:22:03+00:00",
+      "updated_at": "2026-11-29T01:47:47+00:00",
       "review": {
         "status": "approved"
       },
@@ -13469,10 +13469,10 @@
       "download": {
         "type": "deb",
         "package": "zero-imx",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zero-imx_0.10.6_arm64.deb",
-        "md5": "593b10f402916448c5258f6b25ce1832",
-        "sha256": "9d4d15c6cca6ed7b633eb920abda1a9b8c0b1e411b0503e4fa8b5596e78dcf5a",
-        "size": 1250180
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zero-imx_0.12.3_arm64.deb",
+        "md5": "bd6514b06457f298bdd0ba7c7077b6b3",
+        "sha256": "a4c91f15752d6aa2e9e802c40009f16a56c0a2349616b882471933512592d749",
+        "size": 1269656
       },
       "depends": "libc6, libfreetype6, libjpeg62-turbo, libpng16-16t64, zlib1g, curl",
       "permissions": {
