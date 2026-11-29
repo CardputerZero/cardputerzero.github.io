@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T09:50:20+08:00",
+  "generated_at": "2026-11-29T10:45:35+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -6968,19 +6968,19 @@
       "share_code": "KIRC",
       "title": "KimiRC",
       "summary": "A native Kimi Code Remote Control client with keyboard and Chinese input.",
-      "description": "Control Kimi Code sessions from CardputerZero with a compact native interface. Sign in through official Kimi device authorization, browse remote folders, create and manage sessions, read history and streamed replies, and configure models, thinking, permissions and compact/detailed display modes. Includes local pinyin input, English/Chinese UI, light/dark themes, colored conversation roles and configurable send keys. Requires an online computer running kimi rc and the same Kimi account. This is an independent client, not an official Moonshot app. Attachments, voice input and complex interactive questions are not supported; use the computer for those actions.",
+      "description": "Control Kimi Code sessions from CardputerZero with a compact native interface. Sign in through official Kimi device authorization, browse remote folders, create and manage sessions, read history and streamed replies, and configure models, thinking, permissions and compact/detailed display modes. Includes local pinyin input, English/Chinese UI, light/dark themes and configurable send keys. With your own DeepSeek API key, read a selected message aloud or dictate into an editable draft. Requires an online computer running kimi rc and the same Kimi account. This independent client is developed by the community. Use the computer for attachments and complex interactive questions.",
       "locales": {
         "zh-CN": {
           "title": "KimiRC",
           "summary": "在 CardputerZero 上管理 Kimi Code 会话，支持原生键盘界面与中文拼音。",
-          "description": "通过 Kimi 官方设备码授权登录，连接运行 kimi rc 的电脑，浏览远端目录、创建和管理会话、阅读历史与流式回复，并配置模型、思考强度、权限和精简/详细显示模式。支持本地拼音、中英文、白色/深灰主题、对话角色配色与发送按键切换。需联网及同一 Kimi 账号。本应用由梦西游啊游独立开发，并非 Moonshot 官方应用。暂不支持附件、语音和复杂交互提问，这些操作请在电脑端完成。"
+          "description": "通过 Kimi 官方设备码授权登录，连接运行 kimi rc 的电脑，浏览远端目录、创建和管理会话、阅读历史与流式回复，并配置模型、思考强度、权限和精简/详细显示模式。支持本地拼音、中英文、白色/深灰主题与发送按键切换。可用自己的 DeepSeek API Key 朗读当前消息或将语音转成可编辑的草稿。需联网及同一 Kimi 账号。本应用由梦西游啊游独立开发。附件和复杂交互提问请在电脑端处理。"
         }
       },
       "i18n": {
         "zh-CN": {
           "title": "KimiRC",
           "summary": "在 CardputerZero 上管理 Kimi Code 会话，支持原生键盘界面与中文拼音。",
-          "description": "通过 Kimi 官方设备码授权登录，连接运行 kimi rc 的电脑，浏览远端目录、创建和管理会话、阅读历史与流式回复，并配置模型、思考强度、权限和精简/详细显示模式。支持本地拼音、中英文、白色/深灰主题、对话角色配色与发送按键切换。需联网及同一 Kimi 账号。本应用由梦西游啊游独立开发，并非 Moonshot 官方应用。暂不支持附件、语音和复杂交互提问，这些操作请在电脑端完成。"
+          "description": "通过 Kimi 官方设备码授权登录，连接运行 kimi rc 的电脑，浏览远端目录、创建和管理会话、阅读历史与流式回复，并配置模型、思考强度、权限和精简/详细显示模式。支持本地拼音、中英文、白色/深灰主题与发送按键切换。可用自己的 DeepSeek API Key 朗读当前消息或将语音转成可编辑的草稿。需联网及同一 Kimi 账号。本应用由梦西游啊游独立开发。附件和复杂交互提问请在电脑端处理。"
         }
       },
       "categories": [
@@ -6992,9 +6992,9 @@
         "display_name": "mengxiyou",
         "email": "gzp16@163.com"
       },
-      "version": "1.0.2-1",
+      "version": "1.0.3-1",
       "published_at": "2026-11-08T02:34:43+00:00",
-      "updated_at": "2026-11-27T15:08:37+00:00",
+      "updated_at": "2026-11-29T02:42:29+00:00",
       "review": {
         "status": "approved"
       },
@@ -7003,15 +7003,15 @@
       "download": {
         "type": "deb",
         "package": "kimi-remote",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/kimi-remote_1.0.2-1_arm64.deb",
-        "md5": "4ae6b5efecdf190178a955421d44de9e",
-        "sha256": "a3a18a47c45a740982710d61aec5a1be8f5e37778bec3be23600da81ba2adb3c",
-        "size": 91844
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/kimi-remote_1.0.3-1_arm64.deb",
+        "md5": "b0622fe769d0aa5333aa384b047e6b66",
+        "sha256": "51ab193e9f23ee922bf00ccda9ac94bf717d7565ba7874e213456a11ebfa9778",
+        "size": 103580
       },
-      "depends": "python3 (>= 3.11), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, python3-aiohttp, python3-qrcode, fonts-noto-cjk, libpinyin15 (>= 2.8), labwc, swaybg, udev, libc6 (>= 2.34)",
+      "depends": "python3 (>= 3.11), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, python3-aiohttp, python3-qrcode, python3-cryptography, libpulse0, alsa-utils, fonts-noto-cjk, libpinyin15 (>= 2.8), labwc, swaybg, udev, libc6 (>= 2.34)",
       "permissions": {
         "camera": false,
-        "microphone": false,
+        "microphone": true,
         "imu": false,
         "network": true,
         "additional_hardware": false,
@@ -7024,20 +7024,20 @@
         "screenshots": [
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/home.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/thread.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/dictation.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/pinyin.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/settings.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/configuration.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/about.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/configuration.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/app-icon.png",
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/home.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/thread.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/dictation.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/pinyin.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/settings.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/configuration.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/about.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/configuration.png"
       ]
     },
     {
@@ -9310,8 +9310,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-11-29T09:50:20+08:00",
-      "updated_at": "2026-11-29T09:50:20+08:00",
+      "published_at": "2026-11-29T10:45:35+08:00",
+      "updated_at": "2026-11-29T10:45:35+08:00",
       "review": {
         "status": "approved"
       },
