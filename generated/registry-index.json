@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T08:56:01+08:00",
+  "generated_at": "2026-11-29T09:29:01+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -3360,7 +3360,7 @@
       "share_code": "CAST",
       "title": "ScreenCast",
       "summary": "Wireless screen casting (pic/video | 图片视频无线投屏",
-      "description": "60 FPS wireless screen-casting & mirroring receiver for pic and video (audio also). Self-hosted web console (:8787) and view a live 16-bit screen mirror in any browser, drag-drop or Ctrl+V paste images, switch among 10 built-in UI/photo/calibration test patterns, tune color modes and Bayer dither live, and lock stream frame pacing (1-120 FPS or unlimited) for smooth video playback and low-latency game casting via ffmpeg, HTTP POST /push. Keys: 4/5 pattern, 6 color mode, 7 HUD tag, 8 En/Cn switch, tap ESC standby, hold ESC quit.\r\n\r\nv0.2.0: Added synchronized A/V streaming (/stream, /play, /audio) & browser local media cast, NumPy NEON RGB565 packing (~2.37 ms/frame), RAM-disk diagnostic logging, default-off HUD with Auto (Portrait 90°) rotation, and redesigned dual-column Web Console.\r\n\r\n无线投屏/同屏镜像接收应用，支持图片与视频（音频同传）。自带网页控台，启动后浏览器访问设备 8787 端口即可查看实时屏幕镜像，支持拖拽或 Ctrl+V 粘贴截图直接上屏、一键切换 10 类内置 UI/照片/标定评估样张、实时调节色彩模式与 Bayer 防色带抖动，并提供 1–120 FPS 稳帧与不限速控制，可通过 ffmpeg指令、HTTP POST /push 实现本地视频匀速播放与 60 FPS 游戏低延迟投屏。机身按键：4/5 切样张、6 切色彩、7 开关角标、8 中英切换、短按 ESC 回待机、长按 ESC 退出。",
+      "description": "60 FPS wireless screen-casting & mirroring receiver for pic, video, and live PC desktop/window screen share (with audio). Open the self-hosted web console (:8787) in any browser to view a live 16-bit screen mirror, drag-drop or Ctrl+V paste images, cast local video/audio files, or share your PC screen/window directly (for LAN HTTP, enable chrome://flags/#unsafely-treat-insecure-origin-as-secure for http://<device-ip>:8787), switch among 10 built-in UI/photo/calibration test patterns, tune color modes and Bayer dither live, and lock frame pacing (1-120 FPS or unlimited) via browser, ffmpeg (/stream), or HTTP POST (/push, /play). Keys: 4/5 pattern, 6 color mode, 7 HUD tag, 8 En/Cn switch, tap ESC standby, hold ESC quit.\r\n\r\n无线投屏/同屏镜像接收应用，支持图片、本地音视频及电脑桌面/窗口实时屏幕投屏（音频同传）。自带网页控台，浏览器访问设备 8787 端口即可查看实时屏幕镜像，支持拖拽或 Ctrl+V 粘贴截图上屏、本地音视频解码投播、网页直接共享电脑屏幕或应用窗口（局域网 HTTP 访问需在浏览器开启 chrome://flags/#unsafely-treat-insecure-origin-as-secure 白名单开关）、一键切换 10 类内置 UI/照片/标定评估样张、实时调节色彩模式与 Bayer 防色带抖动，并提供 1–120 FPS 稳帧与不限速控制，也可通过 ffmpeg (/stream) 或 HTTP POST (/push、/play) 高速推流。机身按键：4/5 切样张、6 切色彩、7 开关角标、8 中英切换、短按 ESC 回待机、长按 ESC 退出。",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -3371,9 +3371,9 @@
         "display_name": "patdelphi",
         "github": "patdelphi"
       },
-      "version": "0.2.0",
+      "version": "0.3.0",
       "published_at": "2026-11-26T04:39:52+00:00",
-      "updated_at": "2026-11-28T01:49:57+00:00",
+      "updated_at": "2026-11-29T01:26:52+00:00",
       "review": {
         "status": "approved"
       },
@@ -3382,10 +3382,10 @@
       "download": {
         "type": "deb",
         "package": "cp0-screen-cast",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-screen-cast_0.2.0_arm64.deb",
-        "md5": "189760c4084f1241a73ba8abfbbcdcb4",
-        "sha256": "900a5eefa9eeba0786370ff6af91d185656884191be96cf13cbd0b76b52358ad",
-        "size": 137522
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-screen-cast_0.3.0_arm64.deb",
+        "md5": "bd7cb37fe078b9fa1af5b30a5d4cd6c1",
+        "sha256": "faec714bfdd5d5d6f2782dd5a2cd1fbdf4a8648e268d8ac194f714ee0878e4aa",
+        "size": 139572
       },
       "depends": "python3 (>= 3.11), python3-pil",
       "permissions": {
@@ -9310,8 +9310,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-11-29T08:56:01+08:00",
-      "updated_at": "2026-11-29T08:56:01+08:00",
+      "published_at": "2026-11-29T09:29:01+08:00",
+      "updated_at": "2026-11-29T09:29:01+08:00",
       "review": {
         "status": "approved"
       },
