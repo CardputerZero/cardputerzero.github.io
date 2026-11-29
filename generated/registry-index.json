@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T04:31:15+08:00",
+  "generated_at": "2026-11-30T04:32:52+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9310,8 +9310,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-11-30T04:31:15+08:00",
-      "updated_at": "2026-11-30T04:31:15+08:00",
+      "published_at": "2026-11-30T04:32:52+08:00",
+      "updated_at": "2026-11-30T04:32:52+08:00",
       "review": {
         "status": "approved"
       },
@@ -10282,7 +10282,7 @@
       },
       "version": "0.2.10",
       "published_at": "2026-11-23T02:54:22+00:00",
-      "updated_at": "2026-11-29T20:29:24+00:00",
+      "updated_at": "2026-11-29T20:30:57+00:00",
       "review": {
         "status": "approved"
       },
