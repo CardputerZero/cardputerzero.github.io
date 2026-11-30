@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T16:00:12+08:00",
+  "generated_at": "2026-11-30T16:08:13+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9383,8 +9383,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-11-30T16:00:12+08:00",
-      "updated_at": "2026-11-30T16:00:12+08:00",
+      "published_at": "2026-11-30T16:08:13+08:00",
+      "updated_at": "2026-11-30T16:08:13+08:00",
       "review": {
         "status": "approved"
       },
@@ -10258,6 +10258,63 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocketfish/screenshots/4-customize.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocketfish/screenshots/5-all-fishes.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocketfish/screenshots/7-background-music.png"
+      ]
+    },
+    {
+      "uuid": "67a6906b-b9cf-5b23-83fd-cfa6b1680600",
+      "share_code": "POWR",
+      "title": "PWR",
+      "summary": "Shut down or restart your Cardputer Zero",
+      "description": "A small APPLaunch app for Cardputer Zero: Restart or Shut down with confirmation.\r\n\r\nIt runs the usual systemctl reboot / systemctl poweroff path so in a sense, it is just a bloated launcher wrapper. the power button should shut the system first, but sometimes we need that feeling that it is done the right way.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools"
+      ],
+      "author": {
+        "display_name": "mohamedation",
+        "github": "mohamedation"
+      },
+      "version": "0.1.0-rev1",
+      "published_at": "2026-11-25T11:47:03+00:00",
+      "updated_at": "2026-11-25T11:47:03+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/mohamedation/pwr",
+      "download": {
+        "type": "deb",
+        "package": "pwr",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pwr_0.1.0-rev1_arm64.deb",
+        "md5": "6476a77017ea6b52c0c17977f4ee3449",
+        "sha256": "125d709841fc8484e27a6fce2f6d09bec1fc44d63d8260fc90d71c4698e446f2",
+        "size": 790598
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pwr/pwr_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pwr/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pwr/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pwr/screenshots/screenshot-2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pwr/pwr_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pwr/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pwr/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pwr/screenshots/screenshot-2.png"
       ]
     },
     {
