@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T09:42:24+08:00",
+  "generated_at": "2026-11-30T12:04:21+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9310,8 +9310,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-11-30T09:42:24+08:00",
-      "updated_at": "2026-11-30T09:42:24+08:00",
+      "published_at": "2026-11-30T12:04:21+08:00",
+      "updated_at": "2026-11-30T12:04:21+08:00",
       "review": {
         "status": "approved"
       },
@@ -14906,7 +14906,7 @@
       "share_code": "0HRO",
       "title": "0Hero",
       "summary": "Update every installed store app in one tap",
-      "description": "0Hero checks every app you installed from the CardputerZero App Store against the official registry and installs all available updates in one tap. It uses the Store's own verified prepare, install and finalize steps, so the Store's records stay correct. Apps you install later show up automatically. Enter updates everything, R checks again, Esc exits (locked while an install runs). If one app fails, the rest still update. Also includes a zerohero command for SSH: zerohero lists updates, zerohero --apply installs them. Needs Wi-Fi and the default passwordless sudo.",
+      "description": "0Hero checks every app you installed from the CardputerZero App Store against the official registry and installs all available updates in one tap. It uses the Store's own verified prepare, install and finalize steps, so the Store's records stay correct. Apps you install later show up automatically. Enter updates everything, R checks again, Esc exits (locked while an install runs). If one app fails, the rest still update. Also includes a zerohero command for SSH: zerohero lists updates, zerohero --apply installs them. Works with whichever server the Store is set to, shows why an update failed, and finishes an update that was interrupted. Needs Wi-Fi and the default passwordless sudo.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -14916,9 +14916,9 @@
         "github": "Irak4t0n",
         "display_name": "Irak4t0n"
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "published_at": "2026-11-25T20:58:07+00:00",
-      "updated_at": "2026-11-25T20:58:07+00:00",
+      "updated_at": "2026-11-30T04:01:28+00:00",
       "review": {
         "status": "approved"
       },
@@ -14927,10 +14927,10 @@
       "download": {
         "type": "deb",
         "package": "zerohero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerohero_1.0.0_all.deb",
-        "md5": "26b6be372648a90130ae623c0aaeee0e",
-        "sha256": "b24367b108ceda1d54c07d8a30383fd0c770dab68b772710035102aeb19526f9",
-        "size": 26500
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerohero_1.0.1_all.deb",
+        "md5": "31b1a4b9e8b5add933b4424ee72d1eb4",
+        "sha256": "7f22d62c91cafa591496398a04823654e39e7272a16d3574254d586fbae46647",
+        "size": 30536
       },
       "depends": "python3, python3-pil, fonts-dejavu-core, sudo, curl",
       "permissions": {
