@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T12:04:21+08:00",
+  "generated_at": "2026-11-30T12:11:06+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9310,8 +9310,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-11-30T12:04:21+08:00",
-      "updated_at": "2026-11-30T12:04:21+08:00",
+      "published_at": "2026-11-30T12:11:06+08:00",
+      "updated_at": "2026-11-30T12:11:06+08:00",
       "review": {
         "status": "approved"
       },
@@ -16137,7 +16137,7 @@
       "share_code": "ZRED",
       "title": "zread",
       "summary": "A lightweight, distraction-free TUI e-reader written in Rust",
-      "description": "zread is a lightweight, distraction-free TUI e-reader written in Rust (ratatui + crossterm) for the M5Stack Cardputer Zero (320×170 display) and other small-screen handhelds.\r\n\r\nRead EPUB 2/3, Markdown, and plain-text books with styled headings, indented quotes, preserved poetry line breaks, hyphen-aware word wrapping, and 4 low-glare color themes. Designed around the Cardputer's keypad (f/x/z/c) with a one-handed Reader Quick Menu (Enter), it includes a Table of Contents, sub-paragraph bookmarks, Go-to page/% jumping, jump-back history, full-text search, quick Markdown notes, and pinned-ORP RSVP speed-reading—automatically saving your display preferences (theme, margins, compact paragraphs, zen mode) and exact reading position.\r\n\r\nGet books directly on the device by searching Standard Ebooks and Project Gutenberg in parallel (with an Internet Archive fallback), or open the built-in Wi-Fi Upload Portal (u) to drag and drop .epub, .md, and .txt files straight from any phone or PC browser.",
+      "description": "zread is a lightweight, distraction-free TUI e-reader written in Rust (ratatui + crossterm) for the M5Stack Cardputer Zero (320×170 display) and other small-screen handhelds.\r\nRead EPUB 2/3, Markdown, and plain-text books with styled headings, indented quotes, preserved poetry line breaks, hyphen-aware word wrapping, and 4 low-glare color themes. Designed around the Cardputer's keypad (f/x/z/c) with a one-handed Reader Quick Menu (Enter), it includes a Table of Contents, sub-paragraph bookmarks, Go-to page/% jumping, jump-back history, full-text search, quick Markdown notes, and pinned-ORP RSVP speed-reading—automatically saving your display preferences (theme, margins, compact paragraphs, zen mode) and exact reading position.\r\nGet books directly on the device by searching Standard Ebooks and Project Gutenberg in parallel (with an Internet Archive fallback), or open the built-in Wi-Fi Upload Portal (u) to drag and drop .epub, .md, and .txt files straight from any phone or PC browser.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -16148,9 +16148,9 @@
         "display_name": "JazzplayerL9",
         "github": "JazzplayerL9"
       },
-      "version": "0.4.3-1",
+      "version": "0.4.5-1",
       "published_at": "2026-11-22T03:39:42+00:00",
-      "updated_at": "2026-11-29T03:49:56+00:00",
+      "updated_at": "2026-11-30T04:09:02+00:00",
       "review": {
         "status": "approved"
       },
@@ -16159,10 +16159,10 @@
       "download": {
         "type": "deb",
         "package": "zread",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zread_0.4.3-1_arm64.deb",
-        "md5": "fd624e3188efae406989ff00232cbdc8",
-        "sha256": "34ec5a79e1af2ac4f501f0a4f8b57900d70104461aab2d55dfae6cf58d39a071",
-        "size": 748442
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zread_0.4.5-1_arm64.deb",
+        "md5": "fe33ae940845dd3b7e373d00956e8a1d",
+        "sha256": "dae84beda5cdb97dfbe6f28892503138bef476c9d9513828c66b96c8a5109ec9",
+        "size": 757184
       },
       "depends": "curl",
       "permissions": {
