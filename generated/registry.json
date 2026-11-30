@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T17:52:52+08:00",
+  "generated_at": "2026-11-30T18:34:56+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9010,7 +9010,8 @@
       "locales": {},
       "i18n": {},
       "categories": [
-        "System Tools"
+        "System Tools",
+        "Security"
       ],
       "author": {
         "display_name": "maximvd",
@@ -9018,7 +9019,7 @@
       },
       "version": "0.4.1-rev1",
       "published_at": "2026-11-25T17:11:16+00:00",
-      "updated_at": "2026-11-29T20:40:25+00:00",
+      "updated_at": "2026-11-30T10:32:59+00:00",
       "review": {
         "status": "approved"
       },
@@ -9456,8 +9457,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-11-30T17:52:52+08:00",
-      "updated_at": "2026-11-30T17:52:52+08:00",
+      "published_at": "2026-11-30T18:34:56+08:00",
+      "updated_at": "2026-11-30T18:34:56+08:00",
       "review": {
         "status": "approved"
       },
