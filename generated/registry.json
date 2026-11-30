@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T12:24:35+08:00",
+  "generated_at": "2026-11-30T14:37:28+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9310,8 +9310,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-11-30T12:24:35+08:00",
-      "updated_at": "2026-11-30T12:24:35+08:00",
+      "published_at": "2026-11-30T14:37:28+08:00",
+      "updated_at": "2026-11-30T14:37:28+08:00",
       "review": {
         "status": "approved"
       },
@@ -11986,8 +11986,8 @@
       "uuid": "a9dadd2f-b392-5242-93aa-fc0a69be549b",
       "share_code": "TVEE",
       "title": "TeeVee",
-      "summary": "Free live TV and radio stations in your pocket.",
-      "description": "Turn your CardputerZero into a pocket TV and radio. TeeVee plays free live TV channels and radio stations from around the world, with no account and no subscription.\r\n\r\nWatch 24-hour news, business and documentary channels on the built-in screen. Plug in an HDMI monitor and the picture goes full screen on the big screen, with the controls on the CardputerZero. Flip channels with the arrow keys or jump straight to one with the number keys.\r\n\r\nListen to the BBC's national radio stations, from Radio 1 to the World Service, or search a worldwide directory of thousands of stations by name or genre: pop, rock, dance, jazz, classical, chillout, chiptune and more.\r\n\r\nA live spectrum visualiser dances to the music, and the song title shows when the station sends it. Radio keeps playing while you browse.\r\n\r\nFeatures\r\n\r\n- Free live TV channels, streamed in a quality chosen for the screen in use.\r\n- BBC national radio, plus a searchable worldwide station directory.\r\n- Favourites for channels and stations.\r\n- Full-screen video on HDMI, with the controls on the CardputerZero.\r\n- Sound through the built-in speaker, or through the HDMI screen when one is plugged in.\r\n- Automatic channel check: channels that are off air or blocked where you are are hidden.\r\n- Keyboard and mouse control.\r\n- Add your own free streams with a simple M3U file.\r\n\r\nRequires a Wi-Fi connection. Channel availability depends on the broadcasters and on your country. TeeVee is not affiliated with any broadcaster.\r\n\r\n(c) 2026 Software Amusements. www.softwareamusements.com",
+      "summary": "Live TV, 37 retro channels with a TV guide, and radio in your pocket.",
+      "description": "Turn your CardputerZero into a pocket TV. TeeVee brings you free live TV, 37 round-the-clock retro channels and thousands of radio stations, with no account and no subscription.\r\n\r\nRetro TV: tune in to vintage cartoons, classic sitcoms, westerns, detective shows, quiz shows, old adverts, film noir, creature features, silent cinema, NASA films and more, all public-domain films and programmes from the Internet Archive. Every channel runs to a schedule, so you join whatever's on, just like real TV. The info shows how long is left and what's on next, the next programme starts by itself, and if you've tuned in halfway through, press R to watch from the beginning.\r\n\r\nA proper TV guide shows what's on now and next across every channel, up to a day ahead. Plug in an HDMI screen and the guide goes full screen, with the channel you're watching playing in the corner.\r\n\r\nLive TV: 24-hour news, business and documentary channels from around the world, on the built-in screen or full screen over HDMI with the controls on the CardputerZero.\r\n\r\nRadio: the BBC's national stations, plus a worldwide directory of thousands more to search by name or genre, with a live spectrum visualiser and radio that keeps playing while you browse.\r\n\r\nRequires Wi-Fi. Live channels depend on the broadcasters and your country; ones that are off air or blocked where you are, are hidden automatically. Retro programmes come via archive.org. TeeVee is not affiliated with any broadcaster or with the Internet Archive.\r\n\r\nFEATURES\r\n- Free live TV channels from around the world.\r\n- Retro tab: 37 round-the-clock channels of classic cartoons, TV, films and documentaries from the Internet Archive.\r\n- TV guide (press G): what's on now and next on every Retro channel, up to a day ahead.\r\n- Full-screen TV guide over HDMI, with the channel you're watching in a picture-in-picture window.\r\n- \"Next\" in the programme info, and R to restart a programme from the beginning.\r\n- Add your own Retro channels.\r\n- BBC national radio, plus a searchable worldwide station directory.\r\n- Full-screen video on HDMI, with the controls on the CardputerZero.\r\n- Favourites for channels, retro channels and stations.\r\n- Add your own streams, playlists and retro channels.\r\n- Keyboard and mouse control.\r\n\r\n(c) 2026 Software Amusements - www.softwareamusements.com",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -11998,9 +11998,9 @@
         "display_name": "Software Amusements",
         "github": "FuzzyDweeb"
       },
-      "version": "1.5.1",
+      "version": "1.7.2",
       "published_at": "2026-11-27T08:55:30+00:00",
-      "updated_at": "2026-11-27T13:29:04+00:00",
+      "updated_at": "2026-11-30T06:35:24+00:00",
       "review": {
         "status": "approved"
       },
@@ -12009,10 +12009,10 @@
       "download": {
         "type": "deb",
         "package": "teevee",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/teevee_1.5.1_arm64.deb",
-        "md5": "3a54463e12041b4de06d1d58e35de396",
-        "sha256": "41946fc5e76a7ec5a3cf3d2cc34c8869228f85351a8c39a3276d0007a4a7f45a",
-        "size": 2379574
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/teevee_1.7.2_arm64.deb",
+        "md5": "e4d2f4e6b7e19e44f1de3482e6d9941a",
+        "sha256": "f0a65e2ff269fa0ba285a64ccf90f513363f340f5ffe094f7aa547a732d628ea",
+        "size": 2494812
       },
       "depends": "libc6 (>= 2.29)",
       "permissions": {
