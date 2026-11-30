@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T14:42:30+08:00",
+  "generated_at": "2026-11-30T16:00:12+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1655,6 +1655,79 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-4.png"
+      ]
+    },
+    {
+      "uuid": "cf97d20b-c51c-59e9-8eeb-2be331eead0a",
+      "share_code": "CZMX",
+      "title": "MDX Player for CardputerZero",
+      "summary": "Play Sharp X68000 MDX music with live FM and PCM meters.",
+      "description": "Play Sharp X68000 MDX music with the RetroFM playback core from the FM-1 MDX player. The app supports PDX sample banks, a note spectrum, and individual FM and PCM meters. Browse folders, save favorites, and choose repeat or continuous playback. Auto follows the active audio output, mixing to mono for the built-in speaker and using stereo for wired headphones and stereo Bluetooth outputs. Press M to select Auto, Mono, or Stereo. Copy your MDX files and any matching PDX banks to Music/MDX Library in your home folder.",
+      "locales": {
+        "ja": {
+          "title": "CardputerZero用 MDXプレーヤー",
+          "summary": "X68000のMDX音楽を、FM・PCMメーターの表示付きで再生できます。"
+        },
+        "zh-CN": {
+          "title": "CardputerZero MDX 播放器",
+          "summary": "播放 Sharp X68000 的 MDX 音乐，实时显示 FM 和 PCM 音量。"
+        }
+      },
+      "i18n": {
+        "ja": {
+          "title": "CardputerZero用 MDXプレーヤー",
+          "summary": "X68000のMDX音楽を、FM・PCMメーターの表示付きで再生できます。"
+        },
+        "zh-CN": {
+          "title": "CardputerZero MDX 播放器",
+          "summary": "播放 Sharp X68000 的 MDX 音乐，实时显示 FM 和 PCM 音量。"
+        }
+      },
+      "categories": [
+        "Media"
+      ],
+      "author": {
+        "display_name": "Keitark",
+        "github": "Keitark"
+      },
+      "version": "0.2.5-1",
+      "published_at": "2026-11-24T02:05:10+00:00",
+      "updated_at": "2026-11-24T02:05:10+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-3.0-or-later",
+      "source_repo": "https://github.com/Keitark/cardputer-mdx",
+      "download": {
+        "type": "deb",
+        "package": "cardputer-mdx",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardputer-mdx_0.2.5-1_arm64.deb",
+        "md5": "b28c2d02708307fd58f030a13c8b4154",
+        "sha256": "21114624a8f4ab4e47ad7f5bedb3aa34b76083407cb375bfa1aa06fe646237cd",
+        "size": 57830
+      },
+      "depends": "libc6 (>= 2.38), python3 (>= 3.10), python3-numpy, python3-pil, fonts-dejavu-mono, fonts-noto-cjk, pulseaudio-utils, wireplumber",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-mdx/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-mdx/screenshots/player.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-mdx/screenshots/filer.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-mdx/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-mdx/screenshots/player.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-mdx/screenshots/filer.png"
       ]
     },
     {
@@ -9310,8 +9383,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-11-30T14:42:30+08:00",
-      "updated_at": "2026-11-30T14:42:30+08:00",
+      "published_at": "2026-11-30T16:00:12+08:00",
+      "updated_at": "2026-11-30T16:00:12+08:00",
       "review": {
         "status": "approved"
       },
