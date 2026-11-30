@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T19:07:51+08:00",
+  "generated_at": "2026-12-01T02:38:40+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -7467,6 +7467,63 @@
       ]
     },
     {
+      "uuid": "2cf447e5-f704-5ec5-9de0-0e8635a4d8c2",
+      "share_code": "LTRP",
+      "title": "Language Trip",
+      "summary": "Spaced repetition language learning app with 60000+ words",
+      "description": "Language Trip is a fully offline language-learning app built for CardputerZero (320×170 LVGL + physical keyboard)\r\n\r\nWhat It Has (Offline Content)\r\n3 Study Languages in a local SQLite database (sprakverkstad-content.sqlite, 102.32 MiB, 201,191 total vocabulary entries):\r\nEnglish: 78,447 words + 45 irregular verbs (90 conjugation items)\r\nSpanish: 61,372 words, 92 grammar lessons, CEFR A1–C2 placement test, and verb conjugation drills\r\nJapanese: 61,372 words, 176 grammar lessons, 400 kanji (with Swedish/English glosses and Genki/JFZ/RTK alignment), hiragana/katakana drills, and verb conjugations\r\n18 structured course stages and full-text (FTS5) offline dictionary search.\r\n3 UI Languages: English, Swedish, and Spanish (configurable independently from the study language).",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Education"
+      ],
+      "author": {
+        "display_name": "LForss",
+        "github": "lintz"
+      },
+      "version": "0.2.1-1",
+      "published_at": "2026-11-27T15:57:18+00:00",
+      "updated_at": "2026-11-27T15:57:18+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "language-trip",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/language-trip_0.2.1-1_arm64.deb",
+        "md5": "9c27bd897ab0da97480a372879ac14bd",
+        "sha256": "704c6bfbf7c373b9ff65640c3c716766eea7073888a9c1b16f7de43947f58848",
+        "size": 44787326
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, libsqlite3-0",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/language-trip/language-trip_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/language-trip/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/language-trip/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/language-trip/screenshots/screenshot-2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/language-trip/language-trip_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/language-trip/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/language-trip/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/language-trip/screenshots/screenshot-2.png"
+      ]
+    },
+    {
       "uuid": "c3575908-bcd5-5f6e-9b56-9ea5b304fa7f",
       "share_code": "LESP",
       "title": "Launcher ESP Flasher",
@@ -9457,8 +9514,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-11-30T19:07:51+08:00",
-      "updated_at": "2026-11-30T19:07:51+08:00",
+      "published_at": "2026-12-01T02:38:40+08:00",
+      "updated_at": "2026-12-01T02:38:40+08:00",
       "review": {
         "status": "approved"
       },
@@ -10557,16 +10614,16 @@
         }
       },
       "categories": [
-        "Radio & Comms",
-        "Security"
+        "Security",
+        "Radio & Comms"
       ],
       "author": {
         "github": "valleytechsolutions",
         "display_name": "Valleytech Solutions"
       },
-      "version": "1.2.12",
+      "version": "1.3.1",
       "published_at": "2026-11-22T15:32:35+00:00",
-      "updated_at": "2026-11-27T22:52:16+00:00",
+      "updated_at": "2026-11-30T18:36:16+00:00",
       "review": {
         "status": "approved"
       },
@@ -10575,41 +10632,41 @@
       "download": {
         "type": "deb",
         "package": "quartermaster",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/quartermaster_1.2.12_all.deb",
-        "md5": "f6d6cfb71d4881a6c7f19e2d956d43cd",
-        "sha256": "5e042cc40d170019a37fee296df363bb29c919b883d5b8b70d8b8f5cd29ccd68",
-        "size": 1523164
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/quartermaster_1.3.1_all.deb",
+        "md5": "e73a61137edc501db2f9efed1395df85",
+        "sha256": "c4ca5e8089a27bc808c8a60a926ede5de407622383e340e3c592ec6da9a0bd16",
+        "size": 2345348
       },
       "depends": "python3 (>= 3.9), python3-pil, python3-numpy, python3-serial, python3-dbus, iw, iproute2, ca-certificates, network-manager, bluez, alsa-utils, rtl-sdr, python3-spidev, python3-smbus | python3-smbus2, python3-libgpiod, python3-cryptography, usb-modeswitch, firmware-realtek | gh0st-wifi, firmware-mediatek | gh0st-wifi, firmware-atheros | gh0st-wifi",
       "permissions": {
-        "camera": false,
-        "microphone": false,
-        "imu": false,
-        "network": true,
         "additional_hardware": true,
         "background_service": true,
-        "external_display": false
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
       },
       "risk_flags": [],
       "assets": {
-        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/icon.png",
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/quartermaster_icon.png",
         "screenshots": [
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/wardrive-mesh.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/home.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/hardware-mesh.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/nodes.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/logs-mesh.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/recon.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-5.png"
         ]
       },
-      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/icon.png",
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/quartermaster_icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/wardrive-mesh.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/home.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/hardware-mesh.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/nodes.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/logs-mesh.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/recon.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-5.png"
       ]
     },
     {
@@ -13319,6 +13376,64 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-manager/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-manager/screenshots/screenshot-1.png"
+      ]
+    },
+    {
+      "uuid": "d52b006b-d37b-5ac7-a68e-080232e590c5",
+      "share_code": "WIFI",
+      "title": "WiFi Tools",
+      "summary": "See how crowded each WiFi channel is, on 2.4 GHz and 5 GHz.",
+      "description": "WiFi Tools scans nearby networks every few seconds and shows a bar per channel with how many networks use it, the strongest signal, overlapping 2.4 GHz networks, and the channel load that access points advertise. It recommends the least congested channel for your own access point and marks the channel you are connected to. A network list shows every access point with its signal, channel and security, flags open and weak networks, and can be sorted and filtered by channel.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools",
+        "Radio & Comms"
+      ],
+      "author": {
+        "github": "rprouse",
+        "display_name": "Rob Prouse"
+      },
+      "version": "0.2.0-rev1",
+      "published_at": "2026-11-27T15:56:44+00:00",
+      "updated_at": "2026-11-27T15:56:44+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/rprouse/cardputer-wifi-tools",
+      "download": {
+        "type": "deb",
+        "package": "wifi-tools",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/wifi-tools_0.2.0-rev1_arm64.deb",
+        "md5": "6d73d4bf2385ffe1022d0e9a72ba164d",
+        "sha256": "210b07d512cdc91fe076a0b4b7f7c5b1f0579283e8f93b254821cc3bf0337fd7",
+        "size": 2244312
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-tools/wifi-tools.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-tools/screenshots/wifi-tools-light.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-tools/screenshots/wifi-tools-networks.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-tools/screenshots/wifi-tools-dark.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-tools/wifi-tools.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-tools/screenshots/wifi-tools-light.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-tools/screenshots/wifi-tools-networks.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-tools/screenshots/wifi-tools-dark.png"
       ]
     },
     {
