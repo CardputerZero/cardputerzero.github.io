@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T16:49:26+08:00",
+  "generated_at": "2026-11-30T17:52:52+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4097,6 +4097,79 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-desk-mode/screenshots/main.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-desk-mode/screenshots/ask.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-desk-mode/screenshots/handover.png"
+      ]
+    },
+    {
+      "uuid": "74aaaff8-6ac4-5bb3-a693-13e1bf1ddacc",
+      "share_code": "DISC",
+      "title": "DiscPuter",
+      "summary": "USB CD-ROM emulator: carry OS installer ISOs, boot a computer from them",
+      "description": "DiscPuter turns the CardputerZero into a USB optical drive. Keep installer images on the SD card, plug the CardputerZero into a computer and it sees a CD-ROM with the disc you picked on the CardputerZero's own screen.\n\n- CD-ROM mode for ISO 9660 / UDF images (installers, live CDs), read-only USB disk mode for .img files and hybrid Linux ISOs; AUTO picks one from what is in the image\n- Images are recognised: volume label, bootable (El Torito), hybrid, MBR / GPT\n- Insert, eject and swap discs; the computer is reconnected so it notices the new disc\n- Copy images in over USB: the CardputerZero becomes a flash drive DISCPUTER; copy .iso files onto it, eject it, and they move into the image list by themselves\n- Keys 4-8 under the screen: eject, reconnect, mode, stop, insert\n\nHow to connect: Host/Slave switch on Slave, cable on the RIGHT USB-C (in Slave the USB hub, Ethernet and USB-A are off).\n\nRoot: the USB gadget needs it. The package installs a small helper (/usr/lib/cz-discputer/dp-gadget) that only accepts images in ~/discputer/images, /media or /mnt. On the first run the app asks for your user's password once and adds a sudo rule for that helper only (/etc/sudoers.d/cz-discputer, checked with visudo); removing the package removes the rule.\n\nNot yet: BIN/CUE and CD audio (planned). Inspired by USBODE (danifunker), GPL-3.0.",
+      "locales": {
+        "uk": {
+          "title": "DiscPuter",
+          "summary": "Емулятор USB CD-ROM: інсталятори ОС з ISO-образів"
+        }
+      },
+      "i18n": {
+        "uk": {
+          "title": "DiscPuter",
+          "summary": "Емулятор USB CD-ROM: інсталятори ОС з ISO-образів"
+        }
+      },
+      "categories": [
+        "System Tools"
+      ],
+      "author": {
+        "github": "heartpolik",
+        "display_name": "heartpolik"
+      },
+      "version": "0.2.1-1",
+      "published_at": "2026-11-27T14:47:31+00:00",
+      "updated_at": "2026-11-27T14:47:31+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-3.0",
+      "source_repo": "https://github.com/heartpolik/cz-diskputer",
+      "download": {
+        "type": "deb",
+        "package": "cz-discputer",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cz-discputer_0.2.1-1_arm64.deb",
+        "md5": "d38d637db1af2e9669db5e0e74aaf4e4",
+        "sha256": "bd4e3243d6b72d45930444a7a66de18e379fb583080f68652b8de161e1d581e7",
+        "size": 1218512
+      },
+      "depends": "sudo, exfatprogs, libc6 (>= 2.38), libfmt10 (>= 10.1.1+ds1), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 3.0), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 11)",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-discputer/store-icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-discputer/screenshots/drive.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-discputer/screenshots/list.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-discputer/screenshots/disk.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-discputer/screenshots/copy.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-discputer/screenshots/setup.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-discputer/screenshots/connect.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-discputer/store-icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-discputer/screenshots/drive.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-discputer/screenshots/list.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-discputer/screenshots/disk.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-discputer/screenshots/copy.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-discputer/screenshots/setup.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-discputer/screenshots/connect.png"
       ]
     },
     {
@@ -9383,8 +9456,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-11-30T16:49:26+08:00",
-      "updated_at": "2026-11-30T16:49:26+08:00",
+      "published_at": "2026-11-30T17:52:52+08:00",
+      "updated_at": "2026-11-30T17:52:52+08:00",
       "review": {
         "status": "approved"
       },
