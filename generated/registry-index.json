@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T11:12:45+08:00",
+  "generated_at": "2026-12-01T11:17:19+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9635,8 +9635,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T11:12:45+08:00",
-      "updated_at": "2026-12-01T11:12:45+08:00",
+      "published_at": "2026-12-01T11:17:19+08:00",
+      "updated_at": "2026-12-01T11:17:19+08:00",
       "review": {
         "status": "approved"
       },
@@ -15204,6 +15204,59 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodesk-cp0/screenshots/04-terminal.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodesk-cp0/screenshots/05-hardware.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodesk-cp0/screenshots/06-status.png"
+      ]
+    },
+    {
+      "uuid": "b8bdd606-3edc-5fb8-808b-e9a0c1c34362",
+      "share_code": "ZINO",
+      "title": "ZeroDuino",
+      "summary": "Portable Arduino IDE to edit, compile, and upload sketches directly from Cardput",
+      "description": "ZeroDuino is a lightweight, portable Arduino IDE designed specifically for the CardputerZero's 320x170 display and compact keyboard. Write, compile, and upload Arduino sketches on the go without needing a PC or manual terminal setup.\r\n\r\nKey Features:\r\n- Ready to use out of the box: Includes arduino-cli bundled inside the app and automatically downloads the required board core (such as arduino:avr) on first use over Wi-Fi.\r\n- Sketch management: Create, edit, save, open, and delete .ino projects organized in ~/ZeroDuino/, including built-in starter templates like Blink.\r\n- Board & port tools: Choose from common boards (Arduino Uno, Nano, Mega, ESP32 Dev) and detect connected USB serial ports automatically.\r\n- Direct compile & upload: Verify your code and flash it directly to your Arduino board via USB.\r\n- Keyboard-friendly menus: Navigate quickly using function shortcuts: fn+3 (Program: Compile/Upload), fn+4 (File), fn+5 (Edit), fn+7 (Tools), and fn+8 (Help).\r\n\r\nUsage Notes:\r\n- Make sure Wi-Fi is connected the first time you compile so ZeroDuino can automatically install the board core.\r\n- To upload sketches to an Arduino board, set the side USB-SW switch to Host mode and connect your board to the USB-A or USB-C1 port.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Development"
+      ],
+      "author": {
+        "display_name": "Circuito Sincronizado",
+        "github": "mnvmnico"
+      },
+      "version": "0.0.1-1",
+      "published_at": "2026-11-27T18:25:28+00:00",
+      "updated_at": "2026-11-27T18:25:28+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/mnvmnico/zeroduino",
+      "download": {
+        "type": "deb",
+        "package": "zeroduino",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroduino_0.0.1-1_arm64.deb",
+        "md5": "81790faf9a953294e5b04f810f8e1bc9",
+        "sha256": "a206550f5c3df2c7bd038ca2e72a3c3c9966a9763ee42e79db0067eb597402d1",
+        "size": 15341508
+      },
+      "depends": "python3",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroduino/zeroduino_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroduino/screenshots/screenshot-0.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroduino/zeroduino_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroduino/screenshots/screenshot-0.png"
       ]
     },
     {
