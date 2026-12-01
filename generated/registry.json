@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T04:40:52+08:00",
+  "generated_at": "2026-12-02T04:45:13+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10543,8 +10543,8 @@
       "uuid": "bd43cd35-4ef5-548e-abdc-235b77134838",
       "share_code": "NTST",
       "title": "NetTest",
-      "summary": "Network tester: link status, switch & port via LLDP/CDP, ping and DNS checks",
-      "description": "NetTest turns the CardputerZero into a pocket network tester. The Ethernet page shows link state, speed and duplex, IPv4/IPv6 address, gateway, DNS and MAC, plus the switch name, port, VLAN and management IP the switch advertises over LLDP or CDP, so you can find out where a wall jack goes. The Wi-Fi page shows SSID, signal strength and addresses. The Tests page pings the gateway and 1.1.1.1, queries every configured DNS server directly, and checks internet access over TCP 443, with a one-line verdict. Use the 4/5/6 keys for the Ethernet, Wi-Fi and Tests pages, Up/Down to switch interfaces, 7 to re-run the checks and 8 for light/dark mode. Developed with Claude Code.",
+      "summary": "Network tester: switch port, VLAN & PoE via LLDP/CDP, DHCP, ping",
+      "description": "NetTest turns the CardputerZero into a pocket network tester. The Ethernet page shows link speed and duplex, how often the link dropped, the IPv4 address, gateway and DNS, plus the switch name, port, VLAN and PoE power the switch advertises over LLDP or CDP, so you can find out where a wall jack goes. The Wi-Fi page shows the network, signal strength and addresses. The Tests page counts the DHCP servers on the network (two means a rogue one), pings the gateway and 1.1.1.1, queries every configured DNS server directly and gives a one-line verdict. Use the 4/5/6 keys for the Ethernet, Wi-Fi and Tests pages, 7 to switch interfaces (or re-run the checks on the Tests page), the arrow keys and Enter to open any tile for the full details and 8 for light/dark mode. Developed with Claude Code.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -10557,7 +10557,7 @@
       },
       "version": "0.4.1-rev1",
       "published_at": "2026-11-25T17:11:16+00:00",
-      "updated_at": "2026-12-01T20:38:27+00:00",
+      "updated_at": "2026-12-01T20:42:06+00:00",
       "review": {
         "status": "approved"
       },
@@ -10588,7 +10588,8 @@
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nettest/screenshots/screenshot-0.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nettest/screenshots/screenshot-1.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nettest/screenshots/screenshot-2.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nettest/screenshots/screenshot-3.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nettest/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nettest/screenshots/screenshot-4.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nettest/nettest_icon.png",
@@ -10596,7 +10597,8 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nettest/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nettest/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nettest/screenshots/screenshot-2.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nettest/screenshots/screenshot-3.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nettest/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nettest/screenshots/screenshot-4.png"
       ]
     },
     {
@@ -10995,8 +10997,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-02T04:40:52+08:00",
-      "updated_at": "2026-12-02T04:40:52+08:00",
+      "published_at": "2026-12-02T04:45:13+08:00",
+      "updated_at": "2026-12-02T04:45:13+08:00",
       "review": {
         "status": "approved"
       },
@@ -12436,8 +12438,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-02T04:40:52+08:00",
-      "updated_at": "2026-12-02T04:40:52+08:00",
+      "published_at": "2026-12-02T04:45:13+08:00",
+      "updated_at": "2026-12-02T04:45:13+08:00",
       "review": {
         "status": "approved"
       },
