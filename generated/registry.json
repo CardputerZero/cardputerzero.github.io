@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T22:15:10+08:00",
+  "generated_at": "2026-12-01T22:28:31+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10995,8 +10995,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T22:15:10+08:00",
-      "updated_at": "2026-12-01T22:15:10+08:00",
+      "published_at": "2026-12-01T22:28:31+08:00",
+      "updated_at": "2026-12-01T22:28:31+08:00",
       "review": {
         "status": "approved"
       },
@@ -12436,8 +12436,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T22:15:10+08:00",
-      "updated_at": "2026-12-01T22:15:10+08:00",
+      "published_at": "2026-12-01T22:28:31+08:00",
+      "updated_at": "2026-12-01T22:28:31+08:00",
       "review": {
         "status": "approved"
       },
@@ -16775,9 +16775,9 @@
         "display_name": "Ramchand",
         "github": "kakashi2018"
       },
-      "version": "1.9.2",
+      "version": "1.9.13",
       "published_at": "2026-11-16T01:56:20+00:00",
-      "updated_at": "2026-12-01T03:55:45+00:00",
+      "updated_at": "2026-12-01T14:25:30+00:00",
       "review": {
         "status": "approved"
       },
@@ -16786,12 +16786,12 @@
       "download": {
         "type": "deb",
         "package": "zeroamp",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroamp_1.9.2_all.deb",
-        "md5": "e513656dc93318c331371fa294e25fc8",
-        "sha256": "73d4c1457bb7c79402130b12a84ba1121f0d889471a315190a8b26817bcb1ba9",
-        "size": 27396
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroamp_1.9.13_all.deb",
+        "md5": "32affa36bf52ccf1d9813323a1f7fe15",
+        "sha256": "9e82de5b091dbfa3a6c89e1a4f0cb8fa5318d9bc053f96e5135b64309751351e",
+        "size": 46844
       },
-      "depends": "python3, python3-pil, python3-numpy, mpv, ffmpeg, pulseaudio-utils, rfkill, sudo",
+      "depends": "python3, python3-pil, python3-numpy, mpv, ffmpeg, pulseaudio-utils",
       "permissions": {
         "additional_hardware": false,
         "background_service": false,
