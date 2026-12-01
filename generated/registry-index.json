@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T05:54:25+08:00",
+  "generated_at": "2026-12-02T06:53:40+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10997,8 +10997,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-02T05:54:25+08:00",
-      "updated_at": "2026-12-02T05:54:25+08:00",
+      "published_at": "2026-12-02T06:53:40+08:00",
+      "updated_at": "2026-12-02T06:53:40+08:00",
       "review": {
         "status": "approved"
       },
@@ -12438,8 +12438,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-02T05:54:25+08:00",
-      "updated_at": "2026-12-02T05:54:25+08:00",
+      "published_at": "2026-12-02T06:53:40+08:00",
+      "updated_at": "2026-12-02T06:53:40+08:00",
       "review": {
         "status": "approved"
       },
@@ -17249,7 +17249,8 @@
       "locales": {},
       "i18n": {},
       "categories": [
-        "Development"
+        "Development",
+        "Hardware & IoT"
       ],
       "author": {
         "display_name": "Circuito Sincronizado",
@@ -17257,7 +17258,7 @@
       },
       "version": "0.0.1-1",
       "published_at": "2026-11-27T18:25:28+00:00",
-      "updated_at": "2026-11-27T18:25:28+00:00",
+      "updated_at": "2026-12-01T22:51:21+00:00",
       "review": {
         "status": "approved"
       },
