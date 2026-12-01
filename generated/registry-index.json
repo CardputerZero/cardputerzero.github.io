@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T11:05:08+08:00",
+  "generated_at": "2026-12-01T11:12:45+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2990,6 +2990,68 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chainled/screenshots/editor.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chainled/screenshots/simulator.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chainled/screenshots/settings.png"
+      ]
+    },
+    {
+      "uuid": "06e0fe04-27e1-5cae-8526-f13b6fb00c43",
+      "share_code": "CHSS",
+      "title": "Chess Academy",
+      "summary": "Interactive chess coach from beginner to expert tactics with a 600-2100 ELO AI o",
+      "description": "Chess Academy is a complete offline chess teaching program built for the M5Stack Cardputer Zero (320x170 display & 46-key keyboard). Follow a structured 8-chapter, 43-lesson curriculum from piece basics and opening principles through famous opening tactics (Fried Liver Attack, Legal's Mate, Petrov's Trap, Damiano Refutation, Center Fork Trick, Queen's Gambit Trap, Caro-Kann Smothered Mate, Scandinavian Fork), core tactics, combinations, advanced sacrifices, and essential endgames. Features 4 board themes, visual hint arrows, a live evaluation bar, real-time opening book detection & move coaching, 3-star mastery, and a 6-tier PVS/LMR chess engine (600-2100 ELO).",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Games",
+        "Education"
+      ],
+      "author": {
+        "display_name": "LForss",
+        "github": "lintz"
+      },
+      "version": "1.0.0-1",
+      "published_at": "2026-11-27T17:14:44+00:00",
+      "updated_at": "2026-11-27T17:14:44+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "chess-academy",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/chess-academy_1.0.0-1_arm64.deb",
+        "md5": "83e11c7e118b4ca4a0095c405850712d",
+        "sha256": "565bf45576a82b9b74a888c4eb0f2fa67e73b121fde7b2be7410cbb66a257b88",
+        "size": 251346
+      },
+      "depends": "libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": true,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chess-academy/chess-academy_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chess-academy/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chess-academy/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chess-academy/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chess-academy/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chess-academy/screenshots/screenshot-4.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chess-academy/chess-academy_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chess-academy/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chess-academy/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chess-academy/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chess-academy/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chess-academy/screenshots/screenshot-4.png"
       ]
     },
     {
@@ -9573,8 +9635,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T11:05:08+08:00",
-      "updated_at": "2026-12-01T11:05:08+08:00",
+      "published_at": "2026-12-01T11:12:45+08:00",
+      "updated_at": "2026-12-01T11:12:45+08:00",
       "review": {
         "status": "approved"
       },
