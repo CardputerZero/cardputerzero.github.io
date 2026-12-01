@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T11:17:19+08:00",
+  "generated_at": "2026-12-01T11:22:08+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4511,6 +4511,68 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-tv/screenshots/groups.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-tv/screenshots/add.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-tv/screenshots/playing.png"
+      ]
+    },
+    {
+      "uuid": "bc9ef707-f75d-56ba-9de4-f772af3de2df",
+      "share_code": "WASD",
+      "title": "WASDF",
+      "summary": "A fast, thumb-driven file manager with WASD and HJKL controls",
+      "description": "A file manager designed for the Cardputer Zero’s compact keyboard, with wasd and hjkl controls.\\n\\nUse wasd to navigate the file list on the left and hjkl to control the function panel on the right. With wasd under your left thumb and hjkl under your right, you can manage and preview files without changing your grip on the Cardputer Zero.\\\\nFiler ops: Copy, move, rename, and create files, or use the command builder.\\nSearch: Quickly find files with incremental search and filtering.\\nPreviews: View documents with syntax highlighting and images(Kitty graphics).\\nTerminal: Shell access with basic terminal multiplexing.\\nMore: Bookmarks, CJK support, display themes, and a settings menu.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools",
+        "Creative & Office"
+      ],
+      "author": {
+        "display_name": "szk",
+        "github": "szk"
+      },
+      "version": "0.2.1-1",
+      "published_at": "2026-11-27T18:31:49+00:00",
+      "updated_at": "2026-11-27T18:31:49+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "Apache-2.0",
+      "source_repo": "https://github.com/szk/cz-wasdf",
+      "download": {
+        "type": "deb",
+        "package": "cz-wasdf",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cz-wasdf_0.2.1-1_arm64.deb",
+        "md5": "4fb6ae8fc397b69035e50c37f9aefd7f",
+        "sha256": "9e0f266bd307ea6c1eb7fa837ac01d43804de4c2fdbf9e51bef77c7106beca33",
+        "size": 3627912
+      },
+      "depends": "libc6 (>= 2.36)",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/cz-wasdf_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-4.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/cz-wasdf_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-4.png"
       ]
     },
     {
@@ -9635,8 +9697,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T11:17:19+08:00",
-      "updated_at": "2026-12-01T11:17:19+08:00",
+      "published_at": "2026-12-01T11:22:08+08:00",
+      "updated_at": "2026-12-01T11:22:08+08:00",
       "review": {
         "status": "approved"
       },
