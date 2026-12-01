@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T01:33:08+08:00",
+  "generated_at": "2026-12-02T02:17:18+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10995,8 +10995,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-02T01:33:08+08:00",
-      "updated_at": "2026-12-02T01:33:08+08:00",
+      "published_at": "2026-12-02T02:17:18+08:00",
+      "updated_at": "2026-12-02T02:17:18+08:00",
       "review": {
         "status": "approved"
       },
@@ -12436,8 +12436,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-02T01:33:08+08:00",
-      "updated_at": "2026-12-02T01:33:08+08:00",
+      "published_at": "2026-12-02T02:17:18+08:00",
+      "updated_at": "2026-12-02T02:17:18+08:00",
       "review": {
         "status": "approved"
       },
@@ -17738,9 +17738,9 @@
         "github": "sukoshi1507",
         "display_name": "sukoshi1507"
       },
-      "version": "0.2.1-rev1",
+      "version": "0.2.3-rev1",
       "published_at": "2026-11-29T13:37:05+00:00",
-      "updated_at": "2026-11-29T13:37:05+00:00",
+      "updated_at": "2026-12-01T18:13:59+00:00",
       "review": {
         "status": "approved"
       },
@@ -17749,10 +17749,10 @@
       "download": {
         "type": "deb",
         "package": "zeromount-cardputer",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeromount-cardputer_0.2.1-rev1_arm64.deb",
-        "md5": "beac8f12ed17a5c72aebc21a8da2e247",
-        "sha256": "200b5d4fd278421133bbc5ae0ab3608771dd4f4094257bb232635d15f923d04b",
-        "size": 902528
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeromount-cardputer_0.2.3-rev1_arm64.deb",
+        "md5": "1111cb77d5fd923bdf564a1db60c4d31",
+        "sha256": "1eab3623f842f3ee0459447718c61597f758fa104876481325068c11079187c7",
+        "size": 902600
       },
       "depends": "fonts-noto-cjk, sudo, curl, kmod, mount, dosfstools, exfatprogs, xz-utils, bzip2",
       "permissions": {
