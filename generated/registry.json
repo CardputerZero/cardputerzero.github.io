@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T13:51:34+08:00",
+  "generated_at": "2026-12-01T14:05:30+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2100,6 +2100,63 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-remote/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-remote/screenshots/screenshot-1.png"
+      ]
+    },
+    {
+      "uuid": "45dd78de-b136-503d-8cc4-5ac893ac80db",
+      "share_code": "UART",
+      "title": "UART",
+      "summary": "UART terminal with baud controls, text/hex tools and RX captures.",
+      "description": "UART is a serial debugging terminal for Cardputer Zero, with a black interface, neon-red controls and configurable terminal text colors.\r\n\r\nConnect through the top CAP header using G14 (TX), G15 (RX) and GND, or use a supported USB serial adapter. Includes baud and framing settings, RX-only mode, ANSI terminal display, text/hex sending, raw RX captures and scrollback.\r\n\r\nOperate the app with keys 4–8 or F/X/Z/C navigation. Enter selects actions or starts terminal typing. Tap Esc to return to controls; hold Esc to exit.\r\n\r\nUART signals are fixed at 3.3V TTL. Separate header and Grove 5V power outputs require confirmation before enabling. Hardware and drivers determine supported serial speeds and formats.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Hardware & IoT"
+      ],
+      "author": {
+        "display_name": "InnerfireZ",
+        "github": "InnerFireZ"
+      },
+      "version": "0.2.4",
+      "published_at": "2026-11-28T14:34:32+00:00",
+      "updated_at": "2026-11-28T14:34:32+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/InnerFireZ/UART",
+      "download": {
+        "type": "deb",
+        "package": "cardputer-uart",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardputer-uart_0.2.4_arm64.deb",
+        "md5": "4a72ec1f5a442ba1f404df5725fcf79e",
+        "sha256": "af0e50cd21a6738e730b9682c699b82f5f58eaa03349a37169cc04eea065d1b3",
+        "size": 454712
+      },
+      "depends": "libc6 (>= 2.36), libstdc++6, libgcc-s1",
+      "permissions": {
+        "additional_hardware": true,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-uart/cardputer-uart_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-uart/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-uart/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-uart/screenshots/screenshot-2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-uart/cardputer-uart_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-uart/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-uart/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-uart/screenshots/screenshot-2.png"
       ]
     },
     {
@@ -9961,8 +10018,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T13:51:34+08:00",
-      "updated_at": "2026-12-01T13:51:34+08:00",
+      "published_at": "2026-12-01T14:05:30+08:00",
+      "updated_at": "2026-12-01T14:05:30+08:00",
       "review": {
         "status": "approved"
       },
@@ -11327,8 +11384,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T13:51:34+08:00",
-      "updated_at": "2026-12-01T13:51:34+08:00",
+      "published_at": "2026-12-01T14:05:30+08:00",
+      "updated_at": "2026-12-01T14:05:30+08:00",
       "review": {
         "status": "approved"
       },
