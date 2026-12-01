@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T20:13:38+08:00",
+  "generated_at": "2026-12-01T20:19:26+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5085,6 +5085,65 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-tv/screenshots/groups.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-tv/screenshots/add.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-tv/screenshots/playing.png"
+      ]
+    },
+    {
+      "uuid": "4050d20e-3e76-524a-936d-cfecddb886d7",
+      "share_code": "UKBD",
+      "title": "USB Keyboard",
+      "summary": "Use the Cardputer Zero as a plain USB keyboard for a PC, Mac or handheld",
+      "description": "## Description\r\n\r\nUSB Keyboard turns the Cardputer Zero's own keyboard into a USB keyboard for\r\nanother device. The other device needs no software or drivers: it sees a\r\nstandard boot-protocol USB keyboard.\r\n\r\n**How to use**\r\n1. Set the mode switch to the left. It sits between the USB-A and USB-C ports on the left side.\r\n2. Plug a data USB-C cable from the other device into the USB-C port on the right side.\r\n3. Open USB Keyboard. The screen says CONNECTED, and what you type goes to the other device.\r\n\r\nWhen you are done, set the mode switch back. In this mode the Zero's USB-A\r\nport, its left USB-C port and Ethernet are off.\r\n\r\n**Screen**\r\n- CONNECTED: the other device is reading keys.\r\n- NO HOST: nothing is reading keys yet. The screen says what to check, and the app waits until a device reads keys.\r\n- USB BUSY: another USB function, for example ADB, holds the port. Turn it off in Settings.\r\n\r\n**Keys**\r\n- The letter and number keys and the Fn layer (arrows and the rest) are sent as they are. Sym-layer punctuation is sent as US-layout keys, so set the other device to a US layout. Media and brightness keys are not sent.\r\n- Ctrl+Alt+K shows or hides the last keys you typed. They are hidden at every start (passwords) and nothing is kept while they are hidden. This shortcut is never sent to the other device.\r\n- Hold Esc 3 s to exit. A red bar at the top fills while you hold it. A short Esc tap goes to the other device straight away.\r\n- Key repeat is the other device's own. A key the other device has not read within 0.3 s is dropped, never typed late.\r\n\r\n**Tested with** an R36 Ultra handheld and a Linux laptop (Ubuntu). It is a standard\r\nboot-protocol USB keyboard, so Windows, macOS and Android should take it too.\r\n\r\n**Password**: turning the USB port into a keyboard needs administrator rights,\r\nso the app asks for the device password when it opens and says why. It is used\r\nonce to set up the USB keyboard and is not saved, and sudo keeps no cached\r\nlogin from it; leaving the app removes the USB keyboard again. With\r\npasswordless sudo it starts straight away. The package installs no sudoers file\r\nand no service.\r\n\r\nNo network access, no background service.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Hardware & IoT"
+      ],
+      "author": {
+        "display_name": "fuutott",
+        "github": "fuutott"
+      },
+      "version": "0.1.0",
+      "published_at": "2026-11-30T23:35:13+00:00",
+      "updated_at": "2026-11-30T23:35:13+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "cz-usbkbd",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cz-usbkbd_0.1.0_arm64.deb",
+        "md5": "d1953972f0e23a2ae0e836192e391d82",
+        "sha256": "8d87772d27009ecc6fb47ddcdd2d5955a322e90a9f0d6b7442c0d78e37d6f452",
+        "size": 102248
+      },
+      "depends": "",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-usbkbd/cz-usbkbd_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-usbkbd/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-usbkbd/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-usbkbd/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-usbkbd/screenshots/screenshot-3.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-usbkbd/cz-usbkbd_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-usbkbd/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-usbkbd/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-usbkbd/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-usbkbd/screenshots/screenshot-3.png"
       ]
     },
     {
@@ -10794,8 +10853,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T20:13:38+08:00",
-      "updated_at": "2026-12-01T20:13:38+08:00",
+      "published_at": "2026-12-01T20:19:26+08:00",
+      "updated_at": "2026-12-01T20:19:26+08:00",
       "review": {
         "status": "approved"
       },
@@ -12235,8 +12294,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T20:13:38+08:00",
-      "updated_at": "2026-12-01T20:13:38+08:00",
+      "published_at": "2026-12-01T20:19:26+08:00",
+      "updated_at": "2026-12-01T20:19:26+08:00",
       "review": {
         "status": "approved"
       },
