@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T20:19:26+08:00",
+  "generated_at": "2026-12-01T20:22:55+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -6445,6 +6445,66 @@
       ]
     },
     {
+      "uuid": "7a683f61-808a-51b2-9520-9004179a0c18",
+      "share_code": "FXIT",
+      "title": "FixIt",
+      "summary": "An AI IT helper: reads your screen with the camera and types the fix for you.",
+      "description": "FixIt is a pocket IT helper. Plug the Cardputer Zero into a computer, point its camera at the screen, and type what's wrong. An AI model looks at the screen, works out what to do, and does it by typing and pressing keyboard shortcuts, checking the screen after every step. It has no mouse, so when a step really needs a click, it tells you exactly where to click.\r\n\r\nIt works with Windows, macOS and Linux: to the computer, FixIt is just a USB keyboard, so nothing needs to be installed there.\r\n\r\nWhat it can do\r\n- Read the screen through the camera, and zoom in on small text\r\n- Type text and press shortcuts (Ctrl, Alt, Win/Cmd, function keys), or a timed sequence of keys, such as tapping a key repeatedly to catch a boot menu\r\n- Watch the screen until something happens, like an installer finishing or a prompt coming back, without you standing over it\r\n- Ask you questions, and give you steps it can't do itself (clicking, plugging in a cable, re-aiming the camera), with a beep when it needs you\r\n- Show its plan as a checklist, every action it takes, and the running cost\r\n\r\nYou stay in control\r\n- Choose how much it may do on its own: approve every action, approve only risky ones (deleting, installing, admin commands, closing apps), or fully automatic. Change it any time with the a key\r\n- Every action waiting for approval shows exactly what will be typed: Enter to allow, n to refuse, or refuse and say why\r\n- Esc is an emergency stop at any moment: typing halts mid-word, all keys are released, and the task ends\r\n- Each task has a budget ($1 by default) and a step limit; FixIt asks before going past either\r\n\r\nSetup\r\n1. Slide the switch on the left side to Slave and connect the right USB-C port to the computer\r\n2. Add your OpenRouter API key: FixIt shows a QR code, you scan it with your phone on the same Wi-Fi, create a key on OpenRouter and paste it in. FixIt tests the key and shows its spending limit. You can also type the key on the Cardputer\r\n3. Prop the Cardputer so the camera on the back sees the whole screen\r\n\r\nGood to know\r\n- Requires your own OpenRouter account. Each step sends a photo of the screen to the AI model, so tasks cost money; how much depends on the task and the model. The screen always shows what the current task has spent\r\n- Default model: google/gemini-4-neon. You can pick another vision model in Settings, and a cheaper one for watching the screen\r\n- Photos of the screen go to OpenRouter only while a task is running; the camera is off otherwise. Don't run it on a screen showing things you wouldn't share with an AI service\r\n- Text is typed for a US keyboard layout\r\n- Only one USB keyboard app can be active at a time (e.g. FixIt or CardKey); FixIt releases the keyboard when you close it\r\n\r\nKeys: type the problem and press Enter to start. Tab opens Settings. During a task: Esc stops, a changes the approval mode, up/down scroll the log.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools",
+        "Hardware & IoT"
+      ],
+      "author": {
+        "display_name": "bfeller",
+        "github": "bfeller"
+      },
+      "version": "0.1.0",
+      "published_at": "2026-12-01T00:32:40+00:00",
+      "updated_at": "2026-12-01T00:32:40+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/bfeller/fixit",
+      "download": {
+        "type": "deb",
+        "package": "fixit",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/fixit_0.1.0_arm64.deb",
+        "md5": "2bb34328c01b32749524bc0f0bac65a9",
+        "sha256": "e2a95c7bf519c124458d833d99934efac3f6f4ac8573800f4a18637170005783",
+        "size": 338072
+      },
+      "depends": "curl, rpicam-apps-core, pipewire-bin, systemd, udev",
+      "permissions": {
+        "additional_hardware": true,
+        "background_service": false,
+        "camera": true,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fixit/fixit_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fixit/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fixit/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fixit/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fixit/screenshots/screenshot-3.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fixit/fixit_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fixit/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fixit/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fixit/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fixit/screenshots/screenshot-3.png"
+      ]
+    },
+    {
       "uuid": "0aa9d996-e5ec-5ac6-8969-7ca3a0316873",
       "share_code": "REAL",
       "title": "Semaphore旗语",
@@ -10853,8 +10913,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T20:19:26+08:00",
-      "updated_at": "2026-12-01T20:19:26+08:00",
+      "published_at": "2026-12-01T20:22:55+08:00",
+      "updated_at": "2026-12-01T20:22:55+08:00",
       "review": {
         "status": "approved"
       },
@@ -12294,8 +12354,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T20:19:26+08:00",
-      "updated_at": "2026-12-01T20:19:26+08:00",
+      "published_at": "2026-12-01T20:22:55+08:00",
+      "updated_at": "2026-12-01T20:22:55+08:00",
       "review": {
         "status": "approved"
       },
