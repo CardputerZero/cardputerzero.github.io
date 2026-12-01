@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T15:54:20+08:00",
+  "generated_at": "2026-12-01T15:57:05+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -7683,6 +7683,90 @@
       ]
     },
     {
+      "uuid": "8cff3d47-2bb6-507f-885d-b2cd5306443a",
+      "share_code": "KALI",
+      "title": "Kali Cyberdeck",
+      "summary": "Install Kali Linux Cyberdeck Edition (Dual-Boot or Full) with no PC",
+      "description": "Install and dual-boot Kali Linux Cyberdeck Edition right on your M5Stack CardputerZero over Wi-Fi (or from a saved .img.xz file) — no computer or SD card reader needed.\n\nTwo Ways to Install:\n- Dual-Boot (Keep Stock OS + Kali): Keeps your Stock OS, files, apps, and Wi-Fi networks safe while adding Kali on a second partition. Switch between Stock OS and Kali with one button, or remove Kali anytime to give 100% of your SD card space back to Stock OS without rebooting.\n- Full Replace (16 GB+ microSD): Writes a clean single-OS Kali Cyberdeck system across the card, protected by a two-step safety lock.\n\nSafety:\n- Runs as a normal app and asks for confirmation before making any disk changes.\n- Checks every download with Ed25519 signatures and SHA-256 checksums before touching your SD card.\n- Only use Kali Linux tools on networks and devices you own or have permission to test.",
+      "locales": {
+        "zh-CN": {
+          "title": "Kali Cyberdeck",
+          "summary": "无需电脑，直接在设备上安装 Kali Cyberdeck（支持双系统共存或完整替换）",
+          "description": "无需 Mac、PC 或读卡器，直接通过 Wi-Fi（或本地 .img.xz 镜像）在 CardputerZero 上安装和管理 Kali Linux Cyberdeck Edition。支持无损双系统共存（保留官方系统并支持一键切换与在线无损卸载扩容）以及整卡替换模式，全程通过 Ed25519 签名与 SHA-256 校验。"
+        },
+        "ja": {
+          "title": "Kali Cyberdeck",
+          "summary": "PC不要でKali Linux Cyberdeck Editionをデュアルブートまたは完全導入",
+          "description": "PCやSDカードリーダーを使わず、CardputerZero単体でWi-Fiまたはローカルの.img.xzからKali Linux Cyberdeck Editionを導入できます。公式OSを残したまま1キーで切り替えられるデュアルブートと、単一OSへの完全書き換えの両方に対応し、Ed25519署名とSHA-256で検証します。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Kali Cyberdeck",
+          "summary": "无需电脑，直接在设备上安装 Kali Cyberdeck（支持双系统共存或完整替换）",
+          "description": "无需 Mac、PC 或读卡器，直接通过 Wi-Fi（或本地 .img.xz 镜像）在 CardputerZero 上安装和管理 Kali Linux Cyberdeck Edition。支持无损双系统共存（保留官方系统并支持一键切换与在线无损卸载扩容）以及整卡替换模式，全程通过 Ed25519 签名与 SHA-256 校验。"
+        },
+        "ja": {
+          "title": "Kali Cyberdeck",
+          "summary": "PC不要でKali Linux Cyberdeck Editionをデュアルブートまたは完全導入",
+          "description": "PCやSDカードリーダーを使わず、CardputerZero単体でWi-Fiまたはローカルの.img.xzからKali Linux Cyberdeck Editionを導入できます。公式OSを残したまま1キーで切り替えられるデュアルブートと、単一OSへの完全書き換えの両方に対応し、Ed25519署名とSHA-256で検証します。"
+        }
+      },
+      "categories": [
+        "System Tools",
+        "Security"
+      ],
+      "author": {
+        "display_name": "Lwrless",
+        "github": "Lwrless"
+      },
+      "version": "0.1.13-1",
+      "published_at": "2026-11-29T13:11:42+00:00",
+      "updated_at": "2026-11-29T13:11:42+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/on-my-machine-works/kali-on-cardputerzero",
+      "download": {
+        "type": "deb",
+        "package": "kali-cyberdeck-installer",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/kali-cyberdeck-installer_0.1.13-1_arm64.deb",
+        "md5": "464ffd1f8f572a6867b1b7cf94e73412",
+        "sha256": "f51c3d74bcb80b69b49224738366f8961b3b620b8a6ae0f89b6e30da66b5a55e",
+        "size": 50572
+      },
+      "depends": "libc6 (>= 2.36), bash, coreutils, util-linux, curl, ca-certificates, xz-utils, e2fsprogs, dosfstools, initramfs-tools, openssl, python3, sudo",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kali-cyberdeck-installer/kali-cyberdeck-installer_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kali-cyberdeck-installer/screenshots/01-home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kali-cyberdeck-installer/screenshots/02-dualboot-split.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kali-cyberdeck-installer/screenshots/03-downloading.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kali-cyberdeck-installer/screenshots/04-confirm-replace.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kali-cyberdeck-installer/screenshots/05-dualboot-ready.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kali-cyberdeck-installer/kali-cyberdeck-installer_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kali-cyberdeck-installer/screenshots/01-home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kali-cyberdeck-installer/screenshots/02-dualboot-split.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kali-cyberdeck-installer/screenshots/03-downloading.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kali-cyberdeck-installer/screenshots/04-confirm-replace.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kali-cyberdeck-installer/screenshots/05-dualboot-ready.png"
+      ]
+    },
+    {
       "uuid": "eb5b9a96-a9b1-57da-99e2-e10dacd5b04d",
       "share_code": "KSTL",
       "title": "KanSTL",
@@ -10328,8 +10412,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T15:54:20+08:00",
-      "updated_at": "2026-12-01T15:54:20+08:00",
+      "published_at": "2026-12-01T15:57:05+08:00",
+      "updated_at": "2026-12-01T15:57:05+08:00",
       "review": {
         "status": "approved"
       },
@@ -11694,8 +11778,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T15:54:20+08:00",
-      "updated_at": "2026-12-01T15:54:20+08:00",
+      "published_at": "2026-12-01T15:57:05+08:00",
+      "updated_at": "2026-12-01T15:57:05+08:00",
       "review": {
         "status": "approved"
       },
