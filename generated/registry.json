@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T18:41:43+08:00",
+  "generated_at": "2026-12-01T18:49:57+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10533,8 +10533,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T18:41:43+08:00",
-      "updated_at": "2026-12-01T18:41:43+08:00",
+      "published_at": "2026-12-01T18:49:57+08:00",
+      "updated_at": "2026-12-01T18:49:57+08:00",
       "review": {
         "status": "approved"
       },
@@ -11974,8 +11974,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T18:41:43+08:00",
-      "updated_at": "2026-12-01T18:41:43+08:00",
+      "published_at": "2026-12-01T18:49:57+08:00",
+      "updated_at": "2026-12-01T18:49:57+08:00",
       "review": {
         "status": "approved"
       },
@@ -17776,6 +17776,67 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosky/screenshots/sky-day.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosky/screenshots/calibration.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosky/screenshots/find.png"
+      ]
+    },
+    {
+      "uuid": "2f8e69a3-6c78-5841-ac6f-0560aabe9999",
+      "share_code": "SSTV",
+      "title": "zeroSSTV",
+      "summary": "Receive slow-scan TV on the Cardputer Zero with an RTL-SDR.",
+      "description": "Receive SSTV pictures on the Cardputer Zero using an RTL-SDR.\r\n\r\nThe home screen has Receive, Decode and Settings. You tune with the waterfall and the image draws in line by line as it decodes (Martin, Scottie, Robot and PD modes). If the CPU can't keep up, the audio is saved as a WAV so you can decode it later.\r\n\r\nYou'll need an RTL-SDR on the USB port and an antenna. I've tested it with a Nooelec NESDR Smart v5 (still waiting for live SSTV event). Images are saved to ~/zerosstv/images and recordings to ~/zerosstv/recordings.\r\n\r\nIt talks to librtlsdr as a normal user, so there's no root service.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Radio & Comms"
+      ],
+      "author": {
+        "display_name": "mohamedation",
+        "github": "mohamedation"
+      },
+      "version": "0.2.0",
+      "published_at": "2026-11-30T06:43:56+00:00",
+      "updated_at": "2026-11-30T06:43:56+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/mohamedation/zerosstv/",
+      "download": {
+        "type": "deb",
+        "package": "zerosstv",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerosstv_0.2.0_all.deb",
+        "md5": "ca17962d5852df9c4f7d0f250b50d26a",
+        "sha256": "7dd2a8ff7ed0e35d939a14b36fb198794418e20d75feeaecf57c0b999b4d3665",
+        "size": 33528
+      },
+      "depends": "python3, python3-numpy, python3-pil, librtlsdr0",
+      "permissions": {
+        "additional_hardware": true,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosstv/zerosstv_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosstv/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosstv/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosstv/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosstv/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosstv/screenshots/screenshot-4.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosstv/zerosstv_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosstv/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosstv/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosstv/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosstv/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosstv/screenshots/screenshot-4.png"
       ]
     },
     {
