@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T10:51:22+08:00",
+  "generated_at": "2026-12-01T10:59:45+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1110,6 +1110,65 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/brucecardputerzero/screenshots/03-wifi-scan.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/brucecardputerzero/screenshots/04-terminal.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/brucecardputerzero/screenshots/05-theme.png"
+      ]
+    },
+    {
+      "uuid": "6037d42a-fd90-54cb-8f7a-ae0dfae93246",
+      "share_code": "BHOP",
+      "title": "Bunny Hop",
+      "summary": "Platform jumping game",
+      "description": "Bunny Hop is a native embedded vertical platformer for CardputerZero. Features squash & stretch physics, Landscape and Portrait orientation support (via Pause -> Settings), 8-bit chiptune BGM and SFX, Classic and toddler-friendly Kids Mode (2x platform width, no bats), Shield and Rocket power-ups, 16 unlockable skins, F/Z/X/C controls, and 3-second ESC hold-to-exit countdown.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "display_name": "LForss",
+        "github": "lintz"
+      },
+      "version": "1.0.0-1",
+      "published_at": "2026-11-27T16:59:59+00:00",
+      "updated_at": "2026-11-27T16:59:59+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "bunny-hop",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/bunny-hop_1.0.0-1_arm64.deb",
+        "md5": "de564e25b06096ea3ba0bb0a50418b0b",
+        "sha256": "10bd0eba8e3a820f2c2a2ee227dc1fabc4054d8304be52ca407715eb74b2fa22",
+        "size": 488292
+      },
+      "depends": "",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bunny-hop/bunny-hop_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bunny-hop/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bunny-hop/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bunny-hop/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bunny-hop/screenshots/screenshot-3.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bunny-hop/bunny-hop_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bunny-hop/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bunny-hop/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bunny-hop/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bunny-hop/screenshots/screenshot-3.png"
       ]
     },
     {
@@ -9514,8 +9573,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T10:51:22+08:00",
-      "updated_at": "2026-12-01T10:51:22+08:00",
+      "published_at": "2026-12-01T10:59:45+08:00",
+      "updated_at": "2026-12-01T10:59:45+08:00",
       "review": {
         "status": "approved"
       },
