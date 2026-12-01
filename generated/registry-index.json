@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T10:43:46+08:00",
+  "generated_at": "2026-12-01T10:48:41+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2710,19 +2710,19 @@
       "share_code": "TERM",
       "title": "cardterm",
       "summary": "A better terminal emulator: multi-window, background sessions.",
-      "description": "Cardterm is a high-performance CLI terminal emulator for CardputerZero: it can run any command-line program such as bash, ssh, codex, etc.\n\nCompared with APPLaunch CLI, it offers more features at lower resident memory usage. Performance varies by workload but is generally better than APPLaunch CLI. If you rely on the command line and terminal sessions, give cardterm a try.\n\nFeature highlights:\n\n- High performance, low memory footprint: steady state of about 6MB (measured baseline on real hardware: 5.4~6.4MB; enabling Chinese input adds ~16MB for the rime engine); multi-window and concurrent sessions remain manageable; written in C++, driving /dev/fb0 directly via FrameBuffer; starts up in seconds with faster character rendering.\n- Multiple windows (Ctrl+Alt+F1~F12), scrollback/paging, three terminal sizes (80×24 / 53×17 / 40×12), and toast event notifications.\n- Detachable sessions (Fn + A) : sessions and programs can be detached to keep running in the background; you can exit cardterm and reattach later (re-attached text is limited to 4MB).\n- Rime-based Chinese Pinyin input method support — not a hard dependency, Press Fn + space to enable; requires manually installing the IME dependencies with: sudo apt install librime1t64 rime-data-luna-pinyin rime-prelude.\n- Custom terminal theme colors and PNG/JPG background images; optional transparent message toast box and Chinese candidate-word box.\n- TUI compatibility: codex / opencode / crush / vim / htop / nano and other TUIs have been verified to render and interact correctly in practice.\n- Complex protocol support: kitty keyboard protocol (KKP), DA1/DA2/DECXCPR/DSR/DECRQM, DECSCUSR, DECSTR/RIS, OSC 4/10/11/12/52/110~112 (OSC 110/111/112 reset the default foreground/background/cursor colors, respectively).\n- USB/Bluetooth external keyboard takeover: onboard keyboard plus up to 4 external keyboards in parallel, standard US layout, hot-plug supported.\n- Single config.ini for configuring theme color schemes, transparent effects, initial command and working directory, scrollback line count, number of windows, startup banner text, etc.",
+      "description": "Disclaimer: This program is a terminal emulator only. It does not collect any of your information, nor does it perform network monitoring or cloud control. Any sessions or programs run through this terminal emulator are unrelated to cardterm and its developer FriendshipEnder.\n\nCardterm is a high-performance CLI terminal emulator for CardputerZero: it can run any command-line program such as bash, ssh, codex, etc.\n\nCompared with APPLaunch CLI, it offers more features at lower resident memory usage. Performance varies by workload but is generally better than APPLaunch CLI. If you heavily rely on the command line and terminal sessions, give cardterm a try.\n\nFeature highlights:\n- High performance, low memory footprint: steady state of about 6MB (measured baseline on real hardware: 5.4~6.4MB; enabling Chinese input adds ~16MB for the rime engine); written in C++, driving /dev/fb0 directly via FrameBuffer; starts up in seconds with faster character rendering.\n- Multiple windows (Ctrl+Alt+F1~F12), scrollback/paging of history output.\n- Terminal size (80×24 / 53×17 / 40×12) is adjustable; the smallest font's 80×24 is a standard terminal size, and all three fonts support CJK and other Unicode glyphs.\n- Sessions or programs can be detached to keep running in the background (Fn + A); you can exit cardterm and reattach later; run tmux -L cardterm attach -t cardterm_PTY_NN to access background sessions over SSH + tmux.\n- Buffer export (Fn + Y).\n- Rime-based Chinese Pinyin input method support, not a hard dependency; press Fn + space to enable; requires manually installing the IME dependencies with: sudo apt install librime1t64 rime-data-luna-pinyin rime-prelude.\n- Custom terminal theme colors and PNG/JPG background images; translucency for the message toast box and the Chinese input box can be optionally enabled (at a performance cost).\n- TUI compatibility: codex / opencode / crush / vim / htop / nano and other TUIs have been verified to render and interact correctly in practice.\n- Complex protocol support: kitty keyboard protocol (KKP), DA1/DA2/DECXCPR/DSR/DECRQM, DECSCUSR, DECSTR/RIS, OSC 4/10/11/12/52/110~112 (OSC 110/111/112 reset the default foreground/background/cursor colors, respectively).\n- USB/Bluetooth external keyboard takeover: onboard keyboard plus up to 4 external keyboards in parallel, standard US layout, hot-plug supported; pressing the Super key on an external keyboard gives the combo-key functions of the onboard keyboard's Fn key.",
       "locales": {
         "zh-CN": {
           "title": "cardterm",
           "summary": "更好的CLI终端模拟器，高性能和低内存占用、多窗口、后台会话、中文输入。",
-          "description": "cardterm 是 CardputerZero 上的高性能CLI终端模拟器：可运行 bash/ssh/codex 等任意命令行程序。\n\n比 APPLaunch 的 CLI 更多功能、更低常驻内存；性能视工作负载而定，通常比 APPLaunch 的 CLI 更好。对于依赖命令行和终端会话的用户，请尝试 cardterm 终端模拟器。\n\n功能亮点：\n· 高性能和低内存占用：稳态约 6MB（真机实测基线 5.4–6.4MB，启用中文输入时 rime 引擎约 +16MB），多窗口多开会话可控，使用 C++ 语言编写， FrameBuffer 直驱 /dev/fb0，秒启动，字符渲染更快速；\n· 多窗口（Ctrl+Alt+F1~F12）、回滚/翻页、三档终端大小（80×24 / 53×17 / 40×12）、toast 事件通知；\n· 支持将会话和程序剥离至后台运行（Fn + A），退出 cardterm 后可恢复（回贴文本上限 4MB）。\n· 基于 Rime 的中文输入法支持，非强制依赖，按 Fn + 空格键启用，需手动运行 sudo apt install librime1t64 rime-data-luna-pinyin rime-prelude 安装输入法依赖；\n· 自定义终端主题颜色和 PNG/JPG 背景图；可选的透明消息提示框和中文输入候选框；\n· TUI 兼容性：codex / opencode / crush / vim / htop / nano 等 TUI 实测渲染与交互正常；\n· 复杂协议支持：kitty 键盘协议 (KKP)、DA1/DA2/DECXCPR/DSR/DECRQM、DECSCUSR、DECSTR/RIS、OSC 4/10/11/12/52/110-112（110/111/112 依次复位默认前景/背景/光标色）；\n· USB/蓝牙外接键盘接管：板载 + 最多 4 个外接并行、标准 US 键位、热插拔；\n· 单 config.ini 配置文件，可用于配置主题配色方案、透明效果、初始命令和工作目录、回滚行数、窗口数、启动横幅文本等多个配置项。"
+          "description": "免责声明: 本程序仅为终端模拟器，程序自身不会收集您的任何信息，也不会联网监视和云控，对于使用该终端模拟器运行的会话/程序均与 cardterm 及其开发者 FriendshipEnder 无关。\n\ncardterm 是 CardputerZero 上的高性能CLI终端模拟器：可运行 bash/ssh/codex 等任意命令行程序。\n\n比 APPLaunch 的 CLI 更多功能、更低常驻内存；性能视工作负载而定，通常比 APPLaunch 的 CLI 更好。对于重度依赖命令行和终端会话的用户，请尝试 cardterm 终端模拟器。\n\n功能亮点：\n· 高性能和低内存占用：稳态约 6MB（真机实测基线 5.4–6.4MB，启用中文输入时 rime 引擎约 +16MB），使用 C++ 语言编写， FrameBuffer 直驱 /dev/fb0，秒启动，字符渲染更快速。\n· 多窗口（Ctrl+Alt+F1~F12）、历史输出内容的回滚/翻页。\n· 终端大小（80×24 / 53×17 / 40×12）可调整，最小字体 80×24 为标准终端尺寸，三种字体均支持CJK字形等Unicode字形。\n· 支持将会话或程序剥离至后台运行（Fn + A），退出 cardterm 后可恢复；执行 tmux -L cardterm attach -t cardterm_PTY_NN 可通过 SSH + tmux 访问后台会话。\n· 输出缓冲区内容导出（Fn + Y）。\n· 基于 Rime 的中文输入法支持，非强制依赖，按 Fn + 空格键启用，需手动运行 sudo apt install librime1t64 rime-data-luna-pinyin rime-prelude 安装输入法依赖。\n· 自定义终端主题颜色和 PNG/JPG 背景图；对消息提示框和中文输入框可选择开启半透明效果（有性能开销）。\n· TUI 兼容性：codex / opencode / crush / vim / htop / nano 等 TUI 实测渲染与交互正常。\n· 复杂协议支持：kitty 键盘协议 (KKP)、DA1/DA2/DECXCPR/DSR/DECRQM、DECSCUSR、DECSTR/RIS、OSC 4/10/11/12/52/110-112（110/111/112 依次复位默认前景/背景/光标色）。\n· USB/蓝牙外接键盘接管：板载 + 最多 4 个外接并行、标准 US 键位、热插拔，在外置键盘按下 Super 键可实现板载键盘 Fn 键的组合键功能。"
         }
       },
       "i18n": {
         "zh-CN": {
           "title": "cardterm",
           "summary": "更好的CLI终端模拟器，高性能和低内存占用、多窗口、后台会话、中文输入。",
-          "description": "cardterm 是 CardputerZero 上的高性能CLI终端模拟器：可运行 bash/ssh/codex 等任意命令行程序。\n\n比 APPLaunch 的 CLI 更多功能、更低常驻内存；性能视工作负载而定，通常比 APPLaunch 的 CLI 更好。对于依赖命令行和终端会话的用户，请尝试 cardterm 终端模拟器。\n\n功能亮点：\n· 高性能和低内存占用：稳态约 6MB（真机实测基线 5.4–6.4MB，启用中文输入时 rime 引擎约 +16MB），多窗口多开会话可控，使用 C++ 语言编写， FrameBuffer 直驱 /dev/fb0，秒启动，字符渲染更快速；\n· 多窗口（Ctrl+Alt+F1~F12）、回滚/翻页、三档终端大小（80×24 / 53×17 / 40×12）、toast 事件通知；\n· 支持将会话和程序剥离至后台运行（Fn + A），退出 cardterm 后可恢复（回贴文本上限 4MB）。\n· 基于 Rime 的中文输入法支持，非强制依赖，按 Fn + 空格键启用，需手动运行 sudo apt install librime1t64 rime-data-luna-pinyin rime-prelude 安装输入法依赖；\n· 自定义终端主题颜色和 PNG/JPG 背景图；可选的透明消息提示框和中文输入候选框；\n· TUI 兼容性：codex / opencode / crush / vim / htop / nano 等 TUI 实测渲染与交互正常；\n· 复杂协议支持：kitty 键盘协议 (KKP)、DA1/DA2/DECXCPR/DSR/DECRQM、DECSCUSR、DECSTR/RIS、OSC 4/10/11/12/52/110-112（110/111/112 依次复位默认前景/背景/光标色）；\n· USB/蓝牙外接键盘接管：板载 + 最多 4 个外接并行、标准 US 键位、热插拔；\n· 单 config.ini 配置文件，可用于配置主题配色方案、透明效果、初始命令和工作目录、回滚行数、窗口数、启动横幅文本等多个配置项。"
+          "description": "免责声明: 本程序仅为终端模拟器，程序自身不会收集您的任何信息，也不会联网监视和云控，对于使用该终端模拟器运行的会话/程序均与 cardterm 及其开发者 FriendshipEnder 无关。\n\ncardterm 是 CardputerZero 上的高性能CLI终端模拟器：可运行 bash/ssh/codex 等任意命令行程序。\n\n比 APPLaunch 的 CLI 更多功能、更低常驻内存；性能视工作负载而定，通常比 APPLaunch 的 CLI 更好。对于重度依赖命令行和终端会话的用户，请尝试 cardterm 终端模拟器。\n\n功能亮点：\n· 高性能和低内存占用：稳态约 6MB（真机实测基线 5.4–6.4MB，启用中文输入时 rime 引擎约 +16MB），使用 C++ 语言编写， FrameBuffer 直驱 /dev/fb0，秒启动，字符渲染更快速。\n· 多窗口（Ctrl+Alt+F1~F12）、历史输出内容的回滚/翻页。\n· 终端大小（80×24 / 53×17 / 40×12）可调整，最小字体 80×24 为标准终端尺寸，三种字体均支持CJK字形等Unicode字形。\n· 支持将会话或程序剥离至后台运行（Fn + A），退出 cardterm 后可恢复；执行 tmux -L cardterm attach -t cardterm_PTY_NN 可通过 SSH + tmux 访问后台会话。\n· 输出缓冲区内容导出（Fn + Y）。\n· 基于 Rime 的中文输入法支持，非强制依赖，按 Fn + 空格键启用，需手动运行 sudo apt install librime1t64 rime-data-luna-pinyin rime-prelude 安装输入法依赖。\n· 自定义终端主题颜色和 PNG/JPG 背景图；对消息提示框和中文输入框可选择开启半透明效果（有性能开销）。\n· TUI 兼容性：codex / opencode / crush / vim / htop / nano 等 TUI 实测渲染与交互正常。\n· 复杂协议支持：kitty 键盘协议 (KKP)、DA1/DA2/DECXCPR/DSR/DECRQM、DECSCUSR、DECSTR/RIS、OSC 4/10/11/12/52/110-112（110/111/112 依次复位默认前景/背景/光标色）。\n· USB/蓝牙外接键盘接管：板载 + 最多 4 个外接并行、标准 US 键位、热插拔，在外置键盘按下 Super 键可实现板载键盘 Fn 键的组合键功能。"
         }
       },
       "categories": [
@@ -2733,9 +2733,9 @@
         "github": "fsender",
         "display_name": "fsender"
       },
-      "version": "1.4.1",
+      "version": "1.4.3",
       "published_at": "2026-11-24T15:13:30+00:00",
-      "updated_at": "2026-11-29T20:11:06+00:00",
+      "updated_at": "2026-11-30T17:56:27+00:00",
       "review": {
         "status": "approved"
       },
@@ -2744,10 +2744,10 @@
       "download": {
         "type": "deb",
         "package": "cardterm",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardterm_1.4.1_arm64.deb",
-        "md5": "11f7bd32d63e4c83122da1241a196943",
-        "sha256": "df6b37b2ec416fd0c014209cecb01b1c5ad213fdecb73254b5bd5fc33ed176a7",
-        "size": 1917290
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardterm_1.4.3_arm64.deb",
+        "md5": "f863e661f97901b3cb526c5704726d86",
+        "sha256": "05117d0e623f313fb9aa6413048f221efef40a54a4859e2854093969935729ea",
+        "size": 1919120
       },
       "depends": "tmux",
       "permissions": {
@@ -5011,9 +5011,9 @@
         "display_name": "KiloGramowy",
         "github": "KiloGramowy"
       },
-      "version": "0.0.2~dev0",
+      "version": "0.0.3~dev0",
       "published_at": "2026-11-22T22:40:25+00:00",
-      "updated_at": "2026-11-26T09:48:26+00:00",
+      "updated_at": "2026-11-30T09:26:40+00:00",
       "review": {
         "status": "approved"
       },
@@ -5022,10 +5022,10 @@
       "download": {
         "type": "deb",
         "package": "doom-zero-dev0",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/doom-zero-dev0_0.0.2.dev0_arm64.deb",
-        "md5": "d39df8521cec9327805f1ff6c2b75f3a",
-        "sha256": "9e8e24f79e10e222ca78660e087247f62875feea6ad84e8d909286d17750bc28",
-        "size": 14647336
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/doom-zero-dev0_0.0.3.dev0_arm64.deb",
+        "md5": "e3428c9a4d66f6f208af407208a68c98",
+        "sha256": "71ed368ec60a524ccb458a331c80bd7f2d3934af699c4132a51316a3c3d529fe",
+        "size": 14655636
       },
       "depends": "python3 (>= 3.11), python3-pil, ffmpeg, libx11-6, libxtst6, libsdl2-2.0-0, libsdl2-mixer-2.0-0, libsamplerate0, libfluidsynth3, libpng16-16t64, libxfont2, libunwind8, libgl1, libpixman-1-0",
       "permissions": {
@@ -9514,8 +9514,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T10:43:46+08:00",
-      "updated_at": "2026-12-01T10:43:46+08:00",
+      "published_at": "2026-12-01T10:48:41+08:00",
+      "updated_at": "2026-12-01T10:48:41+08:00",
       "review": {
         "status": "approved"
       },
