@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T18:54:06+08:00",
+  "generated_at": "2026-12-01T19:09:04+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10614,8 +10614,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T18:54:06+08:00",
-      "updated_at": "2026-12-01T18:54:06+08:00",
+      "published_at": "2026-12-01T19:09:04+08:00",
+      "updated_at": "2026-12-01T19:09:04+08:00",
       "review": {
         "status": "approved"
       },
@@ -12055,8 +12055,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T18:54:06+08:00",
-      "updated_at": "2026-12-01T18:54:06+08:00",
+      "published_at": "2026-12-01T19:09:04+08:00",
+      "updated_at": "2026-12-01T19:09:04+08:00",
       "review": {
         "status": "approved"
       },
@@ -12347,9 +12347,19 @@
       "share_code": "RFID",
       "title": "RFID",
       "summary": "NFC/UHF scan, saved dumps, NTAG emulation and RFID tools",
-      "description": "RFID 1.0.4 for CardputerZero: READ, SAVED, EMU and TOOLS for M5 NFC CAP (SPI), M5 NFC Unit (IIC), PN532, PN532Killer and compatible UHF readers. Includes saved MFC dump writing, MFKey32v2/MFKey64/Staticnested tools and JSON-backed NTAG emulation. Hardware support varies by function; an external reader is required.\r\n\r\n1.0.4 improves GroveNFC emulation and RFID read streaming, verifies PN532Killer ISO15693 block writes by readback, and adjusts NFC Unit listener recovery and MFKey UID input.\r\n\r\nSPI MFC 1K encrypted emulation remains experimental and disabled by default because restart authentication regression is unresolved. Its kernel helper is not installed by this package. The intermittent panel-mode trigger remains under investigation; panel-mode recovery remains enabled.",
-      "locales": {},
-      "i18n": {},
+      "description": "RFID 1.0.5 for CardputerZero: READ, SAVED, EMU and TOOLS for M5 NFC CAP (SPI), M5 NFC Unit (IIC), PN532, PN532Killer and compatible UHF readers. Includes saved MFC dump writing, MFKey32v2/MFKey64/Staticnested/AutoPwn tools and JSON-backed NTAG emulation. Hardware support varies by function; an external reader is required.\n\n1.0.5 fixes M5 NFC CAP GPIO26 shared-supply and kernel spidev0.2 CS handling (retaining shared supply and restoring pre-launch routing on exit), adds authenticated ST25R MIFARE Classic Dump with live block streaming for CAP and NFC Unit, integrates the MFC AutoPwn recovery engine with firmware-only Hardnested nonce collection, and declares required apt runtime dependencies.\n\nSPI MFC 1K encrypted emulation remains experimental and disabled by default because restart authentication regression is unresolved. Its kernel helper is not installed by this package. Panel-mode recovery remains enabled.",
+      "locales": {
+        "zh-CN": {
+          "title": "RFID",
+          "summary": "NFC/UHF 扫描、Dump、模拟与工具集"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "RFID",
+          "summary": "NFC/UHF 扫描、Dump、模拟与工具集"
+        }
+      },
       "categories": [
         "Hardware & IoT",
         "Security"
@@ -12358,9 +12368,9 @@
         "display_name": "whywilson",
         "github": "whywilson"
       },
-      "version": "1.0.4",
+      "version": "1.0.5",
       "published_at": "2026-10-21T09:04:48+00:00",
-      "updated_at": "2026-11-12T22:46:10+00:00",
+      "updated_at": "2026-11-30T11:04:34+00:00",
       "review": {
         "status": "approved"
       },
@@ -12369,37 +12379,37 @@
       "download": {
         "type": "deb",
         "package": "rfid",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/rfid_1.0.4_arm64.deb",
-        "md5": "9001277a145bd4102cb9682fdd4d860a",
-        "sha256": "04f9f9c8a964d3f002e0bd3a1ac190f6648a0744089c95e22d232a11ada1d2d6",
-        "size": 2408320
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/rfid_1.0.5_arm64.deb",
+        "md5": "7ab0824f71969894827e31315f72a1d1",
+        "sha256": "853a099d476d6e360355ea6bec5896594cb47793add54e357efd2b55306fde26",
+        "size": 4819608
       },
-      "depends": "",
+      "depends": "python3 (>= 3.9), libc6 (>= 2.38), libstdc++6 (>= 12), libgcc-s1, libinput10, libxkbcommon0, libudev1",
       "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
         "additional_hardware": true,
         "background_service": false,
-        "camera": false,
-        "external_display": false,
-        "imu": false,
-        "microphone": false,
-        "network": false
+        "external_display": false
       },
       "risk_flags": [],
       "assets": {
-        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/rfid_icon.png",
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/ic_rfid.png",
         "screenshots": [
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/screenshots/screenshot-0.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/screenshots/screenshot-1.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/screenshots/screenshot-2.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/screenshots/screenshot-3.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/screenshots/01.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/screenshots/02.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/screenshots/03.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/screenshots/04.png"
         ]
       },
-      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/rfid_icon.png",
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/ic_rfid.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/screenshots/screenshot-0.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/screenshots/screenshot-1.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/screenshots/screenshot-2.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/screenshots/screenshot-3.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/screenshots/01.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/screenshots/02.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/screenshots/03.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/screenshots/04.png"
       ]
     },
     {
