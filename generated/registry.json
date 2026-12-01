@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T18:35:24+08:00",
+  "generated_at": "2026-12-01T18:41:43+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10533,8 +10533,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T18:35:24+08:00",
-      "updated_at": "2026-12-01T18:35:24+08:00",
+      "published_at": "2026-12-01T18:41:43+08:00",
+      "updated_at": "2026-12-01T18:41:43+08:00",
       "review": {
         "status": "approved"
       },
@@ -11004,6 +11004,81 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/plai/screenshots/channels.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/plai/screenshots/stats.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/plai/screenshots/monitor.png"
+      ]
+    },
+    {
+      "uuid": "45228b07-03ee-5c5c-bf91-fe1b18656c69",
+      "share_code": "PLNS",
+      "title": "Planes Overhead",
+      "summary": "A live radar of the planes over your house, with routes",
+      "description": "Shows the planes around your house on a radar over a dark map, refreshed every few seconds, with trails, callsigns and range rings from 3 to 50 nautical miles. Tab lists the nearest flights; Enter shows one flight's route, altitude, speed, heading, aircraft type, registration and squawk. Airlines show yellow, general aviation white and military red; a plane in an emergency gets a red ring and sounds an alert. Finds home with a GPS receiver (USB or serial NMEA, or gpsd) or a city, ZIP code or lat,lon you type. No accounts or API keys: flights from adsb.lol (adsb.fi as a fallback), routes from adsbdb.com, map © OpenStreetMap contributors. Settings live in ~/.local/share/planes-overhead/planes.conf.",
+      "locales": {
+        "zh-CN": {
+          "title": "Planes Overhead",
+          "summary": "您家上空飞机的实时雷达，附带航线信息"
+        },
+        "ja": {
+          "title": "Planes Overhead",
+          "summary": "自宅上空を飛ぶ飛行機のライブレーダーと航路"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Planes Overhead",
+          "summary": "您家上空飞机的实时雷达，附带航线信息"
+        },
+        "ja": {
+          "title": "Planes Overhead",
+          "summary": "自宅上空を飛ぶ飛行機のライブレーダーと航路"
+        }
+      },
+      "categories": [
+        "Lifestyle"
+      ],
+      "author": {
+        "github": "robmac21",
+        "display_name": "robmac21"
+      },
+      "version": "0.1.0",
+      "published_at": "2026-11-30T04:18:14+00:00",
+      "updated_at": "2026-11-30T04:18:14+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/robmac21/planes-overhead",
+      "download": {
+        "type": "deb",
+        "package": "planes-overhead",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/planes-overhead_0.1.0_arm64.deb",
+        "md5": "8338d2f0285dc76039cad766d0b80cb8",
+        "sha256": "6cf6664f08e8ba13bcfbaf433d265dcc73aab0980050abdeeec98a60090a71d0",
+        "size": 950420
+      },
+      "depends": "ffmpeg, curl",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/planes-overhead/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/planes-overhead/screenshots/radar.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/planes-overhead/screenshots/list.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/planes-overhead/screenshots/details.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/planes-overhead/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/planes-overhead/screenshots/radar.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/planes-overhead/screenshots/list.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/planes-overhead/screenshots/details.png"
       ]
     },
     {
@@ -11899,8 +11974,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T18:35:24+08:00",
-      "updated_at": "2026-12-01T18:35:24+08:00",
+      "published_at": "2026-12-01T18:41:43+08:00",
+      "updated_at": "2026-12-01T18:41:43+08:00",
       "review": {
         "status": "approved"
       },
