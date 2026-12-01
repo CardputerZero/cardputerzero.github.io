@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T22:28:31+08:00",
+  "generated_at": "2026-12-01T22:38:10+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10484,8 +10484,8 @@
       "uuid": "dca10ddf-3147-5211-8f7a-d068a50e5c1e",
       "share_code": "NSHR",
       "title": "NetShares",
-      "summary": "Browse your NAS and SMB shares, then download or upload files",
-      "description": "NetShares connects the CardputerZero to SMB file shares on a NAS, Unraid or TrueNAS server, or a Windows or macOS computer. Save your servers, browse shares and folders, download files and whole folders to the device, upload files from the device, and create, rename or delete files on the share. Supports SMB 2 and 3, including encrypted SMB 3 connections, with a user login or guest access. Runs entirely as your user: nothing is mounted and no root access is needed. Heads up: this app is almost entirely vibe coded (written with an AI coding assistant). I built it for myself and am sharing it in case it's useful; see the source repository for details.",
+      "summary": "Browse your NAS, SFTP and Nextcloud files, then download or upload them",
+      "description": "NetShares connects the CardputerZero to file servers: SMB shares on a NAS, Unraid or TrueNAS server, or a Windows or macOS computer; SFTP on anything with SSH, such as a Raspberry Pi or a Linux machine; and WebDAV servers such as Nextcloud. Save your servers, browse their folders, download files and whole folders to the device (to the download folder or one you pick), upload files from the device, and create, rename or delete files on the server; mark several items to transfer or delete them together. SMB 2 and 3 (including encrypted SMB 3), with a login or guest access; SFTP with a password or an SSH key, checking server keys like ssh does; WebDAV over HTTPS, with self-signed certificates trusted only once you've checked them. Settings choose the download and upload folders and what to do with files that already exist. Runs entirely as your user: nothing is mounted and no root access is needed. Heads up: this app is almost entirely vibe coded (written with an AI coding assistant). I built it for myself and am sharing it in case it's useful; see the source repository for details.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -10495,9 +10495,9 @@
         "github": "ms4sman",
         "display_name": "ms4sman"
       },
-      "version": "1.0.0-1",
+      "version": "1.1.0-1",
       "published_at": "2026-11-28T06:19:04+00:00",
-      "updated_at": "2026-11-28T06:19:04+00:00",
+      "updated_at": "2026-12-01T14:34:15+00:00",
       "review": {
         "status": "approved"
       },
@@ -10506,12 +10506,12 @@
       "download": {
         "type": "deb",
         "package": "netshares",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/netshares_1.0.0-1_arm64.deb",
-        "md5": "187e7c92c59acdbf48b874af126f6258",
-        "sha256": "3099f1ea2bcb3eef80a6fb6afe88b6cdc50853a5e7123086aeee6ec6142b5640",
-        "size": 1112514
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/netshares_1.1.0-1_arm64.deb",
+        "md5": "5a1f84a697ae326c8132a2997239bc75",
+        "sha256": "cc39ae4e3b5f7680fa48f5c569fea17acafbf46f85b8cadde38dff3f819d19d8",
+        "size": 1320534
       },
-      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, libsmb2-6, fonts-dejavu-core",
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, libsmb2-6, libssh-4, libcurl4t64, libexpat1, libssl3t64, fonts-dejavu-core",
       "permissions": {
         "camera": false,
         "microphone": false,
@@ -10995,8 +10995,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T22:28:31+08:00",
-      "updated_at": "2026-12-01T22:28:31+08:00",
+      "published_at": "2026-12-01T22:38:10+08:00",
+      "updated_at": "2026-12-01T22:38:10+08:00",
       "review": {
         "status": "approved"
       },
@@ -12436,8 +12436,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T22:28:31+08:00",
-      "updated_at": "2026-12-01T22:28:31+08:00",
+      "published_at": "2026-12-01T22:38:10+08:00",
+      "updated_at": "2026-12-01T22:38:10+08:00",
       "review": {
         "status": "approved"
       },
