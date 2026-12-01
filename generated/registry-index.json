@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T22:38:10+08:00",
+  "generated_at": "2026-12-01T23:16:12+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9412,9 +9412,9 @@
         "github": "marcs7",
         "display_name": "MarcS7 - IS0LTD"
       },
-      "version": "0.2.0",
+      "version": "0.2.1",
       "published_at": "2026-11-26T23:54:29+00:00",
-      "updated_at": "2026-11-27T10:54:47+00:00",
+      "updated_at": "2026-12-01T15:01:57+00:00",
       "review": {
         "status": "approved"
       },
@@ -9423,10 +9423,10 @@
       "download": {
         "type": "deb",
         "package": "loradecoder",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/loradecoder_0.2.0_arm64.deb",
-        "md5": "eef9fb970ea3e669ee43258d6fbcfb29",
-        "sha256": "c5d71b46948bf86165387a8b60dacb4ff8431845029ae57adb302121bffe5136",
-        "size": 2138466
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/loradecoder_0.2.1_arm64.deb",
+        "md5": "091dae0ccd0d2ce353e14fe554025006",
+        "sha256": "c0f7428e1b4fd946db95fc42c3ee2cdc60b0929a80b259f56b2fd1ff8bc1a484",
+        "size": 2139080
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g",
       "permissions": {
@@ -10995,8 +10995,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T22:38:10+08:00",
-      "updated_at": "2026-12-01T22:38:10+08:00",
+      "published_at": "2026-12-01T23:16:12+08:00",
+      "updated_at": "2026-12-01T23:16:12+08:00",
       "review": {
         "status": "approved"
       },
@@ -12436,8 +12436,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T22:38:10+08:00",
-      "updated_at": "2026-12-01T22:38:10+08:00",
+      "published_at": "2026-12-01T23:16:12+08:00",
+      "updated_at": "2026-12-01T23:16:12+08:00",
       "review": {
         "status": "approved"
       },
