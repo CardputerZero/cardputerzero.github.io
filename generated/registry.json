@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T17:04:10+08:00",
+  "generated_at": "2026-12-01T17:12:18+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -3321,7 +3321,7 @@
       "share_code": "CIVZ",
       "title": "Civ Zero",
       "summary": "A civilization that grows through 12 eras and meets others over the air",
-      "description": "Each device runs its own civilization: a small tribe that learns, grows and advances through 12 eras to a pre-singularity age, deciding for itself and getting wiser with every era. Watch a little animated village change with every era, name your people, or start over any time. Devices that come within radio range discover each other (alert plus the stranger's stats), trade resources, and civilizations that meet often form alliances that speed both along. Rarely, a greedy civilization turns warlike and raids the others. Redeem codes for one-off boosts. Alerts are sound-only. Uses Bluetooth LE on every device; adds LoRa automatically when the M5Stack Cap LoRa-1262 is fitted.",
+      "description": "Each device runs its own civilization: a small tribe that learns, grows and advances through 12 eras to a pre-singularity age, deciding for itself and getting wiser with every era. Watch a little animated village change with every era, name your people, or start over any time. Devices that come within radio range discover each other (alert plus the stranger's stats), trade resources, and civilizations that meet often form alliances that speed both along. Rarely, a greedy civilization turns warlike and raids the others. Redeem codes for one-off boosts. Alerts are sound-only. Uses Bluetooth LE on every device; adds LoRa automatically when the M5Stack Cap LoRa-1262 is fitted. Chat with nearby players over radio (with a block option), see lifetime statistics, tune sound, LED and Eco mode in Settings, keep an eye on the battery, and check the store for updates (it only downloads the public package list; nothing about you is sent).",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -3332,9 +3332,9 @@
         "github": "ChiefFowks",
         "display_name": "TheWebWard"
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "published_at": "2026-11-29T04:08:59+00:00",
-      "updated_at": "2026-11-29T04:08:59+00:00",
+      "updated_at": "2026-12-01T09:08:14+00:00",
       "review": {
         "status": "approved"
       },
@@ -3343,17 +3343,17 @@
       "download": {
         "type": "deb",
         "package": "civ-zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/civ-zero_1.0.0_arm64.deb",
-        "md5": "4eda550b714fd4a1d8064e1117693156",
-        "sha256": "1503041f5585c01f7cde8c2121683dc87e7f30842a9f4415898441b0b7208ca2",
-        "size": 176892
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/civ-zero_1.0.1_arm64.deb",
+        "md5": "1519b69f836659bd4138b1f90e353881",
+        "sha256": "dd9af39f834ed8a007fe5b7199e68acc139873788f9c3d2469f693331a6ed3e4",
+        "size": 220540
       },
       "depends": "",
       "permissions": {
         "camera": false,
         "microphone": false,
         "imu": false,
-        "network": false,
+        "network": true,
         "additional_hardware": true,
         "background_service": false,
         "external_display": false
@@ -3364,16 +3364,20 @@
         "screenshots": [
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/01-civilization.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/02-neighbors.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/03-log.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/05-alert.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/05-alert.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/06-chat.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/07-stats.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/08-settings.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/icon.png",
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/01-civilization.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/02-neighbors.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/03-log.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/05-alert.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/05-alert.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/06-chat.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/07-stats.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/08-settings.png"
       ]
     },
     {
@@ -10412,8 +10416,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T17:04:10+08:00",
-      "updated_at": "2026-12-01T17:04:10+08:00",
+      "published_at": "2026-12-01T17:12:18+08:00",
+      "updated_at": "2026-12-01T17:12:18+08:00",
       "review": {
         "status": "approved"
       },
@@ -11778,8 +11782,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T17:04:10+08:00",
-      "updated_at": "2026-12-01T17:04:10+08:00",
+      "published_at": "2026-12-01T17:12:18+08:00",
+      "updated_at": "2026-12-01T17:12:18+08:00",
       "review": {
         "status": "approved"
       },
