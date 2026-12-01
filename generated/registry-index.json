@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T20:35:53+08:00",
+  "generated_at": "2026-12-01T20:39:52+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -127,6 +127,88 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/2048/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/2048/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/2048/screenshots/screenshot-2.png"
+      ]
+    },
+    {
+      "uuid": "386a66db-3289-5a28-a79c-022f9a497dd4",
+      "share_code": "POKR",
+      "title": "Ace High Hold'em",
+      "summary": "12 poker games, video poker, career mode, Wi-Fi and LoRa multiplayer",
+      "description": "Proper poker in your pocket, with 12 ways to play: Texas Hold'em, Short Deck, Omaha, Omaha Hi-Lo, Pineapple, Crazy Pineapple, Five-Card Draw, 7-Card Stud, Razz, Stud Hi-Lo, 2-7 Triple Draw and HORSE, at No-Limit, Pot-Limit or Fixed-Limit. Start a career with 500 chips and climb six venues to the World Final, play a Quick Game or a Sit & Go against computer players with their own styles, or take on the Daily Challenge. There's video poker too: Jacks or Better, Bonus Poker and Double Double Bonus, with Double Up. New to poker? A guided tutorial, a hand rankings page and a coach that shows your odds and outs help you learn. Playing with friends? Host a table over Wi-Fi and they join by scanning the QR code on your screen, or play over LoRa radio with the Cap LoRa-1262. Play-money chips only.",
+      "locales": {
+        "zh-CN": {
+          "title": "王牌德州扑克",
+          "summary": "12 种扑克玩法、视频扑克、生涯模式、Wi-Fi 与 LoRa 联机对战"
+        },
+        "ja": {
+          "title": "エースハイ・ホールデム",
+          "summary": "12種類のポーカー、ビデオポーカー、キャリアモード、Wi-Fi・LoRa 対戦"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "王牌德州扑克",
+          "summary": "12 种扑克玩法、视频扑克、生涯模式、Wi-Fi 与 LoRa 联机对战"
+        },
+        "ja": {
+          "title": "エースハイ・ホールデム",
+          "summary": "12種類のポーカー、ビデオポーカー、キャリアモード、Wi-Fi・LoRa 対戦"
+        }
+      },
+      "categories": [
+        "Games",
+        "Radio & Comms"
+      ],
+      "author": {
+        "github": "MrGJones",
+        "display_name": "Glenn Jones"
+      },
+      "version": "0.5.4-rev1",
+      "published_at": "2026-12-01T07:46:43+00:00",
+      "updated_at": "2026-12-01T07:46:43+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/MrGJones/ace-high-holdem",
+      "download": {
+        "type": "deb",
+        "package": "ace-high-holdem",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/ace-high-holdem_0.5.4-rev1_arm64.deb",
+        "md5": "59f04d259832b18e8f497111cb346398",
+        "sha256": "00299914f5b34189ba7ba75b795e0ca427f67396ce36e08baaa40b656bef8c64",
+        "size": 3697664
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g",
+      "permissions": {
+        "camera": true,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ace-high-holdem/ace-high-holdem_store.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ace-high-holdem/screenshots/menu-054.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ace-high-holdem/screenshots/holdem-coach.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ace-high-holdem/screenshots/omaha-hi-lo.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ace-high-holdem/screenshots/seven-card-stud.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ace-high-holdem/screenshots/video-poker.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ace-high-holdem/screenshots/wifi-qr.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ace-high-holdem/ace-high-holdem_store.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ace-high-holdem/screenshots/menu-054.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ace-high-holdem/screenshots/holdem-coach.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ace-high-holdem/screenshots/omaha-hi-lo.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ace-high-holdem/screenshots/seven-card-stud.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ace-high-holdem/screenshots/video-poker.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ace-high-holdem/screenshots/wifi-qr.png"
       ]
     },
     {
@@ -10913,8 +10995,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T20:35:53+08:00",
-      "updated_at": "2026-12-01T20:35:53+08:00",
+      "published_at": "2026-12-01T20:39:52+08:00",
+      "updated_at": "2026-12-01T20:39:52+08:00",
       "review": {
         "status": "approved"
       },
@@ -12354,8 +12436,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T20:35:53+08:00",
-      "updated_at": "2026-12-01T20:35:53+08:00",
+      "published_at": "2026-12-01T20:39:52+08:00",
+      "updated_at": "2026-12-01T20:39:52+08:00",
       "review": {
         "status": "approved"
       },
