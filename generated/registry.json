@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T13:47:03+08:00",
+  "generated_at": "2026-12-01T13:51:34+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9961,8 +9961,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T13:47:03+08:00",
-      "updated_at": "2026-12-01T13:47:03+08:00",
+      "published_at": "2026-12-01T13:51:34+08:00",
+      "updated_at": "2026-12-01T13:51:34+08:00",
       "review": {
         "status": "approved"
       },
@@ -11327,8 +11327,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T13:47:03+08:00",
-      "updated_at": "2026-12-01T13:47:03+08:00",
+      "published_at": "2026-12-01T13:51:34+08:00",
+      "updated_at": "2026-12-01T13:51:34+08:00",
       "review": {
         "status": "approved"
       },
@@ -16287,6 +16287,93 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeropower/screenshots/hardware.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeropower/screenshots/saving.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeropower/screenshots/home.png"
+      ]
+    },
+    {
+      "uuid": "ebd2ad59-01a5-5551-89a9-ef2648034631",
+      "share_code": "ZOPT",
+      "title": "ZeroOptimize",
+      "summary": "Free some RAM and save power, with a way back to stock for every change",
+      "description": "ZeroOptimize shows the device's RAM, swap, load, clock and temperature live, and applies a few tweaks one at a time: smaller graphics memory (gpu_mem, needs a reboot), a higher swappiness for the compressed swap, a short allow-list of idle services (avahi, rpcbind, nfs-blkmap, automatic apt updates, man-db) and sleep for the USB network adapter. After each change it measures the gain in available RAM.\n\nEvery tweak records the original value first and can be put back to stock from the same screen, one by one (Enter on an ON tweak) or all at once (R). Your own services are never touched. Changes run through sudo: you type your sudo password on the device keyboard; it is never stored or logged.\n\nInterface in French, English, Japanese and Simplified Chinese (F2). Statically linked Rust build. Ideas inspired by cardputer-optimize; no code copied.",
+      "locales": {
+        "fr": {
+          "title": "ZeroOptimize",
+          "summary": "Libérez de la RAM et économisez l'énergie, avec retour à l'état d'origine"
+        },
+        "ja": {
+          "title": "ZeroOptimize",
+          "summary": "RAMを空けて省電力に。すべての変更を元に戻せます"
+        },
+        "zh-CN": {
+          "title": "ZeroOptimize",
+          "summary": "释放内存、节省电量,每项更改都可还原"
+        }
+      },
+      "i18n": {
+        "fr": {
+          "title": "ZeroOptimize",
+          "summary": "Libérez de la RAM et économisez l'énergie, avec retour à l'état d'origine"
+        },
+        "ja": {
+          "title": "ZeroOptimize",
+          "summary": "RAMを空けて省電力に。すべての変更を元に戻せます"
+        },
+        "zh-CN": {
+          "title": "ZeroOptimize",
+          "summary": "释放内存、节省电量,每项更改都可还原"
+        }
+      },
+      "categories": [
+        "System Tools"
+      ],
+      "author": {
+        "github": "sukoshi1507",
+        "display_name": "sukoshi1507"
+      },
+      "version": "0.1.1-rev1",
+      "published_at": "2026-11-28T13:35:05+00:00",
+      "updated_at": "2026-11-28T13:35:05+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/sukoshi1507/zeroptimize",
+      "download": {
+        "type": "deb",
+        "package": "zeroptimize",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroptimize_0.1.1-rev1_arm64.deb",
+        "md5": "5d3212e268e3bccce9a394506e36d70b",
+        "sha256": "b27d3482a863d95a70271b664e2499407fb5f2b73cd0eb8b9cdc53bbc52c1a41",
+        "size": 599020
+      },
+      "depends": "fonts-noto-cjk",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroptimize/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroptimize/screenshots/list-en.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroptimize/screenshots/list-fr.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroptimize/screenshots/list-ja.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroptimize/screenshots/list-zh.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroptimize/screenshots/applied-fr.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroptimize/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroptimize/screenshots/list-en.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroptimize/screenshots/list-fr.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroptimize/screenshots/list-ja.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroptimize/screenshots/list-zh.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroptimize/screenshots/applied-fr.png"
       ]
     },
     {
