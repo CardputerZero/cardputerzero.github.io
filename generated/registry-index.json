@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T12:06:23+08:00",
+  "generated_at": "2026-12-01T13:27:44+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -15,6 +15,63 @@
     ]
   },
   "apps": [
+    {
+      "uuid": "a0d1f132-016d-54f3-9a46-9eda6c93fb0a",
+      "share_code": "DOOM",
+      "title": "Freedoom Zero",
+      "summary": "Complete Doom shooter, 68 levels, no game files needed - install and play.",
+      "description": "Freedoom Zero is a full Doom-engine first-person shooter that is ready to play the moment it installs. There is nothing to supply and nothing to hunt down: all 68 levels, along with every monster, weapon, texture and music track, ship inside the app.\n\nIt runs natively on the CardputerZero's 320x170 display with widescreen rendering matched to the panel, sound and music through the built-in speaker, and saves kept on the device. No desktop, no X server and no network connection are involved.\n\nCONTROLS\nF / X - move forward and back\nZ / C - turn left and right\nD / G - strafe left and right\nSpace - fire\nE - use, open doors\nM - jump\nShift - run (hold)\nAlt - strafe (hold)\n1 to 7 - select weapon\n, and . - cycle weapons\nTab - automap\nEsc - menu\nP - pause\nK - screenshot\nH - on-screen control list\n\nPress H at any time for the full control list, and again for licence details.\n\nWHAT IS FREEDOOM?\nFreedoom is a free, open-source game built for the Doom engine. It is not a copy of id Software's Doom and contains none of its data: it is an original set of levels, art and sound released under a BSD licence. No commercial game files are included or required.\n\nEngine: Crispy Doom, GPL-2.0-or-later. Game data: Freedoom 0.13.0, BSD-3-Clause. Full licence texts install alongside the app.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "display_name": "WAWYC",
+        "github": "wearewatchingyouclosely"
+      },
+      "version": "0.1.7",
+      "published_at": "2026-11-28T03:17:45+00:00",
+      "updated_at": "2026-11-28T03:17:45+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-2.0-or-later",
+      "source_repo": "https://github.com/wearewatchingyouclosely/0freedoom",
+      "download": {
+        "type": "deb",
+        "package": "0freedoom",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/0freedoom_0.1.7_arm64.deb",
+        "md5": "288169ab618070d7fbd582e67ecca660",
+        "sha256": "b045d91e9aa02398ba5ddec044c12abd0ce1540a70340a21732b7192bdcc2469",
+        "size": 11132776
+      },
+      "depends": "libc6 (>= 2.34), zlib1g (>= 1:1.1.4), libpng16-16t64 (>= 1.6.2), libsamplerate0 (>= 0.1.7), libfluidsynth3 (>= 2.0.5), libsdl2-2.0-0 (>= 2.0.18), libsdl2-mixer-2.0-0 (>= 2.6.0), libsdl2-net-2.0-0 (>= 2.0.1)",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/0freedoom/store_icon_256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/0freedoom/screenshots/01_title.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/0freedoom/screenshots/02_action.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/0freedoom/screenshots/03_controls.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/0freedoom/store_icon_256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/0freedoom/screenshots/01_title.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/0freedoom/screenshots/02_action.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/0freedoom/screenshots/03_controls.png"
+      ]
+    },
     {
       "uuid": "f3dff5a8-0dcb-5718-9814-24316fc67dfb",
       "share_code": "2048",
@@ -9845,8 +9902,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T12:06:23+08:00",
-      "updated_at": "2026-12-01T12:06:23+08:00",
+      "published_at": "2026-12-01T13:27:44+08:00",
+      "updated_at": "2026-12-01T13:27:44+08:00",
       "review": {
         "status": "approved"
       },
