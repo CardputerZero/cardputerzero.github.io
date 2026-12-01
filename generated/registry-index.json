@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T13:30:37+08:00",
+  "generated_at": "2026-12-01T13:33:35+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9447,6 +9447,65 @@
       ]
     },
     {
+      "uuid": "dca10ddf-3147-5211-8f7a-d068a50e5c1e",
+      "share_code": "NSHR",
+      "title": "NetShares",
+      "summary": "Browse your NAS and SMB shares, then download or upload files",
+      "description": "NetShares connects the CardputerZero to SMB file shares on a NAS, Unraid or TrueNAS server, or a Windows or macOS computer. Save your servers, browse shares and folders, download files and whole folders to the device, upload files from the device, and create, rename or delete files on the share. Supports SMB 2 and 3, including encrypted SMB 3 connections, with a user login or guest access. Runs entirely as your user: nothing is mounted and no root access is needed. Heads up: this app is almost entirely vibe coded (written with an AI coding assistant). I built it for myself and am sharing it in case it's useful; see the source repository for details.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools"
+      ],
+      "author": {
+        "github": "ms4sman",
+        "display_name": "ms4sman"
+      },
+      "version": "1.0.0-1",
+      "published_at": "2026-11-28T06:19:04+00:00",
+      "updated_at": "2026-11-28T06:19:04+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/ms4sman/cardputerzero-netshares",
+      "download": {
+        "type": "deb",
+        "package": "netshares",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/netshares_1.0.0-1_arm64.deb",
+        "md5": "187e7c92c59acdbf48b874af126f6258",
+        "sha256": "3099f1ea2bcb3eef80a6fb6afe88b6cdc50853a5e7123086aeee6ec6142b5640",
+        "size": 1112514
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, libsmb2-6, fonts-dejavu-core",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netshares/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netshares/screenshots/servers.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netshares/screenshots/browse.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netshares/screenshots/transfer.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netshares/screenshots/upload.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netshares/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netshares/screenshots/servers.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netshares/screenshots/browse.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netshares/screenshots/transfer.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netshares/screenshots/upload.png"
+      ]
+    },
+    {
       "uuid": "bd43cd35-4ef5-548e-abdc-235b77134838",
       "share_code": "NTST",
       "title": "NetTest",
@@ -9902,8 +9961,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T13:30:37+08:00",
-      "updated_at": "2026-12-01T13:30:37+08:00",
+      "published_at": "2026-12-01T13:33:35+08:00",
+      "updated_at": "2026-12-01T13:33:35+08:00",
       "review": {
         "status": "approved"
       },
