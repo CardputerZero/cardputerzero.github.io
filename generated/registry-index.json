@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T13:40:24+08:00",
+  "generated_at": "2026-12-01T13:47:03+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9961,8 +9961,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T13:40:24+08:00",
-      "updated_at": "2026-12-01T13:40:24+08:00",
+      "published_at": "2026-12-01T13:47:03+08:00",
+      "updated_at": "2026-12-01T13:47:03+08:00",
       "review": {
         "status": "approved"
       },
@@ -11327,8 +11327,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T13:40:24+08:00",
-      "updated_at": "2026-12-01T13:40:24+08:00",
+      "published_at": "2026-12-01T13:47:03+08:00",
+      "updated_at": "2026-12-01T13:47:03+08:00",
       "review": {
         "status": "approved"
       },
@@ -16847,6 +16847,65 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotag/screenshots/detail.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotag/screenshots/emulation.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotag/screenshots/settings-fr.png"
+      ]
+    },
+    {
+      "uuid": "7bb8bf93-415e-5933-b90a-7ed193dd6982",
+      "share_code": "TERR",
+      "title": "Terrarium",
+      "summary": "A small sealed terrarium that keeps living, even while the app is closed",
+      "description": "A fish-tank-sized sealed terrarium: moss, ferns, fittonia, pilea, peperomia, baby tears and creeping fig, with springtails, isopods, fungus gnats, aphids, ladybugs and a jumping spider going about their day. The grow light follows your local time, and the tank keeps living while the app is closed: the next time you open it, the time away plays back as a short time-lapse (G skips it). Mist, seed, prune or switch off the light; knock the device and the bugs startle. Summary and Journal pages track every species over the days. Smooth 30 fps with anti-aliased graphics on all four cores; no network access needed. A port of the Cardputer ADV terrarium firmware.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "github": "shrimpapplepro",
+        "display_name": "shrimpapplepro"
+      },
+      "version": "0.1.1",
+      "published_at": "2026-11-28T13:11:45+00:00",
+      "updated_at": "2026-11-28T13:11:45+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/shrimpapplepro/zeroterrarium",
+      "download": {
+        "type": "deb",
+        "package": "zeroterrarium",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroterrarium_0.1.1_arm64.deb",
+        "md5": "354056049e04ea0636159d1247ec53e1",
+        "sha256": "b999f2fb60b5a45121d6d2d6065526cce6cfe71b0b45655ee0ab0327b4ebb0ad",
+        "size": 168054
+      },
+      "depends": "libc6, libstdc++6, fonts-dejavu-core",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": true,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroterrarium/zeroterrarium.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroterrarium/screenshots/tank.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroterrarium/screenshots/night.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroterrarium/screenshots/mist.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroterrarium/screenshots/summary.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroterrarium/zeroterrarium.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroterrarium/screenshots/tank.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroterrarium/screenshots/night.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroterrarium/screenshots/mist.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroterrarium/screenshots/summary.png"
       ]
     },
     {
