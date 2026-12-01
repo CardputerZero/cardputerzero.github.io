@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T05:01:19+08:00",
+  "generated_at": "2026-12-01T10:08:44+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9514,8 +9514,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T05:01:19+08:00",
-      "updated_at": "2026-12-01T05:01:19+08:00",
+      "published_at": "2026-12-01T10:08:44+08:00",
+      "updated_at": "2026-12-01T10:08:44+08:00",
       "review": {
         "status": "approved"
       },
@@ -10928,9 +10928,9 @@
         "display_name": "geo-tp",
         "github": "geo-tp"
       },
-      "version": "0.1.0-3",
+      "version": "0.1.0-5",
       "published_at": "2026-10-16T16:37:33+00:00",
-      "updated_at": "2026-11-14T23:09:53+00:00",
+      "updated_at": "2026-12-01T02:05:43+00:00",
       "review": {
         "status": "approved"
       },
@@ -10939,10 +10939,10 @@
       "download": {
         "type": "deb",
         "package": "retro-zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/retro-zero_0.1.0-3_arm64.deb",
-        "md5": "aad24d2f35f1aec1eb179b6ac2216114",
-        "sha256": "d335462d29145c4cdb69ad78b20643322fd546723d5106b47db475c5741f9e1b",
-        "size": 645430
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/retro-zero_0.1.0-5_arm64.deb",
+        "md5": "27795a176d7e73964ca899052ca2c944",
+        "sha256": "954d49722ea7555079e6406b9572f48ca4d4835e8bf4bc99ddd6eec273f5eb9e",
+        "size": 653718
       },
       "depends": "libc6 (>= 2.38), libstdc++6 (>= 13.1), libgcc-s1, libasound2t64 (>= 1.0.16) | libasound2 (>= 1.0.16), libpulse0, libegl1, libgles2, wget, unzip, ca-certificates",
       "permissions": {
