@@ -1,4 +1,4 @@
-# CardputerZero 按键规范
+# 1. CardputerZero 按键规范
 
 ![latest_key_sticker](assets/docs/latest_key_sticker.png){width=60%}
 

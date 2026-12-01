@@ -1,4 +1,4 @@
-# CardputerZero キー仕様
+# 1. CardputerZero キー仕様
 
 ![latest_key_sticker](assets/docs/latest_key_sticker.png){width=60%}
 

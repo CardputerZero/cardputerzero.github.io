@@ -1,4 +1,4 @@
-# CardputerZero Key Specifications
+# 1. CardputerZero Key Specifications
 
 ![latest_key_sticker](assets/docs/latest_key_sticker.png){width=60%}
 

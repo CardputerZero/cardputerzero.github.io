@@ -107,7 +107,7 @@
   },
   "home": {
     "documentsTitle": "Developer documentation",
-    "documentsLead": "Build for CardputerZero with guides to controls, app development, and submission.",
+    "documentsLead": "Build for CardputerZero with guides to controls, app development, peripherals, and submission.",
     "featured": "Recently updated",
     "featuredLead": "Explore the latest app updates, features, and requirements.",
     "lead": "Discover apps for your CardputerZero.",
@@ -180,7 +180,7 @@
   "documents": {
     "eyebrow": "DOCUMENTATION",
     "title": "Developer documentation",
-    "lead": "Read the keyboard rules, application development guidelines, and submission guide.",
+    "lead": "Read the keyboard rules, application development guidelines, peripheral development and debugging guide, and submission guide.",
     "portal": {
       "eyebrow": "Developer Portal",
       "title": "Publish your app at dev.cardputer.cc",
@@ -196,16 +196,20 @@
     "source": "Source: {path}",
     "items": {
       "keys": {
-        "title": "CardputerZero Key Specifications",
+        "title": "1. CardputerZero Key Specifications",
         "summary": "Dedicated keys, modifier behavior, Fn combinations, and recommended key mapping for application interfaces."
       },
       "cp0Dev": {
-        "title": "CardputerZero Application Development Guidelines",
+        "title": "2. CardputerZero Application Development Guidelines",
         "summary": "Baseline rules for app metadata, categories, permission declarations, store assets, and submission flow."
       },
       "submission": {
-        "title": "CardputerZero App Submission Guide",
+        "title": "3. CardputerZero App Submission Guide",
         "summary": "Upload apps using czdev or the Developer Center website, submit a physical-device demo video, and complete the review process."
+      },
+      "peripheral": {
+        "title": "4. CardputerZero Peripheral Development and Debugging Guide",
+        "summary": "Hardware interfaces, pin multiplexing, Linux device nodes, and debugging commands for onboard and external peripherals."
       }
     }
   },

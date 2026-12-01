@@ -1,4 +1,4 @@
-# CardputerZero アプリ提出ガイド
+# 3. CardputerZero アプリ提出ガイド
 
 CardputerZero Store へのアプリ提出と管理には、次の 2 つの方法があります：
 

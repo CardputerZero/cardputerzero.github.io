@@ -107,7 +107,7 @@
   },
   "home": {
     "documentsTitle": "開発者向けドキュメント",
-    "documentsLead": "キー操作、アプリ開発、提出のガイドで CardputerZero 向けの開発を始めましょう。",
+    "documentsLead": "キー操作、アプリ開発、ペリフェラル、提出のガイドで CardputerZero 向けの開発を始めましょう。",
     "featured": "最近の更新",
     "featuredLead": "最近更新されたアプリの機能や動作要件を確認できます。",
     "lead": "CardputerZero のアプリを探して、できることを広げよう。",
@@ -180,7 +180,7 @@
   "documents": {
     "eyebrow": "DOCUMENTATION",
     "title": "開発者ドキュメント",
-    "lead": "キー操作規則、アプリ開発ガイドライン、提出ガイドを確認できます。",
+    "lead": "キー操作規則、アプリ開発ガイドライン、ペリフェラル開発・デバッグガイド、提出ガイドを確認できます。",
     "portal": {
       "eyebrow": "開発者ポータル",
       "title": "dev.cardputer.cc でアプリを公開",
@@ -196,16 +196,20 @@
     "source": "ソース：{path}",
     "items": {
       "keys": {
-        "title": "CardputerZero キー仕様",
+        "title": "1. CardputerZero キー仕様",
         "summary": "固定機能キー、修飾キー、Fn キーの組み合わせ、アプリ画面向けの推奨キー設計。"
       },
       "cp0Dev": {
-        "title": "CardputerZero アプリケーション開発ガイドライン",
+        "title": "2. CardputerZero アプリケーション開発ガイドライン",
         "summary": "アプリのメタデータ、カテゴリ、権限宣言、ストア素材、提出フローの基本ルール。"
       },
       "submission": {
-        "title": "CardputerZero アプリ提出ガイド",
+        "title": "3. CardputerZero アプリ提出ガイド",
         "summary": "czdev または開発者センターのウェブサイトでアプリをアップロードし、実機デモ動画を提出して審査を受ける手順。"
+      },
+      "peripheral": {
+        "title": "4. CardputerZero ペリフェラル開発・デバッグガイド",
+        "summary": "オンボードおよび外部ペリフェラルのハードウェアインターフェース、ピン多重化、Linux デバイスノード、デバッグコマンド。"
       }
     }
   },

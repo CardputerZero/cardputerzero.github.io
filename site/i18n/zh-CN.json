@@ -107,7 +107,7 @@
   },
   "home": {
     "documentsTitle": "开发者文档",
-    "documentsLead": "从按键规范到应用开发与提交，开始为 CardputerZero 开发。",
+    "documentsLead": "从按键规范、应用开发、外设调试到应用提交，开始为 CardputerZero 开发。",
     "featured": "最近更新",
     "featuredLead": "发现最近更新的应用，查看功能与运行要求。",
     "lead": "探索 CardputerZero 应用，发现更多玩法。",
@@ -180,7 +180,7 @@
   "documents": {
     "eyebrow": "DOCUMENTATION",
     "title": "开发者文档",
-    "lead": "查阅按键规范、应用开发规范和应用提交指南。",
+    "lead": "查阅按键规范、应用开发规范、外设开发与调试指南和应用提交指南。",
     "portal": {
       "eyebrow": "开发者门户",
       "title": "在 dev.cardputer.cc 发布你的应用",
@@ -196,16 +196,20 @@
     "source": "来源：{path}",
     "items": {
       "keys": {
-        "title": "CardputerZero 按键规范",
+        "title": "1. CardputerZero 按键规范",
         "summary": "固定功能键、修饰键、Fn 组合键及应用界面按键设计建议。"
       },
       "cp0Dev": {
-        "title": "CardputerZero 应用开发规范",
+        "title": "2. CardputerZero 应用开发规范",
         "summary": "应用元数据、分类、权限声明、商店素材和提交流程的基础规范。"
       },
       "submission": {
-        "title": "CardputerZero 应用提交指南",
+        "title": "3. CardputerZero 应用提交指南",
         "summary": "通过 czdev 或开发者中心网站上传应用、提交实机演示视频并完成审核。"
+      },
+      "peripheral": {
+        "title": "4. CardputerZero 外设开发与调试指南",
+        "summary": "板载及外接外设的硬件接口、引脚复用、Linux 设备节点和调试命令。"
       }
     }
   },

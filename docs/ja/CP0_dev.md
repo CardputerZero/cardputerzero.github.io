@@ -1,4 +1,4 @@
-# CardputerZero アプリケーション開発ガイドライン
+# 2. CardputerZero アプリケーション開発ガイドライン
 
 ## メタデータ
 

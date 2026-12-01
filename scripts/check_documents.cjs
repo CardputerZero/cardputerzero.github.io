@@ -10,6 +10,19 @@ const dictionaries = Object.fromEntries(["zh-CN", "en", "ja"].map((locale) => [
   locale, JSON.parse(fs.readFileSync(path.join(root, `site/i18n/${locale}.json`), "utf8"))
 ]));
 const registry = JSON.parse(fs.readFileSync(path.join(root, "generated/registry.json"), "utf8"));
+const peripheralDocs = ["en", "zh-CN", "ja"].map((locale) =>
+  fs.readFileSync(path.join(root, `docs/${locale}/CP0_peripheral.md`), "utf8")
+);
+const peripheralCode = (markdown) => Array.from(
+  markdown.matchAll(/^```shell\n([\s\S]*?)^```$/gm),
+  (match) => match[1].split("\n").filter((line) => !line.startsWith("# ")).join("\n")
+);
+for (const localized of peripheralDocs.slice(1)) {
+  assert.deepEqual(peripheralCode(localized), peripheralCode(peripheralDocs[0]),
+    "Localized peripheral guides must preserve commands and sample output");
+  assert.deepEqual(localized.match(/https?:\/\/[^)]+/g), peripheralDocs[0].match(/https?:\/\/[^)]+/g),
+    "Localized peripheral guides must preserve source, image and reference URLs");
+}
 const node = { innerHTML: "", dataset: {} };
 const toc = { innerHTML: "" };
 const chrome = { classList: { remove() {} }, focus() {}, setAttribute() {} };
@@ -54,33 +67,43 @@ vm.runInContext(source + `
 (async () => {
   state.registry = registry;
   state.apps = registry.apps.map(normalizeApp);
+  assert.equal(DOCUMENTS.map(doc => doc.slug).join(","), "cp0-keys,cp0-dev,cp0-submit,cp0-peripheral");
+  const assertDocumentOrder = (documents = DOCUMENTS) => {
+    const links = appRoot.innerHTML.split('href="#/documents/').slice(1).map(part => part.split('"')[0]);
+    assert.equal(links.join(","), documents.map(doc => doc.slug).join(","));
+  };
   for (const locale of ["zh-CN", "en", "ja"]) {
     state.locale = locale; state.dict = dictionaries[locale];
     renderDocuments();
-    assert.equal((appRoot.innerHTML.match(/class="document-card"/g) || []).length, 3);
+    assertDocumentOrder();
+    assert.equal((appRoot.innerHTML.match(/class="document-card"/g) || []).length, DOCUMENTS.length);
+    assert.ok(appRoot.innerHTML.includes('href="#/documents/cp0-peripheral"'));
+    assert.ok(appRoot.innerHTML.includes('href="https://dev.cardputer.cc"'));
     assert.ok(!appRoot.innerHTML.includes("wip-banner"));
     assert.ok(!/App ?Store|APPSTORE/.test(JSON.stringify(state.dict)));
     const panel = renderRegistryPanel();
-    assert.equal((panel.match(/class="status-item"/g) || []).length, 4);
+    assert.equal((panel.match(/class="status-item"/g) || []).length, 5);
     assert.ok(panel.includes("https://github.com/CardputerZero/packages"));
     assert.ok(!panel.includes("#/registry") && !panel.includes("registry.json"));
     location.hash = "#/";
     render();
+    assertDocumentOrder(DOCUMENTS.slice(0, 3));
     assert.ok(!appRoot.innerHTML.includes("wip-banner"), "The published homepage has no work-in-progress notice");
     assert.equal((appRoot.innerHTML.match(/<h1\\b/g) || []).length, 1);
     assert.ok(appRoot.innerHTML.includes('src="assets/home-apps.png"'));
     assert.ok(appRoot.innerHTML.includes('alt="' + dictionaries[locale].home.bannerAlt + '"'));
-    assert.ok(appRoot.innerHTML.includes('href="https://dev.cardputer.cc"'));
-    assert.equal((appRoot.innerHTML.match(/class="document-card"/g) || []).length, DOCUMENTS.length);
+    assert.equal((appRoot.innerHTML.match(/class="document-card"/g) || []).length, 3);
     assert.ok(appRoot.innerHTML.indexOf('class="home-documents"') < appRoot.innerHTML.indexOf('class="home-recent"'),
       "Developer documentation comes before the recent apps");
-    for (const doc of DOCUMENTS) {
+    for (const doc of DOCUMENTS.slice(0, 3)) {
       assert.ok(appRoot.innerHTML.includes('href="#/documents/' + doc.slug + '"'));
       assert.ok(appRoot.innerHTML.includes('<h3>' + t(doc.titleKey) + '</h3>'));
     }
     assert.equal((appRoot.innerHTML.match(/class="app-updated"/g) || []).length, Math.min(3, registry.apps.length));
-    for (const doc of DOCUMENTS) {
+    for (const [index, doc] of DOCUMENTS.entries()) {
       await renderDocument(doc.slug);
+      assert.ok(t(doc.titleKey).startsWith((index + 1) + ". "));
+      assert.ok(node.innerHTML.includes(">" + t(doc.titleKey) + "</h1>"), "Card and document title must match");
       assert.equal((node.innerHTML.match(/<h1\\b/g) || []).length, 1, locale + ": " + doc.slug);
       assert.ok(!appRoot.innerHTML.includes("<h1"), "The shell must not duplicate the Markdown title");
       assert.ok(!appRoot.innerHTML.includes("wip-banner"));
@@ -89,6 +112,12 @@ vm.runInContext(source + `
       assert.ok(anchors.length > 0);
       for (const anchor of anchors) assert.ok(ids.has(anchor), "Missing heading for TOC anchor " + anchor);
       if (doc.slug === "cp0-dev") assert.ok(node.innerHTML.includes("code-copy-button"));
+      if (doc.slug === "cp0-peripheral") {
+        assert.equal((node.innerHTML.match(/class="doc-image"/g) || []).length, 10);
+        assert.equal((node.innerHTML.match(/class="code-copy-button"/g) || []).length, 83);
+        assert.equal(anchors.length, 23);
+        assert.ok(node.innerHTML.includes('https://github.com/CardputerZero/Template/wiki/Peripheral-Development-Guide'));
+      }
     }
   }
 
@@ -109,6 +138,6 @@ vm.runInContext(source + `
   finishOldRequest();
   await oldRequest;
   assert.equal(node.innerHTML, english, "An older language request must not replace the current document");
-  console.log("Passed 9 document renders, title and TOC integrity, Store naming, source summary, and legacy redirect checks.");
+  console.log("Passed " + (3 * DOCUMENTS.length) + " document renders, title and TOC integrity, Store naming, source summary, and legacy redirect checks.");
 })()
 `, context).catch(error => { console.error(error); process.exitCode = 1; });

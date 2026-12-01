@@ -1,4 +1,4 @@
-# CardputerZero Application Development Guidelines
+# 2. CardputerZero Application Development Guidelines
 
 ## Metadata
 

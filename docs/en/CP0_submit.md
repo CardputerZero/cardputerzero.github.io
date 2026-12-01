@@ -1,4 +1,4 @@
-# CardputerZero App Submission Guide
+# 3. CardputerZero App Submission Guide
 
 There are two ways to submit and manage apps in the CardputerZero Store:
 

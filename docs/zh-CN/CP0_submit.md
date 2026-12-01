@@ -1,4 +1,4 @@
-# CardputerZero 应用提交指南
+# 3. CardputerZero 应用提交指南
 
 CardputerZero Store 的应用提交及管理，有两种路径：
 

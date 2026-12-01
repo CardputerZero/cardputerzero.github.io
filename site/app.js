@@ -56,6 +56,16 @@ const DOCUMENTS = [
     },
     titleKey: "documents.items.submission.title",
     summaryKey: "documents.items.submission.summary"
+  },
+  {
+    slug: "cp0-peripheral",
+    paths: {
+      "zh-CN": "docs/zh-CN/CP0_peripheral.md",
+      en: "docs/en/CP0_peripheral.md",
+      ja: "docs/ja/CP0_peripheral.md"
+    },
+    titleKey: "documents.items.peripheral.title",
+    summaryKey: "documents.items.peripheral.summary"
   }
 ];
 
@@ -338,7 +348,7 @@ function renderHome() {
           </div>
           <a class="button secondary" href="#/documents">${t("actions.viewAll")}</a>
         </div>
-        <div class="documents-grid">${DOCUMENTS.map((doc) => renderDocumentCard(doc, "h3")).join("")}</div>
+        <div class="documents-grid">${DOCUMENTS.slice(0, 3).map((doc) => renderDocumentCard(doc, "h3")).join("")}</div>
       </section>
       <section class="home-recent">
         <div class="section-head">
