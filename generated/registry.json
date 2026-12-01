@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T15:57:05+08:00",
+  "generated_at": "2026-12-01T16:05:58+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10412,8 +10412,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T15:57:05+08:00",
-      "updated_at": "2026-12-01T15:57:05+08:00",
+      "published_at": "2026-12-01T16:05:58+08:00",
+      "updated_at": "2026-12-01T16:05:58+08:00",
       "review": {
         "status": "approved"
       },
@@ -11778,8 +11778,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T15:57:05+08:00",
-      "updated_at": "2026-12-01T15:57:05+08:00",
+      "published_at": "2026-12-01T16:05:58+08:00",
+      "updated_at": "2026-12-01T16:05:58+08:00",
       "review": {
         "status": "approved"
       },
@@ -16724,6 +16724,79 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroled/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroled/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroled/screenshots/screenshot-2.png"
+      ]
+    },
+    {
+      "uuid": "50960cef-8e87-5acc-9c20-92d4dea36450",
+      "share_code": "ZMNT",
+      "title": "ZeroMount",
+      "summary": "Turn the CardputerZero into a bootable USB drive for any ISO or disk image",
+      "description": "ZeroMount turns the CardputerZero into a USB drive that presents any ISO or disk image, so a computer can boot from it. Put your own images in ~/zeromount/images or download them from the built-in catalog (verified by SHA-256). It can present an image as a USB disk or a CD-ROM, read-only or writable, and add a second files drive for drivers and installers.\n\nControlling the USB port needs administrator rights: the app asks for the device password and runs a small root helper through sudo. There is no background service, and the password is kept only in memory while the app is open. The mount lives in the kernel, so it keeps working after you leave the app; an optional timer unmounts it automatically.\n\nBefore use, slide the tiny slider just above the USB-A port towards the screen side (the \"USB (CM0)\" mark on the sticker), and connect the USB-C C2 port (the other end, next to the POWER switch) to the computer. In this position the on-board hub is cut: USB-A, the wired network and USB-C1 stop working. The app shows the connection state and guides you with a small 3D demo.\n\nInterface in French and English. Statically linked Rust build. Inspired by Mountable.",
+      "locales": {
+        "fr": {
+          "title": "ZeroMount",
+          "summary": "Transformez le CardputerZero en clé USB démarrable pour n'importe quelle ISO"
+        }
+      },
+      "i18n": {
+        "fr": {
+          "title": "ZeroMount",
+          "summary": "Transformez le CardputerZero en clé USB démarrable pour n'importe quelle ISO"
+        }
+      },
+      "categories": [
+        "System Tools"
+      ],
+      "author": {
+        "github": "sukoshi1507",
+        "display_name": "sukoshi1507"
+      },
+      "version": "0.2.1-rev1",
+      "published_at": "2026-11-29T13:37:05+00:00",
+      "updated_at": "2026-11-29T13:37:05+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/sukoshi1507/zeromount",
+      "download": {
+        "type": "deb",
+        "package": "zeromount-cardputer",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeromount-cardputer_0.2.1-rev1_arm64.deb",
+        "md5": "beac8f12ed17a5c72aebc21a8da2e247",
+        "sha256": "200b5d4fd278421133bbc5ae0ab3608771dd4f4094257bb232635d15f923d04b",
+        "size": 902528
+      },
+      "depends": "fonts-noto-cjk, sudo, curl, kmod, mount, dosfstools, exfatprogs, xz-utils, bzip2",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeromount-cardputer/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeromount-cardputer/screenshots/home-fr.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeromount-cardputer/screenshots/live-connected-fr.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeromount-cardputer/screenshots/howto-fr.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeromount-cardputer/screenshots/howto-port-fr.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeromount-cardputer/screenshots/activity-fr.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeromount-cardputer/screenshots/catalog-fr.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeromount-cardputer/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeromount-cardputer/screenshots/home-fr.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeromount-cardputer/screenshots/live-connected-fr.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeromount-cardputer/screenshots/howto-fr.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeromount-cardputer/screenshots/howto-port-fr.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeromount-cardputer/screenshots/activity-fr.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeromount-cardputer/screenshots/catalog-fr.png"
       ]
     },
     {
