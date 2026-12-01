@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T18:49:57+08:00",
+  "generated_at": "2026-12-01T18:54:06+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10019,6 +10019,87 @@
       ]
     },
     {
+      "uuid": "b2041999-176b-5eb6-b0d2-042a47ad24c5",
+      "share_code": "NHCZ",
+      "title": "NetHack",
+      "summary": "Classic NetHack at full 80x24, locally or on nethack.alt.org",
+      "description": "Play NetHack on the CardputerZero. Uses the official Debian nethack-console package for local games, or connects to the public nethack.alt.org server over SSH (or telnet). Always runs a true 80x24 terminal: the Fit view shows the whole screen with a tiny 4x7 pixel font, and Tab switches between three zoom levels (Medium, Large, Extra large) that follow your @ while keeping the message and status lines pinned. Arrows walk, Sym gives the symbols, hold Esc for the pause menu.",
+      "locales": {
+        "zh-CN": {
+          "title": "NetHack",
+          "summary": "经典 NetHack，完整 80x24 画面，本地游玩或连接 nethack.alt.org"
+        },
+        "ja": {
+          "title": "NetHack",
+          "summary": "定番ローグライク NetHack を 80x24 で。本体でも nethack.alt.org でも遊べます"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "NetHack",
+          "summary": "经典 NetHack，完整 80x24 画面，本地游玩或连接 nethack.alt.org"
+        },
+        "ja": {
+          "title": "NetHack",
+          "summary": "定番ローグライク NetHack を 80x24 で。本体でも nethack.alt.org でも遊べます"
+        }
+      },
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "github": "T0-M",
+        "display_name": "T0-M"
+      },
+      "version": "1.4.1",
+      "published_at": "2026-11-30T07:44:15+00:00",
+      "updated_at": "2026-11-30T07:44:15+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/T0-M/nethack-cz",
+      "download": {
+        "type": "deb",
+        "package": "nethack-cz",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/nethack-cz_1.4.1_arm64.deb",
+        "md5": "7a949bd75a86211621cd634b1b47f679",
+        "sha256": "91360f1ad58971fc840cc2aaa470c615b1a35894667e6cf59bcda69cb70297a5",
+        "size": 61840
+      },
+      "depends": "libc6 (>= 2.34), nethack-console, openssh-client",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nethack-cz/icon-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nethack-cz/screenshots/menu.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nethack-cz/screenshots/fit.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nethack-cz/screenshots/medium.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nethack-cz/screenshots/large.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nethack-cz/screenshots/xl.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nethack-cz/screenshots/inventory.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nethack-cz/icon-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nethack-cz/screenshots/menu.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nethack-cz/screenshots/fit.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nethack-cz/screenshots/medium.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nethack-cz/screenshots/large.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nethack-cz/screenshots/xl.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nethack-cz/screenshots/inventory.png"
+      ]
+    },
+    {
       "uuid": "dca10ddf-3147-5211-8f7a-d068a50e5c1e",
       "share_code": "NSHR",
       "title": "NetShares",
@@ -10533,8 +10614,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T18:49:57+08:00",
-      "updated_at": "2026-12-01T18:49:57+08:00",
+      "published_at": "2026-12-01T18:54:06+08:00",
+      "updated_at": "2026-12-01T18:54:06+08:00",
       "review": {
         "status": "approved"
       },
@@ -11974,8 +12055,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T18:49:57+08:00",
-      "updated_at": "2026-12-01T18:49:57+08:00",
+      "published_at": "2026-12-01T18:54:06+08:00",
+      "updated_at": "2026-12-01T18:54:06+08:00",
       "review": {
         "status": "approved"
       },
