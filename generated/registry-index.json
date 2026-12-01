@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T15:16:39+08:00",
+  "generated_at": "2026-12-01T15:19:23+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4192,6 +4192,61 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crockogoldslots/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crockogoldslots/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crockogoldslots/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "5778818e-658f-5bb4-a979-0806ed567902",
+      "share_code": "CWDZ",
+      "title": "CWDecoderZero",
+      "summary": "Decode audible CW and play typed Morse on Cardputer Zero.",
+      "description": "Use the built-in microphone to turn audible Morse code into text. Put the Cardputer Zero near a radio speaker, match the decoder to the receiver’s CW pitch, and choose a sensitivity setting. The app estimates the sending speed from 8 to 40 WPM. Results depend on the signal, background noise and sending rhythm.\r\n\r\nSwitch to Encode to type a message, preview the dots and dashes, and play it through the speaker at an adjustable speed. The app does not transmit RF. Audio and text are processed locally in memory, with no network required; decoded and typed text are cleared on exit.\r\n\r\nDeveloped for Tartanleaf.com by Greg Weir VA1GW",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Radio & Comms"
+      ],
+      "author": {
+        "display_name": "Greg Weir VA1GW",
+        "github": "gregweir"
+      },
+      "version": "0.1.2-1",
+      "published_at": "2026-11-29T10:54:38+00:00",
+      "updated_at": "2026-11-29T10:54:38+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/gregweir/CWDecoderZero",
+      "download": {
+        "type": "deb",
+        "package": "cwdecoder",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cwdecoder_0.1.2-1_arm64.deb",
+        "md5": "26108888d387d4c1e2842160cd692845",
+        "sha256": "fd320b0a26f54cde89fbd91282c007f9363006fb8525e0551f14ac4a25209f6c",
+        "size": 685258
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libpulse0",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": true,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cwdecoder/cwdecoder_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cwdecoder/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cwdecoder/screenshots/screenshot-1.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cwdecoder/cwdecoder_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cwdecoder/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cwdecoder/screenshots/screenshot-1.png"
       ]
     },
     {
@@ -10273,8 +10328,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T15:16:39+08:00",
-      "updated_at": "2026-12-01T15:16:39+08:00",
+      "published_at": "2026-12-01T15:19:23+08:00",
+      "updated_at": "2026-12-01T15:19:23+08:00",
       "review": {
         "status": "approved"
       },
@@ -11639,8 +11694,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T15:16:39+08:00",
-      "updated_at": "2026-12-01T15:16:39+08:00",
+      "published_at": "2026-12-01T15:19:23+08:00",
+      "updated_at": "2026-12-01T15:19:23+08:00",
       "review": {
         "status": "approved"
       },
