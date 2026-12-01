@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T14:11:45+08:00",
+  "generated_at": "2026-12-01T14:16:43+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -3873,6 +3873,80 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-screen-cast/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-screen-cast/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-screen-cast/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "e1233fe5-8a1d-5699-8c64-adc5dbcc90e6",
+      "share_code": "CP64",
+      "title": "CP64",
+      "summary": "C64 emulator made for the small screen: game menu, disk swap, USB joystick",
+      "description": "CP64 is a C64 emulator built for the CardputerZero, with a small frontend of its own around the VICE core. Copy your .d64, .prg, .crt or .tap files to ~/cp64/games and pick one from the menu, or name one autostart.d64 to start it right away. Disks can be changed while a game runs (Alt+D). The built-in keys work as joystick and keyboard; a USB joystick or gamepad is recognised when plugged in and then the keyboard types normally. The joystick port is remembered per game. Sound over the built-in speaker; the emulation runs at full PAL speed and draws straight to the 320x170 display. Tested on the device with several classic games, including a multi-disk game. No games are included, only a one-line BASIC maze demo to try it out. The package contains the VICE core with its built-in system ROMs, which belong to their respective owners.",
+      "locales": {
+        "ja": {
+          "summary": "小さな画面向けの C64 エミュレーター:ゲームメニュー、ディスク交換、USB ジョイスティック"
+        },
+        "zh-CN": {
+          "summary": "为小屏幕打造的 C64 模拟器:游戏菜单、换盘、USB 摇杆"
+        }
+      },
+      "i18n": {
+        "ja": {
+          "summary": "小さな画面向けの C64 エミュレーター:ゲームメニュー、ディスク交換、USB ジョイスティック"
+        },
+        "zh-CN": {
+          "summary": "为小屏幕打造的 C64 模拟器:游戏菜单、换盘、USB 摇杆"
+        }
+      },
+      "categories": [
+        "Emulators",
+        "Games"
+      ],
+      "author": {
+        "display_name": "FPVZaphod",
+        "github": "FPVZaphod"
+      },
+      "version": "1.0.0-1",
+      "published_at": "2026-11-28T17:10:31+00:00",
+      "updated_at": "2026-11-28T17:10:31+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-2.0-or-later (emulator); bundled C64 system ROMs belong to their owners",
+      "source_repo": "https://github.com/FPVZaphod/CP64",
+      "download": {
+        "type": "deb",
+        "package": "cp64",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp64_1.0.0-1_arm64.deb",
+        "md5": "5a1b1550fee3b82cbb0981b7d839c550",
+        "sha256": "996e76fb7fa55781520399b925f0566a7c014c1c1a9f2fd8550cbcf033f4b6b4",
+        "size": 1352356
+      },
+      "depends": "libc6 (>= 2.38), libstdc++6, libgcc-s1, pulseaudio-utils",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/store-icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/01-help.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/02-menu.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/03-change-disk.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/04-basic.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/store-icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/01-help.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/02-menu.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/03-change-disk.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/04-basic.png"
       ]
     },
     {
@@ -10082,8 +10156,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T14:11:45+08:00",
-      "updated_at": "2026-12-01T14:11:45+08:00",
+      "published_at": "2026-12-01T14:16:43+08:00",
+      "updated_at": "2026-12-01T14:16:43+08:00",
       "review": {
         "status": "approved"
       },
@@ -11448,8 +11522,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T14:11:45+08:00",
-      "updated_at": "2026-12-01T14:11:45+08:00",
+      "published_at": "2026-12-01T14:16:43+08:00",
+      "updated_at": "2026-12-01T14:16:43+08:00",
       "review": {
         "status": "approved"
       },
