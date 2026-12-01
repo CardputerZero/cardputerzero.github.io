@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T10:59:45+08:00",
+  "generated_at": "2026-12-01T11:05:08+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9573,8 +9573,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T10:59:45+08:00",
-      "updated_at": "2026-12-01T10:59:45+08:00",
+      "published_at": "2026-12-01T11:05:08+08:00",
+      "updated_at": "2026-12-01T11:05:08+08:00",
       "review": {
         "status": "approved"
       },
@@ -11296,6 +11296,65 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rubiks2x2x2-autosolver/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rubiks2x2x2-autosolver/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rubiks2x2x2-autosolver/screenshots/screenshot-3.png"
+      ]
+    },
+    {
+      "uuid": "01e8b9bf-d8b2-5e11-958b-a327187d699a",
+      "share_code": "RUSH",
+      "title": "Rush Hour",
+      "summary": "Sliding-block puzzle with 180 verified 6x6 levels and BFS hints",
+      "description": "Classic Rush Hour sliding-block puzzle built natively for CardputerZero (320x170) with automatic HDMI External Monitor Desktop Mode. Includes 180 unique, mathematically verified 6x6 levels across Easy, Medium, Hard, and Expert tiers, a real-time optimal BFS hint solver, undo stack, star ratings, mouse drag support in Desktop Mode, primary F/Z/X/C movement + 4-8 soft-key controls, and a 3-second hold-ESC exit countdown.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "display_name": "LForss",
+        "github": "lintz"
+      },
+      "version": "1.0.0-1",
+      "published_at": "2026-11-27T17:09:27+00:00",
+      "updated_at": "2026-11-27T17:09:27+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "rush-hour",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/rush-hour_1.0.0-1_arm64.deb",
+        "md5": "fc9815d73a197d21dddae935b0ece3a4",
+        "sha256": "96c73de602175fa9e2445c2b2e713f73ae552c2a6884b34c11eb0280a5d25f13",
+        "size": 77902
+      },
+      "depends": "libc6, libstdc++6",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rush-hour/rush-hour_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rush-hour/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rush-hour/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rush-hour/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rush-hour/screenshots/screenshot-3.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rush-hour/rush-hour_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rush-hour/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rush-hour/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rush-hour/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rush-hour/screenshots/screenshot-3.png"
       ]
     },
     {
