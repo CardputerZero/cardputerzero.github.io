@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T16:20:32+08:00",
+  "generated_at": "2026-12-01T16:39:44+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10412,8 +10412,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T16:20:32+08:00",
-      "updated_at": "2026-12-01T16:20:32+08:00",
+      "published_at": "2026-12-01T16:39:44+08:00",
+      "updated_at": "2026-12-01T16:39:44+08:00",
       "review": {
         "status": "approved"
       },
@@ -11778,8 +11778,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T16:20:32+08:00",
-      "updated_at": "2026-12-01T16:20:32+08:00",
+      "published_at": "2026-12-01T16:39:44+08:00",
+      "updated_at": "2026-12-01T16:39:44+08:00",
       "review": {
         "status": "approved"
       },
@@ -12520,6 +12520,68 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/seesay/screenshots/seesay-main.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/seesay/screenshots/seesay-result.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/seesay/screenshots/seesay-keys.png"
+      ]
+    },
+    {
+      "uuid": "efbce471-e235-5672-94c7-d23bc6af105e",
+      "share_code": "SNTR",
+      "title": "SentryZero",
+      "summary": "Motion detection with phone notifications: records clips, alerts on people",
+      "description": "Turn your CardputerZero into a security camera. While the app is open, it records a clip whenever something moves, and sends you a Telegram notification with a photo when it sees a person.\r\n\r\n- Records on motion: each clip starts 5 seconds before the movement and ends 10 seconds after it.\r\n- Alerts only for people: a small AI model on the device checks for people, so a cat or a moving curtain is recorded but doesn't ping your phone.\r\n- WATCH MODE in Setup: MOTION records any movement, PEOPLE records only while a person is in view.\r\n- Control it from your phone with your own Telegram bot: /arm, /disarm, /snap, /status, /mute, and /get to fetch a recording.\r\n- A silent pinned status message shows it's still watching. You also get a message when USB power is lost or the battery runs low.\r\n- Keeps within a storage limit (4 GB by default) and warns you before it deletes the oldest clips.\r\n- REC ONLY mode keeps clips on the device without Telegram.\r\n- TEST CAMERA to aim and tune it, and help on every screen with fn + H.\r\n\r\nEverything runs on the device: no cloud, no account. Only phones you pair with a one-time code can control it, and it only watches while the app is open. Recording people is regulated in many places, so only record where you're allowed to.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "AI",
+        "Media"
+      ],
+      "author": {
+        "display_name": "Konstantine-DM",
+        "github": "konstantine-ivanov"
+      },
+      "version": "0.7.0",
+      "published_at": "2026-11-29T19:46:43+00:00",
+      "updated_at": "2026-11-29T19:46:43+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/konstantine-ivanov/SentryZero",
+      "download": {
+        "type": "deb",
+        "package": "sentryzero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sentryzero_0.7.0_arm64.deb",
+        "md5": "27da2a5e33cc6e4273592e40a84a2559",
+        "sha256": "40f3f02354a0294881e48cec99887a6fc9f077c2cc2c417a47b92eb2e4389a29",
+        "size": 31183492
+      },
+      "depends": "python3 (>= 3.11), python3-numpy (>= 1:2.0), python3-pil, python3-requests, python3-picamera2, python3-libcamera, python3-av, python3-evdev, fonts-dejavu-mono | fonts-dejavu-core",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": true,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentryzero/sentryzero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentryzero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentryzero/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentryzero/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentryzero/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentryzero/screenshots/screenshot-4.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentryzero/sentryzero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentryzero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentryzero/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentryzero/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentryzero/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentryzero/screenshots/screenshot-4.png"
       ]
     },
     {
@@ -17232,9 +17294,9 @@
         "display_name": "Weiming Feng",
         "github": "nullbeing"
       },
-      "version": "0.5.8",
+      "version": "0.5.9",
       "published_at": "2026-11-10T02:37:56+00:00",
-      "updated_at": "2026-11-27T13:19:55+00:00",
+      "updated_at": "2026-12-01T08:37:23+00:00",
       "review": {
         "status": "approved"
       },
@@ -17243,10 +17305,10 @@
       "download": {
         "type": "deb",
         "package": "zerosdr",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerosdr_0.5.8_arm64.deb",
-        "md5": "c03cf61b90f60aedef6f77b1c3ab1595",
-        "sha256": "3b1705451b0dc16eba99a85f312f51c99b231a09299276bb97e9686853aacbfb",
-        "size": 843764
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerosdr_0.5.9_arm64.deb",
+        "md5": "be0a3c2576b05ff0d9e65cd9ad9ca66a",
+        "sha256": "e3b6c4203aed10ae0daa02ce9c3c293cc9abbc7fb22ad40747eb11462fba2247",
+        "size": 847760
       },
       "depends": "libasound2 (>= 1.0.18), libc6 (>= 2.35), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 4.0), libncurses6 (>= 6), libpulse0 (>= 0.99.1), librtlsdr0 (>= 0.6.0), libstdc++6 (>= 12), libtinfo6 (>= 6), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.2.6), libasound2-plugins, curl",
       "permissions": {
