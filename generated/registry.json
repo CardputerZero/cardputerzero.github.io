@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T11:57:51+08:00",
+  "generated_at": "2026-12-01T12:01:41+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -8624,9 +8624,9 @@
         "display_name": "Ramchand",
         "github": "kakashi2018"
       },
-      "version": "1.6",
+      "version": "1.7.17",
       "published_at": "2026-11-20T13:15:42+00:00",
-      "updated_at": "2026-11-27T07:09:01+00:00",
+      "updated_at": "2026-12-01T03:57:53+00:00",
       "review": {
         "status": "approved"
       },
@@ -8635,12 +8635,12 @@
       "download": {
         "type": "deb",
         "package": "meshtandem",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/meshtandem_1.6_arm64.deb",
-        "md5": "52148131948c9ebcf7399ed45417ec05",
-        "sha256": "c72e3015bd317afccf94ee020e0462d3681413a762c1d8e77b8d6414c9cec764",
-        "size": 2739644
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/meshtandem_1.7.17_arm64.deb",
+        "md5": "009558292a339e139ed81a0b272ee509",
+        "sha256": "353e1c278d3ac2db0dfdbe1665fbd1c91c3b4903b81bb38c4c17997d81f51f4b",
+        "size": 2783632
       },
-      "depends": "libc6 (>= 2.38), libstdc++6 (>= 11), libgcc-s1, libgpiod3 (>= 2.1), libi2c0 (>= 4.0), libinput10, liborcania2.3, libsdl2-2.0-0, libssl3t64, libulfius2.7t64, libusb-1.0-0, libuv1t64, libx11-6, libxkbcommon0, libyaml-cpp0.8, python3 (>= 3.11), python3-bleak, bluez",
+      "depends": "libc6 (>= 2.38), libstdc++6 (>= 11), libgcc-s1, libgpiod3 (>= 2.1), libi2c0 (>= 4.0), libinput10, liborcania2.3, libsdl2-2.0-0, libssl3t64, libulfius2.7t64, libusb-1.0-0, libuv1t64, libx11-6, libxkbcommon0, libyaml-cpp0.8, python3 (>= 3.11), python3-bleak, bluez, python3-pil, ca-certificates",
       "permissions": {
         "additional_hardware": true,
         "background_service": false,
@@ -9762,8 +9762,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T11:57:51+08:00",
-      "updated_at": "2026-12-01T11:57:51+08:00",
+      "published_at": "2026-12-01T12:01:41+08:00",
+      "updated_at": "2026-12-01T12:01:41+08:00",
       "review": {
         "status": "approved"
       },
