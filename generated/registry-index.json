@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T14:05:30+08:00",
+  "generated_at": "2026-12-01T14:11:45+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -6881,6 +6881,70 @@
       ]
     },
     {
+      "uuid": "f40f68dc-711b-5070-8c13-93b04225a948",
+      "share_code": "GLCM",
+      "title": "GlitchCam",
+      "summary": "Glitch camera: bend the sensor's wires live, shoot glitched stills and clips",
+      "description": "GlitchCam takes the camera's raw sensor data and decodes it wrong on purpose. BEND works like a circuit-bending box with sixteen wires on the number row and Q-U: connect them, hold them, give each its own strength, and watch bits short, clocks slip and colours wrap. Other modes tear the stride, read the wrong bit depth, swap the Bayer order, flip JPEG bytes and datamosh H.264. Modes stack. SPACE takes a still, V records a clip, both saved to ~/Pictures/GlitchCam. SENSOR mode (experimental, arm with Y) writes IMX219 registers over I2C.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Creative & Office",
+        "Media"
+      ],
+      "author": {
+        "display_name": "EppyXDYS",
+        "github": "Eppy-xDYS"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-11-28T16:07:58+00:00",
+      "updated_at": "2026-11-28T16:07:58+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Eppy-xDYS/glitchcam",
+      "download": {
+        "type": "deb",
+        "package": "glitchcam",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/glitchcam_1.0.0_all.deb",
+        "md5": "cf6087ee4c20433757c730eba70c1412",
+        "sha256": "2559b4ee3dbb62133c8ac9251592d4f15f4eaf8c500b8cc627c295145d454c86",
+        "size": 157880
+      },
+      "depends": "python3, python3-picamera2, python3-numpy, python3-pil, python3-evdev, ffmpeg",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": true,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/glitchcam/glitchcam_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/glitchcam/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/glitchcam/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/glitchcam/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/glitchcam/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/glitchcam/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/glitchcam/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/glitchcam/glitchcam_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/glitchcam/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/glitchcam/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/glitchcam/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/glitchcam/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/glitchcam/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/glitchcam/screenshots/screenshot-5.png"
+      ]
+    },
+    {
       "uuid": "ec0561eb-076d-5436-91db-be471c967fb3",
       "share_code": "HAML",
       "title": "HamLog",
@@ -10018,8 +10082,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T14:05:30+08:00",
-      "updated_at": "2026-12-01T14:05:30+08:00",
+      "published_at": "2026-12-01T14:11:45+08:00",
+      "updated_at": "2026-12-01T14:11:45+08:00",
       "review": {
         "status": "approved"
       },
@@ -11384,8 +11448,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T14:05:30+08:00",
-      "updated_at": "2026-12-01T14:05:30+08:00",
+      "published_at": "2026-12-01T14:11:45+08:00",
+      "updated_at": "2026-12-01T14:11:45+08:00",
       "review": {
         "status": "approved"
       },
