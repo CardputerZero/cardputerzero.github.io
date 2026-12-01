@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T15:13:54+08:00",
+  "generated_at": "2026-12-01T15:16:39+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -3933,6 +3933,63 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-screen-cast/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-screen-cast/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-screen-cast/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "fb533e8b-229c-5a2d-8a17-93c26aa9847f",
+      "share_code": "LKWP",
+      "title": "Lock Wallpapers",
+      "summary": "Change the lockscreen wallpaper from a catalog, your gallery or your own uploads",
+      "description": "Browse a wallpaper catalog, keep a gallery of saved and uploaded images, and apply one as the lockscreen image.\r\n\r\n- Catalog, gallery and full-size viewer, all driven from the keyboard.\r\n- Upload from a phone or computer: the UPLOAD screen starts a small web server and shows the address to open. It only runs while that screen is open.\r\n- Applying asks for your password and elevates only the single command that installs the lockscreen file.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools"
+      ],
+      "author": {
+        "display_name": "Geekxboy",
+        "github": "Geekxboy"
+      },
+      "version": "0.1.1",
+      "published_at": "2026-11-29T07:11:58+00:00",
+      "updated_at": "2026-11-29T07:11:58+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Geekxboy/cp0-backgrounds",
+      "download": {
+        "type": "deb",
+        "package": "cp0-wallpaper",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-wallpaper_0.1.1_arm64.deb",
+        "md5": "4ce48828915bfca94dc37de1b26a304b",
+        "sha256": "b9804e8136938fffd34d9dd4ee755633b22cdf27f7285379c6b22c26e89f8ff5",
+        "size": 77030
+      },
+      "depends": "python3 (>= 3.11), python3-pil, python3-numpy, fonts-dejavu-core, sudo",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-wallpaper/cp0-wallpaper_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-wallpaper/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-wallpaper/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-wallpaper/screenshots/screenshot-2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-wallpaper/cp0-wallpaper_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-wallpaper/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-wallpaper/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-wallpaper/screenshots/screenshot-2.png"
       ]
     },
     {
@@ -10216,8 +10273,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T15:13:54+08:00",
-      "updated_at": "2026-12-01T15:13:54+08:00",
+      "published_at": "2026-12-01T15:16:39+08:00",
+      "updated_at": "2026-12-01T15:16:39+08:00",
       "review": {
         "status": "approved"
       },
@@ -11582,8 +11639,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-01T15:13:54+08:00",
-      "updated_at": "2026-12-01T15:13:54+08:00",
+      "published_at": "2026-12-01T15:16:39+08:00",
+      "updated_at": "2026-12-01T15:16:39+08:00",
       "review": {
         "status": "approved"
       },
