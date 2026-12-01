@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T03:04:55+08:00",
+  "generated_at": "2026-12-02T03:09:25+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10995,8 +10995,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-02T03:04:55+08:00",
-      "updated_at": "2026-12-02T03:04:55+08:00",
+      "published_at": "2026-12-02T03:09:25+08:00",
+      "updated_at": "2026-12-02T03:09:25+08:00",
       "review": {
         "status": "approved"
       },
@@ -12436,8 +12436,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-02T03:04:55+08:00",
-      "updated_at": "2026-12-02T03:04:55+08:00",
+      "published_at": "2026-12-02T03:09:25+08:00",
+      "updated_at": "2026-12-02T03:09:25+08:00",
       "review": {
         "status": "approved"
       },
@@ -18679,9 +18679,9 @@
         "github": "sukoshi1507",
         "display_name": "sukoshi1507"
       },
-      "version": "1.0.2-rev1",
+      "version": "1.0.3-rev1",
       "published_at": "2026-11-26T15:28:30+00:00",
-      "updated_at": "2026-11-27T13:25:34+00:00",
+      "updated_at": "2026-12-01T19:05:42+00:00",
       "review": {
         "status": "approved"
       },
@@ -18690,10 +18690,10 @@
       "download": {
         "type": "deb",
         "package": "zerotier-cardputer",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerotier-cardputer_1.0.2-rev1_arm64.deb",
-        "md5": "42ace447bf7ca04b6367001afaff91b2",
-        "sha256": "90900b2ba8d2a5434abca4db582b8150d73a81a9e72d23e79928ae7a423e3106",
-        "size": 613968
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerotier-cardputer_1.0.3-rev1_arm64.deb",
+        "md5": "db2d04cf3c631f49fb68d5f3565a71b4",
+        "sha256": "1fd892a74334bc40fd4be8918fbf755ca955d15206653aa64f38cc3baf9cd312",
+        "size": 613996
       },
       "depends": "fonts-noto-cjk",
       "permissions": {
