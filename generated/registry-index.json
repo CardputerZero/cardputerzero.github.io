@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T11:34:47+08:00",
+  "generated_at": "2026-12-01T11:57:51+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9762,8 +9762,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-01T11:34:47+08:00",
-      "updated_at": "2026-12-01T11:34:47+08:00",
+      "published_at": "2026-12-01T11:57:51+08:00",
+      "updated_at": "2026-12-01T11:57:51+08:00",
       "review": {
         "status": "approved"
       },
@@ -14449,6 +14449,66 @@
       ]
     },
     {
+      "uuid": "09de4418-504d-5b96-bdf5-fce2af407773",
+      "share_code": "FL01",
+      "title": "Zero-One",
+      "summary": "Flipper One on Cardputer Zero",
+      "description": "Run the Flipper One ui on Cardputer Zero, ITS NOT DONE, FLIPPER DEVICES ONLY RELEASED A DEMO I JUST PORTED DEMO TO CARDPUTER ZERO",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Security",
+        "Radio & Comms"
+      ],
+      "author": {
+        "display_name": "CyberMeow -Treeouy",
+        "github": "AverageCatUser"
+      },
+      "version": "0.5.2",
+      "published_at": "2026-11-27T23:08:39+00:00",
+      "updated_at": "2026-11-27T23:08:39+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/AverageCatUser/zero-one",
+      "download": {
+        "type": "deb",
+        "package": "zero-one",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zero-one_0.5.2_arm64.deb",
+        "md5": "ef3ccfad6a0b12e4afb9a68bd548011c",
+        "sha256": "950499e7083a124d99debc899f73e7e6f3b1515e2328b826fbda92b73764eec5",
+        "size": 64236
+      },
+      "depends": "nodejs (>= 18), sudo, systemd, alsa-utils, curl, tar",
+      "permissions": {
+        "additional_hardware": true,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": true,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-one/zero-one_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-one/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-one/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-one/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-one/screenshots/screenshot-3.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-one/zero-one_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-one/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-one/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-one/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-one/screenshots/screenshot-3.png"
+      ]
+    },
+    {
       "uuid": "56daaf35-e388-512a-894d-bec804ce75b4",
       "share_code": "ZPRT",
       "title": "Zero Print",
@@ -14870,9 +14930,9 @@
         "display_name": "Ramchand",
         "github": "kakashi2018"
       },
-      "version": "1.8.6",
+      "version": "1.9.2",
       "published_at": "2026-11-16T01:56:20+00:00",
-      "updated_at": "2026-11-18T15:50:33+00:00",
+      "updated_at": "2026-12-01T03:55:45+00:00",
       "review": {
         "status": "approved"
       },
@@ -14881,12 +14941,12 @@
       "download": {
         "type": "deb",
         "package": "zeroamp",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroamp_1.8.6_all.deb",
-        "md5": "6bf506a1cc0fbf28dabd216d4816bc44",
-        "sha256": "3b4d7dd6b55ac002c3e762cf272eea25ba1c88d73eca95295c5584ac69a7d5cc",
-        "size": 25476
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroamp_1.9.2_all.deb",
+        "md5": "e513656dc93318c331371fa294e25fc8",
+        "sha256": "73d4c1457bb7c79402130b12a84ba1121f0d889471a315190a8b26817bcb1ba9",
+        "size": 27396
       },
-      "depends": "python3, python3-pil, mpv, ffmpeg, pulseaudio-utils, rfkill, sudo",
+      "depends": "python3, python3-pil, python3-numpy, mpv, ffmpeg, pulseaudio-utils, rfkill, sudo",
       "permissions": {
         "additional_hardware": false,
         "background_service": false,
