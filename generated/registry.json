@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T17:33:28+08:00",
+  "generated_at": "2026-12-02T17:57:45+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4354,10 +4354,20 @@
       "uuid": "9756146c-a6f8-56c1-8f54-61b472390d0d",
       "share_code": "GOLF",
       "title": "Crazero Golf",
-      "summary": "36 holes of 3D crazy golf with windmills, loops of water and daft golfers",
-      "description": "Proper 3D crazy golf in your pocket. Putt your way through four courses and 36 holes: Beginner Greens, Seaside Links, Funfair and the Summit, each unlocked by finishing the one before. Ramps, plateaus, sand, water, ice and pits, plus windmills, sliding blocks, spinners and pinball bumpers. Build your golfer in the editor - spray tans, swooping hair, Viking helmets, top hats and loud trousers - or pick a parody preset or hit Random. Play solo, pass and play with up to four friends, or play online over Wi-Fi or LoRa (Cap LoRa-1262) where everyone plays the course at once and the scoresheet updates live.",
-      "locales": {},
-      "i18n": {},
+      "summary": "36 holes of 3D crazy golf, daft golfers, online play and controller support",
+      "description": "Proper 3D crazy golf in your pocket. Putt through four courses and 36 holes - Beginner Greens, Seaside Links, Funfair and the Summit - each unlocked by finishing the one before. Ramps, sloping greens, sand, water, ice and pits, plus windmills, sliding blocks, spinners and pinball bumpers. Build your golfer in the editor - spray tans, swooping hair, Viking helmets, top hats and loud trousers - or pick a parody preset or hit Random. Play solo, practise any hole, take the Daily Challenge, pass and play with up to four friends, or play online over Wi-Fi or LoRa (Cap LoRa-1262) with a live scoresheet. Works with Bluetooth game controllers such as the 8BitDo Micro (D mode), with remappable buttons and a controls diagram in the game. Hole-in-one replays included.",
+      "locales": {
+        "zh-CN": {
+          "title": "Crazero 迷你高尔夫",
+          "summary": "36 洞 3D 迷你高尔夫：风车、水池、冰面和搞怪球手"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Crazero 迷你高尔夫",
+          "summary": "36 洞 3D 迷你高尔夫：风车、水池、冰面和搞怪球手"
+        }
+      },
       "categories": [
         "Games"
       ],
@@ -4365,9 +4375,9 @@
         "github": "MrGJones",
         "display_name": "Glenn Jones"
       },
-      "version": "1.0.0-rev1",
+      "version": "1.1.0-rev1",
       "published_at": "2026-12-01T14:02:36+00:00",
-      "updated_at": "2026-12-01T14:02:36+00:00",
+      "updated_at": "2026-12-02T09:53:52+00:00",
       "review": {
         "status": "approved"
       },
@@ -4376,10 +4386,10 @@
       "download": {
         "type": "deb",
         "package": "crazero-golf",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/crazero-golf_1.0.0-rev1_arm64.deb",
-        "md5": "1b22bc70ed2077a52481e27506553fe5",
-        "sha256": "6f6d354965269d94301282a435f33c04ce621f3942efed2e66e96a52793c1c9d",
-        "size": 2907548
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/crazero-golf_1.1.0-rev1_arm64.deb",
+        "md5": "d66ca8abaca9c6d0460cea9e9c3a051e",
+        "sha256": "0294f86085b425ed192a5538e9127b07fc632d65332bb50c6fb0f4127ef2822c",
+        "size": 2922504
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g",
       "permissions": {
@@ -4395,22 +4405,22 @@
       "assets": {
         "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/crazero-golf_store.png",
         "screenshots": [
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/s1title.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/s5windmill.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/s3golfer.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/s4course.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/s8sheet.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/s7lobby.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-1-title.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-2-windmill.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-3-golfer.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-4-controls.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-5-sheet.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-6-lobby.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/crazero-golf_store.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/s1title.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/s5windmill.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/s3golfer.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/s4course.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/s8sheet.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/s7lobby.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-1-title.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-2-windmill.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-3-golfer.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-4-controls.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-5-sheet.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-6-lobby.png"
       ]
     },
     {
@@ -11214,8 +11224,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-02T17:33:28+08:00",
-      "updated_at": "2026-12-02T17:33:28+08:00",
+      "published_at": "2026-12-02T17:57:45+08:00",
+      "updated_at": "2026-12-02T17:57:45+08:00",
       "review": {
         "status": "approved"
       },
@@ -12719,8 +12729,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-02T17:33:28+08:00",
-      "updated_at": "2026-12-02T17:33:28+08:00",
+      "published_at": "2026-12-02T17:57:45+08:00",
+      "updated_at": "2026-12-02T17:57:45+08:00",
       "review": {
         "status": "approved"
       },
