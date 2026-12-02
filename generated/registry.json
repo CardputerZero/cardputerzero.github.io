@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T16:40:05+08:00",
+  "generated_at": "2026-12-02T16:58:01+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -11079,8 +11079,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-02T16:40:05+08:00",
-      "updated_at": "2026-12-02T16:40:05+08:00",
+      "published_at": "2026-12-02T16:58:01+08:00",
+      "updated_at": "2026-12-02T16:58:01+08:00",
       "review": {
         "status": "approved"
       },
@@ -11369,6 +11369,70 @@
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/paper-tilt/paper-tilt_icon.png",
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/paper-tilt/screenshots/screenshot-0.png"
+      ]
+    },
+    {
+      "uuid": "6bf8463c-d14f-55f7-b3ce-6067fed7b573",
+      "share_code": "PFAD",
+      "title": "Pfadfinder",
+      "summary": "Wardriver for Wi-Fi, Bluetooth, aircraft and mesh nodes with GPS",
+      "description": "Pfadfinder logs Wi-Fi and Bluetooth networks with GPS while you drive or walk, aircraft with an RTL-SDR, and the mesh nodes a Meshtastic or MeshCore device on USB hears. It keeps running with the screen off to save battery and uploads to WiGLE, WDGWars and Wardrift. USB Wi-Fi and Bluetooth dongles are used when plugged in; the internal radios are the fallback. GPS comes from a USB receiver, the Grove port or the Cap LoRa-1262.",
+      "locales": {
+        "de": {
+          "title": "Pfadfinder",
+          "summary": "Wardriver für WLAN, Bluetooth, Flugzeuge und Mesh-Knoten mit GPS"
+        }
+      },
+      "i18n": {
+        "de": {
+          "title": "Pfadfinder",
+          "summary": "Wardriver für WLAN, Bluetooth, Flugzeuge und Mesh-Knoten mit GPS"
+        }
+      },
+      "categories": [
+        "Radio & Comms",
+        "Security"
+      ],
+      "author": {
+        "github": "pfefferle",
+        "display_name": "Matthias Pfefferle"
+      },
+      "version": "0.1.1",
+      "published_at": "2026-11-27T16:56:12+00:00",
+      "updated_at": "2026-11-27T16:56:12+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-3.0-or-later",
+      "source_repo": "https://github.com/pfefferle/pfadfinder",
+      "download": {
+        "type": "deb",
+        "package": "pfadfinder",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pfadfinder_0.1.1_all.deb",
+        "md5": "437ca48c8bbc2fce046e11984ecd85b8",
+        "sha256": "88c2b8766b49f1c8bc6c8343b0f45eb9c7885c47aebdf0f9a5b46cad4a877b5e",
+        "size": 1895088
+      },
+      "depends": "python3 (>= 3.11), python3-pil, python3-numpy, python3-requests, bluez, gpsd, iw, fonts-dejavu-core, rtl-sdr, python3-serial, python3-pycryptodome, python3-yaml, python3-pubsub",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": true,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pfadfinder/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pfadfinder/screenshots/status.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pfadfinder/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pfadfinder/screenshots/status.png"
       ]
     },
     {
@@ -12520,8 +12584,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-02T16:40:05+08:00",
-      "updated_at": "2026-12-02T16:40:05+08:00",
+      "published_at": "2026-12-02T16:58:01+08:00",
+      "updated_at": "2026-12-02T16:58:01+08:00",
       "review": {
         "status": "approved"
       },
