@@ -1442,9 +1442,9 @@
     },
     "tablo-zero": {
       "published_at": "2026-12-01T07:09:41+00:00",
-      "sha256": "adf18dc68c1872848d93bcbd629b70fe82142933a949f55992f9f84b64fcc8cb",
-      "updated_at": "2026-12-01T07:09:41+00:00",
-      "version": "0.1.0"
+      "sha256": "2e6d5a3e8603fb312aead24d303a9b54e31068df731ff7d600706ed85b4ed73d",
+      "updated_at": "2026-12-02T10:51:52+00:00",
+      "version": "0.1.1"
     },
     "tailputerzero": {
       "published_at": "2026-11-20T10:11:10+00:00",
