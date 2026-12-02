@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T20:13:46+08:00",
+  "generated_at": "2026-12-02T20:17:02+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -17176,6 +17176,62 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-stocks/screenshots/main.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-stocks/screenshots/kline.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-stocks/screenshots/add.png"
+      ]
+    },
+    {
+      "uuid": "07b59017-a3fb-533a-a423-90730627161e",
+      "share_code": "TYPE",
+      "title": "Zero Type",
+      "summary": "A 30-second typing speed test in the style of monkeytype",
+      "description": "Test how fast you type on the CardputerZero keyboard. Start typing to begin a 30-second test: correct letters light up, mistakes show in red, and at the end you see your words per minute, raw speed and accuracy. Tab starts a new test. Made with AI as an example for the CardputerZero app guide.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Education",
+        "Games"
+      ],
+      "author": {
+        "github": "New-Kringster",
+        "display_name": "New-Kringster"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-02T12:17:02+00:00",
+      "updated_at": "2026-12-02T12:17:02+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "zero-type",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zero-type_1.0.0_all.deb",
+        "md5": "edffe53b50679c44145f438000877997",
+        "sha256": "e01f68d5c052fc42ef4bb7106823f38ad421e1d9a1b6104892e54e372ec9852a",
+        "size": 12040
+      },
+      "depends": "python3, python3-pil",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-type/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-type/screenshots/1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-type/screenshots/2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-type/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-type/screenshots/1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-type/screenshots/2.png"
       ]
     },
     {

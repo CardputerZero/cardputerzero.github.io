@@ -1746,6 +1746,12 @@
       "updated_at": "2026-11-19T15:04:30+00:00",
       "version": "1.0.2"
     },
+    "zero-type": {
+      "published_at": "2026-12-02T12:17:02+00:00",
+      "sha256": "e01f68d5c052fc42ef4bb7106823f38ad421e1d9a1b6104892e54e372ec9852a",
+      "updated_at": "2026-12-02T12:17:02+00:00",
+      "version": "1.0.0"
+    },
     "zero-usbimager": {
       "published_at": "2026-11-15T15:35:26+00:00",
       "sha256": "9e293f682a34cfba8990476b8659ca6da4403d1263754c171fda8662d0fcdc88",
