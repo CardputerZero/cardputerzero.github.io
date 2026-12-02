@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T17:57:45+08:00",
+  "generated_at": "2026-12-02T18:28:19+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10627,6 +10627,60 @@
       ]
     },
     {
+      "uuid": "2b314b1a-b23b-52d5-a465-1de394b70f1c",
+      "share_code": "NTAP",
+      "title": "NetBridge",
+      "summary": "Portable Wi-Fi network tap & transparent traffic inspector for Cardputer Zero.",
+      "description": "NetBridge turns your Cardputer Zero into a pocket-sized, on-demand Wi-Fi Network Tap and transparent traffic inspector for authorized testing and debugging.\r\n\r\nLaunch NetBridge from APPLaunch and enter your sudo password on-screen to bring up an isolated Wi-Fi access point bridged to Ethernet, a persistent device-local CA onboarding page, an authenticated HTTPS admin portal, and a live Traffic Inspector (powered by mitmdump). Press ESC at any time to stop all NetBridge services cleanly and restore your previous Wi-Fi connection.\r\n\r\nKey features:\r\n- Unprivileged launch with in-app sudo prompt (no setuid, no sudoers.d, no boot services)\r\n- Isolated Wi-Fi AP with nftables protection and automatic fail-open pass-through\r\n- Browser onboarding with one-click CA download, HTTPS trust verification, and memorable word-4digits pairing codes\r\n- Live Traffic Inspector with capture ingest filters, noise filtering, deep search, and JSONL / HAR / CSV exports\r\n- Tuned for Cardputer Zero's 352 MiB RAM with bounded capture storage and optional RAM-encrypted browser archive",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Security",
+        "Radio & Comms"
+      ],
+      "author": {
+        "display_name": "AdversaryICU",
+        "github": "adversaryicu"
+      },
+      "version": "0.1.0-1",
+      "published_at": "2026-12-01T14:32:21+00:00",
+      "updated_at": "2026-12-01T14:32:21+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "source_repo": "https://github.com/adversaryicu/Netbridge",
+      "download": {
+        "type": "deb",
+        "package": "netbridge",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/netbridge_0.1.0-1_arm64.deb",
+        "md5": "7fabcd1eda0c5d3e57e6e42768188a12",
+        "sha256": "6f2cc53c2fc565da16c6bef071bf64c47ca84ebf2918e92cf8d263f47a864ade",
+        "size": 109804
+      },
+      "depends": "python3, python3-h11, python3-cryptography, python3-pil, python3-venv, network-manager, nftables, dnsmasq-base | dnsmasq, iw, iproute2, sudo",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netbridge/netbridge_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netbridge/screenshots/screenshot-0.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netbridge/netbridge_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netbridge/screenshots/screenshot-0.png"
+      ]
+    },
+    {
       "uuid": "b2041999-176b-5eb6-b0d2-042a47ad24c5",
       "share_code": "NHCZ",
       "title": "NetHack",
@@ -11224,8 +11278,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-02T17:57:45+08:00",
-      "updated_at": "2026-12-02T17:57:45+08:00",
+      "published_at": "2026-12-02T18:28:19+08:00",
+      "updated_at": "2026-12-02T18:28:19+08:00",
       "review": {
         "status": "approved"
       },
@@ -12729,8 +12783,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-02T17:57:45+08:00",
-      "updated_at": "2026-12-02T17:57:45+08:00",
+      "published_at": "2026-12-02T18:28:19+08:00",
+      "updated_at": "2026-12-02T18:28:19+08:00",
       "review": {
         "status": "approved"
       },
