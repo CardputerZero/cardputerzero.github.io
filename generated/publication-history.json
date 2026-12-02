@@ -1218,6 +1218,12 @@
       "updated_at": "2026-11-18T06:24:22+00:00",
       "version": "1.1.1"
     },
+    "pocket-notes": {
+      "published_at": "2026-12-02T12:13:46+00:00",
+      "sha256": "12de41234fdb188dc6ea34eca24d66c5feb3f3998fccb9f983a97792a20e3b5c",
+      "updated_at": "2026-12-02T12:13:46+00:00",
+      "version": "1.0.0"
+    },
     "pocket-sattrack": {
       "published_at": "2026-11-18T08:30:48+00:00",
       "sha256": "11e15080e863b04ec0e8783921ede279f8064351bd7fb666ff4251c729c2990a",

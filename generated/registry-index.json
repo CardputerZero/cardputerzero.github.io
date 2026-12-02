@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T20:10:54+08:00",
+  "generated_at": "2026-12-02T20:13:46+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -12071,6 +12071,61 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-lorascan/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-lorascan/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-lorascan/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "8f2a2d41-6ddd-5466-9ac0-b550e28f266c",
+      "share_code": "NOTE",
+      "title": "Pocket Notes",
+      "summary": "Type a quick note that saves itself after every key",
+      "description": "A tiny notepad. Type on the keyboard and your note is saved to ~/notes.txt after every key, so it is still there next time you open it. Enter starts a new line and Backspace deletes. Made with AI as an example for the CardputerZero app guide.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Creative & Office"
+      ],
+      "author": {
+        "github": "New-Kringster",
+        "display_name": "New-Kringster"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-02T12:13:46+00:00",
+      "updated_at": "2026-12-02T12:13:46+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "pocket-notes",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pocket-notes_1.0.0_all.deb",
+        "md5": "f738f26885542443702b6e892f545e81",
+        "sha256": "12de41234fdb188dc6ea34eca24d66c5feb3f3998fccb9f983a97792a20e3b5c",
+        "size": 11272
+      },
+      "depends": "python3, python3-pil",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-notes/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-notes/screenshots/1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-notes/screenshots/2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-notes/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-notes/screenshots/1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-notes/screenshots/2.png"
       ]
     },
     {
