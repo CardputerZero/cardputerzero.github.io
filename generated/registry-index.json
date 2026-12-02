@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T07:50:55+08:00",
+  "generated_at": "2026-12-03T07:53:52+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -7970,9 +7970,9 @@
         "github": "GottZ",
         "display_name": "GottZ"
       },
-      "version": "0.1.4",
+      "version": "0.1.5",
       "published_at": "2026-12-02T08:40:06+00:00",
-      "updated_at": "2026-12-02T09:16:03+00:00",
+      "updated_at": "2026-12-02T23:53:52+00:00",
       "review": {
         "status": "approved"
       },
@@ -7981,10 +7981,10 @@
       "download": {
         "type": "deb",
         "package": "hermes-gadget",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/hermes-gadget_0.1.4_arm64.deb",
-        "md5": "1b2d5424e00f30ef4a36bebd68d9a0bf",
-        "sha256": "d282f53d5fd5eda25a5c34d78857d7f60026046e98c7a92bbd642aacb20f5d71",
-        "size": 719628
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/hermes-gadget_0.1.5_arm64.deb",
+        "md5": "40fde0aae08357a850768d3618ca987f",
+        "sha256": "979357bf0f3ae28bca37bd2d6546f7d85951ae3fc4471eb44df6f1ab67c918c7",
+        "size": 727688
       },
       "depends": "libasound2t64 (>= 1.0.16), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libopus0 (>= 1.1), libpulse0 (>= 0.99.1), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), zlib1g (>= 1:1.2.0)",
       "permissions": {

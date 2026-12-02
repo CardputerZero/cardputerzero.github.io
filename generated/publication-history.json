@@ -770,9 +770,9 @@
     },
     "hermes-gadget": {
       "published_at": "2026-12-02T08:40:06+00:00",
-      "sha256": "d282f53d5fd5eda25a5c34d78857d7f60026046e98c7a92bbd642aacb20f5d71",
-      "updated_at": "2026-12-02T09:16:03+00:00",
-      "version": "0.1.4"
+      "sha256": "979357bf0f3ae28bca37bd2d6546f7d85951ae3fc4471eb44df6f1ab67c918c7",
+      "updated_at": "2026-12-02T23:53:52+00:00",
+      "version": "0.1.5"
     },
     "hf": {
       "published_at": "2026-08-17T07:26:08+00:00",
