@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T17:25:09+08:00",
+  "generated_at": "2026-12-02T17:33:28+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1360,9 +1360,9 @@
         "display_name": "rwr0n1n",
         "github": "rwr0N1N"
       },
-      "version": "0.5.1-1",
+      "version": "0.5.2-1",
       "published_at": "2026-11-30T02:12:16+00:00",
-      "updated_at": "2026-12-01T11:35:31+00:00",
+      "updated_at": "2026-12-02T09:31:00+00:00",
       "review": {
         "status": "approved"
       },
@@ -1371,10 +1371,10 @@
       "download": {
         "type": "deb",
         "package": "blacklight",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/blacklight_0.5.1-1_arm64.deb",
-        "md5": "550c392f9c5d823c811635ca39156b1a",
-        "sha256": "4904bcc7092222ea5ede4af3eea69def04f97d31398713693f0e0ba52ee6fb39",
-        "size": 227332
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/blacklight_0.5.2-1_arm64.deb",
+        "md5": "d4e540adfa8d74d0a2d3c8fd61274a57",
+        "sha256": "c969d3efe5af14d9c54d43b791f4de4215f9e605da514accbb24f6e5d9337780",
+        "size": 230952
       },
       "depends": "python3 (>= 3.11), python3-pil, systemd",
       "permissions": {
@@ -11214,8 +11214,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-02T17:25:09+08:00",
-      "updated_at": "2026-12-02T17:25:09+08:00",
+      "published_at": "2026-12-02T17:33:28+08:00",
+      "updated_at": "2026-12-02T17:33:28+08:00",
       "review": {
         "status": "approved"
       },
@@ -12719,8 +12719,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-02T17:25:09+08:00",
-      "updated_at": "2026-12-02T17:25:09+08:00",
+      "published_at": "2026-12-02T17:33:28+08:00",
+      "updated_at": "2026-12-02T17:33:28+08:00",
       "review": {
         "status": "approved"
       },
