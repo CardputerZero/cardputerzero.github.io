@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T18:54:45+08:00",
+  "generated_at": "2026-12-02T18:57:26+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -19236,6 +19236,69 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotracker/screenshots/08-osc-columns.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotracker/screenshots/14-library.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotracker/screenshots/01-home.png"
+      ]
+    },
+    {
+      "uuid": "49a852e8-507b-5d38-9b21-6b93f0dfc2cb",
+      "share_code": "ZTRL",
+      "title": "Zerotrola",
+      "summary": "Local music player: real album order, playlists, favorites, screen-off play",
+      "description": "Zerotrola is a faithful, battery-friendly local music player for the M5Stack Cardputer Zero.\r\n\r\nIt fixes two things the stock players get wrong. It plays with the screen fully off (press any key to wake it), so a paused or playing track never drains the battery just to stay lit. And it keeps every album in its real running order: tracks play by natural filename order (01, 02, ... 10, 11), never scrambled by tags.\r\n\r\nFeatures:\r\n- Folder-based library: one folder is one album. Plays MP3, FLAC and WAV.\r\n- Cover art, title and artist/album read straight from the files.\r\n- Up Next queue: see the upcoming tracks (honoring shuffle) and jump to any of them.\r\n- Playlists as .m3u files: add a whole album or a single song, or type a new playlist name right on the device.\r\n- Favorites: one key drops the playing track into an auto-managed Favorites list.\r\n- Repeat, shuffle, and a \"surprise me\" random pick.\r\n- Number-row shortcuts (keys 4-8: prev / play / next / favorite / queue) lined up under the physical keys.\r\n- A status bar with a now-playing indicator, clock and battery, visible on every screen.\r\n- Dark/light theme, configurable screen-off timeout and brightness, and a built-in folder browser to pick your music directory.\r\n\r\nNo ads, no accounts, no network. Just your own music, played the way the album intended",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Media"
+      ],
+      "author": {
+        "display_name": "Julio Mauro",
+        "github": "juliomauro"
+      },
+      "version": "0.4.3-rev1",
+      "published_at": "2026-12-02T10:57:26+00:00",
+      "updated_at": "2026-12-02T10:57:26+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/juliomauro/zerotrola",
+      "download": {
+        "type": "deb",
+        "package": "zerotrola",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerotrola_0.4.3-rev1_arm64.deb",
+        "md5": "07bcd200f54037a3bd40152a71df4e79",
+        "sha256": "12e0423f60db5c719c3f754d3c7e4c1328bf4f05b4f3bd63983777781efab7a4",
+        "size": 2909772
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotrola/zerotrola_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotrola/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotrola/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotrola/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotrola/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotrola/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotrola/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotrola/zerotrola_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotrola/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotrola/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotrola/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotrola/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotrola/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotrola/screenshots/screenshot-5.png"
       ]
     },
     {

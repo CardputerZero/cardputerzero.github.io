@@ -1926,6 +1926,12 @@
       "updated_at": "2026-10-19T11:32:16+00:00",
       "version": "0.1.0-rev1"
     },
+    "zerotrola": {
+      "published_at": "2026-12-02T10:57:26+00:00",
+      "sha256": "12e0423f60db5c719c3f754d3c7e4c1328bf4f05b4f3bd63983777781efab7a4",
+      "updated_at": "2026-12-02T10:57:26+00:00",
+      "version": "0.4.3-rev1"
+    },
     "zerotube": {
       "published_at": "2026-11-27T08:44:47+00:00",
       "sha256": "56eb0ef924687d12f88835e2080854a0e3011cbab363c1c5be7f68de8786b159",
