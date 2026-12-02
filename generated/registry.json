@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T20:34:45+08:00",
+  "generated_at": "2026-12-02T20:39:54+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -19686,9 +19686,9 @@
         "github": "shrimpapplepro",
         "display_name": "shrimpapplepro"
       },
-      "version": "0.1.6-m5stack1",
+      "version": "0.1.7-m5stack1",
       "published_at": "2026-11-27T08:44:47+00:00",
-      "updated_at": "2026-12-02T11:39:53+00:00",
+      "updated_at": "2026-12-02T12:39:54+00:00",
       "review": {
         "status": "approved"
       },
@@ -19697,10 +19697,10 @@
       "download": {
         "type": "deb",
         "package": "zerotube",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerotube_0.1.6-m5stack1_arm64.deb",
-        "md5": "0047b2dbd08f44fe891ebe84bc88d295",
-        "sha256": "f450df65426ec1a57ac5c26f2f69ad553a7af4403c4e7a920a2b7359dd368ea1",
-        "size": 2756378
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerotube_0.1.7-m5stack1_arm64.deb",
+        "md5": "ba5cd1e23b0fa485219c78ffecc5c1b0",
+        "sha256": "f582a6e25a62ce2a6f12d254da0145d5e20a7c1cb79b7776fb59be5a599b157d",
+        "size": 2757894
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, python3, python3-venv, python3-pip, ca-certificates, libavformat61, libavcodec61, libavutil59, libswscale8, libswresample5, libpulse0",
       "permissions": {
