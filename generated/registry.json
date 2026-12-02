@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T20:08:00+08:00",
+  "generated_at": "2026-12-02T20:10:54+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -11955,6 +11955,61 @@
       ]
     },
     {
+      "uuid": "53bd8be5-e732-5f15-a4d8-baaac59a9c1c",
+      "share_code": "DICE",
+      "title": "Pocket Dice",
+      "summary": "Roll one to three dice with a little tumble animation",
+      "description": "A simple dice roller. Press Enter or Space to roll, and 1, 2 or 3 to choose how many dice. The last few totals stay on screen so you can keep score. Made with AI as an example for the CardputerZero app guide.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "github": "New-Kringster",
+        "display_name": "New-Kringster"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-02T12:10:54+00:00",
+      "updated_at": "2026-12-02T12:10:54+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "pocket-dice",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pocket-dice_1.0.0_all.deb",
+        "md5": "103a835ef9688330f04c1071ecc7fc8f",
+        "sha256": "8dab984a1fc9491cc6fdc6a842aeb01eaf7b37971497e40dd1a34238482e8f36",
+        "size": 10944
+      },
+      "depends": "python3, python3-pil",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-dice/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-dice/screenshots/1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-dice/screenshots/2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-dice/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-dice/screenshots/1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-dice/screenshots/2.png"
+      ]
+    },
+    {
       "uuid": "ab1abf9e-a65e-5926-aeea-25b7f34877bd",
       "share_code": "LSCN",
       "title": "LoRa Scanner",
@@ -15334,6 +15389,83 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/urc/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/urc/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/urc/screenshots/screenshot-2.png"
+      ]
+    },
+    {
+      "uuid": "c6237924-1681-51c1-93a4-89fafae50ddb",
+      "share_code": "VGPK",
+      "title": "Vegas Poker",
+      "summary": "Full-pay Vegas video poker with card backs to unlock",
+      "description": "Five-card draw video poker the way the loose machines on the Strip pay it: Jacks or Better 9/6 (99.5% return), Bonus Poker 8/5 and Double Double Bonus 9/6. Play for points only: start with 2,500 free credits (no cash value), pick 1, 5, 25 or 100 credits per coin, and bet one to five coins; a royal flush on max coins pays 4,000. Reach 10k, 20k, 50k and 100k credits to unlock new card backs. W E R T Y hold cards, Space deals and draws, Tab shows the pay table. Your credits are saved between games.",
+      "locales": {
+        "zh-CN": {
+          "title": "Vegas Poker",
+          "summary": "拉斯维加斯风格的全赔率视频扑克，可解锁卡背"
+        },
+        "ja": {
+          "title": "Vegas Poker",
+          "summary": "ラスベガス風フルペイ・ビデオポーカー、カードの裏面を解放"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Vegas Poker",
+          "summary": "拉斯维加斯风格的全赔率视频扑克，可解锁卡背"
+        },
+        "ja": {
+          "title": "Vegas Poker",
+          "summary": "ラスベガス風フルペイ・ビデオポーカー、カードの裏面を解放"
+        }
+      },
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "github": "robmac21",
+        "display_name": "robmac21"
+      },
+      "version": "0.1.1",
+      "published_at": "2026-12-02T12:10:54+00:00",
+      "updated_at": "2026-12-02T12:10:54+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/robmac21/vegas-poker",
+      "download": {
+        "type": "deb",
+        "package": "vegas-poker",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/vegas-poker_0.1.1_arm64.deb",
+        "md5": "f76006c9437b934e5d460814dacfe50d",
+        "sha256": "864261b4f81aeef7d56f8d6881d9cda6b49619b46dfc193b73092595186f4ca3",
+        "size": 818668
+      },
+      "depends": "",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vegas-poker/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vegas-poker/screenshots/deal.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vegas-poker/screenshots/paytable.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vegas-poker/screenshots/backs.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vegas-poker/screenshots/menu.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vegas-poker/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vegas-poker/screenshots/deal.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vegas-poker/screenshots/paytable.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vegas-poker/screenshots/backs.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vegas-poker/screenshots/menu.png"
       ]
     },
     {

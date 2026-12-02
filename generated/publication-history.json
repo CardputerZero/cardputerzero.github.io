@@ -1206,6 +1206,12 @@
       "updated_at": "2026-12-02T10:54:45+00:00",
       "version": "0.1.1"
     },
+    "pocket-dice": {
+      "published_at": "2026-12-02T12:10:54+00:00",
+      "sha256": "8dab984a1fc9491cc6fdc6a842aeb01eaf7b37971497e40dd1a34238482e8f36",
+      "updated_at": "2026-12-02T12:10:54+00:00",
+      "version": "1.0.0"
+    },
     "pocket-lorascan": {
       "published_at": "2026-11-18T06:24:22+00:00",
       "sha256": "98a6ab7f7e10d9b27f2ad2288a91520f13a22fe5e8e3abe66e10e34c9966e08c",
@@ -1535,6 +1541,12 @@
       "sha256": "27c86947d6555e872487eb77d6a858bf89feac0ec83983f5555465f5b5b4d982",
       "updated_at": "2026-11-27T08:59:37+00:00",
       "version": "2.4.0"
+    },
+    "vegas-poker": {
+      "published_at": "2026-12-02T12:10:54+00:00",
+      "sha256": "864261b4f81aeef7d56f8d6881d9cda6b49619b46dfc193b73092595186f4ca3",
+      "updated_at": "2026-12-02T12:10:54+00:00",
+      "version": "0.1.1"
     },
     "vibeoffice": {
       "published_at": "2026-11-10T09:28:25+00:00",
