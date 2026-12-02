@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T11:10:35+08:00",
+  "generated_at": "2026-12-02T14:05:07+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -11001,8 +11001,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-02T11:10:35+08:00",
-      "updated_at": "2026-12-02T11:10:35+08:00",
+      "published_at": "2026-12-02T14:05:07+08:00",
+      "updated_at": "2026-12-02T14:05:07+08:00",
       "review": {
         "status": "approved"
       },
@@ -12442,8 +12442,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-02T11:10:35+08:00",
-      "updated_at": "2026-12-02T11:10:35+08:00",
+      "published_at": "2026-12-02T14:05:07+08:00",
+      "updated_at": "2026-12-02T14:05:07+08:00",
       "review": {
         "status": "approved"
       },
@@ -18153,9 +18153,9 @@
         "display_name": "Weiming Feng",
         "github": "nullbeing"
       },
-      "version": "0.5.9",
+      "version": "0.5.10",
       "published_at": "2026-11-10T02:37:56+00:00",
-      "updated_at": "2026-12-01T08:37:23+00:00",
+      "updated_at": "2026-12-02T06:02:42+00:00",
       "review": {
         "status": "approved"
       },
@@ -18164,12 +18164,12 @@
       "download": {
         "type": "deb",
         "package": "zerosdr",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerosdr_0.5.9_arm64.deb",
-        "md5": "be0a3c2576b05ff0d9e65cd9ad9ca66a",
-        "sha256": "e3b6c4203aed10ae0daa02ce9c3c293cc9abbc7fb22ad40747eb11462fba2247",
-        "size": 847760
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerosdr_0.5.10_arm64.deb",
+        "md5": "273981777347c0c72a6994fd70c5ae37",
+        "sha256": "52b75a190db1e53cb298bbf986a7056a18499684dd01afbc152c9030dee4589b",
+        "size": 1081264
       },
-      "depends": "libasound2 (>= 1.0.18), libc6 (>= 2.35), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 4.0), libncurses6 (>= 6), libpulse0 (>= 0.99.1), librtlsdr0 (>= 0.6.0), libstdc++6 (>= 12), libtinfo6 (>= 6), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.2.6), libasound2-plugins, curl",
+      "depends": "libasound2 (>= 1.0.18), libc6 (>= 2.35), libfaad2 (>= 2.7), libfftw3-single3 (>= 3.3.10), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 4.0), libmpg123-0 (>= 1.28.0), libncurses6 (>= 6), libpulse0 (>= 0.99.1), librtlsdr0 (>= 0.6.0), libstdc++6 (>= 12), libtinfo6 (>= 6), libzstd1 (>= 1.5.2), zlib1g (>= 1:1.2.6), libasound2-plugins, curl",
       "permissions": {
         "additional_hardware": true,
         "background_service": false,
