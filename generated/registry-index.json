@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T06:53:40+08:00",
+  "generated_at": "2026-12-02T08:36:06+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1954,9 +1954,9 @@
         "display_name": "Max Hayim",
         "github": "maxhayim"
       },
-      "version": "0.3.6",
+      "version": "0.3.7",
       "published_at": "2026-11-17T04:15:57+00:00",
-      "updated_at": "2026-12-01T13:42:20+00:00",
+      "updated_at": "2026-12-02T00:33:35+00:00",
       "review": {
         "status": "approved"
       },
@@ -1965,10 +1965,10 @@
       "download": {
         "type": "deb",
         "package": "cardmesh",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardmesh_0.3.6_arm64.deb",
-        "md5": "b45c455969b1fe7d2b2f6f6bf6c8e197",
-        "sha256": "ac71fc56616e7fa35b4f6ee5f5630155476fcb68946895ddab61433dbc8e3cd2",
-        "size": 11270016
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardmesh_0.3.7_arm64.deb",
+        "md5": "0eb2bed47a618d5ed0a9ed0141642ec0",
+        "sha256": "742e3b06f523eacc0fd07283ae4b6a0cf207719d19e7e03917650f45103045cc",
+        "size": 11370144
       },
       "depends": "libc6",
       "permissions": {
@@ -10997,8 +10997,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-02T06:53:40+08:00",
-      "updated_at": "2026-12-02T06:53:40+08:00",
+      "published_at": "2026-12-02T08:36:06+08:00",
+      "updated_at": "2026-12-02T08:36:06+08:00",
       "review": {
         "status": "approved"
       },
@@ -12438,8 +12438,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-02T06:53:40+08:00",
-      "updated_at": "2026-12-02T06:53:40+08:00",
+      "published_at": "2026-12-02T08:36:06+08:00",
+      "updated_at": "2026-12-02T08:36:06+08:00",
       "review": {
         "status": "approved"
       },
