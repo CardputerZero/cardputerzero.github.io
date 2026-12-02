@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T19:11:13+08:00",
+  "generated_at": "2026-12-02T19:36:50+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -3468,6 +3468,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chainled/screenshots/editor.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chainled/screenshots/simulator.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chainled/screenshots/settings.png"
+      ]
+    },
+    {
+      "uuid": "2ac51ddc-11f3-5b8d-95fa-4af51d8217fc",
+      "share_code": "CHAM",
+      "title": "ChameleonZero",
+      "summary": "control chameleon ultra using cpz",
+      "description": "ChameleonZero — Bluetooth RFID Manager\r\n\r\nChameleonZero is a Bluetooth-based RFID management application designed for the M5Stack Cardputer Zero. It transforms your Cardputer Zero into a portable controller for the Chameleon Ultra, allowing you to read supported RFID tags, manage emulation slots, configure device settings, and organize saved card data without needing a smartphone.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Radio & Comms",
+        "Emulators"
+      ],
+      "author": {
+        "display_name": "Ramchand",
+        "github": "kakashi2018"
+      },
+      "version": "0.5.2",
+      "published_at": "2026-12-02T11:36:50+00:00",
+      "updated_at": "2026-12-02T11:36:50+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "Unlicense",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "chameleonzero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/chameleonzero_0.5.2_all.deb",
+        "md5": "16707abcbd1ad1b237a56ea5e27fdba4",
+        "sha256": "5a13a7cc98986da714e7a793f5016bd0151ec8172190e4e2e62b4405711cc4d6",
+        "size": 44424
+      },
+      "depends": "python3, python3-pil, python3-bleak, bluez",
+      "permissions": {
+        "additional_hardware": true,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chameleonzero/chameleonzero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chameleonzero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chameleonzero/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chameleonzero/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chameleonzero/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chameleonzero/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chameleonzero/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chameleonzero/chameleonzero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chameleonzero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chameleonzero/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chameleonzero/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chameleonzero/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chameleonzero/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/chameleonzero/screenshots/screenshot-5.png"
       ]
     },
     {

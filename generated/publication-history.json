@@ -324,6 +324,12 @@
       "updated_at": "2026-11-20T15:12:52+00:00",
       "version": "1.0.0-3"
     },
+    "chameleonzero": {
+      "published_at": "2026-12-02T11:36:50+00:00",
+      "sha256": "5a13a7cc98986da714e7a793f5016bd0151ec8172190e4e2e62b4405711cc4d6",
+      "updated_at": "2026-12-02T11:36:50+00:00",
+      "version": "0.5.2"
+    },
     "chess-academy": {
       "published_at": "2026-12-01T03:12:45+00:00",
       "sha256": "565bf45576a82b9b74a888c4eb0f2fa67e73b121fde7b2be7410cbb66a257b88",
