@@ -1196,9 +1196,9 @@
     },
     "planes-overhead": {
       "published_at": "2026-12-01T10:41:43+00:00",
-      "sha256": "6cf6664f08e8ba13bcfbaf433d265dcc73aab0980050abdeeec98a60090a71d0",
-      "updated_at": "2026-12-01T10:41:43+00:00",
-      "version": "0.1.0"
+      "sha256": "e4543181db28d38dbcc8d3091fbd77b806f25a96f08969aceaad5342c47b7549",
+      "updated_at": "2026-12-02T10:54:45+00:00",
+      "version": "0.1.1"
     },
     "pocket-lorascan": {
       "published_at": "2026-11-18T06:24:22+00:00",
