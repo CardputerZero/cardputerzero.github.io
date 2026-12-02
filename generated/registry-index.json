@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T16:18:32+08:00",
+  "generated_at": "2026-12-02T16:40:05+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -7669,6 +7669,84 @@
       ]
     },
     {
+      "uuid": "0f0a8bc3-a85f-5bf5-b9bb-b5d69be1ebca",
+      "share_code": "HGCZ",
+      "title": "Hermes Gadget",
+      "summary": "Talk to your own Hermes Agent: push to talk, hear and read the reply",
+      "description": "Hold TAB, ask your own Hermes Agent and hear the answer, or just start typing.\n\nHermes Gadget turns the CardputerZero into a pocket companion for a Hermes Agent you run yourself: push-to-talk through the built-in microphone, typed messages on the keyboard, spoken and written replies, confirmation questions and cards from your agent on the screen, camera snapshots on request, and the IMU and the infrared transmitter offered to the agent as tools.\n\nWhat you need: a Hermes Agent with the Hermes Gadget plugin, reachable from the device over the network; for voice, speech recognition and text-to-speech configured on the agent. Set it up on the device: on first start the app asks for your Hermes address (just the host or host:port), a name and an optional access token, tests the connection and then shows the pairing code to approve on your Hermes. F2 changes it later.\n\nHold ESC for three seconds to quit.\n\nBuilt on the Hermes Gadget SDK by Adolanium (https://github.com/Adolanium/hermes-gadget-sdk, MIT license): this app runs the SDK's device core unchanged on the CardputerZero.\n\nHermes Gadget is an independent, community-made project. It is not affiliated with, endorsed by, sponsored by or supported by Nous Research. \"Hermes\" and \"Hermes Agent\" are trademarks of Nous Research and are used here only to describe compatibility.",
+      "locales": {
+        "zh-CN": {
+          "summary": "与你自己的 Hermes Agent 对话：按键说话，收听并阅读回复"
+        },
+        "ja": {
+          "summary": "自分の Hermes Agent と会話：キーを押して話し、返答を聞いて読める"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "summary": "与你自己的 Hermes Agent 对话：按键说话，收听并阅读回复"
+        },
+        "ja": {
+          "summary": "自分の Hermes Agent と会話：キーを押して話し、返答を聞いて読める"
+        }
+      },
+      "categories": [
+        "AI",
+        "Hardware & IoT"
+      ],
+      "author": {
+        "github": "GottZ",
+        "display_name": "GottZ"
+      },
+      "version": "0.1.3",
+      "published_at": "2026-12-01T01:08:38+00:00",
+      "updated_at": "2026-12-01T23:29:51+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/GottZ/hermes-gadget-cardputerzero",
+      "download": {
+        "type": "deb",
+        "package": "hermes-gadget",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/hermes-gadget_0.1.3_arm64.deb",
+        "md5": "24a42027a8de3367657804d33121d793",
+        "sha256": "aadaaeee7fe2e5f39c9a81c687a06cbf7f8e220466718d40d1968c3314e26304",
+        "size": 508652
+      },
+      "depends": "libasound2t64 (>= 1.0.16), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libopus0 (>= 1.1), libpulse0 (>= 0.99.1), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), zlib1g (>= 1:1.2.0)",
+      "permissions": {
+        "camera": true,
+        "microphone": true,
+        "imu": true,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/hermes-gadget_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/hermes-gadget_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/screenshots/screenshot-5.png"
+      ]
+    },
+    {
       "uuid": "932c0270-3a7f-52da-9ec5-9000295311be",
       "share_code": "LKEY",
       "title": "Latchkey",
@@ -11001,8 +11079,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-02T16:18:32+08:00",
-      "updated_at": "2026-12-02T16:18:32+08:00",
+      "published_at": "2026-12-02T16:40:05+08:00",
+      "updated_at": "2026-12-02T16:40:05+08:00",
       "review": {
         "status": "approved"
       },
@@ -12442,8 +12520,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-02T16:18:32+08:00",
-      "updated_at": "2026-12-02T16:18:32+08:00",
+      "published_at": "2026-12-02T16:40:05+08:00",
+      "updated_at": "2026-12-02T16:40:05+08:00",
       "review": {
         "status": "approved"
       },
