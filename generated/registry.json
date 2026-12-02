@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T17:10:22+08:00",
+  "generated_at": "2026-12-02T17:13:14+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -11151,8 +11151,8 @@
         "display_name": "Okou"
       },
       "version": "0.3.0",
-      "published_at": "2026-12-02T17:10:22+08:00",
-      "updated_at": "2026-12-02T17:10:22+08:00",
+      "published_at": "2026-12-02T17:13:14+08:00",
+      "updated_at": "2026-12-02T17:13:14+08:00",
       "review": {
         "status": "approved"
       },
@@ -12656,8 +12656,8 @@
         "github": "zhuzhe1983"
       },
       "version": "0.3.0-m5stack1",
-      "published_at": "2026-12-02T17:10:22+08:00",
-      "updated_at": "2026-12-02T17:10:22+08:00",
+      "published_at": "2026-12-02T17:13:14+08:00",
+      "updated_at": "2026-12-02T17:13:14+08:00",
       "review": {
         "status": "approved"
       },
@@ -13470,6 +13470,63 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentryzero/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentryzero/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentryzero/screenshots/screenshot-4.png"
+      ]
+    },
+    {
+      "uuid": "3cef3bcf-6dbd-5104-bd29-54970ea95bce",
+      "share_code": "SLIP",
+      "title": "SlipStream",
+      "summary": "Rhythm game that doubles as music player",
+      "description": "Three-lane rhythm ride and local music player for CardputerZero\nRide a music-shaped road or switch to a keyboard-driven album player.\nIncludes the Violet Meridian demo and a framebuffer and ALSA pacing test.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "display_name": "Sparkadium",
+        "github": "Sparkadium"
+      },
+      "version": "0.1.10",
+      "published_at": "2026-12-01T14:00:41+00:00",
+      "updated_at": "2026-12-01T14:00:41+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "slipstream-zero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/slipstream-zero_0.1.10_arm64.deb",
+        "md5": "6eafadc0531df30d55d95009405483f4",
+        "sha256": "a7ba7d239e63f19164e188e9ea0ae5c5cfc3b9ced3cee37697467aa33b388413",
+        "size": 1943820
+      },
+      "depends": "python3 (>= 3.10), python3-pil (>= 9.1), python3-numpy, python3-evdev, ffmpeg, nodejs (>= 18), libasound2 | libasound2t64, libasound2-plugins, brightnessctl, fonts-dejavu-core, gcc, libc6-dev",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": true,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/slipstream-zero/slipstream-zero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/slipstream-zero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/slipstream-zero/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/slipstream-zero/screenshots/screenshot-2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/slipstream-zero/slipstream-zero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/slipstream-zero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/slipstream-zero/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/slipstream-zero/screenshots/screenshot-2.png"
       ]
     },
     {
