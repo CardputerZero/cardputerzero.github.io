@@ -1,0 +1,1973 @@
+{
+  "packages": {
+    "0freedoom": {
+      "published_at": "2026-12-01T05:27:44+00:00",
+      "sha256": "b045d91e9aa02398ba5ddec044c12abd0ce1540a70340a21732b7192bdcc2469",
+      "updated_at": "2026-12-01T05:27:44+00:00",
+      "version": "0.1.7"
+    },
+    "2048": {
+      "published_at": "2026-05-14T16:19:41+00:00",
+      "sha256": "0f149404f483c6789fa0b156947a9cc0493d6f2d534475e247c5177e49945906",
+      "updated_at": "2026-11-26T10:46:29+00:00",
+      "version": "0.1.0-m5stack1"
+    },
+    "ace-high-holdem": {
+      "published_at": "2026-12-01T12:39:53+00:00",
+      "sha256": "00299914f5b34189ba7ba75b795e0ca427f67396ce36e08baaa40b656bef8c64",
+      "updated_at": "2026-12-01T12:39:53+00:00",
+      "version": "0.5.4-rev1"
+    },
+    "acidzero": {
+      "published_at": "2026-11-23T03:57:18+00:00",
+      "sha256": "e17716a8d0087332ddeb09029f22d995a7f3e89dde929996247c4f24c1195996",
+      "updated_at": "2026-11-23T03:57:18+00:00",
+      "version": "0.2.0"
+    },
+    "advancewebui": {
+      "published_at": "2026-10-22T07:13:16+00:00",
+      "sha256": "015d7781571b02ae524c8cf023deb7ab66fcdde8287a9f4f98fc76064d2629b9",
+      "updated_at": "2026-11-11T21:20:09+00:00",
+      "version": "1.1.0"
+    },
+    "ai-wars": {
+      "published_at": "2026-11-20T10:56:20+00:00",
+      "sha256": "5c5059f1250b64b67465719e2b701d3ed0cafdcc2dbd99bded1767319ea87da2",
+      "updated_at": "2026-11-20T10:56:20+00:00",
+      "version": "1.0.0-rev3"
+    },
+    "airfiles": {
+      "published_at": "2026-11-18T08:04:34+00:00",
+      "sha256": "285619a39541abb2d58d819e0e6fd3476cf2bc563e87a786eadaac0d891e3d44",
+      "updated_at": "2026-11-18T08:04:34+00:00",
+      "version": "0.4.0"
+    },
+    "airkeys-zero": {
+      "published_at": "2026-12-02T09:10:22+00:00",
+      "sha256": "71cf9f1642b0bb7f98bc429bec23509c54f258af2ab432739764d239bd13c7e2",
+      "updated_at": "2026-12-02T09:10:22+00:00",
+      "version": "0.1.1"
+    },
+    "airsim-cardputer": {
+      "published_at": "2026-11-18T06:24:22+00:00",
+      "sha256": "d22fc47e8516eb0bed33d9f12e7e270a7a0261c104a148597dc4cca835467030",
+      "updated_at": "2026-11-18T06:24:22+00:00",
+      "version": "0.3.13-1"
+    },
+    "amiibo-sim": {
+      "published_at": "2026-11-13T09:22:59+00:00",
+      "sha256": "fa6340c0bfa99ed493f2fd07e08c842e14c6b7ddc9743f8ae7cb7be1b219b4d8",
+      "updated_at": "2026-11-20T08:03:40+00:00",
+      "version": "0.2.1"
+    },
+    "aprszero": {
+      "published_at": "2026-11-26T12:57:27+00:00",
+      "sha256": "8444fdd6bdf2d8d9af08ae33ae4e2af7c8ee622608e5a49d100b0b4ced277d1d",
+      "updated_at": "2026-11-26T12:57:27+00:00",
+      "version": "0.1.0-1"
+    },
+    "aptool": {
+      "published_at": "2026-11-15T16:41:20+00:00",
+      "sha256": "6eb083cf91d39352ef0ac0c48b6e67890a8d4355b1d24b7148a311e1a2d09ab6",
+      "updated_at": "2026-11-29T11:20:04+00:00",
+      "version": "1.1.3-1"
+    },
+    "aria2-remote": {
+      "published_at": "2026-11-15T15:35:26+00:00",
+      "sha256": "00092ed2d0e2d6019fc1a4404fa55d37873ceb802cf1985b846a409f7083f776",
+      "updated_at": "2026-11-15T15:35:26+00:00",
+      "version": "0.1.0-rev2"
+    },
+    "asciicam": {
+      "published_at": "2026-11-27T10:03:12+00:00",
+      "sha256": "d9251fe86ef28e1f57ec81a41fb7b664b5c0e8aa95ec00c61364986e87b9c73e",
+      "updated_at": "2026-11-27T10:03:12+00:00",
+      "version": "0.4.0"
+    },
+    "auracam": {
+      "published_at": "2026-11-16T15:08:25+00:00",
+      "sha256": "99a7db7d6c82257302966fba090547a21f3a6df83e9fb4a41f2d92f154e3ccc2",
+      "updated_at": "2026-11-18T13:09:52+00:00",
+      "version": "0.3.1"
+    },
+    "avalanche-forecast": {
+      "published_at": "2026-12-01T04:06:23+00:00",
+      "sha256": "db1eff5c5228fbc662c346ec58afa991e11166a62f90bc23afcc15f0ee695762",
+      "updated_at": "2026-12-01T15:44:43+00:00",
+      "version": "0.1.2-rev1"
+    },
+    "battleship": {
+      "published_at": "2026-07-15T07:52:55+00:00",
+      "sha256": "8ffbfd7f3a0dea7f55d48b0bcea4ec89d9f328bd0c74c2814193532207c938f2",
+      "updated_at": "2026-11-28T07:36:30+00:00",
+      "version": "1.1.0-1"
+    },
+    "beamhound": {
+      "published_at": "2026-11-23T12:08:14+00:00",
+      "sha256": "51a81765fc0d1f12fe9aa972a75dadc9b99de36f05be407bbebde6ecb54d4824",
+      "updated_at": "2026-11-27T04:02:17+00:00",
+      "version": "0.2.2"
+    },
+    "bitaxezero": {
+      "published_at": "2026-11-26T07:58:39+00:00",
+      "sha256": "d3ea0c486a21131cfbade52d52763aac7c9f6f2cf9fe9c7d7d4b5453da606f1a",
+      "updated_at": "2026-11-26T07:58:39+00:00",
+      "version": "0.1.0-1"
+    },
+    "bitmap16dx": {
+      "published_at": "2026-11-20T12:05:59+00:00",
+      "sha256": "bf5ed01b15f7039a73a92eb8fffe33c8932a904e8c6aa1fcb899a843c4284c07",
+      "updated_at": "2026-11-22T06:00:16+00:00",
+      "version": "0.9.1-1"
+    },
+    "blacklight": {
+      "published_at": "2026-12-01T10:24:35+00:00",
+      "sha256": "c969d3efe5af14d9c54d43b791f4de4215f9e605da514accbb24f6e5d9337780",
+      "updated_at": "2026-12-02T09:33:28+00:00",
+      "version": "0.5.2-1"
+    },
+    "brucecardputerzero": {
+      "published_at": "2026-11-10T08:46:40+00:00",
+      "sha256": "62601acf7cdb49d0c53af0c7a00342e03bdea0ed8d74ff20ea10437723f170b5",
+      "updated_at": "2026-11-21T00:05:58+00:00",
+      "version": "0.2.0-bruce1"
+    },
+    "bunny-hop": {
+      "published_at": "2026-12-01T02:59:45+00:00",
+      "sha256": "10bd0eba8e3a820f2c2a2ee227dc1fabc4054d8304be52ca407715eb74b2fa22",
+      "updated_at": "2026-12-01T02:59:45+00:00",
+      "version": "1.0.0-1"
+    },
+    "calendar": {
+      "published_at": "2026-05-14T16:19:41+00:00",
+      "sha256": "f41f053a16903408d234f7cb8508a73b1d1feb7acf8a068de050e5431d46998a",
+      "updated_at": "2026-11-27T15:34:16+00:00",
+      "version": "0.1.5-m5stack1"
+    },
+    "camillia": {
+      "published_at": "2026-11-19T09:58:01+00:00",
+      "sha256": "a1abd2a706d8b65429d99dc850761f765fdf15c88c30162f046f515c092b3ba6",
+      "updated_at": "2026-11-29T02:56:19+00:00",
+      "version": "6.13.0"
+    },
+    "camstreamemu": {
+      "published_at": "2026-07-15T07:52:55+00:00",
+      "sha256": "63692877147de7036422dcd386ecf714d3eb53010d4f8e8e6943ba67aa4b2a5c",
+      "updated_at": "2026-07-15T07:52:55+00:00",
+      "version": "0.1.1"
+    },
+    "card-hy2": {
+      "published_at": "2026-11-23T05:42:59+00:00",
+      "sha256": "5a3844b131866e66fb038e712670ef7eb49c9b3851d3317dc2fa9662cd9aee28",
+      "updated_at": "2026-11-28T19:18:16+00:00",
+      "version": "0.0.4"
+    },
+    "card-pi": {
+      "published_at": "2026-11-25T12:04:58+00:00",
+      "sha256": "95d0efae14ef48cc64079ea66938c4fb23cc1f88e24824d686ed0abcb5a479b2",
+      "updated_at": "2026-11-26T17:01:53+00:00",
+      "version": "0.0.6"
+    },
+    "cardbili": {
+      "published_at": "2026-11-15T16:41:20+00:00",
+      "sha256": "9bf9cef29a02714d69895dd5e9390bcee45447540f41e0c18f0718adcd357a3f",
+      "updated_at": "2026-11-25T13:50:29+00:00",
+      "version": "0.2.5"
+    },
+    "cardenza-zero": {
+      "published_at": "2026-11-26T09:45:48+00:00",
+      "sha256": "b523c7d6cd0fee441495610fd8d5438fd281338d46167d03ee10076036e08265",
+      "updated_at": "2026-11-26T09:45:48+00:00",
+      "version": "0.2.3"
+    },
+    "cardflash": {
+      "published_at": "2026-11-18T07:14:08+00:00",
+      "sha256": "6985b8b2da645306e262ac97ad218418b22985dce6b2feed3b6daff1b0e83171",
+      "updated_at": "2026-11-18T07:14:08+00:00",
+      "version": "0.1.4-1"
+    },
+    "cardmesh": {
+      "published_at": "2026-08-13T22:50:11+00:00",
+      "sha256": "742e3b06f523eacc0fd07283ae4b6a0cf207719d19e7e03917650f45103045cc",
+      "updated_at": "2026-12-02T00:36:06+00:00",
+      "version": "0.3.7"
+    },
+    "cardputer-mdx": {
+      "published_at": "2026-11-30T08:00:12+00:00",
+      "sha256": "21114624a8f4ab4e47ad7f5bedb3aa34b76083407cb375bfa1aa06fe646237cd",
+      "updated_at": "2026-11-30T08:00:12+00:00",
+      "version": "0.2.5-1"
+    },
+    "cardputer-pinyin": {
+      "published_at": "2026-11-26T09:02:17+00:00",
+      "sha256": "b6caacaae17d8ea1ea153d789fc5326f5b44a470068e2040091dac1f3d25083a",
+      "updated_at": "2026-11-26T09:02:17+00:00",
+      "version": "0.1.1"
+    },
+    "cardputer-player": {
+      "published_at": "2026-11-18T05:37:59+00:00",
+      "sha256": "de95de22f21346856f3080857327f5e6c4b42daaed5ad94aea07fef755cca101",
+      "updated_at": "2026-11-18T05:37:59+00:00",
+      "version": "0.1.0"
+    },
+    "cardputer-remote": {
+      "published_at": "2026-11-18T10:26:42+00:00",
+      "sha256": "81636d044ff12561d2a542eced6505f883fd1013fb2e0ffc1d23853a258b507c",
+      "updated_at": "2026-11-21T18:13:17+00:00",
+      "version": "0.2-6"
+    },
+    "cardputer-uart": {
+      "published_at": "2026-12-01T06:05:31+00:00",
+      "sha256": "869b56031c0b6e7af8a7b607f101c39433e5702c2bfdfd65b1ad44c71e133dcc",
+      "updated_at": "2026-12-02T09:03:00+00:00",
+      "version": "0.2.9"
+    },
+    "cardputer-zero-geiger": {
+      "published_at": "2026-11-13T09:22:59+00:00",
+      "sha256": "5d4bc3729df5a45add71b9e88d557ef22a69245c4e3edec2e5dd4248fd537b53",
+      "updated_at": "2026-11-13T09:22:59+00:00",
+      "version": "0.2.1-1"
+    },
+    "cardputer-zero-iptv": {
+      "published_at": "2026-11-09T10:56:55+00:00",
+      "sha256": "924c6553a80794fb99e7ed1a2504995243dbb108f1e09de49dbd1f99f12efba1",
+      "updated_at": "2026-11-23T18:26:41+00:00",
+      "version": "0.3.7-m5stack1"
+    },
+    "cardputer-zero-pixel-flight": {
+      "published_at": "2026-12-01T03:34:47+00:00",
+      "sha256": "20fc0b5c43b0a9d506ee81f0e8cffacf1f12ac421fdc7d9a3dc8a4cf402a626a",
+      "updated_at": "2026-12-01T03:34:47+00:00",
+      "version": "0.1.0"
+    },
+    "cardputer-zero-radio": {
+      "published_at": "2026-11-13T09:22:59+00:00",
+      "sha256": "0569802db867645448ea1bd3c3fa7c2070936abce87eeea994ea9544de7255f4",
+      "updated_at": "2026-11-22T13:02:08+00:00",
+      "version": "1.0.13-1"
+    },
+    "cardputeradv": {
+      "published_at": "2026-11-27T15:42:56+00:00",
+      "sha256": "ccdf23accd24b687ce5f80c2fbd9b55cdaa3cf80a6f78d2d4ce64f6222efeede",
+      "updated_at": "2026-11-27T15:42:56+00:00",
+      "version": "0.1.5-m5stack2"
+    },
+    "cardputersdr": {
+      "published_at": "2026-11-16T13:56:32+00:00",
+      "sha256": "3c5eb92b2eaca9b68d8df3361bcbe7bc37e01be8201ab74538b65192cf40a582",
+      "updated_at": "2026-11-16T13:56:32+00:00",
+      "version": "0.1.3"
+    },
+    "cardputerzero-astro-box": {
+      "published_at": "2026-07-28T13:22:56+00:00",
+      "sha256": "4bf4eedb0cc5552ef2c7bdd75603c4092d9b7ab72945013fa687f6920a6c3ad0",
+      "updated_at": "2026-10-21T07:15:32+00:00",
+      "version": "1.0.1"
+    },
+    "cardputerzero-pwnagotchi": {
+      "published_at": "2026-06-30T11:39:27+00:00",
+      "sha256": "ac7218fd81ea5d63393dc9f6b2d233a8221a93190f595fd9b6636b90295c8480",
+      "updated_at": "2026-11-08T08:19:24+00:00",
+      "version": "0.1.2-m5stack1"
+    },
+    "cardputerzero-radio": {
+      "published_at": "2026-08-13T06:26:05+00:00",
+      "sha256": "a64662e587e2d9828993752ab701fa4a2f70df08d7397d608a59b0f5af9b3803",
+      "updated_at": "2026-08-13T07:07:43+00:00",
+      "version": "0.2.0-3"
+    },
+    "cardputerzero-superduper": {
+      "published_at": "2026-11-23T11:36:22+00:00",
+      "sha256": "18a8088754cac40c9dd3932638914ba68258e991ba3b6d9380d24e64f6c82d0f",
+      "updated_at": "2026-11-23T11:36:22+00:00",
+      "version": "1.1.0-10"
+    },
+    "cardputerzero-xiaozhi": {
+      "published_at": "2026-05-22T12:31:58+00:00",
+      "sha256": "271888f7470a7c1cc829760787a753c5c251ab16baa96afec82837a524de58f4",
+      "updated_at": "2026-09-06T11:54:19+00:00",
+      "version": "0.2.7-m5stack1"
+    },
+    "cardrouter": {
+      "published_at": "2026-11-18T06:24:22+00:00",
+      "sha256": "b692436676c5ba50600d5a915459b73e07c15bdf167fa5fcc75c79abba49f9c0",
+      "updated_at": "2026-11-18T06:24:22+00:00",
+      "version": "0.1.0"
+    },
+    "cardshot": {
+      "published_at": "2026-11-26T10:08:52+00:00",
+      "sha256": "fa76b6cd7eb37f3440d082df2494a19dbf6100e714e2ba4a2220c9618e3d7bdf",
+      "updated_at": "2026-11-26T10:08:52+00:00",
+      "version": "0.1.0"
+    },
+    "cardstar": {
+      "published_at": "2026-11-27T08:22:18+00:00",
+      "sha256": "e842d10a4bd6654f7a35a04b0a730ad94a972604aa15649f319a33f8a229cbd6",
+      "updated_at": "2026-11-27T23:58:58+00:00",
+      "version": "0.1.7"
+    },
+    "cardterm": {
+      "published_at": "2026-11-26T09:36:22+00:00",
+      "sha256": "05117d0e623f313fb9aa6413048f221efef40a54a4859e2854093969935729ea",
+      "updated_at": "2026-12-01T02:48:41+00:00",
+      "version": "1.4.3"
+    },
+    "cardtube": {
+      "published_at": "2026-11-23T06:27:17+00:00",
+      "sha256": "52093fd34e297045c991bd5b445eac4da3fbfb59577e2372b3cc46036d6fa6be",
+      "updated_at": "2026-11-23T06:27:17+00:00",
+      "version": "0.4.5-rev1"
+    },
+    "chainled": {
+      "published_at": "2026-07-15T07:52:55+00:00",
+      "sha256": "68025ab0f3869cb833733d6a093d5ac2e9891bbb6cca90a07a9e15d8e43acad6",
+      "updated_at": "2026-11-20T15:12:52+00:00",
+      "version": "1.0.0-3"
+    },
+    "chess-academy": {
+      "published_at": "2026-12-01T03:12:45+00:00",
+      "sha256": "565bf45576a82b9b74a888c4eb0f2fa67e73b121fde7b2be7410cbb66a257b88",
+      "updated_at": "2026-12-01T03:12:45+00:00",
+      "version": "1.0.0-1"
+    },
+    "civ-zero": {
+      "published_at": "2026-12-01T07:13:54+00:00",
+      "sha256": "dd9af39f834ed8a007fe5b7199e68acc139873788f9c3d2469f693331a6ed3e4",
+      "updated_at": "2026-12-01T09:12:18+00:00",
+      "version": "1.0.1"
+    },
+    "clawputer": {
+      "published_at": "2026-11-27T08:05:35+00:00",
+      "sha256": "e7e9a5c914d06dcd3d28fa1107b0c4e340e123bb97facfc9010d9a03e8a08d5a",
+      "updated_at": "2026-11-27T23:32:22+00:00",
+      "version": "0.7.0"
+    },
+    "coinflip": {
+      "published_at": "2026-11-19T12:07:04+00:00",
+      "sha256": "0014ee9e3de7bd03561efd040cd2ad0ebcc45bb240fd65c9ebd0852e4a290ad3",
+      "updated_at": "2026-11-19T12:07:04+00:00",
+      "version": "1.0.0-rev1"
+    },
+    "colibri": {
+      "published_at": "2026-11-26T10:28:33+00:00",
+      "sha256": "858b7129b8b632790619b130489fc279d0106356e14021f9834d12375e2e3282",
+      "updated_at": "2026-11-28T14:36:55+00:00",
+      "version": "1.1.11-m5stack1"
+    },
+    "controller": {
+      "published_at": "2026-11-16T15:08:25+00:00",
+      "sha256": "0155239fa278e6985e59517e43de8770ec98afddd52c3d8f86aacc8ab4924b4b",
+      "updated_at": "2026-11-16T15:08:25+00:00",
+      "version": "0.1.0-1"
+    },
+    "cp0-amadeus": {
+      "published_at": "2026-11-27T09:02:56+00:00",
+      "sha256": "f49e64194545193c69e9f5f8b7679977d927de9948e1c70a2d98397f3b835f41",
+      "updated_at": "2026-11-27T09:02:56+00:00",
+      "version": "0.2.0-1"
+    },
+    "cp0-ir-remote": {
+      "published_at": "2026-11-23T09:13:27+00:00",
+      "sha256": "ffa19cc97cb43f073487407f95aaf6429830593ed22d6bc2658e97d9b2c3bea0",
+      "updated_at": "2026-11-23T09:13:27+00:00",
+      "version": "1.1.2"
+    },
+    "cp0-ngspice": {
+      "published_at": "2026-11-26T10:05:13+00:00",
+      "sha256": "894dd50a864bbba41126369198c2f725970824beb4a61a43c1dfab5c72d12340",
+      "updated_at": "2026-11-26T10:05:13+00:00",
+      "version": "0.2.0-1"
+    },
+    "cp0-screen-cast": {
+      "published_at": "2026-11-27T08:25:37+00:00",
+      "sha256": "faec714bfdd5d5d6f2782dd5a2cd1fbdf4a8648e268d8ac194f714ee0878e4aa",
+      "updated_at": "2026-11-29T01:29:01+00:00",
+      "version": "0.3.0"
+    },
+    "cp0-wallpaper": {
+      "published_at": "2026-12-01T07:16:39+00:00",
+      "sha256": "b9804e8136938fffd34d9dd4ee755633b22cdf27f7285379c6b22c26e89f8ff5",
+      "updated_at": "2026-12-01T07:16:39+00:00",
+      "version": "0.1.1"
+    },
+    "cp64": {
+      "published_at": "2026-12-01T06:16:44+00:00",
+      "sha256": "996e76fb7fa55781520399b925f0566a7c014c1c1a9f2fd8550cbcf033f4b6b4",
+      "updated_at": "2026-12-01T06:16:44+00:00",
+      "version": "1.0.0-1"
+    },
+    "craps": {
+      "published_at": "2026-11-16T17:02:31+00:00",
+      "sha256": "310488bf11159a1b87f1b345a8f16d86f7ffcc69b8c052bd50c65451616d4071",
+      "updated_at": "2026-11-17T06:28:08+00:00",
+      "version": "1.0.1"
+    },
+    "crazero-golf": {
+      "published_at": "2026-12-02T09:25:09+00:00",
+      "sha256": "0294f86085b425ed192a5538e9127b07fc632d65332bb50c6fb0f4127ef2822c",
+      "updated_at": "2026-12-02T09:57:45+00:00",
+      "version": "1.1.0-rev1"
+    },
+    "creative-pressure": {
+      "published_at": "2026-07-15T08:20:17+00:00",
+      "sha256": "939a435e94b9322ca0b3065c8589fe9d2e477c08a250280895cf70b13513a015",
+      "updated_at": "2026-07-15T08:20:17+00:00",
+      "version": "0.1.0-noirsonance2"
+    },
+    "crockogoldslots": {
+      "published_at": "2026-11-15T17:22:52+00:00",
+      "sha256": "514e17393407408009572b510459597e7216c19e25da06ec341fa15a996f629a",
+      "updated_at": "2026-11-16T13:56:32+00:00",
+      "version": "1.0.10-1"
+    },
+    "cwdecoder": {
+      "published_at": "2026-12-01T07:19:23+00:00",
+      "sha256": "fd320b0a26f54cde89fbd91282c007f9363006fb8525e0551f14ac4a25209f6c",
+      "updated_at": "2026-12-01T07:19:23+00:00",
+      "version": "0.1.2-1"
+    },
+    "cwtrainerzero": {
+      "published_at": "2026-11-23T12:01:51+00:00",
+      "sha256": "eef6b0bf3ab25831f9fd4d80b86a7b43896f597f988528ac20efad284ee965b5",
+      "updated_at": "2026-11-23T12:01:51+00:00",
+      "version": "0.3.0-1"
+    },
+    "cybercam": {
+      "published_at": "2026-11-23T13:00:31+00:00",
+      "sha256": "c0752fb6d69405d3af984268ff632ed0b731f4ccc9f2f02d1878c53327694a42",
+      "updated_at": "2026-12-02T02:23:03+00:00",
+      "version": "0.8.1"
+    },
+    "cz-atext": {
+      "published_at": "2026-11-26T09:57:43+00:00",
+      "sha256": "1873b7f415ae5dd28f66b7b7a92eea5c53049ebcb0f201958cbb6cf629d1eed5",
+      "updated_at": "2026-11-26T09:57:43+00:00",
+      "version": "1.0"
+    },
+    "cz-battery-saver": {
+      "published_at": "2026-11-18T08:45:58+00:00",
+      "sha256": "9057d65c16e2718ee9c1da946ca99f2c301e41a4664514bc187734fdb89cfec8",
+      "updated_at": "2026-11-18T12:06:52+00:00",
+      "version": "1.1.1"
+    },
+    "cz-bitputer": {
+      "published_at": "2026-11-26T10:34:59+00:00",
+      "sha256": "504e26832dbab35ecab93fda57b6fd9bfbd630e725b5fc67c9062ed1fe778e1d",
+      "updated_at": "2026-11-26T10:34:59+00:00",
+      "version": "0.1.0-1"
+    },
+    "cz-calcputer": {
+      "published_at": "2026-11-26T10:31:00+00:00",
+      "sha256": "db6cd013bd63887898c4827f070fa8a793bfa8f74d21910efe4b4424d8fb169d",
+      "updated_at": "2026-11-26T10:31:00+00:00",
+      "version": "0.3.0-1"
+    },
+    "cz-desk-mode": {
+      "published_at": "2026-11-18T10:26:42+00:00",
+      "sha256": "2c44d3766f9a7492d5361ab143709e2ef5824a14223f783c46e19b90a8ab348a",
+      "updated_at": "2026-11-18T12:06:52+00:00",
+      "version": "1.0.1"
+    },
+    "cz-discputer": {
+      "published_at": "2026-11-30T09:52:52+00:00",
+      "sha256": "bd4e3243d6b72d45930444a7a66de18e379fb583080f68652b8de161e1d581e7",
+      "updated_at": "2026-11-30T09:52:52+00:00",
+      "version": "0.2.1-1"
+    },
+    "cz-ohmputer": {
+      "published_at": "2026-11-26T10:37:38+00:00",
+      "sha256": "e7aa97178e3ea25186c565e8b2424ba7ad33ba5a940681b8f8cab84cc78c122b",
+      "updated_at": "2026-11-26T10:37:38+00:00",
+      "version": "0.1.0-1"
+    },
+    "cz-peers": {
+      "published_at": "2026-11-19T11:29:22+00:00",
+      "sha256": "99e0d0699ca9a9bfb64df0527b99717e87c2cabaa703bd4a0756b4bdf233aa91",
+      "updated_at": "2026-11-19T11:34:39+00:00",
+      "version": "1.2.1"
+    },
+    "cz-tv": {
+      "published_at": "2026-11-25T10:39:19+00:00",
+      "sha256": "2fb4b3eef381826067f7616cc9bd3869ea64e06bb9c7e35e3174867643cde231",
+      "updated_at": "2026-11-25T10:39:19+00:00",
+      "version": "1.4"
+    },
+    "cz-usbkbd": {
+      "published_at": "2026-12-01T12:19:26+00:00",
+      "sha256": "8d87772d27009ecc6fb47ddcdd2d5955a322e90a9f0d6b7442c0d78e37d6f452",
+      "updated_at": "2026-12-01T12:19:26+00:00",
+      "version": "0.1.0"
+    },
+    "cz-wasdf": {
+      "published_at": "2026-12-01T03:22:08+00:00",
+      "sha256": "9e0f266bd307ea6c1eb7fa837ac01d43804de4c2fdbf9e51bef77c7106beca33",
+      "updated_at": "2026-12-01T03:22:08+00:00",
+      "version": "0.2.1-1"
+    },
+    "czcam": {
+      "published_at": "2026-11-23T10:57:03+00:00",
+      "sha256": "74f3fff69d1ac9c6f0dc7d4d50edd083132732b60801c769c25c45de51d9be54",
+      "updated_at": "2026-11-23T13:48:00+00:00",
+      "version": "1.4.0"
+    },
+    "czconsole": {
+      "published_at": "2026-07-15T07:52:55+00:00",
+      "sha256": "2a9400541a506d1c2e92e3f78e98c72b700fc69e3369304906e69bfc307435ef",
+      "updated_at": "2026-07-15T07:52:55+00:00",
+      "version": "0.4.0"
+    },
+    "czdev-selftest": {
+      "published_at": "2026-08-06T05:24:16+00:00",
+      "sha256": "296c5339005f5fd4bd27a7af980d8c92ea0cb6b2838948d791759886afb4236f",
+      "updated_at": "2026-08-24T04:11:11+00:00",
+      "version": "0.0.2"
+    },
+    "czmail": {
+      "published_at": "2026-11-20T10:46:03+00:00",
+      "sha256": "5acbe7ee3a5a0a53497a67bed514e3afbe2da22af1db9b59f1ad6fc615a9df58",
+      "updated_at": "2026-11-25T19:08:56+00:00",
+      "version": "0.4.1"
+    },
+    "czpdf": {
+      "published_at": "2026-11-27T12:41:39+00:00",
+      "sha256": "ddff1962673773f26c0b07db89b03052f960551f21270067857ce951d6800a0a",
+      "updated_at": "2026-11-27T12:41:39+00:00",
+      "version": "0.1.2"
+    },
+    "czproxy": {
+      "published_at": "2026-11-16T12:00:42+00:00",
+      "sha256": "e35e9d2ecd4b9f84981f905fd2f86ada0425994d6800e0671efe6d175543c5f7",
+      "updated_at": "2026-11-23T05:31:47+00:00",
+      "version": "0.3.1"
+    },
+    "czweather": {
+      "published_at": "2026-11-23T10:52:06+00:00",
+      "sha256": "e6fd863e3fa753ff064d9eeabd6ab76c36d807dae472bc95245feb4a9687a905",
+      "updated_at": "2026-11-23T10:52:06+00:00",
+      "version": "1.2.1"
+    },
+    "czx": {
+      "published_at": "2026-11-26T12:16:08+00:00",
+      "sha256": "a43af1c5b37379779717e22c9907b2b8dce6539c4f31c6ac20098b0fd8d6e3eb",
+      "updated_at": "2026-11-27T16:34:29+00:00",
+      "version": "0.9.2"
+    },
+    "dalicam": {
+      "published_at": "2026-11-23T12:36:29+00:00",
+      "sha256": "75f8b032a1e2d3814c7385b4870f2ff87443f681de8adc9599f18da21cacaeaa",
+      "updated_at": "2026-11-23T12:36:29+00:00",
+      "version": "0.1.0-rev1"
+    },
+    "daw-zero": {
+      "published_at": "2026-11-26T12:07:36+00:00",
+      "sha256": "c3fcf891a14a3559988dd77f186bd1c2187facde237d91cad22c0efae3f48894",
+      "updated_at": "2026-12-01T21:54:25+00:00",
+      "version": "0.6.2-m5stack1"
+    },
+    "displaymod": {
+      "published_at": "2026-11-25T13:27:23+00:00",
+      "sha256": "e7d166d5e03e45a02de1ac836ca769a51ae94ddcd92122a4ae2e675ba587e52d",
+      "updated_at": "2026-11-26T22:25:52+00:00",
+      "version": "3.2.0"
+    },
+    "doodycalls": {
+      "published_at": "2026-11-13T16:14:12+00:00",
+      "sha256": "6cc7c256dbcc208e47b403dec6057ded4190b8b2196fe5701b68768090fddcf7",
+      "updated_at": "2026-11-15T09:18:18+00:00",
+      "version": "2.0.11"
+    },
+    "doom-zero-dev0": {
+      "published_at": "2026-11-23T11:58:24+00:00",
+      "sha256": "71ed368ec60a524ccb458a331c80bd7f2d3934af699c4132a51316a3c3d529fe",
+      "updated_at": "2026-12-01T02:48:41+00:00",
+      "version": "0.0.3~dev0"
+    },
+    "dronage-zero": {
+      "published_at": "2026-11-26T09:54:45+00:00",
+      "sha256": "3dbbd55e7cc541ec8fab15d14ceed3c2e81dd964f947cb13dd667e5d3f4f5edd",
+      "updated_at": "2026-11-26T11:03:35+00:00",
+      "version": "3.5.1-1"
+    },
+    "dualradio": {
+      "published_at": "2026-11-25T12:27:58+00:00",
+      "sha256": "3033cd9116c7dacc1710fdc503cc5044bc22a85f54a50f0dad6433ea7694bc48",
+      "updated_at": "2026-11-28T00:22:55+00:00",
+      "version": "1.4.2"
+    },
+    "dweebs-pets": {
+      "published_at": "2026-11-13T10:04:07+00:00",
+      "sha256": "66e2f6669b64d5116585bf43b6258e942ed906971e6102b2e7eee038cc4a92b3",
+      "updated_at": "2026-11-16T13:56:32+00:00",
+      "version": "2.1.0-1"
+    },
+    "dx-zero": {
+      "published_at": "2026-11-23T10:16:11+00:00",
+      "sha256": "60690bfe60a5bb30572c85febecaa640264265890ee23127e1d8d1c26d4cbf4a",
+      "updated_at": "2026-11-26T22:13:39+00:00",
+      "version": "0.4.1-m5stack1"
+    },
+    "edgecam": {
+      "published_at": "2026-11-23T05:40:45+00:00",
+      "sha256": "79bb7a8d653f015041a63badaad56f32f041f9a24ccc2d012f8f0e3275fe4e5d",
+      "updated_at": "2026-11-23T05:40:45+00:00",
+      "version": "1.0.0"
+    },
+    "esp32c5-spectrum": {
+      "published_at": "2026-11-18T06:24:22+00:00",
+      "sha256": "41eac4583411ab0066d7a1f658ce43dcfad52f739f66423a2edcba7b761801a1",
+      "updated_at": "2026-11-18T06:24:22+00:00",
+      "version": "0.1.0"
+    },
+    "ethernet-tester": {
+      "published_at": "2026-11-23T08:37:42+00:00",
+      "sha256": "c0ab648347281aefd7fa3f59cebe6f53eee564a5dc158bcfbfdeaedea0520812",
+      "updated_at": "2026-11-23T08:37:42+00:00",
+      "version": "1.0.0-rev1"
+    },
+    "filmbox": {
+      "published_at": "2026-11-26T10:00:36+00:00",
+      "sha256": "dd004baf02ffe0a0b7ec57e3e3b0fe47bf7adb37e35bbfcaccfa5a0950f861e6",
+      "updated_at": "2026-11-27T04:50:08+00:00",
+      "version": "0.9.1"
+    },
+    "five": {
+      "published_at": "2026-11-13T16:34:24+00:00",
+      "sha256": "19184c39dc5dfda23cfe02fbe8a7519828c91c912074dc347fd7dc6f86b367ac",
+      "updated_at": "2026-11-22T13:04:16+00:00",
+      "version": "1.2.1-4"
+    },
+    "fixit": {
+      "published_at": "2026-12-01T12:22:55+00:00",
+      "sha256": "e2a95c7bf519c124458d833d99934efac3f6f4ac8573800f4a18637170005783",
+      "updated_at": "2026-12-01T12:22:55+00:00",
+      "version": "0.1.0"
+    },
+    "flagpi": {
+      "published_at": "2026-11-16T15:08:25+00:00",
+      "sha256": "7bdab244ac9c445c54e6d3d39dc80150728be9894e4b5036c7546da3fc39a068",
+      "updated_at": "2026-11-17T16:53:22+00:00",
+      "version": "0.2-2"
+    },
+    "flight-club": {
+      "published_at": "2026-11-19T10:12:55+00:00",
+      "sha256": "4ea9e7010b282ba81e6b29c4e465e6d0666c05878cc5c7a3d68aa28a9e675d8e",
+      "updated_at": "2026-11-22T11:16:32+00:00",
+      "version": "0.42.3"
+    },
+    "flightzero": {
+      "published_at": "2026-11-16T12:00:42+00:00",
+      "sha256": "ef3cbf6c76f4d549afc82bf3abc91e09a6e7f966f3716b5f19d7dfa172d16dd3",
+      "updated_at": "2026-11-16T14:43:03+00:00",
+      "version": "0.2.0"
+    },
+    "flint": {
+      "published_at": "2026-06-14T06:33:03+00:00",
+      "sha256": "b391cc13081f2cb67e09de552cb2c10b4f030ad5a351b98070b1da8b87fd60fd",
+      "updated_at": "2026-12-02T03:10:36+00:00",
+      "version": "0.0.65"
+    },
+    "flipper-one-remote": {
+      "published_at": "2026-11-12T09:26:46+00:00",
+      "sha256": "d694d36dcef063451e68295dcee96b9846c41a7af27c2ac446add3a44bdaf69b",
+      "updated_at": "2026-11-12T09:26:46+00:00",
+      "version": "0.1.0"
+    },
+    "fontpreview": {
+      "published_at": "2026-08-05T13:26:09+00:00",
+      "sha256": "8d2b2433dee57c29c3f069191031e785f00abc4c96256b1dd46a62c902f4ff73",
+      "updated_at": "2026-11-12T11:29:52+00:00",
+      "version": "0.4.7-1"
+    },
+    "fpv-checklist": {
+      "published_at": "2026-11-25T13:27:23+00:00",
+      "sha256": "c6bdf2cff812ba6658fdc7a9112278afab7a24826adbdb6d3d2737349ba8fd9d",
+      "updated_at": "2026-11-25T13:27:23+00:00",
+      "version": "0.2.2-rev1"
+    },
+    "frame": {
+      "published_at": "2026-10-15T12:27:17+00:00",
+      "sha256": "544c5fba97a97502277ceeb10d1dc43b42ffe02366a0fcb124af85e8777d5ebb",
+      "updated_at": "2026-11-09T17:04:58+00:00",
+      "version": "0.3.0-1"
+    },
+    "frotz-zero": {
+      "published_at": "2026-11-23T06:44:02+00:00",
+      "sha256": "1f04058e9268c6b479d1a4943a105fa1793f02adc6e66c15c64842c4849dd995",
+      "updated_at": "2026-11-23T06:44:02+00:00",
+      "version": "0.8.1-1"
+    },
+    "fxcam": {
+      "published_at": "2026-07-28T08:09:00+00:00",
+      "sha256": "201ab56d2c15885f6fe5298c7e75b122de893ab327c065026986d5cbb02c3b92",
+      "updated_at": "2026-11-15T08:29:29+00:00",
+      "version": "1.0.2-m5stack1"
+    },
+    "geminilive": {
+      "published_at": "2026-11-04T13:05:19+00:00",
+      "sha256": "5144d129f75582095232e695a9c18ad677532ca47262a8c8b8bbbc05aecb9388",
+      "updated_at": "2026-11-04T13:05:19+00:00",
+      "version": "0.1.0-1"
+    },
+    "ghost-hunter": {
+      "published_at": "2026-11-23T10:20:57+00:00",
+      "sha256": "93ef2312490d5e119a24b26ca8f7108b4a64b0fe9176dac2e8aee193c6f14e0a",
+      "updated_at": "2026-11-23T10:20:57+00:00",
+      "version": "2.1.0"
+    },
+    "glitchcam": {
+      "published_at": "2026-12-01T06:11:45+00:00",
+      "sha256": "2559b4ee3dbb62133c8ac9251592d4f15f4eaf8c500b8cc627c295145d454c86",
+      "updated_at": "2026-12-01T06:11:45+00:00",
+      "version": "1.0.0"
+    },
+    "gomokuzero": {
+      "published_at": "2026-09-16T10:22:27+00:00",
+      "sha256": "3372d680185a1a30c5567eabd9d4adba04bdbcea11b4366a6d0003a5066502c3",
+      "updated_at": "2026-09-16T10:22:27+00:00",
+      "version": "0.1.0"
+    },
+    "hamlog": {
+      "published_at": "2026-11-20T11:07:29+00:00",
+      "sha256": "a5fb458f88ead818fafd9963ce091116047edaf95ce04f588aa6656e9c4aae18",
+      "updated_at": "2026-11-20T11:07:29+00:00",
+      "version": "0.1.1"
+    },
+    "haofan": {
+      "published_at": "2026-08-17T07:26:08+00:00",
+      "sha256": "24f3ec26dee2967de366ad387474d6c5118940de09d7213b8a611e601847f86b",
+      "updated_at": "2026-08-17T07:26:08+00:00",
+      "version": "0.1.0"
+    },
+    "harrisontest": {
+      "published_at": "2026-07-21T10:29:59+00:00",
+      "sha256": "52fdc032fa441d7118a774b74cfba9cc5de49891bcacd527f1f2dadb0f798383",
+      "updated_at": "2026-07-21T10:29:59+00:00",
+      "version": "0.0.1-m5stack"
+    },
+    "hass-zero": {
+      "published_at": "2026-11-23T12:05:10+00:00",
+      "sha256": "ca04e66a812dd68abd5c44d7fe87eedb86d9d3627415c5f5b83853aac663c2b3",
+      "updated_at": "2026-11-23T21:46:42+00:00",
+      "version": "1.0.2"
+    },
+    "herdr-zero": {
+      "published_at": "2026-11-19T12:52:18+00:00",
+      "sha256": "6a6f67a2ba934d1722a53dff3f48ae1f81dc05fa5eeaf1f3ceebc632814d6769",
+      "updated_at": "2026-11-22T18:06:55+00:00",
+      "version": "0.2.0-rev1"
+    },
+    "hermes-gadget": {
+      "published_at": "2026-12-02T08:40:06+00:00",
+      "sha256": "d282f53d5fd5eda25a5c34d78857d7f60026046e98c7a92bbd642aacb20f5d71",
+      "updated_at": "2026-12-02T09:16:03+00:00",
+      "version": "0.1.4"
+    },
+    "hf": {
+      "published_at": "2026-08-17T07:26:08+00:00",
+      "sha256": "02d82ec299aaf210adfd3af9ae6123176848adbb832b61e1dfe462c39605e05c",
+      "updated_at": "2026-08-17T07:26:08+00:00",
+      "version": "0.1.0"
+    },
+    "hf-tools": {
+      "published_at": "2026-08-17T07:26:08+00:00",
+      "sha256": "d5c2b6b6818681da2617f820955bf217163d4faa411b04ab6c4ab354c20e9fad",
+      "updated_at": "2026-08-17T07:26:08+00:00",
+      "version": "0.1.0"
+    },
+    "httpaudit": {
+      "published_at": "2026-12-01T12:05:06+00:00",
+      "sha256": "7a3ffa510fc6f6ab5390b1701495e1d1fc3bc276aff37f6b9121540bccff5b3b",
+      "updated_at": "2026-12-01T12:05:06+00:00",
+      "version": "0.4.1"
+    },
+    "humbug": {
+      "published_at": "2026-11-26T11:11:58+00:00",
+      "sha256": "345fbf4ebc452de6ebcec32bf87220f3bbf76d1472136e2716fbf6c7155be658",
+      "updated_at": "2026-11-26T11:11:58+00:00",
+      "version": "1.0.0-rev1"
+    },
+    "icomzero": {
+      "published_at": "2026-11-19T11:46:56+00:00",
+      "sha256": "c1f3955ae8d4fe8edb03bdb66d6e002bfd7f5dab156b002a9ae7c59f2f6cbba5",
+      "updated_at": "2026-11-24T01:22:13+00:00",
+      "version": "0.18.0"
+    },
+    "icon-takeover": {
+      "published_at": "2026-07-23T05:39:45+00:00",
+      "sha256": "c71781f8bb1e7bce46e76495ef315b5772d8ecbd2be01b7f7a80d630a52fc4bc",
+      "updated_at": "2026-07-23T05:39:45+00:00",
+      "version": "1.0.0"
+    },
+    "ipdoit-for-cardputer-zero": {
+      "published_at": "2026-11-23T07:16:10+00:00",
+      "sha256": "11adb9eb63b8d7ed44e0a900fcdddc1cb891b281194630da3b585d380dcb1828",
+      "updated_at": "2026-11-29T18:43:33+00:00",
+      "version": "0.3.1"
+    },
+    "jiggler": {
+      "published_at": "2026-11-18T06:24:22+00:00",
+      "sha256": "a84859c0cb9a18bb705b9d1dd2cb0c84f812f4c9aba014ef3f73bb4feaa0afc1",
+      "updated_at": "2026-11-18T06:24:22+00:00",
+      "version": "0.1.0-m5stack1"
+    },
+    "kali-cyberdeck-installer": {
+      "published_at": "2026-12-01T07:57:05+00:00",
+      "sha256": "f51c3d74bcb80b69b49224738366f8961b3b620b8a6ae0f89b6e30da66b5a55e",
+      "updated_at": "2026-12-01T07:57:05+00:00",
+      "version": "0.1.13-1"
+    },
+    "kanstl": {
+      "published_at": "2026-11-15T17:22:52+00:00",
+      "sha256": "bef4e6c04b65730e806276fcd1519a356692c98aeac17d77edafaac1bed9da74",
+      "updated_at": "2026-11-15T17:22:52+00:00",
+      "version": "0.1.0"
+    },
+    "kesha-llm": {
+      "published_at": "2026-11-18T06:24:22+00:00",
+      "sha256": "fc43a69f04b8b71b10eb9ac3f23ef08e6dfed57f4d95d9e15117908e6c76e105",
+      "updated_at": "2026-11-18T06:24:22+00:00",
+      "version": "1.4.0"
+    },
+    "key-dash": {
+      "published_at": "2026-11-02T08:39:01+00:00",
+      "sha256": "e30e80a4c016a1af21c9e907a6d2ef9a240edf3fd1854858662ca23e8f8b1521",
+      "updated_at": "2026-11-02T08:39:01+00:00",
+      "version": "0.4.2-rev1"
+    },
+    "keychain-camera": {
+      "published_at": "2026-12-01T11:45:52+00:00",
+      "sha256": "b079c878d5021ee229c064ca5efeb0215f207f7b078520842015eb1fd84c7c5e",
+      "updated_at": "2026-12-01T11:45:52+00:00",
+      "version": "0.1.0-rev1"
+    },
+    "kimi-remote": {
+      "published_at": "2026-11-08T08:19:24+00:00",
+      "sha256": "51ab193e9f23ee922bf00ccda9ac94bf717d7565ba7874e213456a11ebfa9778",
+      "updated_at": "2026-11-29T02:45:36+00:00",
+      "version": "1.0.3-1"
+    },
+    "klipper-deck-zero": {
+      "published_at": "2026-11-18T08:45:58+00:00",
+      "sha256": "79d76d7ecb910a2755be28f955916aef6d2052f6cdac9ef5d421e208486f509f",
+      "updated_at": "2026-11-18T08:45:58+00:00",
+      "version": "0.1.0-rev1"
+    },
+    "kvxputerzero": {
+      "published_at": "2026-11-19T13:24:54+00:00",
+      "sha256": "025318fbd60644daf584367117c3d4dae77dc2e3b79507eb8b969a1d94d35d59",
+      "updated_at": "2026-11-30T21:01:19+00:00",
+      "version": "0.1.0-rev12"
+    },
+    "lan-proxy": {
+      "published_at": "2026-11-19T12:49:28+00:00",
+      "sha256": "44969ac29f69a40644e5cc3639f1420f4d4665d5ab75fd5bc430cc4fc985fc6f",
+      "updated_at": "2026-11-19T12:49:28+00:00",
+      "version": "0.1.3"
+    },
+    "landevil": {
+      "published_at": "2026-11-25T12:34:20+00:00",
+      "sha256": "335d339a170fe7fa685e14be0884c088f411b30723965f13c50db3e5827935d4",
+      "updated_at": "2026-11-27T23:34:50+00:00",
+      "version": "0.3.2"
+    },
+    "language-trip": {
+      "published_at": "2026-11-30T18:38:41+00:00",
+      "sha256": "704c6bfbf7c373b9ff65640c3c716766eea7073888a9c1b16f7de43947f58848",
+      "updated_at": "2026-11-30T18:38:41+00:00",
+      "version": "0.2.1-1"
+    },
+    "launcherespflasher": {
+      "published_at": "2026-07-15T09:07:45+00:00",
+      "sha256": "28b4ef6358bdb4082a088172ae5cc4f87e7db248b46f759758fdd56ad96ade88",
+      "updated_at": "2026-11-27T03:03:45+00:00",
+      "version": "1.0.0-m5stack1"
+    },
+    "ld2450-radar": {
+      "published_at": "2026-12-01T09:27:29+00:00",
+      "sha256": "9c85a09e3d7170b12b3b4f8b2ef9018e6b6e4463447098839417fde92a528949",
+      "updated_at": "2026-12-01T09:27:29+00:00",
+      "version": "1.0.0"
+    },
+    "lemmyzero": {
+      "published_at": "2026-12-01T12:13:38+00:00",
+      "sha256": "396a96c4d0a055c6d78f06e8d145dbce7ee3df0f62beb5813bba2eff30f84500",
+      "updated_at": "2026-12-01T16:36:49+00:00",
+      "version": "0.7.0-rev1"
+    },
+    "location-tracker": {
+      "published_at": "2026-07-15T08:20:17+00:00",
+      "sha256": "3195687616446f7821cfdb4998f7aad93093bbba3ee0090bb4b8290f14f89b48",
+      "updated_at": "2026-07-15T08:20:17+00:00",
+      "version": "0.2.0"
+    },
+    "lofibox": {
+      "published_at": "2026-05-14T16:19:41+00:00",
+      "sha256": "b38be6767491e9e6c25486078a56108d52dd8e73eeb9c10dd4ecc5e33264305e",
+      "updated_at": "2026-07-15T08:38:45+00:00",
+      "version": "0.2.8-1~lofibox40"
+    },
+    "lofibox-cardputer-zero": {
+      "published_at": "2026-11-11T10:15:33+00:00",
+      "sha256": "cd66e96a606a721acf677b16d3ad4667123f354ab0956a15c38e2efd20b00367",
+      "updated_at": "2026-11-13T16:34:24+00:00",
+      "version": "0.3.9-1"
+    },
+    "loki": {
+      "published_at": "2026-11-23T08:33:25+00:00",
+      "sha256": "887e190578291cd2a0609ebe4835fca34be0e398d90c2ce65a51ba58ac371b11",
+      "updated_at": "2026-11-23T08:33:25+00:00",
+      "version": "1.0.0"
+    },
+    "lokictl": {
+      "published_at": "2026-11-26T10:23:31+00:00",
+      "sha256": "d33a828817ec8a1acc9093945e0c394b1692b85cdcc729b3d02e9fa171dc2bf1",
+      "updated_at": "2026-11-26T10:23:31+00:00",
+      "version": "0.1.3-1"
+    },
+    "lokicz": {
+      "published_at": "2026-11-23T07:18:25+00:00",
+      "sha256": "726256b37d8e89d5df0919511d115fd6353220d0ff25e7636667e3cd880ba55e",
+      "updated_at": "2026-11-25T20:26:31+00:00",
+      "version": "0.44"
+    },
+    "lookout": {
+      "published_at": "2026-11-23T12:26:00+00:00",
+      "sha256": "c335242ce4188e52e90e38bcb0f01bd6f1f98799aa75a8136d5d06a087909375",
+      "updated_at": "2026-11-23T12:26:00+00:00",
+      "version": "0.1.0"
+    },
+    "lora-tunnel": {
+      "published_at": "2026-11-23T11:17:37+00:00",
+      "sha256": "0d9b66628c03e9fcf0214962d43100e78738a2e82f3a31164cb550d107bd6c47",
+      "updated_at": "2026-11-23T15:28:53+00:00",
+      "version": "1.2.0"
+    },
+    "loradecoder": {
+      "published_at": "2026-11-27T09:54:00+00:00",
+      "sha256": "c0f7428e1b4fd946db95fc42c3ee2cdc60b0929a80b259f56b2fd1ff8bc1a484",
+      "updated_at": "2026-12-01T15:16:12+00:00",
+      "version": "0.2.1"
+    },
+    "m-pocket": {
+      "published_at": "2026-11-19T11:54:48+00:00",
+      "sha256": "fa2cfd0cbba6fb97378685d59f8e1e1aa1dfc41e9a00ec7e598c48c5f7fb39b5",
+      "updated_at": "2026-11-28T15:31:47+00:00",
+      "version": "0.3.0~beta1"
+    },
+    "magscan": {
+      "published_at": "2026-11-25T13:27:23+00:00",
+      "sha256": "388ac5538c185c6de3a9ab679e4fb19074a8dca32491cf70edc07e1e96a96881",
+      "updated_at": "2026-11-25T13:27:23+00:00",
+      "version": "1.0.2"
+    },
+    "matrixzero": {
+      "published_at": "2026-11-23T11:20:30+00:00",
+      "sha256": "fa7debfb406398a2efa47ff7f9193c1c9c97f2908efd2962be9aae540f848561",
+      "updated_at": "2026-11-23T11:20:30+00:00",
+      "version": "1.0"
+    },
+    "meshcore-zero": {
+      "published_at": "2026-11-19T11:58:31+00:00",
+      "sha256": "5fffbc1bd627eb415475d5b9a078bca96170610ad4658f37cfc53e80d666b16b",
+      "updated_at": "2026-11-24T05:46:51+00:00",
+      "version": "0.1.32"
+    },
+    "meshtandem": {
+      "published_at": "2026-11-23T06:22:58+00:00",
+      "sha256": "353e1c278d3ac2db0dfdbe1665fbd1c91c3b4903b81bb38c4c17997d81f51f4b",
+      "updated_at": "2026-12-01T04:01:41+00:00",
+      "version": "1.7.17"
+    },
+    "meshterm": {
+      "published_at": "2026-10-13T10:08:17+00:00",
+      "sha256": "3014a60848bed50c5a7261ec959c18af52a1ea4f6ddf6fc62ed6993b7628fa04",
+      "updated_at": "2026-11-28T20:38:22+00:00",
+      "version": "1.0.2-1"
+    },
+    "meshzero": {
+      "published_at": "2026-11-16T14:43:03+00:00",
+      "sha256": "7cf12615ac73f8f4985932d66a8fb6228ad72212c77357ba91665b12eb046f9a",
+      "updated_at": "2026-11-23T05:35:12+00:00",
+      "version": "0.3.0"
+    },
+    "mimo-talk": {
+      "published_at": "2026-11-16T12:36:35+00:00",
+      "sha256": "12ff19f6b93f943b8b738e795663aac8e043d5d1c6943e442d59c8c67b0b2a42",
+      "updated_at": "2026-11-16T12:36:35+00:00",
+      "version": "0.2.2"
+    },
+    "mmusic": {
+      "published_at": "2026-08-06T06:41:14+00:00",
+      "sha256": "fa573f084b8e0de68bbe904da601afd51f6c2538bb5c9639d5d96f811cf975ab",
+      "updated_at": "2026-08-06T06:41:14+00:00",
+      "version": "0.1.8"
+    },
+    "mod-player": {
+      "published_at": "2026-11-18T06:24:22+00:00",
+      "sha256": "5f12d19a762346d7d3fb871e2fccf19bcd902f9fed4901cc8d874bb6e417762b",
+      "updated_at": "2026-11-21T17:11:36+00:00",
+      "version": "0.2.2-rev1"
+    },
+    "monster-cyberspace": {
+      "published_at": "2026-11-19T10:01:20+00:00",
+      "sha256": "0a546172c692da5fcbf1620063d1e17de543822f9c01b86a4fffd67ac8b25d8e",
+      "updated_at": "2026-12-02T01:07:31+00:00",
+      "version": "3.3.0"
+    },
+    "mountable": {
+      "published_at": "2026-11-18T10:26:42+00:00",
+      "sha256": "1f81366d246d9d381baa32b758fb1688d2943246db05870c75a71e3abc7bedb3",
+      "updated_at": "2026-11-29T00:24:09+00:00",
+      "version": "0.1.1"
+    },
+    "mouse-jiggler": {
+      "published_at": "2026-11-18T07:36:23+00:00",
+      "sha256": "7cbb8cddedecb19d3f15ee3aa4e341c4f51c0ae189a806b945dfa9094673f608",
+      "updated_at": "2026-11-18T07:36:23+00:00",
+      "version": "0.2.7"
+    },
+    "muser": {
+      "published_at": "2026-11-10T09:28:25+00:00",
+      "sha256": "40539a0a97a1b74c9e0b203be8b4dcf0e94da6e63f96dd8c0de88414fcaa2989",
+      "updated_at": "2026-11-10T09:28:25+00:00",
+      "version": "1.0.0"
+    },
+    "musictagger": {
+      "published_at": "2026-11-09T16:48:22+00:00",
+      "sha256": "1b27e48a428c6180442975b9bf0cd3dbc69dc169dcc5d8d80725c2a8deeae832",
+      "updated_at": "2026-11-09T16:48:22+00:00",
+      "version": "0.2.1"
+    },
+    "nc2000": {
+      "published_at": "2026-05-14T16:19:41+00:00",
+      "sha256": "873670a119083172616afe024b4a77e0cc136014d29fa956a601d4d86303a25b",
+      "updated_at": "2026-07-21T14:05:08+00:00",
+      "version": "1.0.4"
+    },
+    "netbridge": {
+      "published_at": "2026-12-02T10:28:19+00:00",
+      "sha256": "6f2cc53c2fc565da16c6bef071bf64c47ca84ebf2918e92cf8d263f47a864ade",
+      "updated_at": "2026-12-02T10:28:19+00:00",
+      "version": "0.1.0-1"
+    },
+    "nethack-cz": {
+      "published_at": "2026-12-01T10:54:06+00:00",
+      "sha256": "91360f1ad58971fc840cc2aaa470c615b1a35894667e6cf59bcda69cb70297a5",
+      "updated_at": "2026-12-01T10:54:06+00:00",
+      "version": "1.4.1"
+    },
+    "netshares": {
+      "published_at": "2026-12-01T05:33:36+00:00",
+      "sha256": "cc39ae4e3b5f7680fa48f5c569fea17acafbf46f85b8cadde38dff3f819d19d8",
+      "updated_at": "2026-12-01T14:38:10+00:00",
+      "version": "1.1.0-1"
+    },
+    "netsim": {
+      "published_at": "2026-07-15T07:52:55+00:00",
+      "sha256": "4d2e187122b749c72084d211fd3afefcc9d24e654f2185f7701d159c7aa8bc29",
+      "updated_at": "2026-07-15T07:52:55+00:00",
+      "version": "0.1.0"
+    },
+    "netterm": {
+      "published_at": "2026-07-15T07:52:55+00:00",
+      "sha256": "7bc8e075190a28a63238f1cff585af75aa8269d7d5ecadaa487395f4b5602d0e",
+      "updated_at": "2026-07-15T07:52:55+00:00",
+      "version": "0.2.2"
+    },
+    "nettest": {
+      "published_at": "2026-11-26T12:19:58+00:00",
+      "sha256": "fb9ceefb2323ca0f8e03a45b8e1e68092d6bd7226d43ec7bed97394b44f7677a",
+      "updated_at": "2026-11-29T20:42:25+00:00",
+      "version": "0.4.1-rev1"
+    },
+    "nettoolkit": {
+      "published_at": "2026-11-12T09:26:46+00:00",
+      "sha256": "3ace002e9d316d29a9ff42ee1946d20eee5bf55ef7e68d27d341424e246a59f9",
+      "updated_at": "2026-11-14T14:13:27+00:00",
+      "version": "0.4.70"
+    },
+    "nfcqsl": {
+      "published_at": "2026-11-16T12:36:35+00:00",
+      "sha256": "e46b348afa231f08af8ad78c2f9832465daaff0124545b5585e0e86e35ab2e84",
+      "updated_at": "2026-11-16T12:36:35+00:00",
+      "version": "0.2.0"
+    },
+    "noirsonance-check": {
+      "published_at": "2026-07-15T08:38:45+00:00",
+      "sha256": "210ee5c296b9dd57fae63d061d077f6ee7cb34ad13ba8daed38a91e786ef8a5f",
+      "updated_at": "2026-07-15T08:38:45+00:00",
+      "version": "0.1.0-noirsonance2"
+    },
+    "noirsonance-control-center": {
+      "published_at": "2026-07-15T07:52:55+00:00",
+      "sha256": "76989cbe51414917439c6de75636bf4b145c7bdcd44264b760087bc2bb5dd088",
+      "updated_at": "2026-07-15T07:52:55+00:00",
+      "version": "0.1.0-noirsonance2"
+    },
+    "noirsonance-toolkit": {
+      "published_at": "2026-07-15T08:38:45+00:00",
+      "sha256": "fd2968da46beb82281efed731804a29423e9a5ed0b20e07955e603dcd620b96f",
+      "updated_at": "2026-07-15T08:38:45+00:00",
+      "version": "0.1.0-noirsonance2"
+    },
+    "nook-cardputerzero": {
+      "published_at": "2026-11-23T11:08:44+00:00",
+      "sha256": "93472a18903270b77d76997a054ca1e4f83927cfdac019b21a9cbae593cd32ed",
+      "updated_at": "2026-11-23T11:08:44+00:00",
+      "version": "0.1.10"
+    },
+    "ns-con": {
+      "published_at": "2026-11-20T12:16:16+00:00",
+      "sha256": "60c425f7a6921ebf8a6b76af263888d9d0c1e48877167ceeec95e3ee5b4d9d4b",
+      "updated_at": "2026-11-20T12:16:16+00:00",
+      "version": "0.2.6"
+    },
+    "ntfyzero": {
+      "published_at": "2026-11-27T10:16:40+00:00",
+      "sha256": "608cf81e4156265352d9d1ee7f264c4458176b3155b5b70f6dceab8c2cc27548",
+      "updated_at": "2026-11-27T10:16:40+00:00",
+      "version": "0.1.0-rev1"
+    },
+    "octet": {
+      "published_at": "2026-11-13T09:22:59+00:00",
+      "sha256": "65befcd9111115a1c225fb335ac91a27764839a6df924d915ebfb64857e8f9ac",
+      "updated_at": "2026-11-16T14:07:53+00:00",
+      "version": "5.3"
+    },
+    "okou": {
+      "published_at": "2026-11-27T09:16:33+00:00",
+      "sha256": "ac3b2cd9cce6727f33e591b8e00d41e1dab4395bab321ae77c0da6288a954323",
+      "updated_at": "2026-11-27T23:56:22+00:00",
+      "version": "0.3.0"
+    },
+    "opencartazero": {
+      "published_at": "2026-11-20T11:16:47+00:00",
+      "sha256": "5add7e51813b9b958660f16ed2ff6d8ea7ff24f2479a3b0dcbb3f4cca390df59",
+      "updated_at": "2026-12-01T02:43:47+00:00",
+      "version": "1.1.1"
+    },
+    "optic-bench": {
+      "published_at": "2026-11-27T09:33:13+00:00",
+      "sha256": "9205dad6c35f7c3bea69636bdbeca30a78501dc6f36be5966829281b71b2ed6c",
+      "updated_at": "2026-11-27T09:33:13+00:00",
+      "version": "0.1.3"
+    },
+    "optic-cardputerzero": {
+      "published_at": "2026-11-26T11:21:44+00:00",
+      "sha256": "c2e85bed37cb3789aa353abf8e70da1f7563bac31ea0a091a98977aa461182f8",
+      "updated_at": "2026-11-28T02:27:07+00:00",
+      "version": "2.1.17"
+    },
+    "packetscope": {
+      "published_at": "2026-07-15T07:52:55+00:00",
+      "sha256": "a29dd354c2a7a3a9d72b1d31cc435734b59ace7efbd7a9598e361aca3151001e",
+      "updated_at": "2026-07-15T07:52:55+00:00",
+      "version": "0.1.1"
+    },
+    "paper-tilt": {
+      "published_at": "2026-12-01T05:30:37+00:00",
+      "sha256": "142720a1a43fa2e18008618adaf7c0d72c1621f94af452f6cec954d1ac9e4059",
+      "updated_at": "2026-12-01T05:30:37+00:00",
+      "version": "0.1.0"
+    },
+    "pfadfinder": {
+      "published_at": "2026-12-02T08:58:01+00:00",
+      "sha256": "88c2b8766b49f1c8bc6c8343b0f45eb9c7885c47aebdf0f9a5b46cad4a877b5e",
+      "updated_at": "2026-12-02T08:58:01+00:00",
+      "version": "0.1.1"
+    },
+    "piano-zero": {
+      "published_at": "2026-11-25T11:57:11+00:00",
+      "sha256": "b61cfb9f3e4cbb77aa92844107a921999ebfc398e11f246c1086817031b48e66",
+      "updated_at": "2026-11-25T14:30:39+00:00",
+      "version": "0.4.0-m5stack1"
+    },
+    "pixelaces": {
+      "published_at": "2026-11-19T11:01:11+00:00",
+      "sha256": "fb2d8c3d677633ad14a91bc6313f5307dca63e994c8965a9c09a6e6d29ea75ce",
+      "updated_at": "2026-11-19T11:01:11+00:00",
+      "version": "0.3.0"
+    },
+    "plai": {
+      "published_at": "2026-11-18T08:45:58+00:00",
+      "sha256": "c88a56f9328e500e3c3dda58f3e5071e1e9620ebd7ec4a91cc81ef59254053f4",
+      "updated_at": "2026-11-20T21:10:30+00:00",
+      "version": "3.0.1-1"
+    },
+    "planes-overhead": {
+      "published_at": "2026-12-01T10:41:43+00:00",
+      "sha256": "6cf6664f08e8ba13bcfbaf433d265dcc73aab0980050abdeeec98a60090a71d0",
+      "updated_at": "2026-12-01T10:41:43+00:00",
+      "version": "0.1.0"
+    },
+    "pocket-lorascan": {
+      "published_at": "2026-11-18T06:24:22+00:00",
+      "sha256": "98a6ab7f7e10d9b27f2ad2288a91520f13a22fe5e8e3abe66e10e34c9966e08c",
+      "updated_at": "2026-11-18T06:24:22+00:00",
+      "version": "1.1.1"
+    },
+    "pocket-sattrack": {
+      "published_at": "2026-11-18T08:30:48+00:00",
+      "sha256": "11e15080e863b04ec0e8783921ede279f8064351bd7fb666ff4251c729c2990a",
+      "updated_at": "2026-11-18T08:30:48+00:00",
+      "version": "1.0.3"
+    },
+    "pocket-sysmon": {
+      "published_at": "2026-11-15T16:41:20+00:00",
+      "sha256": "ead5ea5d6c21562fd72abbc59fad6ad1ff5deae03308b5a77ecb80a9d14417d2",
+      "updated_at": "2026-11-18T05:37:59+00:00",
+      "version": "1.1.5"
+    },
+    "pocket-trail": {
+      "published_at": "2026-11-16T14:43:03+00:00",
+      "sha256": "1fd4e93a86e80041ef50a11dc1ef6dba836660bafb816a0085c8017222cc0515",
+      "updated_at": "2026-11-16T18:14:21+00:00",
+      "version": "1.0.4"
+    },
+    "pocket-zero-tools": {
+      "published_at": "2026-10-29T04:33:47+00:00",
+      "sha256": "2958ee3e1177574b7fecc461397656931091c02cdfa1354016f1530fb713721a",
+      "updated_at": "2026-10-29T16:47:17+00:00",
+      "version": "0.2.1-1"
+    },
+    "pocketalert-cardputer": {
+      "published_at": "2026-11-27T08:57:13+00:00",
+      "sha256": "32eba00d422e85f1c9a6e71b28e4ae49d157a60d18affb3c0b0dcc6d498cb779",
+      "updated_at": "2026-11-27T08:57:13+00:00",
+      "version": "1.0.2-1"
+    },
+    "pocketfish": {
+      "published_at": "2026-11-25T09:45:15+00:00",
+      "sha256": "5e2259aaeef8979586d35ba49c59067c513b5f9eaad9dc03cc49e52a6680ebf5",
+      "updated_at": "2026-11-28T17:45:48+00:00",
+      "version": "0.6.1"
+    },
+    "pwr": {
+      "published_at": "2026-11-30T08:08:14+00:00",
+      "sha256": "843f4b18f2d0017838811070d6290e83d65de16f6e3ebc973bbc4c91c8d05d6f",
+      "updated_at": "2026-11-30T08:14:32+00:00",
+      "version": "0.2.0-rev1"
+    },
+    "qigua": {
+      "published_at": "2026-11-27T08:17:39+00:00",
+      "sha256": "4f38d904ebf9a688a38a22a1df5c5db79c147a73bf794d12eeb5ef69d748b2b3",
+      "updated_at": "2026-11-27T08:17:39+00:00",
+      "version": "0.7.0"
+    },
+    "qso-zero": {
+      "published_at": "2026-11-25T09:50:05+00:00",
+      "sha256": "44d50d9e23363b3b791a33ac0ee4e400fcced1c64795166a863bc9574e143b82",
+      "updated_at": "2026-11-29T02:58:41+00:00",
+      "version": "0.2.10"
+    },
+    "quartermaster": {
+      "published_at": "2026-11-23T11:15:13+00:00",
+      "sha256": "e4046aaa4dff872662e80f0058b8e09e3cfacc3157328ac05a7d9b7d8409c652",
+      "updated_at": "2026-12-01T17:33:08+00:00",
+      "version": "1.4.0"
+    },
+    "quicktap": {
+      "published_at": "2026-08-06T05:00:37+00:00",
+      "sha256": "dd317aa5a4c8bb5389718531de3f1a9383559cef9489751b4038b39c08d92010",
+      "updated_at": "2026-08-06T05:00:37+00:00",
+      "version": "0.1.0"
+    },
+    "r86": {
+      "published_at": "2026-11-09T10:56:55+00:00",
+      "sha256": "18c33456e8859856b864d0f0952f7a3070a0bea93339636142162b57f6b58579",
+      "updated_at": "2026-11-18T06:24:22+00:00",
+      "version": "2026.11.18+gita807f0"
+    },
+    "radiofieldkitzero": {
+      "published_at": "2026-11-26T13:05:02+00:00",
+      "sha256": "cab2c3cdafb473620aca41318915c906038d0b2d12ad183f62993f815ad51c84",
+      "updated_at": "2026-11-26T13:05:02+00:00",
+      "version": "0.1.0-1"
+    },
+    "rakazo": {
+      "published_at": "2026-12-01T05:40:24+00:00",
+      "sha256": "4f540b8caa1b8aeac8d3f762a750065d5503fb4f8fa937e3adaab0e62cd25754",
+      "updated_at": "2026-12-01T05:40:24+00:00",
+      "version": "0.3.0-m5stack1"
+    },
+    "raspyjack": {
+      "published_at": "2026-10-13T10:08:17+00:00",
+      "sha256": "5325b30c86df6015a72f99619145b8d52d2517673bf8d6ec18959e8d9a878de5",
+      "updated_at": "2026-10-28T15:38:40+00:00",
+      "version": "0.1.4-raspyjack1"
+    },
+    "refract-pocket": {
+      "published_at": "2026-11-15T15:55:27+00:00",
+      "sha256": "0ab59eb4e00b5e1729f77cefd233746e1e9cd37e49603c17b8190be19b931c13",
+      "updated_at": "2026-11-15T19:32:28+00:00",
+      "version": "6.5"
+    },
+    "retro-zero": {
+      "published_at": "2026-10-20T03:26:02+00:00",
+      "sha256": "954d49722ea7555079e6406b9572f48ca4d4835e8bf4bc99ddd6eec273f5eb9e",
+      "updated_at": "2026-12-01T02:08:44+00:00",
+      "version": "0.1.0-5"
+    },
+    "rf-heatmap": {
+      "published_at": "2026-11-20T11:03:01+00:00",
+      "sha256": "e19c89e0150cfbd27bd328d38cb84f0759311e2f879271bc5e2a26d586d312cc",
+      "updated_at": "2026-11-25T20:48:50+00:00",
+      "version": "0.3.10-1"
+    },
+    "rfid": {
+      "published_at": "2026-07-25T14:40:05+00:00",
+      "sha256": "853a099d476d6e360355ea6bec5896594cb47793add54e357efd2b55306fde26",
+      "updated_at": "2026-12-01T11:09:04+00:00",
+      "version": "1.0.5"
+    },
+    "rtl-sdr-receiver": {
+      "published_at": "2026-11-23T09:00:39+00:00",
+      "sha256": "5a8f8f8bfcf4ea636af253eaf5eb6e590e4ee483364df3ae2e025ce1ec051065",
+      "updated_at": "2026-11-23T17:17:18+00:00",
+      "version": "0.1.5"
+    },
+    "rubiks2x2x2-autosolver": {
+      "published_at": "2026-11-20T11:55:58+00:00",
+      "sha256": "f4a9cdb3a8b5e79b319b59ae839312f5b1e029bde406e540f9dc0b4d679fc236",
+      "updated_at": "2026-11-20T11:55:58+00:00",
+      "version": "0.2.1-rev1"
+    },
+    "rush-hour": {
+      "published_at": "2026-12-01T03:05:08+00:00",
+      "sha256": "96c73de602175fa9e2445c2b2e713f73ae552c2a6884b34c11eb0280a5d25f13",
+      "updated_at": "2026-12-01T03:05:08+00:00",
+      "version": "1.0.0-1"
+    },
+    "scheff-echolink": {
+      "published_at": "2026-11-23T06:58:16+00:00",
+      "sha256": "c3763939bbe7f6a628804a70b7752725df985ab1b22a7455fb5b9469abcd5a07",
+      "updated_at": "2026-11-29T16:54:22+00:00",
+      "version": "3.3.0"
+    },
+    "scheff-zello": {
+      "published_at": "2026-11-23T06:55:06+00:00",
+      "sha256": "6d5bd82383fc4fdccfddf333aa04f306c3c8adf8331f0ba34e1e9fef5af9c3e4",
+      "updated_at": "2026-11-29T16:50:14+00:00",
+      "version": "3.3.0"
+    },
+    "seesay": {
+      "published_at": "2026-11-23T08:24:01+00:00",
+      "sha256": "4029b9ae158a51765affbd6f5719182bd30c367a0824fa696f03dfb5b6f26bfc",
+      "updated_at": "2026-11-23T08:24:01+00:00",
+      "version": "1.0.0-rev1"
+    },
+    "sentryzero": {
+      "published_at": "2026-12-01T08:39:44+00:00",
+      "sha256": "40f3f02354a0294881e48cec99887a6fc9f077c2cc2c417a47b92eb2e4389a29",
+      "updated_at": "2026-12-01T08:39:44+00:00",
+      "version": "0.7.0"
+    },
+    "signal-vs-noise": {
+      "published_at": "2026-07-15T08:38:45+00:00",
+      "sha256": "d471d53c74d2fd0c09a3e2177975223736e0cb28ada47022e9881cdc9644a97a",
+      "updated_at": "2026-07-15T08:38:45+00:00",
+      "version": "0.1.0-noirsonance2"
+    },
+    "slipstream-zero": {
+      "published_at": "2026-12-02T09:13:14+00:00",
+      "sha256": "a7ba7d239e63f19164e188e9ea0ae5c5cfc3b9ced3cee37697467aa33b388413",
+      "updated_at": "2026-12-02T09:13:14+00:00",
+      "version": "0.1.10"
+    },
+    "snitchzero": {
+      "published_at": "2026-12-01T09:04:11+00:00",
+      "sha256": "00de899482b9b6d955c09bd38a058c3caa3dd7722eec94a9089de08590accf82",
+      "updated_at": "2026-12-01T09:04:11+00:00",
+      "version": "0.1.0-1"
+    },
+    "sondechase": {
+      "published_at": "2026-11-19T12:04:28+00:00",
+      "sha256": "c3d8811d574aef98b0adbc37419338501a8f5b240895eb38f699307a6c0ffdd7",
+      "updated_at": "2026-11-21T13:02:42+00:00",
+      "version": "0.8.0-rev1"
+    },
+    "sonic-r-zero": {
+      "published_at": "2026-11-27T07:56:15+00:00",
+      "sha256": "b2a245549b0f6edd99d4d8a5e0e8e1b94d659408e4dc2dfee09900940fa0a52c",
+      "updated_at": "2026-11-27T07:56:15+00:00",
+      "version": "1.0.0-6"
+    },
+    "sparrow": {
+      "published_at": "2026-11-18T07:36:23+00:00",
+      "sha256": "c90d4716f9a3e359e945c945505783e35ddc9c0edd716c7cf40122c638546d06",
+      "updated_at": "2026-11-20T19:17:31+00:00",
+      "version": "1.2.0-rev1"
+    },
+    "spin3d": {
+      "published_at": "2026-07-28T09:16:43+00:00",
+      "sha256": "b9872f6e98d2e6a399418653e1ef09a5af8af29e59c90d89ab6d26b03b223e39",
+      "updated_at": "2026-07-28T09:16:43+00:00",
+      "version": "1.0.0"
+    },
+    "square-sdr": {
+      "published_at": "2026-11-23T08:05:41+00:00",
+      "sha256": "ff8645a56ec0ef20dcf5c4eb911b745632abf9161916706f1c60e95741da13f8",
+      "updated_at": "2026-11-23T08:05:41+00:00",
+      "version": "0.3.1"
+    },
+    "stickzero": {
+      "published_at": "2026-11-23T12:41:14+00:00",
+      "sha256": "9bd751273a67f1da803ea896eb95aef992013f7298afc4bfeeb1ae30ca2684aa",
+      "updated_at": "2026-11-26T11:24:14+00:00",
+      "version": "0.1.15"
+    },
+    "strawberry-video-player": {
+      "published_at": "2026-11-23T07:57:27+00:00",
+      "sha256": "384b0f40107a8613fc8d07d9b86c47c7dc7092ae744f67c149d3aa4e9d4d6056",
+      "updated_at": "2026-11-23T19:07:01+00:00",
+      "version": "2.7.15"
+    },
+    "streamplayer": {
+      "published_at": "2026-11-27T15:54:08+00:00",
+      "sha256": "8817f8bfc7b8ecaef28eb6adfcda507eac6b0df83d313a4872df0f64a8dcf2be",
+      "updated_at": "2026-11-28T02:34:22+00:00",
+      "version": "0.1.0-m5stack21"
+    },
+    "subghz": {
+      "published_at": "2026-11-16T18:03:20+00:00",
+      "sha256": "377ddfcde4a4ffa93eb2e6c09cacb4ac908b7ac6eb3d9b379035b79ea458d739",
+      "updated_at": "2026-11-16T18:03:20+00:00",
+      "version": "0.2.0-rev1"
+    },
+    "sudokuzero": {
+      "published_at": "2026-11-09T11:09:00+00:00",
+      "sha256": "c6cddfa4f196f0371dcb1f537081ffe91479dfbe0db3f7302202353c0b5f173f",
+      "updated_at": "2026-11-09T11:09:00+00:00",
+      "version": "1.0.0"
+    },
+    "tablo-zero": {
+      "published_at": "2026-12-01T07:09:41+00:00",
+      "sha256": "adf18dc68c1872848d93bcbd629b70fe82142933a949f55992f9f84b64fcc8cb",
+      "updated_at": "2026-12-01T07:09:41+00:00",
+      "version": "0.1.0"
+    },
+    "tailputerzero": {
+      "published_at": "2026-11-20T10:11:10+00:00",
+      "sha256": "41c2d539e7397f2e44f5ba1c3cac5c0f6a8699b1710301fe562042df1f48cf95",
+      "updated_at": "2026-11-20T10:11:10+00:00",
+      "version": "1.0.0-rev1"
+    },
+    "tailzero": {
+      "published_at": "2026-11-13T09:22:59+00:00",
+      "sha256": "053159a98b3578d104e00f2ce2c9271b297c8e1b93438aaafc78d07bd0f3938d",
+      "updated_at": "2026-11-24T09:34:37+00:00",
+      "version": "0.2.0-1"
+    },
+    "talktome": {
+      "published_at": "2026-10-15T12:12:17+00:00",
+      "sha256": "d52b4aa306ed4f181047f859a2c94ef1ecb80cd8c976c6750df07513ec0a125d",
+      "updated_at": "2026-11-09T17:04:58+00:00",
+      "version": "0.4.0"
+    },
+    "teevee": {
+      "published_at": "2026-11-27T10:29:06+00:00",
+      "sha256": "17d156860dc8b431b1a008a38d4e94215440c26d11cb5d7f36b377fd928b44b8",
+      "updated_at": "2026-12-01T07:01:25+00:00",
+      "version": "1.7.3"
+    },
+    "telega": {
+      "published_at": "2026-10-15T12:21:45+00:00",
+      "sha256": "5117494ae494d2a7b09e690c8f3eb9855bfcf850237cb4357b450b9419e2379c",
+      "updated_at": "2026-11-05T08:58:05+00:00",
+      "version": "0.3.0-1"
+    },
+    "tic80-c0": {
+      "published_at": "2026-10-21T02:46:44+00:00",
+      "sha256": "e9945b3656923dd60b64202c74f3afbf541eccd4019e706fc5b20d7e08ba22f0",
+      "updated_at": "2026-10-21T02:46:44+00:00",
+      "version": "1.3.1-rev1"
+    },
+    "trailmate": {
+      "published_at": "2026-11-09T10:39:07+00:00",
+      "sha256": "4eb0277c03c2d11535342d6bf908b3ad874e1589a78e140593a9662fc02a749a",
+      "updated_at": "2026-11-10T08:03:04+00:00",
+      "version": "1.2.1"
+    },
+    "transcribezero": {
+      "published_at": "2026-12-01T11:31:58+00:00",
+      "sha256": "d7a5ed8c4cb21e44e79e5aac49d00a89320a7dc3c325ec350d555c0fdaef1a9c",
+      "updated_at": "2026-12-01T11:31:58+00:00",
+      "version": "0.2.0-1"
+    },
+    "tunerzero": {
+      "published_at": "2026-12-01T12:35:54+00:00",
+      "sha256": "c3b2a7ac72202907bab06448a7de467e84cc96c421ce51c1e1a81fd9e1bc1848",
+      "updated_at": "2026-12-01T12:35:54+00:00",
+      "version": "0.1.1-1"
+    },
+    "tyrell-video": {
+      "published_at": "2026-11-15T16:41:20+00:00",
+      "sha256": "7ddf4ead5f9d27e44d92ab510b8cca503847af36762d60b315fea62de4450d79",
+      "updated_at": "2026-11-15T16:41:20+00:00",
+      "version": "0.1.7-1"
+    },
+    "ultimate-flasher-cardputerzero": {
+      "published_at": "2026-11-19T11:17:13+00:00",
+      "sha256": "3cf299df878e892646e0c8e02eddb70e9c58cbb3d4419ceb5331ea7f3ea5c323",
+      "updated_at": "2026-11-19T11:17:13+00:00",
+      "version": "0.3.0"
+    },
+    "ultimate-remote": {
+      "published_at": "2026-11-04T06:23:15+00:00",
+      "sha256": "af2214e3a07149e64b45a983e1bb50898ba08eaa61edbe98767ec44159a266f5",
+      "updated_at": "2026-11-04T06:23:15+00:00",
+      "version": "1.3"
+    },
+    "updoit-for-cardputer-zero": {
+      "published_at": "2026-11-23T07:09:35+00:00",
+      "sha256": "8a82b58d7ec49d1bae0f569c68563047eb52235f5610694ab5c09169687d4d8c",
+      "updated_at": "2026-11-29T18:41:00+00:00",
+      "version": "0.3.1"
+    },
+    "urc": {
+      "published_at": "2026-11-27T08:59:37+00:00",
+      "sha256": "27c86947d6555e872487eb77d6a858bf89feac0ec83983f5555465f5b5b4d982",
+      "updated_at": "2026-11-27T08:59:37+00:00",
+      "version": "2.4.0"
+    },
+    "vibeoffice": {
+      "published_at": "2026-11-10T09:28:25+00:00",
+      "sha256": "a2af12e60cd84a8be4044119fc06973639a6601d435b6a4da3cb218ed03fb7f9",
+      "updated_at": "2026-11-10T09:28:25+00:00",
+      "version": "2026.11.09+git718d37"
+    },
+    "voice-input": {
+      "published_at": "2026-11-23T11:32:46+00:00",
+      "sha256": "0a94636dd234fe90be5bb9d95c2c5ba9138cfa9a317d589831af78c23a9c4023",
+      "updated_at": "2026-11-24T06:44:02+00:00",
+      "version": "0.2.1"
+    },
+    "void-notes": {
+      "published_at": "2026-07-15T08:20:17+00:00",
+      "sha256": "f6cedba66fb9d72eef41d7472233620d07cdbfd542f4c52e125fec3c12ed95ac",
+      "updated_at": "2026-07-15T08:20:17+00:00",
+      "version": "0.1.0-noirsonance2"
+    },
+    "void-room": {
+      "published_at": "2026-07-15T08:20:17+00:00",
+      "sha256": "86f1df5a7b974b6207bd0208354761354e36783f693cd58f175f3530a0e6c82f",
+      "updated_at": "2026-07-15T08:20:17+00:00",
+      "version": "0.1.0-noirsonance2"
+    },
+    "wallpaper": {
+      "published_at": "2026-11-16T13:56:32+00:00",
+      "sha256": "ebce4aca3629f4124030ce77b32dc72e87d51f07b5b29f67e9c1e5fe5e4d4805",
+      "updated_at": "2026-11-16T13:56:32+00:00",
+      "version": "0.4.1"
+    },
+    "wanwu-desktop": {
+      "published_at": "2026-11-19T10:24:23+00:00",
+      "sha256": "e8f6cfe9ea438f44138aecc2d8183649b67e33fd1903806a1ad8cd53872171a5",
+      "updated_at": "2026-11-19T10:24:23+00:00",
+      "version": "1.0.1"
+    },
+    "wanwu-usbscreen": {
+      "published_at": "2026-11-19T13:05:01+00:00",
+      "sha256": "0df0efa05c49a47301fd41e7dbff1ba94b9b519ebe0c165b9bb31a8693231e90",
+      "updated_at": "2026-11-19T13:37:28+00:00",
+      "version": "1.0.1"
+    },
+    "wanwu-wireless": {
+      "published_at": "2026-11-19T10:48:15+00:00",
+      "sha256": "0882e822a38ba8b2a02f02655317203f8f2d9b055d05be50a69d960ede1bfc86",
+      "updated_at": "2026-11-19T10:48:15+00:00",
+      "version": "1.1.0"
+    },
+    "wasteland": {
+      "published_at": "2026-11-20T10:51:34+00:00",
+      "sha256": "08fe264523fe5f3a90e05fd32ef9498b6e515cb05d94b2594f6b155796601d0d",
+      "updated_at": "2026-11-20T18:19:33+00:00",
+      "version": "0.1.1"
+    },
+    "watchdogsgo-cardputerzero": {
+      "published_at": "2026-11-27T09:05:24+00:00",
+      "sha256": "4f664d8d83079f2cb0b53c77b753afceb87a3f20ea3fca88fb2d0fddedca3362",
+      "updated_at": "2026-11-27T18:50:43+00:00",
+      "version": "0.1.1-2"
+    },
+    "waterfiresimulator": {
+      "published_at": "2026-08-07T01:32:19+00:00",
+      "sha256": "e01b5cd29e6a50f854ce3f76317e7ebd5c7d3eb669ea4aa41b160f4bdd3032b5",
+      "updated_at": "2026-08-07T01:32:19+00:00",
+      "version": "1.0.9-m5stack1"
+    },
+    "wifi-manager": {
+      "published_at": "2026-11-18T06:45:14+00:00",
+      "sha256": "d016ee6edd81f510a592835824eb1b8fc15cf9cb40f4349dd8681d2f05821440",
+      "updated_at": "2026-11-23T11:01:08+00:00",
+      "version": "0.1.1-m5stack1"
+    },
+    "wifi-tools": {
+      "published_at": "2026-11-30T18:38:41+00:00",
+      "sha256": "210b07d512cdc91fe076a0b4b7f7c5b1f0579283e8f93b254821cc3bf0337fd7",
+      "updated_at": "2026-11-30T18:38:41+00:00",
+      "version": "0.2.0-rev1"
+    },
+    "wirezero": {
+      "published_at": "2026-11-18T07:36:23+00:00",
+      "sha256": "982096b2436aaf4c8abe8d44cdad7f16b775227e3bd310ebe220e8ffe761b699",
+      "updated_at": "2026-11-18T07:36:23+00:00",
+      "version": "0.4.1-1"
+    },
+    "worldradioapp": {
+      "published_at": "2026-12-01T02:35:39+00:00",
+      "sha256": "e4a09a8a4a9eb57b8af2b5fc73ea793483799a841884fdf7a72232e368b63a5c",
+      "updated_at": "2026-12-01T02:35:39+00:00",
+      "version": "1.0.0-rev1"
+    },
+    "wx-radar": {
+      "published_at": "2026-12-01T08:20:32+00:00",
+      "sha256": "b02918ff07e7f66cae7b2e956ba855055c9b8c01c2db58592aa9df89aafa5f4e",
+      "updated_at": "2026-12-01T14:15:10+00:00",
+      "version": "0.1.3"
+    },
+    "xiang": {
+      "published_at": "2026-11-23T10:42:54+00:00",
+      "sha256": "f2b575e3025e8e20ea3e62873b73477da801b59213dd153377d3eb7a4d95e3a0",
+      "updated_at": "2026-11-23T13:32:24+00:00",
+      "version": "1.0.3-1"
+    },
+    "xianjian1-zero": {
+      "published_at": "2026-11-19T12:40:05+00:00",
+      "sha256": "6dfbbbb1fe765f73e0796e2d44de559cade018469e4be8b58aa42df2725bce93",
+      "updated_at": "2026-11-19T12:40:05+00:00",
+      "version": "1.0"
+    },
+    "yaoyiyao": {
+      "published_at": "2026-08-06T08:13:26+00:00",
+      "sha256": "dffe450595268cc49615ede1fc857e74d9b39a73f3aa4f62c8f03eb4372ae54c",
+      "updated_at": "2026-08-06T08:13:26+00:00",
+      "version": "0.1.0-m5stack1"
+    },
+    "z-pet": {
+      "published_at": "2026-11-27T09:22:12+00:00",
+      "sha256": "cae92e1237b5eaca002edbf251481f426e4618369adf4dc684be474d42623fa0",
+      "updated_at": "2026-11-27T17:37:53+00:00",
+      "version": "1.0.1-1"
+    },
+    "zeno-runner": {
+      "published_at": "2026-08-06T05:00:37+00:00",
+      "sha256": "5dbaf25dd8c5fff13a55ce4ad0234bca58a8106bf22216c5e1e9aa537645f03d",
+      "updated_at": "2026-08-06T07:05:10+00:00",
+      "version": "0.0.2-m5stack1"
+    },
+    "zero-browser": {
+      "published_at": "2026-11-04T18:08:24+00:00",
+      "sha256": "8d1f2e2b7ab801e8a1bd4781d7ad9c54227470129dd23e78f61b20770f6d59b5",
+      "updated_at": "2026-11-04T18:08:24+00:00",
+      "version": "1:0.1-2"
+    },
+    "zero-cellular": {
+      "published_at": "2026-11-23T11:23:24+00:00",
+      "sha256": "35e8bdcf9f1b8da416ff37507e38393285dfc38430464ef5aeea9396b0bf2517",
+      "updated_at": "2026-11-23T11:23:24+00:00",
+      "version": "1.0.0-1"
+    },
+    "zero-imx": {
+      "published_at": "2026-11-27T09:29:41+00:00",
+      "sha256": "a4c91f15752d6aa2e9e802c40009f16a56c0a2349616b882471933512592d749",
+      "updated_at": "2026-11-29T01:50:20+00:00",
+      "version": "0.12.3"
+    },
+    "zero-music": {
+      "published_at": "2026-11-08T08:19:24+00:00",
+      "sha256": "7bec5df46544c266307648a665d789e6e9b2b654dbee6334744e2619aba54b1f",
+      "updated_at": "2026-11-08T08:19:24+00:00",
+      "version": "1.0.0-rev1"
+    },
+    "zero-music163": {
+      "published_at": "2026-11-18T08:30:48+00:00",
+      "sha256": "53116225efddb61e397350c6b7a665c3b171d1ac270bf2464c2e7d59c915582a",
+      "updated_at": "2026-11-18T10:26:42+00:00",
+      "version": "0.1.1"
+    },
+    "zero-net-mon": {
+      "published_at": "2026-11-27T10:22:26+00:00",
+      "sha256": "f51487de4dc057bbeecd114a60ae7b49f5f53c9abb2cb5fa0855024a088140c0",
+      "updated_at": "2026-11-28T02:24:33+00:00",
+      "version": "0.1.12"
+    },
+    "zero-news": {
+      "published_at": "2026-11-13T09:22:59+00:00",
+      "sha256": "7b182d368b049d60e6516ebaecfd4945268bc8b687381f06ca522826a8aa2e3b",
+      "updated_at": "2026-11-13T22:25:00+00:00",
+      "version": "1.0.2"
+    },
+    "zero-one": {
+      "published_at": "2026-12-01T03:57:51+00:00",
+      "sha256": "950499e7083a124d99debc899f73e7e6f3b1515e2328b826fbda92b73764eec5",
+      "updated_at": "2026-12-01T03:57:51+00:00",
+      "version": "0.5.2"
+    },
+    "zero-print": {
+      "published_at": "2026-11-25T12:30:37+00:00",
+      "sha256": "82427d2eff4a459d30915fd003f73637dd14a9ba026187c1a01f65465da6557a",
+      "updated_at": "2026-11-25T12:30:37+00:00",
+      "version": "0.1.9-rev1"
+    },
+    "zero-ssh": {
+      "published_at": "2026-11-16T15:08:25+00:00",
+      "sha256": "41a323594c9028756d87b05c109067b15cfd925d9a1632a8a5aa7dd6d2a4e0fe",
+      "updated_at": "2026-11-17T16:53:22+00:00",
+      "version": "0.1.1"
+    },
+    "zero-stocks": {
+      "published_at": "2026-11-13T09:22:59+00:00",
+      "sha256": "1ba4e7f760673cf34a689fc8e4b476894f4c362ec1923d59e9fdff18593414b1",
+      "updated_at": "2026-11-19T15:04:30+00:00",
+      "version": "1.0.2"
+    },
+    "zero-usbimager": {
+      "published_at": "2026-11-15T15:35:26+00:00",
+      "sha256": "9e293f682a34cfba8990476b8659ca6da4403d1263754c171fda8662d0fcdc88",
+      "updated_at": "2026-11-15T17:22:52+00:00",
+      "version": "1.0.10-24.gtk"
+    },
+    "zero-watt": {
+      "published_at": "2026-11-18T08:45:58+00:00",
+      "sha256": "5a5060e7efa8cf2f74205e099bbe6166bc6710bddeaa6118b7f2c8758b5f5751",
+      "updated_at": "2026-11-27T03:53:52+00:00",
+      "version": "0.2.0-rev1"
+    },
+    "zero-weather": {
+      "published_at": "2026-11-13T09:22:59+00:00",
+      "sha256": "42a375571303ffb62dc5670aa5e2cba17ef37d9fb8a24292d78554da3cfa9b08",
+      "updated_at": "2026-11-14T16:36:30+00:00",
+      "version": "1.1.0"
+    },
+    "zeroairfeeder": {
+      "published_at": "2026-11-30T08:49:26+00:00",
+      "sha256": "4c91409fd931c51f95febf8a4d93df4539911fe32adae53654e5ec35633a4fc6",
+      "updated_at": "2026-11-30T08:49:26+00:00",
+      "version": "1.3.0"
+    },
+    "zeroamp": {
+      "published_at": "2026-11-16T14:19:08+00:00",
+      "sha256": "9e82de5b091dbfa3a6c89e1a4f0cb8fa5318d9bc053f96e5135b64309751351e",
+      "updated_at": "2026-12-01T14:28:32+00:00",
+      "version": "1.9.13"
+    },
+    "zerocart": {
+      "published_at": "2026-11-27T09:39:47+00:00",
+      "sha256": "a4d600b7c591cd1d9be5ffeefd391535cf9d13a484c14739779a503dbf42d71e",
+      "updated_at": "2026-12-01T18:54:18+00:00",
+      "version": "1.2.4-rev1"
+    },
+    "zerocast": {
+      "published_at": "2026-11-27T07:59:34+00:00",
+      "sha256": "729fef6db285082e5aeeae91b205eb31c8604f33ea9ef45ce5d06ad53252417f",
+      "updated_at": "2026-11-27T07:59:34+00:00",
+      "version": "0.1.0-rev1"
+    },
+    "zerochord": {
+      "published_at": "2026-11-23T10:08:12+00:00",
+      "sha256": "1e32074ae5e49d27ccb75b694f0a1d40fe13855cec9a8f2a34ff2685fe1a3498",
+      "updated_at": "2026-11-28T17:42:35+00:00",
+      "version": "2.0.1"
+    },
+    "zerodaw": {
+      "published_at": "2026-11-15T15:55:27+00:00",
+      "sha256": "c451ed67b9881873358681acd0907c285f7ae1a76af737ade0cfb99d5cb11eae",
+      "updated_at": "2026-11-27T09:42:18+00:00",
+      "version": "1.2.19-1"
+    },
+    "zerodesk": {
+      "published_at": "2026-11-18T11:52:53+00:00",
+      "sha256": "ab24c18398b044f57a01392778c409b649f18ac3574b87f05c1e63f34fcdd7f7",
+      "updated_at": "2026-11-18T11:52:53+00:00",
+      "version": "0.1.9-1"
+    },
+    "zerodesk-cp0": {
+      "published_at": "2026-11-25T12:27:58+00:00",
+      "sha256": "84cc5d7c8e40893ef502c9520e5009ccd2e22ce1b62eec5ec5daf0490469976d",
+      "updated_at": "2026-11-27T10:32:01+00:00",
+      "version": "0.4.2-1"
+    },
+    "zeroduino": {
+      "published_at": "2026-12-01T03:17:19+00:00",
+      "sha256": "a206550f5c3df2c7bd038ca2e72a3c3c9966a9763ee42e79db0067eb597402d1",
+      "updated_at": "2026-12-01T03:17:19+00:00",
+      "version": "0.0.1-1"
+    },
+    "zerofeed24": {
+      "published_at": "2026-11-27T09:24:43+00:00",
+      "sha256": "23394a9b1fd981732cb351e8fff41b08d129cff62bbb1c5c764e9fc5be0e4f83",
+      "updated_at": "2026-11-27T11:11:49+00:00",
+      "version": "1.1.0"
+    },
+    "zerofin": {
+      "published_at": "2026-11-26T12:29:01+00:00",
+      "sha256": "8978b7b33c9d6a3f029fa33ded1ea9f7b772aeeab1ae090f85595f3778e716e7",
+      "updated_at": "2026-11-27T18:35:12+00:00",
+      "version": "1.1.0"
+    },
+    "zerogallery": {
+      "published_at": "2026-11-18T06:57:07+00:00",
+      "sha256": "e589a4ec7b79e8f37b8892df9ec2ba8c9d664843d5a74a61d052a6799bcd203a",
+      "updated_at": "2026-11-27T11:59:48+00:00",
+      "version": "0.8.0-rev1"
+    },
+    "zerogotchi": {
+      "published_at": "2026-11-20T10:27:16+00:00",
+      "sha256": "5a4fe0609bb9ce94717b19a839d56319cbd1b939b59ee61005beee5a4690da4a",
+      "updated_at": "2026-11-29T17:25:37+00:00",
+      "version": "0.4.27"
+    },
+    "zerogps": {
+      "published_at": "2026-11-23T06:29:43+00:00",
+      "sha256": "536e2c431859d6ae95b0c65fcfd903db7e2ae5f32989ca734de5024b73a6d1e2",
+      "updated_at": "2026-11-23T06:29:43+00:00",
+      "version": "0.5.0-rev1"
+    },
+    "zerohero": {
+      "published_at": "2026-11-27T07:44:01+00:00",
+      "sha256": "7f22d62c91cafa591496398a04823654e39e7272a16d3574254d586fbae46647",
+      "updated_at": "2026-11-30T04:04:22+00:00",
+      "version": "1.0.1"
+    },
+    "zeroled": {
+      "published_at": "2026-11-26T10:41:25+00:00",
+      "sha256": "0a9cb3b8a8ab4a36de08d86079af7518e6b3c7d078a33499c86f18d61f633db5",
+      "updated_at": "2026-11-27T04:08:01+00:00",
+      "version": "0.1.1-1"
+    },
+    "zeromount-cardputer": {
+      "published_at": "2026-12-01T08:05:58+00:00",
+      "sha256": "1eab3623f842f3ee0459447718c61597f758fa104876481325068c11079187c7",
+      "updated_at": "2026-12-01T18:17:18+00:00",
+      "version": "0.2.3-rev1"
+    },
+    "zeromp3": {
+      "published_at": "2026-07-15T07:52:55+00:00",
+      "sha256": "034a99a20106e3d742139d7dc18221d2288a64c87979520068401ea38e59818c",
+      "updated_at": "2026-07-15T07:52:55+00:00",
+      "version": "0.1.0-m5stack1"
+    },
+    "zeropower": {
+      "published_at": "2026-11-23T11:56:08+00:00",
+      "sha256": "8c89c74673a011f70d3e35b7bdfef8d415252a7e032d4bf18e45bf28d4dfa3e4",
+      "updated_at": "2026-12-02T10:32:56+00:00",
+      "version": "0.1.9-rev1"
+    },
+    "zeroptimize": {
+      "published_at": "2026-12-01T05:51:34+00:00",
+      "sha256": "fc0ee0c0101856d36ab19a0de2818f0b32494228a1798b0fb21e5c0c01dca6ce",
+      "updated_at": "2026-12-01T19:12:19+00:00",
+      "version": "0.1.2-rev1"
+    },
+    "zeroradio": {
+      "published_at": "2026-10-13T16:00:37+00:00",
+      "sha256": "fa1f8b165884b56bd5ed4a130c676008754efe6b57423515c0fb22c63037d5c4",
+      "updated_at": "2026-10-31T08:24:12+00:00",
+      "version": "1.2.0"
+    },
+    "zeroremote": {
+      "published_at": "2026-11-26T09:25:28+00:00",
+      "sha256": "b4a0a06b437ec1fa7e1b98ce62f02c4596d459287515ef9097c1a5361ae30ee0",
+      "updated_at": "2026-12-02T10:32:56+00:00",
+      "version": "0.5.0-rev1"
+    },
+    "zerosdr": {
+      "published_at": "2026-07-15T08:20:17+00:00",
+      "sha256": "52b75a190db1e53cb298bbf986a7056a18499684dd01afbc152c9030dee4589b",
+      "updated_at": "2026-12-02T06:05:07+00:00",
+      "version": "0.5.10"
+    },
+    "zerosend": {
+      "published_at": "2026-11-19T13:05:01+00:00",
+      "sha256": "4216fb43fcbfd12d6eb54c107f15b61e313f073dd1d0789ff54c25e8c2e55ccb",
+      "updated_at": "2026-11-19T13:05:01+00:00",
+      "version": "1.0.0"
+    },
+    "zerosky": {
+      "published_at": "2026-11-02T10:11:44+00:00",
+      "sha256": "f129ab159f3a21081456f07f5a212f82ff0b45e1999b3a99be4be8017ac1a8f5",
+      "updated_at": "2026-11-02T10:11:44+00:00",
+      "version": "1.0.0"
+    },
+    "zerosstv": {
+      "published_at": "2026-12-01T10:49:57+00:00",
+      "sha256": "7dd2a8ff7ed0e35d939a14b36fb198794418e20d75feeaecf57c0b999b4d3665",
+      "updated_at": "2026-12-01T10:49:57+00:00",
+      "version": "0.2.0"
+    },
+    "zerosub": {
+      "published_at": "2026-11-18T10:26:42+00:00",
+      "sha256": "5c6be85ac940c109881bb91ce42b237b0ccfba0529518655e03f6321eafd84ed",
+      "updated_at": "2026-11-18T10:26:42+00:00",
+      "version": "0.18.18-rev1"
+    },
+    "zerotag": {
+      "published_at": "2026-11-20T09:22:59+00:00",
+      "sha256": "8ed39e33e68fe1189033a0c226286279f4e96e0d4b249b053eda927727be50a8",
+      "updated_at": "2026-12-01T19:04:55+00:00",
+      "version": "1.0.2-rev1"
+    },
+    "zeroterrarium": {
+      "published_at": "2026-12-01T05:47:03+00:00",
+      "sha256": "b999f2fb60b5a45121d6d2d6065526cce6cfe71b0b45655ee0ab0327b4ebb0ad",
+      "updated_at": "2026-12-01T05:47:03+00:00",
+      "version": "0.1.1"
+    },
+    "zerotier-cardputer": {
+      "published_at": "2026-11-27T12:25:50+00:00",
+      "sha256": "1fd892a74334bc40fd4be8918fbf755ca955d15206653aa64f38cc3baf9cd312",
+      "updated_at": "2026-12-01T19:09:25+00:00",
+      "version": "1.0.3-rev1"
+    },
+    "zerotracker": {
+      "published_at": "2026-10-19T11:32:16+00:00",
+      "sha256": "9f52618d9b374901eb1dc8ac83a436bf41be4fb9ed3016b5719b95bd945a4c34",
+      "updated_at": "2026-10-19T11:32:16+00:00",
+      "version": "0.1.0-rev1"
+    },
+    "zerotube": {
+      "published_at": "2026-11-27T08:44:47+00:00",
+      "sha256": "56eb0ef924687d12f88835e2080854a0e3011cbab363c1c5be7f68de8786b159",
+      "updated_at": "2026-11-29T16:43:37+00:00",
+      "version": "0.1.5-m5stack1"
+    },
+    "zerotvbgone": {
+      "published_at": "2026-11-18T06:57:07+00:00",
+      "sha256": "fbc4ce145d7db76f5658cec051f62f12dbc1dc66706284edeffa6f7edd3f9059",
+      "updated_at": "2026-11-18T06:57:07+00:00",
+      "version": "0.1.0-rev1"
+    },
+    "zerowave": {
+      "published_at": "2026-11-23T06:51:44+00:00",
+      "sha256": "e4b4ba38525dbc997f4dfd43f24670c6244a5f3cddc418ca1c1b9def64a4a91d",
+      "updated_at": "2026-11-23T06:51:44+00:00",
+      "version": "1.0.0"
+    },
+    "ziiro": {
+      "published_at": "2026-11-20T08:58:16+00:00",
+      "sha256": "e3180341540bf1dfbc67ce4db18dab6b3f5e2ec6cb8c7b389c1125020fa66a63",
+      "updated_at": "2026-11-20T13:10:00+00:00",
+      "version": "1.1.0-1"
+    },
+    "zread": {
+      "published_at": "2026-11-23T09:57:23+00:00",
+      "sha256": "dae84beda5cdb97dfbe6f28892503138bef476c9d9513828c66b96c8a5109ec9",
+      "updated_at": "2026-11-30T04:11:06+00:00",
+      "version": "0.4.5-1"
+    },
+    "zrterm": {
+      "published_at": "2026-12-01T07:54:20+00:00",
+      "sha256": "69083df8b613122f39cf3bdcff6ad11ac7076f8d57c3ea512a803d7a0980e591",
+      "updated_at": "2026-12-01T07:54:20+00:00",
+      "version": "1.0"
+    },
+    "zsynth": {
+      "published_at": "2026-11-19T11:49:42+00:00",
+      "sha256": "0841e556f5173aea823812e2f7c5528e90ebb01fdd57b3f62ac6d8eba3354314",
+      "updated_at": "2026-11-19T11:49:42+00:00",
+      "version": "1.0.0"
+    }
+  },
+  "schema_version": 1
+}
