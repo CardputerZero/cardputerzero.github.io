@@ -1,7 +1,9 @@
 import hashlib
 import io
 import json
+import os
 from pathlib import Path
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -10,6 +12,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import generate_registry as generator
 import prepare_registry_inputs as prepare
+import publication_history as publication
 
 
 class RegistrySyncTests(unittest.TestCase):
@@ -63,7 +66,7 @@ class RegistrySyncTests(unittest.TestCase):
             prepare.prepare(self.pool, self.index, self.meta, hashlib.sha256(good).hexdigest())
         self.assertEqual(fetch.call_count, 2)
         self.assertEqual(self.index.read_bytes(), good)
-        registry = generator.build_registry(self.index, self.meta, self.overrides)
+        registry = generator.build_registry(self.index, self.meta, self.overrides, {})
         self.assertEqual(registry["apps"][0]["version"], "2.0")
 
     def test_missing_metadata_cannot_replace_previous_registry(self):
@@ -78,14 +81,93 @@ class RegistrySyncTests(unittest.TestCase):
         self.meta.mkdir()
         (self.meta / "sample.json").write_text('{"title":"sample"}')
         with self.assertRaisesRegex(ValueError, "another"):
-            generator.build_registry(self.index, self.meta, self.overrides)
+            generator.build_registry(self.index, self.meta, self.overrides, {})
 
     def test_legitimate_withdrawal_and_empty_snapshot_are_allowed(self):
         expected = prepare.catalog_from_snapshot(self.pool)
         self.index.write_bytes(b"")
         self.assertEqual(prepare.check_index(self.index, expected), {})
         self.meta.mkdir()
-        self.assertEqual(generator.build_registry(self.index, self.meta, self.overrides)["apps"], [])
+        self.assertEqual(generator.build_registry(self.index, self.meta, self.overrides, {})["apps"], [])
+
+    def test_publication_metadata_stays_stable_and_tracks_real_binary_updates(self):
+        record = self.manifest("sample", "1.0")
+        self.index.write_bytes(self.package(record))
+        self.meta.mkdir()
+        meta_path = self.meta / "sample.json"
+        meta_path.write_text(json.dumps({"title": "sample", "published_at": "2020-01-01T00:00:00Z", "updated_at": "2020-01-01T00:00:00Z"}))
+        history = {}
+
+        def build(timestamp):
+            with patch.object(generator, "now_iso", return_value=timestamp):
+                return generator.build_registry(self.index, self.meta, self.overrides, history)["apps"]
+
+        first = build("2026-11-01T12:00:00+08:00")[0]
+        self.assertEqual(first["published_at"], "2026-11-01T04:00:00+00:00")
+        self.assertEqual(first["updated_at"], first["published_at"])
+        meta_path.write_text(json.dumps({"title": "sample", "description": "listing edit"}))
+        repeated = build("2026-11-02T12:00:00+08:00")[0]
+        self.assertEqual(repeated["published_at"], first["published_at"])
+        self.assertEqual(repeated["updated_at"], first["updated_at"])
+
+        new = self.manifest("sample", "2.0")
+        self.index.write_bytes(self.package(new))
+        updated = build("2026-11-03T12:00:00+08:00")[0]
+        self.assertEqual(updated["published_at"], first["published_at"])
+        self.assertEqual(updated["updated_at"], "2026-11-03T04:00:00+00:00")
+
+        self.index.write_bytes(b"")  # Temporarily withdrawn, then restored.
+        self.assertEqual(build("2026-11-04T12:00:00+08:00"), [])
+        self.index.write_bytes(self.package(new))
+        restored = build("2026-11-05T12:00:00+08:00")[0]
+        self.assertEqual(restored["published_at"], first["published_at"])
+        self.assertEqual(restored["updated_at"], updated["updated_at"])
+
+    def test_bootstrap_uses_first_approved_main_snapshot_not_mock_or_meta_date(self):
+        repo = self.root / "history-repo"
+        repo.mkdir()
+        def git(*args, date=None):
+            env = os.environ.copy()
+            if date:
+                env.update(GIT_AUTHOR_DATE=date, GIT_COMMITTER_DATE=date)
+            subprocess.run(["git", "-C", str(repo), "-c", "user.name=Test", "-c", "user.email=test@example.com", "-c", "commit.gpgsign=false", *args], check=True, env=env, capture_output=True)
+        git("init", "-b", "main")
+        generated = repo / "generated"
+        generated.mkdir()
+        def snapshot(registry_id, status, version, date):
+            app = {"version": version, "published_at": "2020-01-01T00:00:00Z",
+                   "review": {"status": status}, "download": {"type": "deb", "package": "sample", "sha256": version}}
+            (generated / "registry.json").write_text(json.dumps({"registry_id": registry_id, "apps": [app]}))
+            git("add", "generated/registry.json")
+            git("commit", "-m", "registry snapshot", date=date)
+
+        snapshot("cardputerzero-appstore-hub-mock", "approved", "0.1", "2026-10-01T01:00:00Z")
+        snapshot(publication.REGISTRY_ID, "pending", "1.0", "2026-10-02T01:00:00Z")
+        snapshot(publication.REGISTRY_ID, "approved", "1.0", "2026-10-03T01:00:00Z")
+        snapshot(publication.REGISTRY_ID, "approved", "2.0", "2026-10-04T01:00:00Z")
+        git("checkout", "-b", "unpublished")
+        snapshot(publication.REGISTRY_ID, "approved", "3.0", "2026-10-05T01:00:00Z")
+        git("checkout", "main")
+        history = publication.bootstrap_history(repo)
+        self.assertEqual(history["sample"]["published_at"], "2026-10-03T01:00:00+00:00")
+        self.assertEqual(history["sample"]["updated_at"], "2026-10-04T01:00:00+00:00")
+        self.assertEqual(history["sample"]["version"], "2.0")
+
+        history_path = generated / publication.HISTORY_FILENAME
+        history_path.write_text(json.dumps({"schema_version": 1, "packages": history}))
+        with patch.object(publication, "bootstrap_history", side_effect=AssertionError("must not re-scan history")):
+            self.assertEqual(publication.load_history(history_path, repo), history)
+
+    def test_unapproved_package_has_no_publication_time(self):
+        record = self.manifest("sample", "1.0")
+        self.index.write_bytes(self.package(record))
+        self.meta.mkdir()
+        (self.meta / "sample.json").write_text(json.dumps({"title": "sample", "review_status": "pending"}))
+        history = {}
+        app = generator.build_registry(self.index, self.meta, self.overrides, history)["apps"][0]
+        self.assertEqual(app["published_at"], "")
+        self.assertEqual(app["updated_at"], "")
+        self.assertEqual(history, {})
 
     def test_unavailable_complete_index_leaves_existing_output_unchanged(self):
         self.manifest("sample", "2.0")

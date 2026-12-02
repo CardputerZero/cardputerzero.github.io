@@ -19,6 +19,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          # Bootstrap first publication dates from the committed registry history.
+          fetch-depth: 0
 
       - name: Checkout the exact package publication snapshot
         uses: actions/checkout@v4

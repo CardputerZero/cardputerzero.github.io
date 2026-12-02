@@ -14,6 +14,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import quote
 
+from publication_history import HISTORY_FILENAME, load_history, record_publications
 
 NAMESPACE_CZ = uuid.UUID("c4d70000-a770-4000-8000-000000000000")
 RAW_PACKAGE_BASE = "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main"
@@ -163,7 +164,7 @@ def author_from_maintainer(maintainer: str) -> dict[str, str]:
     return author
 
 
-def build_app(pkg_name: str, pkg_info: dict[str, str], meta: dict[str, Any], generated_at: str) -> dict[str, Any]:
+def build_app(pkg_name: str, pkg_info: dict[str, str], meta: dict[str, Any]) -> dict[str, Any]:
     sha256 = pkg_info.get("SHA256", "")
     filename = pkg_info.get("Filename", "")
     # Filename may be an absolute URL (the .deb is served from a GitHub Release)
@@ -180,8 +181,6 @@ def build_app(pkg_name: str, pkg_info: dict[str, str], meta: dict[str, Any], gen
         locales = i18n
     if not i18n and locales:
         i18n = locales
-    published_at = str(meta.get("published_at") or meta.get("created_at") or generated_at)
-    updated_at = str(meta.get("updated_at") or meta.get("published_at") or meta.get("created_at") or generated_at)
     review = meta.get("review") if isinstance(meta.get("review"), dict) else {}
     review_status = str(meta.get("review_status") or review.get("status") or "approved")
     review = {**review, "status": review_status}
@@ -201,8 +200,8 @@ def build_app(pkg_name: str, pkg_info: dict[str, str], meta: dict[str, Any], gen
         "author": (meta.get("author") if isinstance(meta.get("author"), dict) and meta.get("author") else None)
                   or author_from_maintainer(pkg_info.get("Maintainer", "")),
         "version": pkg_info.get("Version", ""),
-        "published_at": published_at,
-        "updated_at": updated_at,
+        "published_at": "",
+        "updated_at": "",
         "review": review,
         "license": str(meta.get("license") or ""),
         "source_repo": str(meta.get("source_repo") or ""),
@@ -224,7 +223,7 @@ def build_app(pkg_name: str, pkg_info: dict[str, str], meta: dict[str, Any], gen
     return app
 
 
-def build_registry(packages_path: Path, meta_dir: Path, overrides_path: Path) -> dict[str, Any]:
+def build_registry(packages_path: Path, meta_dir: Path, overrides_path: Path, publication_history: dict[str, Any]) -> dict[str, Any]:
     packages = parse_packages(packages_path)
     overrides = read_json(overrides_path, {})
     generated_at = now_iso()
@@ -239,7 +238,7 @@ def build_registry(packages_path: Path, meta_dir: Path, overrides_path: Path) ->
         override = overrides.get(pkg_name, {}) if isinstance(overrides, dict) else {}
         if isinstance(override, dict):
             meta = deep_merge(meta, override)
-        apps.append(build_app(pkg_name, pkg_info, meta, generated_at))
+        apps.append(build_app(pkg_name, pkg_info, meta))
 
     # Share codes and titles are user-facing lookup keys; submission CI
     # enforces their uniqueness, and the registry refuses to publish a
@@ -262,7 +261,7 @@ def build_registry(packages_path: Path, meta_dir: Path, overrides_path: Path) ->
     if conflicts:
         raise SystemExit("registry uniqueness violated:\n  " + "\n  ".join(conflicts))
 
-    return {
+    registry = {
         "schema_version": 2,
         "generated_at": generated_at,
         "registry_id": "cardputerzero-appstore",
@@ -274,6 +273,8 @@ def build_registry(packages_path: Path, meta_dir: Path, overrides_path: Path) ->
         },
         "apps": apps,
     }
+    record_publications(registry, publication_history, generated_at)
+    return registry
 
 
 def main() -> int:
@@ -284,10 +285,13 @@ def main() -> int:
     parser.add_argument("--out", type=Path, default=Path("generated"))
     args = parser.parse_args()
 
-    registry = build_registry(args.packages, args.meta_dir, args.overrides)
+    history_path = args.out / HISTORY_FILENAME
+    history = load_history(history_path, Path(__file__).resolve().parents[1])
+    registry = build_registry(args.packages, args.meta_dir, args.overrides, history)
     args.out.mkdir(parents=True, exist_ok=True)
     for name in ("registry.json", "registry-index.json"):
         (args.out / name).write_text(json.dumps(registry, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    history_path.write_text(json.dumps({"schema_version": 1, "packages": history}, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     print(f"Generated registry with {len(registry['apps'])} app(s)")
     return 0
 
