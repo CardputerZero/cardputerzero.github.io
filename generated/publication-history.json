@@ -2006,9 +2006,9 @@
     },
     "zerotier-cardputer": {
       "published_at": "2026-11-27T12:25:50+00:00",
-      "sha256": "1fd892a74334bc40fd4be8918fbf755ca955d15206653aa64f38cc3baf9cd312",
-      "updated_at": "2026-12-01T19:09:25+00:00",
-      "version": "1.0.3-rev1"
+      "sha256": "6e47e0c6b528a9ff426246a49cc0dc8983ee903501a5c91d317e4149f8f36014",
+      "updated_at": "2026-12-03T14:10:52+00:00",
+      "version": "1.0.4-rev1"
     },
     "zerotracker": {
       "published_at": "2026-10-19T11:32:16+00:00",
