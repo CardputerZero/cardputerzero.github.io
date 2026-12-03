@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T09:33:54+08:00",
+  "generated_at": "2026-12-03T10:28:52+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -3675,9 +3675,9 @@
         "github": "ChiefFowks",
         "display_name": "TheWebWard"
       },
-      "version": "2.0.0",
+      "version": "2.0.1",
       "published_at": "2026-12-01T07:13:54+00:00",
-      "updated_at": "2026-12-03T01:00:44+00:00",
+      "updated_at": "2026-12-03T02:28:52+00:00",
       "review": {
         "status": "approved"
       },
@@ -3686,10 +3686,10 @@
       "download": {
         "type": "deb",
         "package": "civ-zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/civ-zero_2.0.0_arm64.deb",
-        "md5": "4ac098f1a5f9c8782fae5431d1b7b34e",
-        "sha256": "86760960bdfb66a98cdd6e12ff97fb2249568a299b813d5c9ec0d01f6006b957",
-        "size": 271088
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/civ-zero_2.0.1_arm64.deb",
+        "md5": "52737b7a2561cd41f43f44dadd59337c",
+        "sha256": "5b52364f5880f6d198612d788f26a51ab1870c3ce46b5a6f71e90ba999214917",
+        "size": 271960
       },
       "depends": "",
       "permissions": {
