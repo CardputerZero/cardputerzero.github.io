@@ -194,9 +194,9 @@
     },
     "cardmesh": {
       "published_at": "2026-08-13T22:50:11+00:00",
-      "sha256": "742e3b06f523eacc0fd07283ae4b6a0cf207719d19e7e03917650f45103045cc",
-      "updated_at": "2026-12-02T00:36:06+00:00",
-      "version": "0.3.7"
+      "sha256": "185b8b59544ce8e0ce591cd85fee0059b99a2a2fb78d4a25dc9db4481a13f503",
+      "updated_at": "2026-12-03T13:10:26+00:00",
+      "version": "0.3.8"
     },
     "cardputer-mdx": {
       "published_at": "2026-11-30T08:00:12+00:00",
