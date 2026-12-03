@@ -1352,9 +1352,9 @@
     },
     "raspyjack": {
       "published_at": "2026-10-13T10:08:17+00:00",
-      "sha256": "a044604690b7809298f5829f19891da31aaf4f126eb0619b48f525c9c95f0bd4",
-      "updated_at": "2026-12-03T09:31:33+00:00",
-      "version": "0.1.5-raspyjack1"
+      "sha256": "4253ebdd8ce2bd2934dd5461c43db244bba781d2561db20e20805e73130b201d",
+      "updated_at": "2026-12-03T11:11:24+00:00",
+      "version": "0.1.6-raspyjack1"
     },
     "refract-pocket": {
       "published_at": "2026-11-15T15:55:27+00:00",
