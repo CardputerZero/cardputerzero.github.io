@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T18:39:25+08:00",
+  "generated_at": "2026-12-03T18:52:33+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -13274,6 +13274,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/r86/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/r86/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/r86/screenshots/screenshot-3.png"
+      ]
+    },
+    {
+      "uuid": "ec1a05bc-5c64-5ac8-a0df-b78501c0be06",
+      "share_code": "RADP",
+      "title": "RAD-POMO",
+      "summary": "Radioactive Pomodoro timer with tilt-reactive goo physics & a mutant pet.",
+      "description": "RAD-POMO is a Pomodoro focus timer and virtual mutant companion built specifically for CardputerZero.\r\n\r\nEvery focus session drips glowing radioactive goo into a glass vial with real-time tilt-reactive fluid physics—tilt your CardputerZero to slosh the liquid around, fill vials to seal waste barrels, and fuel your mutant's adventures.\r\n\r\nFeatures:\r\n- Real-Time Fluid Physics: Native arm64 C liquid simulation powered by the built-in motion sensor. Tilt to slosh, shake to stir, and watch every drop splash and bubble.\r\n- Flexible Focus Timer: Customizable work/break timers, streak multipliers, break-time healing, goal tracking, and a visual session log graph.\r\n- Hands-Off Wasteland Expeditions: While you focus, your mutant explores wasteland biomes, rolls D20 encounters, finds relics, and levels up.\r\n- Mutant Care & Habitat: Use harvested goo and scrap to feed, heal, and evolve your mutant, customize its enclosure, and battle pests or nearby peers.\r\n- Built for CardputerZero: Works offline out of the box with 7 neon color themes, custom sound effects, and full keyboard controls.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Games",
+        "Lifestyle"
+      ],
+      "author": {
+        "display_name": "snowcrash",
+        "github": "snow42crash"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-03T10:52:33+00:00",
+      "updated_at": "2026-12-03T10:52:33+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "Proprietary",
+      "source_repo": "https://github.com/snow42crash/radpomo",
+      "download": {
+        "type": "deb",
+        "package": "rad-pomo",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/rad-pomo_1.0.0_arm64.deb",
+        "md5": "1a6daa5ec6950c6b243275b82e55e51e",
+        "sha256": "6f779d94c3ade9a64a4511732de3541e876dcd77332ef0258203c688bd7210d3",
+        "size": 313132
+      },
+      "depends": "python3, python3-pil, python3-numpy",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": true,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rad-pomo/rad-pomo_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rad-pomo/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rad-pomo/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rad-pomo/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rad-pomo/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rad-pomo/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rad-pomo/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rad-pomo/rad-pomo_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rad-pomo/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rad-pomo/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rad-pomo/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rad-pomo/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rad-pomo/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rad-pomo/screenshots/screenshot-5.png"
       ]
     },
     {

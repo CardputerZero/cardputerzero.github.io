@@ -1332,6 +1332,12 @@
       "updated_at": "2026-11-18T06:24:22+00:00",
       "version": "2026.11.18+gita807f0"
     },
+    "rad-pomo": {
+      "published_at": "2026-12-03T10:52:33+00:00",
+      "sha256": "6f779d94c3ade9a64a4511732de3541e876dcd77332ef0258203c688bd7210d3",
+      "updated_at": "2026-12-03T10:52:33+00:00",
+      "version": "1.0.0"
+    },
     "radiofieldkitzero": {
       "published_at": "2026-11-26T13:05:02+00:00",
       "sha256": "cab2c3cdafb473620aca41318915c906038d0b2d12ad183f62993f815ad51c84",
