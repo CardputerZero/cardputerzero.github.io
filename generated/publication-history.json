@@ -692,9 +692,9 @@
     },
     "flint": {
       "published_at": "2026-06-14T06:33:03+00:00",
-      "sha256": "c0182053192be4e158a1be6023f2cea432f08d67dd5f834f4fbcca7b6c293c41",
-      "updated_at": "2026-12-02T23:50:55+00:00",
-      "version": "0.0.66"
+      "sha256": "726f7b937324673d432f268f203fc34990fbccade7fbfb5a8f21a82cdb77c294",
+      "updated_at": "2026-12-03T13:58:45+00:00",
+      "version": "0.0.68"
     },
     "flipper-one-remote": {
       "published_at": "2026-11-12T09:26:46+00:00",
