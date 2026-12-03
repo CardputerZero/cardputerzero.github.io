@@ -344,9 +344,9 @@
     },
     "civ-zero": {
       "published_at": "2026-12-01T07:13:54+00:00",
-      "sha256": "d2941dca9b7753f874f2bcbb39ecb8c12d4c379e1e9fcb9b83c6e97e8baa41ea",
-      "updated_at": "2026-12-02T21:41:06+00:00",
-      "version": "1.0.2"
+      "sha256": "00d19f8edc65d20bf92e751d1ab3afa4c367e3e93b11bb81d9c793900c4dcc77",
+      "updated_at": "2026-12-03T00:32:26+00:00",
+      "version": "1.1.1"
     },
     "clawputer": {
       "published_at": "2026-11-27T08:05:35+00:00",
