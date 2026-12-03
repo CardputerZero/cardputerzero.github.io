@@ -1194,6 +1194,12 @@
       "updated_at": "2026-12-02T08:58:01+00:00",
       "version": "0.1.1"
     },
+    "phimtho": {
+      "published_at": "2026-12-03T10:02:05+00:00",
+      "sha256": "8088bb89ce0db5c5faa95291d70f6a8f376e61118b6a67d985e3c55531269933",
+      "updated_at": "2026-12-03T10:02:05+00:00",
+      "version": "0.1.7-rev1"
+    },
     "piano-zero": {
       "published_at": "2026-11-25T11:57:11+00:00",
       "sha256": "b61cfb9f3e4cbb77aa92844107a921999ebfc398e11f246c1086817031b48e66",
@@ -1853,6 +1859,12 @@
       "sha256": "e589a4ec7b79e8f37b8892df9ec2ba8c9d664843d5a74a61d052a6799bcd203a",
       "updated_at": "2026-11-27T11:59:48+00:00",
       "version": "0.8.0-rev1"
+    },
+    "zerogm": {
+      "published_at": "2026-12-03T10:02:05+00:00",
+      "sha256": "bb6583228858182878a06a3a019dfc87cbd001a41c41a2e23fff87bcc6a803ee",
+      "updated_at": "2026-12-03T10:02:05+00:00",
+      "version": "1.0.0-rev1"
     },
     "zerogotchi": {
       "published_at": "2026-11-20T10:27:16+00:00",

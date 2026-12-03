@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T17:56:30+08:00",
+  "generated_at": "2026-12-03T18:02:05+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -11886,6 +11886,65 @@
       ]
     },
     {
+      "uuid": "64edc0ae-7f6f-5ec9-8581-a1b8bdaa3c54",
+      "share_code": "PTHO",
+      "title": "Phim Tho",
+      "summary": "A film-look camera: 24 live looks, Night mode and a strength dial",
+      "description": "Pick a look, see it live in the viewfinder, press Space, and get a finished JPEG.\n\n24 looks, from balanced and warm to cool and black & white. MIX sets how strong a look is, and each look remembers its own.\n\nNight mode (N) takes 8 frames, aligns and averages them, and brightens dark scenes. Hold still for half a second.\n\nAlso: light and dark info frames, exposure compensation, automatic portrait shots, and a photo view. Photos are 8 MP (Night: 2 MP), saved in Pictures/DCIM/PhimTho.\n\nKeys: Up/Down or F/X pick a setting, Left/Right or Z/C change it, Space shoots, Tab opens photos, fn+H shows all keys, hold Esc to exit.\n\nUses the CardputerZero's built-in camera. No account, no network. Open source (MIT).",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Media"
+      ],
+      "author": {
+        "github": "shrimpapplepro",
+        "display_name": "shrimpapplepro"
+      },
+      "version": "0.1.7-rev1",
+      "published_at": "2026-12-03T10:02:05+00:00",
+      "updated_at": "2026-12-03T10:02:05+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/shrimpapplepro/phimtho-zero",
+      "download": {
+        "type": "deb",
+        "package": "phimtho",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/phimtho_0.1.7-rev1_arm64.deb",
+        "md5": "c1c8c0a8d102ad34e557ded4ce2fa422",
+        "sha256": "8088bb89ce0db5c5faa95291d70f6a8f376e61118b6a67d985e3c55531269933",
+        "size": 1771382
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, libcamera0.8 (>= 0.8.0), libcamera-ipa, libv4l-0, fonts-noto-cjk, libfmt10",
+      "permissions": {
+        "camera": true,
+        "microphone": false,
+        "imu": true,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/phimtho/phimtho.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/phimtho/screenshots/viewfinder.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/phimtho/screenshots/strength.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/phimtho/screenshots/mono.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/phimtho/screenshots/photos.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/phimtho/phimtho.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/phimtho/screenshots/viewfinder.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/phimtho/screenshots/strength.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/phimtho/screenshots/mono.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/phimtho/screenshots/photos.png"
+      ]
+    },
+    {
       "uuid": "d645402d-30f5-502c-8e82-2a1d8dc2249f",
       "share_code": "PNZ0",
       "title": "Piano Zero",
@@ -18332,6 +18391,70 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerogallery/screenshots/folders.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerogallery/screenshots/photo.png"
+      ]
+    },
+    {
+      "uuid": "8348fb07-5a8e-5285-98da-852d3fb45b02",
+      "share_code": "GAME",
+      "title": "ZeroGM",
+      "summary": "Dice, roll tables, generators, timers and campaign notes for tabletop RPG game m",
+      "description": "ZeroGM is an offline, system-agnostic game master toolkit for the Cardputer Zero: an animated dice roller with presets and full dice notation, timers, counters and an initiative tracker with alarms that ring in the background, roll tables for encounters, events, weather, rumors and loot, NPC and dungeon generators, and a campaign hub for notes on characters, NPCs, locations, factions, dungeons and sessions. Everything is keyboard driven, every screen has a key help popup, and the content is plain JSON you can extend with your own tables.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Games",
+        "Lifestyle"
+      ],
+      "author": {
+        "display_name": "Dagamant",
+        "github": "Dagamant"
+      },
+      "version": "1.0.0-rev1",
+      "published_at": "2026-12-03T10:02:05+00:00",
+      "updated_at": "2026-12-03T10:02:05+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Dagamant/ZeroGM",
+      "download": {
+        "type": "deb",
+        "package": "zerogm",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerogm_1.0.0-rev1_arm64.deb",
+        "md5": "c16f51d352bc8b1fdd34e4263d435e26",
+        "sha256": "bb6583228858182878a06a3a019dfc87cbd001a41c41a2e23fff87bcc6a803ee",
+        "size": 4245060
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": true,
+        "camera": false,
+        "external_display": false,
+        "imu": true,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerogm/zerogm_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerogm/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerogm/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerogm/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerogm/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerogm/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerogm/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerogm/zerogm_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerogm/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerogm/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerogm/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerogm/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerogm/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerogm/screenshots/screenshot-5.png"
       ]
     },
     {
