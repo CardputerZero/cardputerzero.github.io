@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T17:52:27+08:00",
+  "generated_at": "2026-12-03T17:56:30+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -516,20 +516,20 @@
       "uuid": "07e157b1-869a-5235-b088-88a9c65b298f",
       "share_code": "AIRK",
       "title": "AirKeys Zero",
-      "summary": "Bluetooth keyboard, media remote and air mouse for your PC",
-      "description": "AirKeys Zero turns the CardputerZero into a wireless Bluetooth keyboard, media remote and mouse. Windows pairs with it like any Bluetooth keyboard, with no PC software. Type with every key, including the Sym and Fn layers and the media keys, with the Spanish or US PC layout. Switch to mouse mode with Ctrl+Alt+M and point with the gyroscope (air mouse), by tilting the device, or with the arrow keys. English and Spanish interface. The first time, AirKeys asks for your password to set up Bluetooth for it (classic Bluetooth keyboards and mice can then no longer connect to the CardputerZero); you can undo it from the menu. Note: pairing with AirKeys also lets Windows use the CardputerZero's built-in Bluetooth speaker; that audio comes from the CardputerZero itself, not from AirKeys.",
+      "summary": "Bluetooth keyboard, media remote and air mouse for Windows and Linux PCs",
+      "description": "AirKeys Zero turns the CardputerZero into a wireless Bluetooth keyboard, media remote and mouse. Windows and Linux PCs pair with it like any Bluetooth keyboard, with no PC software; when you pair a PC you choose whether it runs Windows or Linux, and AirKeys remembers it for each PC. Type with every key, including the Sym and Fn layers and the media keys, with the Spanish or US PC layout. Switch to mouse mode with Ctrl+Alt+M and point with the gyroscope (air mouse), by tilting the device, or with the arrow keys. English and Spanish interface. The first time, AirKeys sets up Bluetooth for it, which may ask for your password; classic Bluetooth keyboards and mice can then no longer connect to the CardputerZero, and you can undo it from the menu. AirKeys tells you when the Store has a newer version and can install it from its menu (it may ask for your password). Internet is only used to check the CardputerZero Store for a newer AirKeys: it downloads the Store's public app list (about 0.3 MB) over HTTPS from the Store's servers (or its China mirror), at most once a day while AirKeys is open (a check that fails is tried again an hour later), or when you check by hand. When you choose to update, it reads the app list again, downloads the new AirKeys package from the Store's official release files (on GitHub, or its China mirror) and checks it before installing. Nothing you type, no account or device ID, and nothing about your PC is sent. You can turn the check off in the menu, and the code is open. Note: pairing with AirKeys also lets the PC use the CardputerZero's built-in Bluetooth speaker; that audio comes from the CardputerZero itself, not from AirKeys.",
       "locales": {
         "es": {
           "title": "AirKeys Zero",
-          "summary": "Teclado Bluetooth, mando multimedia y ratón aéreo para tu PC",
-          "description": "AirKeys Zero convierte el CardputerZero en un teclado, mando multimedia y ratón Bluetooth. Windows lo empareja como cualquier teclado Bluetooth, sin instalar nada en el PC. Escribe con todas las teclas (capas Sym y Fn, teclas multimedia) con distribución española o US. Pasa a modo ratón con Ctrl+Alt+M y apunta con el giroscopio, inclinando el dispositivo o con las flechas. Interfaz en español e inglés. La primera vez, AirKeys pide tu contraseña para preparar el Bluetooth (después los teclados y ratones Bluetooth clásicos ya no pueden conectarse al CardputerZero); se puede deshacer desde el menú. Nota: al emparejarlo con AirKeys, Windows también puede usar el altavoz Bluetooth integrado del CardputerZero; ese audio lo aporta el propio CardputerZero, no AirKeys."
+          "summary": "Teclado Bluetooth, mando multimedia y ratón aéreo para PC con Windows y Linux",
+          "description": "AirKeys Zero convierte el CardputerZero en un teclado, mando multimedia y ratón Bluetooth. Los PC con Windows y Linux lo emparejan como cualquier teclado Bluetooth, sin instalar nada en el PC; al emparejar cada PC eliges si usa Windows o Linux y AirKeys lo recuerda. Escribe con todas las teclas (capas Sym y Fn, teclas multimedia) con distribución española o US. Pasa a modo ratón con Ctrl+Alt+M y apunta con el giroscopio, inclinando el dispositivo o con las flechas. Interfaz en español e inglés. La primera vez, AirKeys prepara el Bluetooth, para lo que puede pedir tu contraseña; después los teclados y ratones Bluetooth clásicos ya no pueden conectarse al CardputerZero, y se puede deshacer desde el menú. AirKeys te avisa cuando la Store tiene una versión nueva y puede instalarla desde su menú (puede pedir tu contraseña). Internet solo se usa para comprobar si la Store de CardputerZero tiene una versión más reciente de AirKeys: se descarga la lista pública de apps de la Store (unos 0,3 MB) por HTTPS desde los servidores de la Store (o su réplica en China), como mucho una vez al día mientras AirKeys está abierta (si falla, se vuelve a intentar una hora después), o cuando lo compruebas a mano. Si eliges actualizar, AirKeys vuelve a leer la lista, descarga el paquete nuevo de los archivos oficiales de versiones de la Store (en GitHub o en su réplica en China) y lo comprueba antes de instalarlo. No se envía nada de lo que escribes, ningún dato de cuenta ni identificador del dispositivo, ni nada sobre tu PC. Puedes desactivar la comprobación en el menú, y el código es abierto. Nota: al emparejarlo con AirKeys, el PC también puede usar el altavoz Bluetooth integrado del CardputerZero; ese audio lo aporta el propio CardputerZero, no AirKeys."
         }
       },
       "i18n": {
         "es": {
           "title": "AirKeys Zero",
-          "summary": "Teclado Bluetooth, mando multimedia y ratón aéreo para tu PC",
-          "description": "AirKeys Zero convierte el CardputerZero en un teclado, mando multimedia y ratón Bluetooth. Windows lo empareja como cualquier teclado Bluetooth, sin instalar nada en el PC. Escribe con todas las teclas (capas Sym y Fn, teclas multimedia) con distribución española o US. Pasa a modo ratón con Ctrl+Alt+M y apunta con el giroscopio, inclinando el dispositivo o con las flechas. Interfaz en español e inglés. La primera vez, AirKeys pide tu contraseña para preparar el Bluetooth (después los teclados y ratones Bluetooth clásicos ya no pueden conectarse al CardputerZero); se puede deshacer desde el menú. Nota: al emparejarlo con AirKeys, Windows también puede usar el altavoz Bluetooth integrado del CardputerZero; ese audio lo aporta el propio CardputerZero, no AirKeys."
+          "summary": "Teclado Bluetooth, mando multimedia y ratón aéreo para PC con Windows y Linux",
+          "description": "AirKeys Zero convierte el CardputerZero en un teclado, mando multimedia y ratón Bluetooth. Los PC con Windows y Linux lo emparejan como cualquier teclado Bluetooth, sin instalar nada en el PC; al emparejar cada PC eliges si usa Windows o Linux y AirKeys lo recuerda. Escribe con todas las teclas (capas Sym y Fn, teclas multimedia) con distribución española o US. Pasa a modo ratón con Ctrl+Alt+M y apunta con el giroscopio, inclinando el dispositivo o con las flechas. Interfaz en español e inglés. La primera vez, AirKeys prepara el Bluetooth, para lo que puede pedir tu contraseña; después los teclados y ratones Bluetooth clásicos ya no pueden conectarse al CardputerZero, y se puede deshacer desde el menú. AirKeys te avisa cuando la Store tiene una versión nueva y puede instalarla desde su menú (puede pedir tu contraseña). Internet solo se usa para comprobar si la Store de CardputerZero tiene una versión más reciente de AirKeys: se descarga la lista pública de apps de la Store (unos 0,3 MB) por HTTPS desde los servidores de la Store (o su réplica en China), como mucho una vez al día mientras AirKeys está abierta (si falla, se vuelve a intentar una hora después), o cuando lo compruebas a mano. Si eliges actualizar, AirKeys vuelve a leer la lista, descarga el paquete nuevo de los archivos oficiales de versiones de la Store (en GitHub o en su réplica en China) y lo comprueba antes de instalarlo. No se envía nada de lo que escribes, ningún dato de cuenta ni identificador del dispositivo, ni nada sobre tu PC. Puedes desactivar la comprobación en el menú, y el código es abierto. Nota: al emparejarlo con AirKeys, el PC también puede usar el altavoz Bluetooth integrado del CardputerZero; ese audio lo aporta el propio CardputerZero, no AirKeys."
         }
       },
       "categories": [
@@ -540,9 +540,9 @@
         "github": "nikeon6",
         "display_name": "nikeon6"
       },
-      "version": "0.1.1",
+      "version": "0.2.0",
       "published_at": "2026-12-02T09:10:22+00:00",
-      "updated_at": "2026-12-02T09:10:22+00:00",
+      "updated_at": "2026-12-03T09:56:30+00:00",
       "review": {
         "status": "approved"
       },
@@ -551,17 +551,17 @@
       "download": {
         "type": "deb",
         "package": "airkeys-zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/airkeys-zero_0.1.1_all.deb",
-        "md5": "9d04401dc2b84e36ebaeef616be70b07",
-        "sha256": "71cf9f1642b0bb7f98bc429bec23509c54f258af2ab432739764d239bd13c7e2",
-        "size": 61540
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/airkeys-zero_0.2.0_all.deb",
+        "md5": "fda8df46ac5560dff76623eb7ef84c8c",
+        "sha256": "defc3548fb7b00d78b8a30d1c4426f63d09f96ebd5374c189f362df0f21d9636",
+        "size": 103072
       },
       "depends": "python3 (>= 3.11), python3-dbus, python3-gi, python3-pil, python3-numpy, bluez, fonts-dejavu-core, systemd",
       "permissions": {
         "camera": false,
         "microphone": false,
         "imu": true,
-        "network": false,
+        "network": true,
         "additional_hardware": false,
         "background_service": true,
         "external_display": false
