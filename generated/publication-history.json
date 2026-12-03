@@ -1884,6 +1884,12 @@
       "updated_at": "2026-12-03T10:02:05+00:00",
       "version": "1.0.0-rev1"
     },
+    "zerogopro": {
+      "published_at": "2026-12-03T10:39:25+00:00",
+      "sha256": "39b8b9dbc082a327013f5e352064df8bc169e76ea84fbcb44fcc59071677c304",
+      "updated_at": "2026-12-03T10:39:25+00:00",
+      "version": "0.1.0"
+    },
     "zerogotchi": {
       "published_at": "2026-11-20T10:27:16+00:00",
       "sha256": "5a4fe0609bb9ce94717b19a839d56319cbd1b939b59ee61005beee5a4690da4a",
