@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T09:00:44+08:00",
+  "generated_at": "2026-12-03T09:33:54+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -17703,9 +17703,9 @@
         "display_name": "Josef H.B. Schneider",
         "github": "J0s3f"
       },
-      "version": "0.1.0-rev1",
+      "version": "0.2.0-rev1",
       "published_at": "2026-11-27T07:59:34+00:00",
-      "updated_at": "2026-11-27T07:59:34+00:00",
+      "updated_at": "2026-12-03T01:33:54+00:00",
       "review": {
         "status": "approved"
       },
@@ -17714,12 +17714,12 @@
       "download": {
         "type": "deb",
         "package": "zerocast",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerocast_0.1.0-rev1_arm64.deb",
-        "md5": "f842b0fdd64192167b237a56b4971fde",
-        "sha256": "729fef6db285082e5aeeae91b205eb31c8604f33ea9ef45ce5d06ad53252417f",
-        "size": 2141332
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerocast_0.2.0-rev1_arm64.deb",
+        "md5": "420fac33fbf10aba9ebe5700e21c8d14",
+        "sha256": "5d3480a22fb5ea1a86540c800f4d064435eaf69125ebc832d97807c527ccebe9",
+        "size": 2188054
       },
-      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16t64 | libpng16-16, libjpeg62-turbo, zlib1g, ffmpeg, rpicam-apps-core | rpicam-apps-lite | rpicam-apps, pulseaudio-utils",
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16t64 | libpng16-16, libjpeg62-turbo, zlib1g, ffmpeg, rpicam-apps-core | rpicam-apps-lite | rpicam-apps, pulseaudio-utils, curl",
       "permissions": {
         "additional_hardware": false,
         "background_service": true,

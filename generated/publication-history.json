@@ -1796,9 +1796,9 @@
     },
     "zerocast": {
       "published_at": "2026-11-27T07:59:34+00:00",
-      "sha256": "729fef6db285082e5aeeae91b205eb31c8604f33ea9ef45ce5d06ad53252417f",
-      "updated_at": "2026-11-27T07:59:34+00:00",
-      "version": "0.1.0-rev1"
+      "sha256": "5d3480a22fb5ea1a86540c800f4d064435eaf69125ebc832d97807c527ccebe9",
+      "updated_at": "2026-12-03T01:33:54+00:00",
+      "version": "0.2.0-rev1"
     },
     "zerochord": {
       "published_at": "2026-11-23T10:08:12+00:00",
