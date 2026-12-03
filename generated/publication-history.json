@@ -1922,9 +1922,9 @@
     },
     "zeromount-cardputer": {
       "published_at": "2026-12-01T08:05:58+00:00",
-      "sha256": "8e91977bb327a30f7e79ba91279d90dac622a841286ad294f58305cce2927686",
-      "updated_at": "2026-12-03T15:12:32+00:00",
-      "version": "0.2.5-rev1"
+      "sha256": "b992d3e95bc4c2e4e14397d4a63a63e919a753e553d2233f637a4146f6c08165",
+      "updated_at": "2026-12-03T16:44:25+00:00",
+      "version": "0.2.6-rev1"
     },
     "zeromp3": {
       "published_at": "2026-07-15T07:52:55+00:00",
