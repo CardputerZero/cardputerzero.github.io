@@ -1892,9 +1892,9 @@
     },
     "zerogopro": {
       "published_at": "2026-12-03T10:39:25+00:00",
-      "sha256": "89e1bc56477c4a68dcb93b8a4fcc73b7bb27c9833ba402145a9a8814ee71fd3d",
-      "updated_at": "2026-12-03T12:08:30+00:00",
-      "version": "0.1.2"
+      "sha256": "f6990c584c35cd6792f4504ec77372f0958ec6e5b3716a81e80a68ec1349059c",
+      "updated_at": "2026-12-03T20:46:05+00:00",
+      "version": "0.1.5"
     },
     "zerogotchi": {
       "published_at": "2026-11-20T10:27:16+00:00",

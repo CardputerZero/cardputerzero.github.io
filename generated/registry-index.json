@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T02:26:37+08:00",
+  "generated_at": "2026-12-04T04:46:05+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -18708,9 +18708,9 @@
         "display_name": "Josef H.B. Schneider",
         "github": "J0s3f"
       },
-      "version": "0.1.2",
+      "version": "0.1.5",
       "published_at": "2026-12-03T10:39:25+00:00",
-      "updated_at": "2026-12-03T12:08:30+00:00",
+      "updated_at": "2026-12-03T20:46:05+00:00",
       "review": {
         "status": "approved"
       },
@@ -18719,12 +18719,12 @@
       "download": {
         "type": "deb",
         "package": "zerogopro",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerogopro_0.1.2_arm64.deb",
-        "md5": "66eebc7d35036b8ac2f25a78e1bb5f22",
-        "sha256": "89e1bc56477c4a68dcb93b8a4fcc73b7bb27c9833ba402145a9a8814ee71fd3d",
-        "size": 776104
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerogopro_0.1.5_arm64.deb",
+        "md5": "413f105d3bdcc4e1931450a803f76529",
+        "sha256": "f6990c584c35cd6792f4504ec77372f0958ec6e5b3716a81e80a68ec1349059c",
+        "size": 805964
       },
-      "depends": "libc6 (>= 2.39), network-manager, bluez",
+      "depends": "libc6 (>= 2.34), network-manager, bluez, iw, sudo (>= 1.9.10)",
       "permissions": {
         "additional_hardware": true,
         "background_service": false,
