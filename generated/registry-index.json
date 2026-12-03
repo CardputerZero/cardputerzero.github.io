@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T18:23:06+08:00",
+  "generated_at": "2026-12-03T18:28:35+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4337,6 +4337,63 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-screen-cast/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-screen-cast/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-screen-cast/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "92f86513-f68e-5e7d-bb43-a3abe0489b02",
+      "share_code": "CZVF",
+      "title": "Voice FX",
+      "summary": "Apply live voice effects with SoX, ALSA and an optional USB microphone.",
+      "description": "Local live voice effects with 18 SoX presets, pitch and effect controls, per-preset settings, compression and limiting. Includes ALSA routing, analog and HDMI output, and a UAC2 USB microphone mode. USB use needs the documented administrator setup. Listing screenshots use simulated devices; the first-capture warm-up still requires testing on the target hardware.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Media"
+      ],
+      "author": {
+        "github": "BeatingLawrence",
+        "display_name": "BeatingLawrence"
+      },
+      "version": "0.6.3",
+      "published_at": "2026-12-03T10:28:35+00:00",
+      "updated_at": "2026-12-03T10:28:35+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/BeatingLawrence/cp0-voicefx",
+      "download": {
+        "type": "deb",
+        "package": "cp0-voicefx",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-voicefx_0.6.3_arm64.deb",
+        "md5": "dfd275b9478242ccd1da5b8f8671bdd9",
+        "sha256": "bae1e0268765097e4314226a75bb81634c337cc54dd7b7bcbb8016f422c3fbdb",
+        "size": 33548
+      },
+      "depends": "python3, python3-pil, python3-numpy, python3-evdev, fonts-dejavu-core, sox, libsox-fmt-alsa, alsa-utils, libasound2t64, kmod, util-linux",
+      "permissions": {
+        "camera": false,
+        "microphone": true,
+        "imu": false,
+        "network": false,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-voicefx/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-voicefx/screenshots/main.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-voicefx/screenshots/routing.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-voicefx/screenshots/help.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-voicefx/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-voicefx/screenshots/main.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-voicefx/screenshots/routing.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-voicefx/screenshots/help.png"
       ]
     },
     {
