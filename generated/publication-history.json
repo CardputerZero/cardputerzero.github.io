@@ -810,6 +810,12 @@
       "updated_at": "2026-07-23T05:39:45+00:00",
       "version": "1.0.0"
     },
+    "igateaprs": {
+      "published_at": "2026-12-03T09:45:30+00:00",
+      "sha256": "8b6220422f3ca1171df681f080e8f76fa90d9c768ff9b50bddc87ce581d0f75f",
+      "updated_at": "2026-12-03T09:45:30+00:00",
+      "version": "0.1.0"
+    },
     "ipdoit-for-cardputer-zero": {
       "published_at": "2026-11-23T07:16:10+00:00",
       "sha256": "11adb9eb63b8d7ed44e0a900fcdddc1cb891b281194630da3b585d380dcb1828",
