@@ -1940,9 +1940,9 @@
     },
     "zeroptimize": {
       "published_at": "2026-12-01T05:51:34+00:00",
-      "sha256": "6c96175c74dbe635914c179a672f6e48f6209d3f431c8ff2f113c1c27b549461",
-      "updated_at": "2026-12-03T15:12:32+00:00",
-      "version": "0.1.3-rev1"
+      "sha256": "399c56b1d4a5406ce478ec9335ea4dfbaa6f330ce1bf975c6425b0e29bc09ad0",
+      "updated_at": "2026-12-03T16:52:55+00:00",
+      "version": "0.1.4-rev1"
     },
     "zeroradio": {
       "published_at": "2026-10-13T16:00:37+00:00",
