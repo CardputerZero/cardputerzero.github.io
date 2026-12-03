@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T07:53:52+08:00",
+  "generated_at": "2026-12-03T08:07:11+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -8715,9 +8715,9 @@
         "display_name": "mengxiyou",
         "email": "gzp16@163.com"
       },
-      "version": "1.0.3-1",
+      "version": "1.1.0-1",
       "published_at": "2026-11-08T08:19:24+00:00",
-      "updated_at": "2026-11-29T02:45:36+00:00",
+      "updated_at": "2026-12-03T00:07:11+00:00",
       "review": {
         "status": "approved"
       },
@@ -8726,12 +8726,12 @@
       "download": {
         "type": "deb",
         "package": "kimi-remote",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/kimi-remote_1.0.3-1_arm64.deb",
-        "md5": "b0622fe769d0aa5333aa384b047e6b66",
-        "sha256": "51ab193e9f23ee922bf00ccda9ac94bf717d7565ba7874e213456a11ebfa9778",
-        "size": 103580
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/kimi-remote_1.1.0-1_arm64.deb",
+        "md5": "d987d9300547de0aa096d55f82d01fad",
+        "sha256": "45319c331dd7d5ce243b4663a8d214abfe00c795237ce725866f49f0095279f4",
+        "size": 1453968
       },
-      "depends": "python3 (>= 3.11), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, python3-aiohttp, python3-qrcode, python3-cryptography, libpulse0, alsa-utils, fonts-noto-cjk, libpinyin15 (>= 2.8), labwc, swaybg, udev, libc6 (>= 2.34)",
+      "depends": "libc6 (>= 2.39), libgcc-s1, ca-certificates, libpulse0, alsa-utils, fonts-noto-cjk, libpinyin15 (>= 2.8)",
       "permissions": {
         "camera": false,
         "microphone": true,
@@ -8747,7 +8747,7 @@
         "screenshots": [
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/home.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/thread.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/dictation.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/voice.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/pinyin.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/settings.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/configuration.png"
@@ -8757,7 +8757,7 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/home.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/thread.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/dictation.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/voice.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/pinyin.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/settings.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kimi-remote/screenshots/configuration.png"
