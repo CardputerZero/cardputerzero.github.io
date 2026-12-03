@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T18:05:07+08:00",
+  "generated_at": "2026-12-03T18:23:06+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4066,6 +4066,63 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-amadeus/screenshots/03_mem.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-amadeus/screenshots/04_sleep.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-amadeus/screenshots/05_sys_en.png"
+      ]
+    },
+    {
+      "uuid": "4ae96571-265f-5de9-809e-01c857d648e1",
+      "share_code": "CZAU",
+      "title": "Audio",
+      "summary": "Adjust Cardputer Zero output volume and microphone routing.",
+      "description": "Keyboard-driven output and microphone controls for Cardputer Zero. View the ES8389 audio path, adjust pending levels before applying them, select microphone inputs, and restore output settings. Works with Debian 13 ARM64 and the launcher audio session. Listing screenshots use demonstration data; physical routing and keyboard behavior require device verification.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Media"
+      ],
+      "author": {
+        "github": "BeatingLawrence",
+        "display_name": "BeatingLawrence"
+      },
+      "version": "0.4.6",
+      "published_at": "2026-12-03T10:23:06+00:00",
+      "updated_at": "2026-12-03T10:23:06+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/BeatingLawrence/cp0-audio",
+      "download": {
+        "type": "deb",
+        "package": "cp0-audio",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-audio_0.4.6_all.deb",
+        "md5": "b01e5362fc1ff7e31dca3511060012f9",
+        "sha256": "fbb106f57a5f6b9c0524b6c40b45ca0841a11d3c0c5598e1a805659209a96996",
+        "size": 43322
+      },
+      "depends": "python3 (>= 3.9), python3-pil, python3-evdev, fonts-dejavu-core, libasound2t64, alsa-utils, pulseaudio-utils",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-audio/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-audio/screenshots/output.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-audio/screenshots/input.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-audio/screenshots/volumes.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-audio/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-audio/screenshots/output.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-audio/screenshots/input.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-audio/screenshots/volumes.png"
       ]
     },
     {
