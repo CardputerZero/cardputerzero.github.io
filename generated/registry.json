@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T17:31:33+08:00",
+  "generated_at": "2026-12-03T17:35:16+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4481,18 +4481,18 @@
       "uuid": "9756146c-a6f8-56c1-8f54-61b472390d0d",
       "share_code": "GOLF",
       "title": "Crazero Golf",
-      "summary": "45 holes of 3D crazy golf, daft golfers, online play and controller support",
-      "description": "Proper 3D crazy golf in your pocket. Putt through five courses and 45 holes - Beginner Greens, Seaside Links, Funfair, the Summit and Pirate Cove - each unlocked by finishing the one before. Curved bends and round arenas, mounds, bowls, banked corners, ramps and sloping greens (with arrows showing the slope), sand, water, ice and pits, plank bridges over lagoons, plus windmills, sliding blocks, spinners and pinball bumpers. Build your golfer in the editor - spray tans, swooping hair, Viking helmets, top hats and loud trousers - or pick a parody preset or hit Random. Play solo, practise any hole, take the Daily Challenge, pass and play with up to four friends, or play online over Wi-Fi or LoRa (Cap LoRa-1262) with a live scoresheet. Works with Bluetooth game controllers such as the 8BitDo Micro (D mode), with remappable buttons, zoom on L2/R2 and a controls diagram in the game. Plug a TV into the HDMI port to play on the big screen, with sound through the TV. Each course has its own scenery - palms, pines, beach huts, stalls and a shipwreck - with spectators watching your putts, gulls, ducks and rabbits, background sounds and a shuffled soundtrack of light bossa, swing, calypso, waltz, lounge and ragtime tunes. Hole-in-one replays included.",
+      "summary": "54 holes of 3D crazy golf, daft golfers, online play and controller support",
+      "description": "Proper 3D crazy golf in your pocket. Putt through six courses and 54 holes - Beginner Greens, Seaside Links, Funfair, the Summit, Pirate Cove and the neon synthwave Neon Nights - each unlocked by finishing the one before. Curved bends and round arenas, mounds, bowls, banked corners, ramps and sloping greens (with arrows showing the slope), sand, water, ice and rocky ravines, plank bridges over lagoons, plus windmills, sliding blocks, spinners, pinball bumpers, drop tunnels, a rocking pirate ship, cannons, drawbridges, laser gates, boost pads and warp portals. Build your golfer in the editor - spray tans, swooping hair, Viking helmets, top hats and loud trousers - or pick a parody preset or hit Random. Play solo, practise any hole, take the Daily Challenge, pass and play with up to four friends, or play online over Wi-Fi or LoRa (Cap LoRa-1262) with a live scoresheet. Works with Bluetooth game controllers such as the 8BitDo Micro (D mode), with remappable buttons, zoom on L2/R2 and a controls diagram in the game. Plug a TV into the HDMI port to play on the big screen, with sound through the TV. Each course has its own scenery - palms, pines, beach huts, stalls and a shipwreck - with spectators watching your putts, gulls, ducks and rabbits, sunsets on the closing holes, snow on the Summit, background sounds and a shuffled soundtrack of light bossa, swing, calypso, waltz, lounge and ragtime tunes (plus synthwave on Neon Nights). Hole-in-one replays included.",
       "locales": {
         "zh-CN": {
           "title": "Crazero 迷你高尔夫",
-          "summary": "45 洞 3D 迷你高尔夫：风车、水池、冰面和搞怪球手"
+          "summary": "54 洞 3D 迷你高尔夫：风车、水池、冰面和搞怪球手"
         }
       },
       "i18n": {
         "zh-CN": {
           "title": "Crazero 迷你高尔夫",
-          "summary": "45 洞 3D 迷你高尔夫：风车、水池、冰面和搞怪球手"
+          "summary": "54 洞 3D 迷你高尔夫：风车、水池、冰面和搞怪球手"
         }
       },
       "categories": [
@@ -4502,9 +4502,9 @@
         "github": "MrGJones",
         "display_name": "Glenn Jones"
       },
-      "version": "1.3.1",
+      "version": "1.4.0",
       "published_at": "2026-12-02T09:25:09+00:00",
-      "updated_at": "2026-12-02T13:43:51+00:00",
+      "updated_at": "2026-12-03T09:35:16+00:00",
       "review": {
         "status": "approved"
       },
@@ -4513,10 +4513,10 @@
       "download": {
         "type": "deb",
         "package": "crazero-golf",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/crazero-golf_1.3.1_arm64.deb",
-        "md5": "47eeef52e4e9ff90d8daaf950d3f8809",
-        "sha256": "1f00e66c9af515bf1583665e5ad9a7c07ed89287f49cf6717b3b9363999414fd",
-        "size": 14590668
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/crazero-golf_1.4.0_arm64.deb",
+        "md5": "c1e389288edf054af385163771cbca7a",
+        "sha256": "831367020d5db8538c9881950dbb0cb2116709ba28f5b9f1f76ee58396f7234a",
+        "size": 8574870
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g",
       "permissions": {
