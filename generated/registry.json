@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T22:10:52+08:00",
+  "generated_at": "2026-12-03T23:09:13+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2089,9 +2089,9 @@
         "display_name": "Max Hayim",
         "github": "maxhayim"
       },
-      "version": "0.3.8",
+      "version": "0.3.9",
       "published_at": "2026-08-13T22:50:11+00:00",
-      "updated_at": "2026-12-03T13:10:26+00:00",
+      "updated_at": "2026-12-03T15:09:13+00:00",
       "review": {
         "status": "approved"
       },
@@ -2100,10 +2100,10 @@
       "download": {
         "type": "deb",
         "package": "cardmesh",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardmesh_0.3.8_arm64.deb",
-        "md5": "eb887b4af0e51461e84fbb4f838dc058",
-        "sha256": "185b8b59544ce8e0ce591cd85fee0059b99a2a2fb78d4a25dc9db4481a13f503",
-        "size": 11366116
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardmesh_0.3.9_arm64.deb",
+        "md5": "d38d3a4fe89057c33d624ded28b7fa84",
+        "sha256": "2f111ddf304973d17f57276804cd25030f527281ad990f4013d4ec0daea4ca12",
+        "size": 11398828
       },
       "depends": "libc6",
       "permissions": {
@@ -18057,9 +18057,9 @@
         "github": "sukoshi1507",
         "display_name": "sukoshi1507"
       },
-      "version": "1.2.5-rev1",
+      "version": "1.2.6-rev1",
       "published_at": "2026-11-27T09:39:47+00:00",
-      "updated_at": "2026-12-03T13:39:28+00:00",
+      "updated_at": "2026-12-03T15:09:13+00:00",
       "review": {
         "status": "approved"
       },
@@ -18068,10 +18068,10 @@
       "download": {
         "type": "deb",
         "package": "zerocart",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerocart_1.2.5-rev1_arm64.deb",
-        "md5": "19193f14d0e8e57ebd58eefacdf21697",
-        "sha256": "5deb833aa5a1bd880867204e83a8fd5bf35a0c62355b4f4b6bf9f568fe73c89f",
-        "size": 3068808
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerocart_1.2.6-rev1_arm64.deb",
+        "md5": "768df8a722e9e26f3180c127a847ba4a",
+        "sha256": "9f066436916ea1c18acfb42e3472589940f1d20e5660d3e04ece883ca9c138b7",
+        "size": 3069976
       },
       "depends": "fonts-noto-cjk, iproute2",
       "permissions": {

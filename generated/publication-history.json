@@ -194,9 +194,9 @@
     },
     "cardmesh": {
       "published_at": "2026-08-13T22:50:11+00:00",
-      "sha256": "185b8b59544ce8e0ce591cd85fee0059b99a2a2fb78d4a25dc9db4481a13f503",
-      "updated_at": "2026-12-03T13:10:26+00:00",
-      "version": "0.3.8"
+      "sha256": "2f111ddf304973d17f57276804cd25030f527281ad990f4013d4ec0daea4ca12",
+      "updated_at": "2026-12-03T15:09:13+00:00",
+      "version": "0.3.9"
     },
     "cardputer-mdx": {
       "published_at": "2026-11-30T08:00:12+00:00",
@@ -1826,9 +1826,9 @@
     },
     "zerocart": {
       "published_at": "2026-11-27T09:39:47+00:00",
-      "sha256": "5deb833aa5a1bd880867204e83a8fd5bf35a0c62355b4f4b6bf9f568fe73c89f",
-      "updated_at": "2026-12-03T13:39:28+00:00",
-      "version": "1.2.5-rev1"
+      "sha256": "9f066436916ea1c18acfb42e3472589940f1d20e5660d3e04ece883ca9c138b7",
+      "updated_at": "2026-12-03T15:09:13+00:00",
+      "version": "1.2.6-rev1"
     },
     "zerocast": {
       "published_at": "2026-11-27T07:59:34+00:00",
