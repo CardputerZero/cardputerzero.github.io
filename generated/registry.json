@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T21:39:28+08:00",
+  "generated_at": "2026-12-03T21:42:46+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -19059,9 +19059,9 @@
         "github": "sukoshi1507",
         "display_name": "sukoshi1507"
       },
-      "version": "0.2.3-rev1",
+      "version": "0.2.4-rev1",
       "published_at": "2026-12-01T08:05:58+00:00",
-      "updated_at": "2026-12-01T18:17:18+00:00",
+      "updated_at": "2026-12-03T13:42:46+00:00",
       "review": {
         "status": "approved"
       },
@@ -19070,10 +19070,10 @@
       "download": {
         "type": "deb",
         "package": "zeromount-cardputer",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeromount-cardputer_0.2.3-rev1_arm64.deb",
-        "md5": "1111cb77d5fd923bdf564a1db60c4d31",
-        "sha256": "1eab3623f842f3ee0459447718c61597f758fa104876481325068c11079187c7",
-        "size": 902600
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeromount-cardputer_0.2.4-rev1_arm64.deb",
+        "md5": "a08f0f39405ba2e96db13c1657d7b812",
+        "sha256": "fd4246b034f848fc6a0b2c600cb92cbe8705f274198b7a3ffd85b6b1d27ec75e",
+        "size": 902776
       },
       "depends": "fonts-noto-cjk, sudo, curl, kmod, mount, dosfstools, exfatprogs, xz-utils, bzip2",
       "permissions": {
