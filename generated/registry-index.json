@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T01:32:51+08:00",
+  "generated_at": "2026-12-04T02:26:37+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -19757,7 +19757,7 @@
       "share_code": "ZSAU",
       "title": "ZeroStream Audio",
       "summary": "Stream via AirPlay, DLNA or Bluetooth to a USB audio interface or AUX out",
-      "description": "Turns your CardputerZero into a wireless audio receiver for your music.\n\nSources\n- AirPlay: iPhone, iPad, Mac, iTunes / Apple Music on Windows\n- DLNA / UPnP: Windows \"Cast to Device\", Android apps such as BubbleUPnP, foobar2000, MusicBee\n- Bluetooth: pair any phone or PC (press K in the app to become visible for 3 minutes)\n- Spotify Connect: used automatically when librespot is installed\n\nOutputs\n- any class-compliant USB audio interface (Focusrite Scarlett / Clarett / Vocaster and others); plug it in and running streams move over instantly\n- the 3.5 mm AUX jack or the built-in speaker of the CardputerZero\n- Bluetooth speakers that are connected to the CardputerZero\n\nSeveral phones and PCs can be connected at the same time (e.g. Android on Bluetooth and an iPhone on AirPlay): the one that started playing last is shown and controlled, the others are paused, like on a multipoint speaker.\n\nQuality: Auto (default) watches dropouts, CPU and memory of the CardputerZero and switches to larger buffers by itself; High / Balanced / Stable can also be chosen by hand.\n\nThe app shows source, title and artist, sample rate and volume, controls play/pause and next/previous track, has a left/right test tone and keeps playing in the background after you leave it. English and German UI. Command line control over SSH: zerostream-audio status.",
+      "description": "Turns your CardputerZero into a wireless audio receiver for your music.\n\nSources\n- AirPlay: iPhone, iPad, Mac, iTunes / Apple Music on Windows\n- DLNA / UPnP: Windows \"Cast to Device\", Android apps such as BubbleUPnP, foobar2000, MusicBee\n- Bluetooth: pair any phone or PC (press K in the app to become visible for 3 minutes)\n- Spotify Connect: used automatically when librespot is installed\n- Google Cast / Chromecast is not supported (Android and Chrome only cast to Google-certified devices); Android phones use Bluetooth or a DLNA app\n\nOutputs\n- any class-compliant USB audio interface (Focusrite Scarlett / Clarett / Vocaster and others); plug it in and running streams move over instantly\n- the 3.5 mm AUX jack or the built-in speaker of the CardputerZero\n- Bluetooth speakers that are connected to the CardputerZero\n\nSeveral phones and PCs can be connected at the same time (e.g. Android on Bluetooth and an iPhone on AirPlay): the one that started playing last is shown and controlled, the others are paused, like on a multipoint speaker.\n\nQuality: Auto (default) watches dropouts, CPU and memory of the CardputerZero and switches to larger buffers by itself; High / Balanced / Stable can also be chosen by hand.\n\nThe app shows source, title and artist, sample rate and volume, controls play/pause and next/previous track, has a left/right test tone and keeps playing in the background after you leave it. An Info page shows codec and sample rate of the source, the output format, the buffers, lost or resent AirPlay packets and recent dropouts with their cause (Wi-Fi or device). English and German UI. Command line control over SSH: zerostream-audio status.",
       "locales": {
         "de": {
           "title": "ZeroStream Audio",
@@ -19793,9 +19793,9 @@
         "github": "Smudio",
         "display_name": "Smudio"
       },
-      "version": "1.0.1",
+      "version": "1.0.4",
       "published_at": "2026-12-03T10:05:07+00:00",
-      "updated_at": "2026-12-03T10:05:07+00:00",
+      "updated_at": "2026-12-03T18:26:37+00:00",
       "review": {
         "status": "approved"
       },
@@ -19804,10 +19804,10 @@
       "download": {
         "type": "deb",
         "package": "zerostream-audio",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerostream-audio_1.0.1_arm64.deb",
-        "md5": "82a23d9a1defd2f7f2eac1db9a1586b7",
-        "sha256": "0f4990724194a8f8024406a531fbc7ef475cc9a522a675e9bf89cbac2de54e93",
-        "size": 46408
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerostream-audio_1.0.4_arm64.deb",
+        "md5": "47e0766d503cea4886512abeeb6d9808",
+        "sha256": "c9556d1f2291c94bf2af79152cff1e216086e6278ef979250fad3ff4d5db0ba3",
+        "size": 52388
       },
       "depends": "python3, python3-pil, python3-numpy, python3-dbus, python3-gi, pulseaudio-utils, pipewire-pulse, wireplumber, shairport-sync, gmediarender, gstreamer1.0-pulseaudio, gstreamer1.0-plugins-good, gstreamer1.0-libav, avahi-daemon, bluez, libspa-0.2-bluetooth, iproute2, dbus-bin",
       "permissions": {

@@ -1982,9 +1982,9 @@
     },
     "zerostream-audio": {
       "published_at": "2026-12-03T10:05:07+00:00",
-      "sha256": "0f4990724194a8f8024406a531fbc7ef475cc9a522a675e9bf89cbac2de54e93",
-      "updated_at": "2026-12-03T10:05:07+00:00",
-      "version": "1.0.1"
+      "sha256": "c9556d1f2291c94bf2af79152cff1e216086e6278ef979250fad3ff4d5db0ba3",
+      "updated_at": "2026-12-03T18:26:37+00:00",
+      "version": "1.0.4"
     },
     "zerosub": {
       "published_at": "2026-11-18T10:26:42+00:00",
