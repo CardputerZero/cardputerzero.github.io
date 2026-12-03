@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T18:02:05+08:00",
+  "generated_at": "2026-12-03T18:05:07+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -19451,6 +19451,93 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosstv/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosstv/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosstv/screenshots/screenshot-4.png"
+      ]
+    },
+    {
+      "uuid": "0125854d-a7c7-5e3d-96de-74b3c178bbb5",
+      "share_code": "ZSAU",
+      "title": "ZeroStream Audio",
+      "summary": "Stream via AirPlay, DLNA or Bluetooth to a USB audio interface or AUX out",
+      "description": "Turns your CardputerZero into a wireless audio receiver for your music.\n\nSources\n- AirPlay: iPhone, iPad, Mac, iTunes / Apple Music on Windows\n- DLNA / UPnP: Windows \"Cast to Device\", Android apps such as BubbleUPnP, foobar2000, MusicBee\n- Bluetooth: pair any phone or PC (press K in the app to become visible for 3 minutes)\n- Spotify Connect: used automatically when librespot is installed\n\nOutputs\n- any class-compliant USB audio interface (Focusrite Scarlett / Clarett / Vocaster and others); plug it in and running streams move over instantly\n- the 3.5 mm AUX jack or the built-in speaker of the CardputerZero\n- Bluetooth speakers that are connected to the CardputerZero\n\nSeveral phones and PCs can be connected at the same time (e.g. Android on Bluetooth and an iPhone on AirPlay): the one that started playing last is shown and controlled, the others are paused, like on a multipoint speaker.\n\nQuality: Auto (default) watches dropouts, CPU and memory of the CardputerZero and switches to larger buffers by itself; High / Balanced / Stable can also be chosen by hand.\n\nThe app shows source, title and artist, sample rate and volume, controls play/pause and next/previous track, has a left/right test tone and keeps playing in the background after you leave it. English and German UI. Command line control over SSH: zerostream-audio status.",
+      "locales": {
+        "de": {
+          "title": "ZeroStream Audio",
+          "summary": "Musik per AirPlay, DLNA oder Bluetooth auf USB-Audio-Interface oder AUX"
+        },
+        "zh-CN": {
+          "title": "ZeroStream Audio",
+          "summary": "通过 AirPlay、DLNA 或蓝牙串流音乐到 USB 音频接口或 AUX 输出"
+        },
+        "ja": {
+          "title": "ZeroStream Audio",
+          "summary": "AirPlay・DLNA・Bluetooth で USB オーディオインターフェースや AUX に音楽をストリーミング"
+        }
+      },
+      "i18n": {
+        "de": {
+          "title": "ZeroStream Audio",
+          "summary": "Musik per AirPlay, DLNA oder Bluetooth auf USB-Audio-Interface oder AUX"
+        },
+        "zh-CN": {
+          "title": "ZeroStream Audio",
+          "summary": "通过 AirPlay、DLNA 或蓝牙串流音乐到 USB 音频接口或 AUX 输出"
+        },
+        "ja": {
+          "title": "ZeroStream Audio",
+          "summary": "AirPlay・DLNA・Bluetooth で USB オーディオインターフェースや AUX に音楽をストリーミング"
+        }
+      },
+      "categories": [
+        "Media"
+      ],
+      "author": {
+        "github": "Smudio",
+        "display_name": "Smudio"
+      },
+      "version": "1.0.1",
+      "published_at": "2026-12-03T10:05:07+00:00",
+      "updated_at": "2026-12-03T10:05:07+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "zerostream-audio",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerostream-audio_1.0.1_arm64.deb",
+        "md5": "82a23d9a1defd2f7f2eac1db9a1586b7",
+        "sha256": "0f4990724194a8f8024406a531fbc7ef475cc9a522a675e9bf89cbac2de54e93",
+        "size": 46408
+      },
+      "depends": "python3, python3-pil, python3-numpy, python3-dbus, python3-gi, pulseaudio-utils, pipewire-pulse, wireplumber, shairport-sync, gmediarender, gstreamer1.0-pulseaudio, gstreamer1.0-plugins-good, gstreamer1.0-libav, avahi-daemon, bluez, libspa-0.2-bluetooth, iproute2, dbus-bin",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": true,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerostream-audio/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerostream-audio/screenshots/01_player_airplay.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerostream-audio/screenshots/02_bluetooth.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerostream-audio/screenshots/03_aux_output.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerostream-audio/screenshots/04_settings.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerostream-audio/screenshots/05_connect.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerostream-audio/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerostream-audio/screenshots/01_player_airplay.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerostream-audio/screenshots/02_bluetooth.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerostream-audio/screenshots/03_aux_output.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerostream-audio/screenshots/04_settings.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerostream-audio/screenshots/05_connect.png"
       ]
     },
     {

@@ -1950,6 +1950,12 @@
       "updated_at": "2026-12-01T10:49:57+00:00",
       "version": "0.2.0"
     },
+    "zerostream-audio": {
+      "published_at": "2026-12-03T10:05:07+00:00",
+      "sha256": "0f4990724194a8f8024406a531fbc7ef475cc9a522a675e9bf89cbac2de54e93",
+      "updated_at": "2026-12-03T10:05:07+00:00",
+      "version": "1.0.1"
+    },
     "zerosub": {
       "published_at": "2026-11-18T10:26:42+00:00",
       "sha256": "5c6be85ac940c109881bb91ce42b237b0ccfba0529518655e03f6321eafd84ed",
