@@ -1082,9 +1082,9 @@
     },
     "netbridge": {
       "published_at": "2026-12-02T10:28:19+00:00",
-      "sha256": "6f2cc53c2fc565da16c6bef071bf64c47ca84ebf2918e92cf8d263f47a864ade",
-      "updated_at": "2026-12-02T10:28:19+00:00",
-      "version": "0.1.0-1"
+      "sha256": "8623e775240565da12968ce72a818b92b9f516884060c6319a8c26cf87af05ad",
+      "updated_at": "2026-12-03T17:32:51+00:00",
+      "version": "0.1.0-2"
     },
     "nethack-cz": {
       "published_at": "2026-12-01T10:54:06+00:00",
