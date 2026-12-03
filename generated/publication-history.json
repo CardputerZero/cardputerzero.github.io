@@ -402,6 +402,12 @@
       "updated_at": "2026-11-29T01:29:01+00:00",
       "version": "0.3.0"
     },
+    "cp0-services": {
+      "published_at": "2026-12-03T10:35:46+00:00",
+      "sha256": "1fc28ab1f018b1a76ef8a18d30eb3613f8b59378c99d2188dc15f3211717a6b8",
+      "updated_at": "2026-12-03T10:35:46+00:00",
+      "version": "0.2.3"
+    },
     "cp0-voicefx": {
       "published_at": "2026-12-03T10:28:35+00:00",
       "sha256": "bae1e0268765097e4314226a75bb81634c337cc54dd7b7bcbb8016f422c3fbdb",

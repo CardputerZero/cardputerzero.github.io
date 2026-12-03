@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T18:28:35+08:00",
+  "generated_at": "2026-12-03T18:35:46+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4337,6 +4337,63 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-screen-cast/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-screen-cast/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-screen-cast/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "3756a813-f3bd-5d93-8b71-e4676013dac6",
+      "share_code": "CZSV",
+      "title": "Services",
+      "summary": "Manage installed Cardputer Zero app services and autostart.",
+      "description": "Inspect and manage package-owned Cardputer Zero app services: state, PID, start, stop, restart and autostart. The UI runs as the launcher user. System actions use a validating helper and existing sudo authorization; an administrator may need to configure the documented local permission. The package installs no sudoers rule. Listing screenshots use demonstration data.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools"
+      ],
+      "author": {
+        "github": "BeatingLawrence",
+        "display_name": "BeatingLawrence"
+      },
+      "version": "0.2.3",
+      "published_at": "2026-12-03T10:35:46+00:00",
+      "updated_at": "2026-12-03T10:35:46+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/BeatingLawrence/cp0-services",
+      "download": {
+        "type": "deb",
+        "package": "cp0-services",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-services_0.2.3_all.deb",
+        "md5": "b2a17a55a6859bc0557846c069a34bc5",
+        "sha256": "1fc28ab1f018b1a76ef8a18d30eb3613f8b59378c99d2188dc15f3211717a6b8",
+        "size": 30662
+      },
+      "depends": "python3 (>= 3.9), python3-pil, python3-evdev, fonts-dejavu-core, systemd, sudo, dpkg",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-services/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-services/screenshots/list.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-services/screenshots/detail.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-services/screenshots/transitions.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-services/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-services/screenshots/list.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-services/screenshots/detail.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-services/screenshots/transitions.png"
       ]
     },
     {
