@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T21:10:26+08:00",
+  "generated_at": "2026-12-03T21:39:28+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -18057,9 +18057,9 @@
         "github": "sukoshi1507",
         "display_name": "sukoshi1507"
       },
-      "version": "1.2.4-rev1",
+      "version": "1.2.5-rev1",
       "published_at": "2026-11-27T09:39:47+00:00",
-      "updated_at": "2026-12-01T18:54:18+00:00",
+      "updated_at": "2026-12-03T13:39:28+00:00",
       "review": {
         "status": "approved"
       },
@@ -18068,10 +18068,10 @@
       "download": {
         "type": "deb",
         "package": "zerocart",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerocart_1.2.4-rev1_arm64.deb",
-        "md5": "514a0b8ec8f0a572ff642f8677570f9a",
-        "sha256": "a4d600b7c591cd1d9be5ffeefd391535cf9d13a484c14739779a503dbf42d71e",
-        "size": 3066044
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerocart_1.2.5-rev1_arm64.deb",
+        "md5": "19193f14d0e8e57ebd58eefacdf21697",
+        "sha256": "5deb833aa5a1bd880867204e83a8fd5bf35a0c62355b4f4b6bf9f568fe73c89f",
+        "size": 3068808
       },
       "depends": "fonts-noto-cjk, iproute2",
       "permissions": {
