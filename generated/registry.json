@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T08:25:40+08:00",
+  "generated_at": "2026-12-04T10:19:08+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -15477,6 +15477,60 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tic80-c0/screenshots/04-fire.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tic80-c0/screenshots/05-p3d.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tic80-c0/screenshots/06-car.png"
+      ]
+    },
+    {
+      "uuid": "c05fb1f6-af67-5afd-bd8e-6a1b213b1dbd",
+      "share_code": "TNHM",
+      "title": "TinyHermes",
+      "summary": "Command full Hermes from Cardputer zero",
+      "description": "TinyHermes is a native Rust client for the Hermes Remote Gateway, built for the Cardputer Zero's 320x170 panel and keyboard. It is a thin terminal for your own Hermes agent: one static binary, no Python, nothing to install.\r\n\r\n- First-run setup wizard on the panel: gateway hosts, SSH user, credential (keyless Tailscale SSH or a public key), remote hermes command, tailnet state, and a four-step live test. The defaults are neutral, so a fresh install is not pre-pointed at any particular machine.\r\n- Works under the launcher's sandbox out of the box: the client keeps its SSH key and known-hosts file in its own config directory, so a store install needs no Settings > Apps isolation switch.\r\n- Full agent sessions: streamed replies, reasoning, and tool calls kept to one row each, with failed tools shown in red\r\n- Resume: sessions are remembered on the device and reattached on launch; /resume lists the last 100 sessions with paging\r\n- /new /resume /setup /help /quit, and a status bar with the session marker, model and context usage\r\n\r\nKeys\r\n- Letters, digits and the symbol keys: edit the prompt\r\n- Shift: uppercase and the shifted symbols (!@#$%^&*()_+{}|:\"<>?~)\r\n- Enter: send\r\n- Backspace or Delete: delete\r\n- Up / Down: scroll the transcript one row\r\n- PageUp / PageDown, or fn+Up / fn+Down: scroll one screenful\r\n- Home / End, or fn+Left / fn+Right: jump to the oldest / newest row\r\n- Tab: toggle details; reasoning and tool rows are quiet by default\r\n- Esc (tap): clear the input\r\n- Esc (hold): quit\r\n- Ctrl+C: quit\r\n- 1-9 then Enter: pick an approval or clarify choice; typing text answers a clarify\r\n- Setup wizard: Enter goes on, Esc goes back, Up / Down edit the field or scroll the key, r re-checks the tailnet on the network screen\r\n- Error screen with an empty prompt: s opens setup\r\n\r\nRequires a Hermes Remote Gateway to connect to; the wizard configures the SSH tunnel and the WebSocket/JSON-RPC endpoint, then tests it end to end.\r\n\r\nTinyHermes is an independent, community-made project. It is not affiliated with, endorsed by, sponsored by or supported by Nous Research. \"Hermes\" and \"Hermes Agent\" are trademarks of Nous Research and are used here only to describe compatibility.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Development",
+        "AI"
+      ],
+      "author": {
+        "display_name": "pondycrane",
+        "github": "pondycrane"
+      },
+      "version": "0.1.0-1",
+      "published_at": "2026-12-04T02:19:08+00:00",
+      "updated_at": "2026-12-04T02:19:08+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/pondycrane/hermes-cardputer-zero",
+      "download": {
+        "type": "deb",
+        "package": "tinyhermes",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/tinyhermes_0.1.0-1_arm64.deb",
+        "md5": "0b8e360811bc1fecc3d473f60f69d49e",
+        "sha256": "0bd455c0c589b248a5e0fa7745276dc52f142e6f5a7b8d15f45a9e3d4b160ddc",
+        "size": 1782252
+      },
+      "depends": "",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tinyhermes/tinyhermes_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tinyhermes/screenshots/screenshot-0.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tinyhermes/tinyhermes_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tinyhermes/screenshots/screenshot-0.png"
       ]
     },
     {
