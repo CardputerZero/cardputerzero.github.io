@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T18:50:51+08:00",
+  "generated_at": "2026-12-04T18:59:43+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -14695,8 +14695,8 @@
       "uuid": "cf6c374c-4a1d-5522-a6c4-4c0066ffb692",
       "share_code": "STK0",
       "title": "StickZero",
-      "summary": "Tinywhoop drone simulator.",
-      "description": "I ported the Lua drone simulator StickTime to Rust for the CardputerZero which runs surprisingly well! I figured I should share the experience if anyone else is wanting to practice their flying with their CardputerZero. It should also work with goggles although I haven't tried yet. \r\nMainly built around using a BetaFPV Air75 II & Meteor75 Pro II with Lava II 580mAh/680mAh batteries and a RadioMaster Pocket or EdgeTX radio controller over USB/Bluetooth. It has some realism built in like prop wash, battery sag, etc. that is all customizable to some degree. \r\nI also added sounds, an analog video filter, IMU sensor support, HDMI support and graphics settings.\r\nFeel free to let me know if any issues, do a pull request or fork it on GitHub unless I might have already updated it!",
+      "summary": "Minimal native Rust 3D FPV quadcopter simulator for CardputerZero.",
+      "description": "StickZero is a lightweight, zero-dependency 3D FPV quadcopter simulator written in pure Rust for the M5Stack CardputerZero. Inspired by StickTime-Pi, it renders at 60 FPS with a two-pass 16-bit Z-buffer and 240 Hz 6-DOF quaternion physics.\r\nMajor Features:\r\n- Dual Display Support: Renders natively to the 320x170 ST7789v3 SPI LCD and Mini-HDMI external displays or FPV goggles (Wayland, DRM/KMS, or fbdev with live hotplug).\r\n- Realistic Tinywhoop Physics: Includes BetaFPV Air75 II (75mm) and Meteor75 Pro II (1S 75mm) presets, plus a real-unit Drone Tuning menu (Weight, Thrust, Air Drag, Rotor Grip, Motor Lag, Thr Mid/Expo, Lava II 580/680mAh packs, and Prop Wash).\r\n- Flight Modes & Rates: Supports ACRO, HORIZON, and ANGLE flight modes with customizable Betaflight Actual rates.\r\n- Betaflight OSD & Themes: Features a full Betaflight-style OSD with trailing stick overlay, post-flight stats, and Monokai or StickTime UI themes.\r\n- Tracks & Audio: Includes 4 distinct tracks and real-time synthesized tinywhoop audio.\r\n- Flexible Controls: Full USB-C and Bluetooth/BLE controller support with Stick Calibration and AUX Switch Binding wizards, plus built-in IMU tilt fallback and CardputerZero keyboard controls.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -14706,9 +14706,9 @@
         "display_name": "omghax",
         "github": "TacoDelPaco"
       },
-      "version": "0.1.15",
+      "version": "0.2.0",
       "published_at": "2026-11-23T12:41:14+00:00",
-      "updated_at": "2026-11-26T11:24:14+00:00",
+      "updated_at": "2026-12-04T10:59:43+00:00",
       "review": {
         "status": "approved"
       },
@@ -14717,10 +14717,10 @@
       "download": {
         "type": "deb",
         "package": "stickzero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/stickzero_0.1.15_arm64.deb",
-        "md5": "9aebc86c6c7bd1235faa07afdb58e904",
-        "sha256": "9bd751273a67f1da803ea896eb95aef992013f7298afc4bfeeb1ae30ca2684aa",
-        "size": 457836
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/stickzero_0.2.0_arm64.deb",
+        "md5": "6563438b0b068571e7203ba73b988e9f",
+        "sha256": "8008f6505d10dea5128e756cbd89d499f7f605980859220e978790d53cbe5329",
+        "size": 572336
       },
       "depends": "",
       "permissions": {

@@ -1472,9 +1472,9 @@
     },
     "stickzero": {
       "published_at": "2026-11-23T12:41:14+00:00",
-      "sha256": "9bd751273a67f1da803ea896eb95aef992013f7298afc4bfeeb1ae30ca2684aa",
-      "updated_at": "2026-11-26T11:24:14+00:00",
-      "version": "0.1.15"
+      "sha256": "8008f6505d10dea5128e756cbd89d499f7f605980859220e978790d53cbe5329",
+      "updated_at": "2026-12-04T10:59:43+00:00",
+      "version": "0.2.0"
     },
     "strawberry-video-player": {
       "published_at": "2026-11-23T07:57:27+00:00",
