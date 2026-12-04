@@ -2060,9 +2060,9 @@
     },
     "zrterm": {
       "published_at": "2026-12-01T07:54:20+00:00",
-      "sha256": "69083df8b613122f39cf3bdcff6ad11ac7076f8d57c3ea512a803d7a0980e591",
-      "updated_at": "2026-12-01T07:54:20+00:00",
-      "version": "1.0"
+      "sha256": "c8de8f8260fd3900cf9f05a5da0d758f19cfc11a7da1fdded0a85cda4d755f73",
+      "updated_at": "2026-12-04T07:29:54+00:00",
+      "version": "1.1"
     },
     "zsynth": {
       "published_at": "2026-11-19T11:49:42+00:00",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T15:08:40+08:00",
+  "generated_at": "2026-12-04T15:29:54+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -20694,29 +20694,29 @@
       "share_code": "ZRTM",
       "title": "ZRTerm",
       "summary": "80x25 terminal with AUTO cursor-following and MAN viewport panning",
-      "description": "ZRTerm is a native Linux terminal for Cardputer Zero. An 80-column by 25-row virtual terminal is larger than the LCD, so the screen shows a movable 53x16 or 40x12 viewport. Fn+Q switches automatic and manual scrolling of the viewport. In AUTO, the viewport follows the terminal cursor; Fn+W/A/S/D pans up/left/down/right and switches to MAN. The status line is blue for AUTO and amber for MAN.\n\nFn+I/U selects 40x12/53x16. Fn+F/Z/X/C sends arrow keys; Ctrl+C works normally. Esc goes to the terminal; hold it for 3 seconds to exit (countdown and progress bar after 1 second; release cancels). Fn+Esc exits immediately. Commands can use the network.\n\nDisplays Latin, Japanese and Chinese characters. No IME, scrollback, tabs or copy/paste. As a bonus, Rogue is playable to some extent (install separately: sudo apt install bsdgames-nonfree).",
+      "description": "ZRTerm is a native Linux terminal for Cardputer Zero. An 80-column by 25-row virtual terminal can be viewed through a movable 53x16 or 40x12 viewport, or as a tiny 80x25 overview. Fn+Q switches automatic and manual scrolling of the viewport. In AUTO, the viewport follows the terminal cursor; Fn+W/A/S/D pans up/left/down/right and switches to MAN. The status line is blue for AUTO and amber for MAN.\n\nFn+I/U enlarges/reduces text through 80x25, 53x16 and 40x12. In viewport modes, Shift+Fn+W/A/S/D jumps to the top/left/bottom/right edge. Fn+H shows key help. Fn+F/Z/X/C sends arrow keys; Ctrl+C works normally. Outside help, Esc goes to the terminal; hold it for 3 seconds to exit (countdown and progress bar after 1 second; release cancels). Fn+Esc exits immediately. Commands can use the network.\n\nDisplays Latin, Japanese and Chinese characters. No IME, scrollback, tabs or copy/paste. As a bonus, Rogue is playable to some extent (install separately: sudo apt install bsdgames-nonfree).",
       "locales": {
         "ja": {
           "title": "ZRTerm",
           "summary": "80×25の仮想端末を、自動追従・手動スクロールで使うターミナル",
-          "description": "ZRTermはCardputer Zero向けのネイティブLinuxターミナルです。80列×25行の仮想端末画面のうち、53×16または40×12の範囲を表示します。Fn+Qで表示窓の自動スクロールと手動スクロールを切り替えます。AUTOでは端末カーソルに自動追従し、Fn+W/A/S/Dで上／左／下／右へ手動移動するとMANになります。ステータス色はAUTOが水色、MANがオレンジです。\n\nFn+I/Uで40×12／53×16を選択します。Fn+F/Z/X/Cは方向キー、Ctrl+Cは通常の端末入力です。Escは端末へ送られ、3秒長押しで終了します（1秒後に残り時間とバーを表示、離すと取消）。Fn+Escで即時終了もできます。コマンドからネットワークを使用できます。\n\n欧文・日本語・中国語を表示できます。IME、スクロールバック、タブ、コピー・貼り付けは未対応です。おまけにRogueもある程度遊べます（別途 sudo apt install bsdgames-nonfree で導入）。"
+          "description": "ZRTermはCardputer Zero向けのネイティブLinuxターミナルです。80列×25行の仮想端末を、53×16または40×12の表示窓、あるいは小さな文字の80×25全体表示で使用できます。Fn+Qで表示窓の自動スクロールと手動スクロールを切り替えます。AUTOでは端末カーソルに自動追従し、Fn+W/A/S/Dで上／左／下／右へ手動移動するとMANになります。ステータス色はAUTOが水色、MANがオレンジです。\n\nFn+I/Uで文字サイズを80×25・53×16・40×12の順に拡大／縮小します。53×16／40×12ではShift+Fn+W/A/S/Dで表示窓を上／左／下／右端へ移動できます。Fn+Hでキー操作ヘルプを表示します。Fn+F/Z/X/Cは方向キー、Ctrl+Cは通常の端末入力です。ヘルプ以外ではEscは端末へ送られ、3秒長押しで終了します（1秒後に残り時間とバーを表示、離すと取消）。Fn+Escで即時終了もできます。コマンドからネットワークを使用できます。\n\n欧文・日本語・中国語を表示できます。IME、スクロールバック、タブ、コピー・貼り付けは未対応です。おまけにRogueもある程度遊べます（別途 sudo apt install bsdgames-nonfree で導入）。"
         },
         "zh-CN": {
           "title": "ZRTerm",
           "summary": "80×25虚拟终端，可切换自动跟随与手动滚动视窗",
-          "description": "ZRTerm是面向Cardputer Zero的原生Linux终端。在80列×25行的虚拟终端画面中，屏幕显示53×16或40×12的可移动视窗。Fn+Q切换视窗的自动滚动与手动滚动。AUTO自动跟随终端光标；Fn+W/A/S/D向上／左／下／右移动视窗并切换至MAN。状态栏中AUTO为蓝色，MAN为橙色。\n\nFn+I/U选择40×12／53×16。Fn+F/Z/X/C发送方向键，Ctrl+C保持正常终端输入。Esc发送给终端，按住3秒退出（1秒后显示倒计时和进度条，松开可取消）。Fn+Esc立即退出。命令可访问网络。\n\n可显示拉丁文字、日文和中文。尚不支持输入法、回滚、标签页或复制粘贴。此外，Rogue也能在一定程度上游玩（需另行安装：sudo apt install bsdgames-nonfree）。"
+          "description": "ZRTerm是面向Cardputer Zero的原生Linux终端。80列×25行的虚拟终端可通过53×16或40×12的可移动视窗查看，也可使用微小文字的80×25全屏总览。Fn+Q切换视窗的自动滚动与手动滚动。AUTO自动跟随终端光标；Fn+W/A/S/D向上／左／下／右移动视窗并切换至MAN。状态栏中AUTO为蓝色，MAN为橙色。\n\nFn+I/U按80×25、53×16和40×12的顺序放大／缩小文字。在53×16／40×12模式下，Shift+Fn+W/A/S/D将视窗移到上／左／下／右边缘。Fn+H显示按键帮助。Fn+F/Z/X/C发送方向键，Ctrl+C保持正常终端输入。帮助以外的Esc发送给终端，按住3秒退出（1秒后显示倒计时和进度条，松开可取消）。Fn+Esc立即退出。命令可访问网络。\n\n可显示拉丁文字、日文和中文。尚不支持输入法、回滚、标签页或复制粘贴。此外，Rogue也能在一定程度上游玩（需另行安装：sudo apt install bsdgames-nonfree）。"
         }
       },
       "i18n": {
         "ja": {
           "title": "ZRTerm",
           "summary": "80×25の仮想端末を、自動追従・手動スクロールで使うターミナル",
-          "description": "ZRTermはCardputer Zero向けのネイティブLinuxターミナルです。80列×25行の仮想端末画面のうち、53×16または40×12の範囲を表示します。Fn+Qで表示窓の自動スクロールと手動スクロールを切り替えます。AUTOでは端末カーソルに自動追従し、Fn+W/A/S/Dで上／左／下／右へ手動移動するとMANになります。ステータス色はAUTOが水色、MANがオレンジです。\n\nFn+I/Uで40×12／53×16を選択します。Fn+F/Z/X/Cは方向キー、Ctrl+Cは通常の端末入力です。Escは端末へ送られ、3秒長押しで終了します（1秒後に残り時間とバーを表示、離すと取消）。Fn+Escで即時終了もできます。コマンドからネットワークを使用できます。\n\n欧文・日本語・中国語を表示できます。IME、スクロールバック、タブ、コピー・貼り付けは未対応です。おまけにRogueもある程度遊べます（別途 sudo apt install bsdgames-nonfree で導入）。"
+          "description": "ZRTermはCardputer Zero向けのネイティブLinuxターミナルです。80列×25行の仮想端末を、53×16または40×12の表示窓、あるいは小さな文字の80×25全体表示で使用できます。Fn+Qで表示窓の自動スクロールと手動スクロールを切り替えます。AUTOでは端末カーソルに自動追従し、Fn+W/A/S/Dで上／左／下／右へ手動移動するとMANになります。ステータス色はAUTOが水色、MANがオレンジです。\n\nFn+I/Uで文字サイズを80×25・53×16・40×12の順に拡大／縮小します。53×16／40×12ではShift+Fn+W/A/S/Dで表示窓を上／左／下／右端へ移動できます。Fn+Hでキー操作ヘルプを表示します。Fn+F/Z/X/Cは方向キー、Ctrl+Cは通常の端末入力です。ヘルプ以外ではEscは端末へ送られ、3秒長押しで終了します（1秒後に残り時間とバーを表示、離すと取消）。Fn+Escで即時終了もできます。コマンドからネットワークを使用できます。\n\n欧文・日本語・中国語を表示できます。IME、スクロールバック、タブ、コピー・貼り付けは未対応です。おまけにRogueもある程度遊べます（別途 sudo apt install bsdgames-nonfree で導入）。"
         },
         "zh-CN": {
           "title": "ZRTerm",
           "summary": "80×25虚拟终端，可切换自动跟随与手动滚动视窗",
-          "description": "ZRTerm是面向Cardputer Zero的原生Linux终端。在80列×25行的虚拟终端画面中，屏幕显示53×16或40×12的可移动视窗。Fn+Q切换视窗的自动滚动与手动滚动。AUTO自动跟随终端光标；Fn+W/A/S/D向上／左／下／右移动视窗并切换至MAN。状态栏中AUTO为蓝色，MAN为橙色。\n\nFn+I/U选择40×12／53×16。Fn+F/Z/X/C发送方向键，Ctrl+C保持正常终端输入。Esc发送给终端，按住3秒退出（1秒后显示倒计时和进度条，松开可取消）。Fn+Esc立即退出。命令可访问网络。\n\n可显示拉丁文字、日文和中文。尚不支持输入法、回滚、标签页或复制粘贴。此外，Rogue也能在一定程度上游玩（需另行安装：sudo apt install bsdgames-nonfree）。"
+          "description": "ZRTerm是面向Cardputer Zero的原生Linux终端。80列×25行的虚拟终端可通过53×16或40×12的可移动视窗查看，也可使用微小文字的80×25全屏总览。Fn+Q切换视窗的自动滚动与手动滚动。AUTO自动跟随终端光标；Fn+W/A/S/D向上／左／下／右移动视窗并切换至MAN。状态栏中AUTO为蓝色，MAN为橙色。\n\nFn+I/U按80×25、53×16和40×12的顺序放大／缩小文字。在53×16／40×12模式下，Shift+Fn+W/A/S/D将视窗移到上／左／下／右边缘。Fn+H显示按键帮助。Fn+F/Z/X/C发送方向键，Ctrl+C保持正常终端输入。帮助以外的Esc发送给终端，按住3秒退出（1秒后显示倒计时和进度条，松开可取消）。Fn+Esc立即退出。命令可访问网络。\n\n可显示拉丁文字、日文和中文。尚不支持输入法、回滚、标签页或复制粘贴。此外，Rogue也能在一定程度上游玩（需另行安装：sudo apt install bsdgames-nonfree）。"
         }
       },
       "categories": [
@@ -20727,9 +20727,9 @@
         "github": "nyasu3w2022-auto",
         "display_name": "nyasu3w2022-auto"
       },
-      "version": "1.0",
+      "version": "1.1",
       "published_at": "2026-12-01T07:54:20+00:00",
-      "updated_at": "2026-12-01T07:54:20+00:00",
+      "updated_at": "2026-12-04T07:29:54+00:00",
       "review": {
         "status": "approved"
       },
@@ -20738,10 +20738,10 @@
       "download": {
         "type": "deb",
         "package": "zrterm",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zrterm_1.0_arm64.deb",
-        "md5": "f3088405c3bcdccb2648fd7bd9dc6b46",
-        "sha256": "69083df8b613122f39cf3bdcff6ad11ac7076f8d57c3ea512a803d7a0980e591",
-        "size": 1823842
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zrterm_1.1_arm64.deb",
+        "md5": "dd3d0c867c404a41ecd153dbf3f5461f",
+        "sha256": "c8de8f8260fd3900cf9f05a5da0d758f19cfc11a7da1fdded0a85cda4d755f73",
+        "size": 1892440
       },
       "depends": "ncurses-term, libc6 (>= 2.38), libstdc++6 (>= 13.2), libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g",
       "permissions": {
@@ -20761,8 +20761,8 @@
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zrterm/screenshots/terminal-53x16-man.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zrterm/screenshots/terminal-40x12.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zrterm/screenshots/terminal-japanese-53x16.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zrterm/screenshots/terminal-japanese-trial-large.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zrterm/screenshots/terminal-exit-countdown.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zrterm/screenshots/terminal-80x25.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zrterm/screenshots/terminal-help.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zrterm/zrterm.png",
@@ -20771,8 +20771,8 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zrterm/screenshots/terminal-53x16-man.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zrterm/screenshots/terminal-40x12.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zrterm/screenshots/terminal-japanese-53x16.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zrterm/screenshots/terminal-japanese-trial-large.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zrterm/screenshots/terminal-exit-countdown.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zrterm/screenshots/terminal-80x25.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zrterm/screenshots/terminal-help.png"
       ]
     },
     {
