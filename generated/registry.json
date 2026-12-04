@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T10:19:08+08:00",
+  "generated_at": "2026-12-04T10:45:35+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -18021,9 +18021,9 @@
         "display_name": "Ramchand",
         "github": "kakashi2018"
       },
-      "version": "1.9.13",
+      "version": "2.0.0",
       "published_at": "2026-11-16T14:19:08+00:00",
-      "updated_at": "2026-12-01T14:28:32+00:00",
+      "updated_at": "2026-12-04T02:45:35+00:00",
       "review": {
         "status": "approved"
       },
@@ -18032,12 +18032,12 @@
       "download": {
         "type": "deb",
         "package": "zeroamp",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroamp_1.9.13_all.deb",
-        "md5": "32affa36bf52ccf1d9813323a1f7fe15",
-        "sha256": "9e82de5b091dbfa3a6c89e1a4f0cb8fa5318d9bc053f96e5135b64309751351e",
-        "size": 46844
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroamp_2.0.0_all.deb",
+        "md5": "c88eaf70a0b75f373c0cd511e9d1b2be",
+        "sha256": "2eb2418925c0eb2d259d8edd264643a56d0702f49c09759521f335ffca90f43f",
+        "size": 51704
       },
-      "depends": "python3, python3-pil, python3-numpy, mpv, ffmpeg, pulseaudio-utils",
+      "depends": "python3, python3-pil, python3-numpy, ca-certificates, mpv, ffmpeg, pulseaudio-utils",
       "permissions": {
         "additional_hardware": false,
         "background_service": false,

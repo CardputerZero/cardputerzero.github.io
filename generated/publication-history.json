@@ -1826,9 +1826,9 @@
     },
     "zeroamp": {
       "published_at": "2026-11-16T14:19:08+00:00",
-      "sha256": "9e82de5b091dbfa3a6c89e1a4f0cb8fa5318d9bc053f96e5135b64309751351e",
-      "updated_at": "2026-12-01T14:28:32+00:00",
-      "version": "1.9.13"
+      "sha256": "2eb2418925c0eb2d259d8edd264643a56d0702f49c09759521f335ffca90f43f",
+      "updated_at": "2026-12-04T02:45:35+00:00",
+      "version": "2.0.0"
     },
     "zerocart": {
       "published_at": "2026-11-27T09:39:47+00:00",
