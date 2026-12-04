@@ -1586,9 +1586,9 @@
     },
     "updoit-for-cardputer-zero": {
       "published_at": "2026-11-23T07:09:35+00:00",
-      "sha256": "8a82b58d7ec49d1bae0f569c68563047eb52235f5610694ab5c09169687d4d8c",
-      "updated_at": "2026-11-29T18:41:00+00:00",
-      "version": "0.3.1"
+      "sha256": "d4f681793288af45c979ce8c39efe458cf90b406b0e4b1f7e79d34951b17d88d",
+      "updated_at": "2026-12-04T02:48:45+00:00",
+      "version": "0.3.2"
     },
     "urc": {
       "published_at": "2026-11-27T08:59:37+00:00",

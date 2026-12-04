@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T10:45:35+08:00",
+  "generated_at": "2026-12-04T10:48:45+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -15876,9 +15876,9 @@
         "github": "Sudrien",
         "display_name": "Sudrien"
       },
-      "version": "0.3.1",
+      "version": "0.3.2",
       "published_at": "2026-11-23T07:09:35+00:00",
-      "updated_at": "2026-11-29T18:41:00+00:00",
+      "updated_at": "2026-12-04T02:48:45+00:00",
       "review": {
         "status": "approved"
       },
@@ -15887,10 +15887,10 @@
       "download": {
         "type": "deb",
         "package": "updoit-for-cardputer-zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/updoit-for-cardputer-zero_0.3.1_arm64.deb",
-        "md5": "49d4a30242f13ad852f2a1933a199f92",
-        "sha256": "8a82b58d7ec49d1bae0f569c68563047eb52235f5610694ab5c09169687d4d8c",
-        "size": 2751392
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/updoit-for-cardputer-zero_0.3.2_arm64.deb",
+        "md5": "4b06ebf7b72d223b19406a0bf15481d6",
+        "sha256": "d4f681793288af45c979ce8c39efe458cf90b406b0e4b1f7e79d34951b17d88d",
+        "size": 2751938
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, apt, aria2, sudo, adduser",
       "permissions": {
