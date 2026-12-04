@@ -1742,9 +1742,9 @@
     },
     "zero-imx": {
       "published_at": "2026-11-27T09:29:41+00:00",
-      "sha256": "c1c7c69dcca8119cb179053494c23c2402f75a281e9f22e2aa8bfca96772fd3b",
-      "updated_at": "2026-12-04T10:50:51+00:00",
-      "version": "0.12.6"
+      "sha256": "3b5e52b7eef6bdc481f3aec6a518461bb76d1db53c03601935b8fbdeb008cd94",
+      "updated_at": "2026-12-04T23:03:51+00:00",
+      "version": "0.12.7"
     },
     "zero-music": {
       "published_at": "2026-11-08T08:19:24+00:00",
