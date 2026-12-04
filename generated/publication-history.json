@@ -2030,9 +2030,9 @@
     },
     "zerotube": {
       "published_at": "2026-11-27T08:44:47+00:00",
-      "sha256": "f582a6e25a62ce2a6f12d254da0145d5e20a7c1cb79b7776fb59be5a599b157d",
-      "updated_at": "2026-12-02T12:39:54+00:00",
-      "version": "0.1.7-m5stack1"
+      "sha256": "8eeee598384c1faf62b7d12200584dfb12423a39751a585a0cd2971f95babd46",
+      "updated_at": "2026-12-04T03:15:40+00:00",
+      "version": "0.1.8-m5stack1"
     },
     "zerotvbgone": {
       "published_at": "2026-11-18T06:57:07+00:00",
