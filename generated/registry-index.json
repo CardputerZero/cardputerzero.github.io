@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T18:59:43+08:00",
+  "generated_at": "2026-12-04T20:28:56+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -540,9 +540,9 @@
         "github": "nikeon6",
         "display_name": "nikeon6"
       },
-      "version": "0.2.1",
+      "version": "0.2.2",
       "published_at": "2026-12-02T09:10:22+00:00",
-      "updated_at": "2026-12-03T23:55:55+00:00",
+      "updated_at": "2026-12-04T12:28:56+00:00",
       "review": {
         "status": "approved"
       },
@@ -551,10 +551,10 @@
       "download": {
         "type": "deb",
         "package": "airkeys-zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/airkeys-zero_0.2.1_all.deb",
-        "md5": "9ed03e4154648ede0915ca732f58d880",
-        "sha256": "6c2385bfd7fcd0edfbaeee6e4a632980f89d16f28bdbaf4ffa2a10222e35cc24",
-        "size": 140252
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/airkeys-zero_0.2.2_all.deb",
+        "md5": "5f03ca0de2ca90fc9f774f273a817134",
+        "sha256": "1e07c8f761a834aa23609b683441be0543bb4348c78f9e5948384ba07b6b898e",
+        "size": 146764
       },
       "depends": "python3 (>= 3.11), python3-dbus, python3-gi, python3-pil, python3-numpy, bluez, fonts-dejavu-core, systemd",
       "permissions": {
