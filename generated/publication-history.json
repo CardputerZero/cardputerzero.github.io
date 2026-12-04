@@ -1442,9 +1442,9 @@
     },
     "sondechase": {
       "published_at": "2026-11-19T12:04:28+00:00",
-      "sha256": "c3d8811d574aef98b0adbc37419338501a8f5b240895eb38f699307a6c0ffdd7",
-      "updated_at": "2026-11-21T13:02:42+00:00",
-      "version": "0.8.0-rev1"
+      "sha256": "c4a57eb8500435970567f49199da00498b715787eaf4a0203bf289df186ca461",
+      "updated_at": "2026-12-04T07:08:40+00:00",
+      "version": "0.9.0-rev1"
     },
     "sonic-r-zero": {
       "published_at": "2026-11-27T07:56:15+00:00",
