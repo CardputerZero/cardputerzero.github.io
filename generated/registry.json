@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T07:03:51+08:00",
+  "generated_at": "2026-12-05T08:09:04+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9159,9 +9159,9 @@
         "display_name": "kvx17",
         "github": "kvx17"
       },
-      "version": "0.1.0-rev12",
+      "version": "0.1.0-rev13",
       "published_at": "2026-11-19T13:24:54+00:00",
-      "updated_at": "2026-11-30T21:01:19+00:00",
+      "updated_at": "2026-12-05T00:09:04+00:00",
       "review": {
         "status": "approved"
       },
@@ -9170,12 +9170,12 @@
       "download": {
         "type": "deb",
         "package": "kvxputerzero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/kvxputerzero_0.1.0-rev12_arm64.deb",
-        "md5": "d399eb6bfadd57f657913c5020ba7ebd",
-        "sha256": "025318fbd60644daf584367117c3d4dae77dc2e3b79507eb8b969a1d94d35d59",
-        "size": 6623122
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/kvxputerzero_0.1.0-rev13_arm64.deb",
+        "md5": "6b570f48e2ec5c29613ed7fe95897c10",
+        "sha256": "5ed1ab49c3166d7b997722e953264ed5ba2dbbbada2184c48aa4adf24eb3647a",
+        "size": 7079442
       },
-      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, iw, iproute2, libcap2-bin, libbluetooth3",
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, iw, iproute2, libcap2-bin, libbluetooth3, dosfstools, mtools",
       "permissions": {
         "additional_hardware": false,
         "background_service": false,
