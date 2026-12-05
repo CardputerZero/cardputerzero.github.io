@@ -104,9 +104,9 @@
     },
     "battleship": {
       "published_at": "2026-07-15T07:52:55+00:00",
-      "sha256": "8ffbfd7f3a0dea7f55d48b0bcea4ec89d9f328bd0c74c2814193532207c938f2",
-      "updated_at": "2026-11-28T07:36:30+00:00",
-      "version": "1.1.0-1"
+      "sha256": "a940221e0a76ab8e8a06067a4ec6c5595c3a661beb7456276048d1e43b78c8c9",
+      "updated_at": "2026-12-05T07:09:39+00:00",
+      "version": "1.2.0-1"
     },
     "beamhound": {
       "published_at": "2026-11-23T12:08:14+00:00",
