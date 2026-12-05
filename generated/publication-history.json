@@ -1688,9 +1688,9 @@
     },
     "worldradioapp": {
       "published_at": "2026-12-01T02:35:39+00:00",
-      "sha256": "e4a09a8a4a9eb57b8af2b5fc73ea793483799a841884fdf7a72232e368b63a5c",
-      "updated_at": "2026-12-01T02:35:39+00:00",
-      "version": "1.0.0-rev1"
+      "sha256": "3201b6911f2fb21870fe3ff60f1042452c5b741772050f59d6f528b737845c98",
+      "updated_at": "2026-12-05T13:48:56+00:00",
+      "version": "1.1.0-rev1"
     },
     "wx-radar": {
       "published_at": "2026-12-01T08:20:32+00:00",
