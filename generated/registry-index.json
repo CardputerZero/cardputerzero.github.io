@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T04:26:42+08:00",
+  "generated_at": "2026-12-06T05:33:56+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1695,9 +1695,9 @@
         "github": "oumike",
         "display_name": "oumike"
       },
-      "version": "6.15.1",
+      "version": "6.15.2",
       "published_at": "2026-11-19T09:58:01+00:00",
-      "updated_at": "2026-12-04T00:25:40+00:00",
+      "updated_at": "2026-12-05T21:33:56+00:00",
       "review": {
         "status": "approved"
       },
@@ -1706,10 +1706,10 @@
       "download": {
         "type": "deb",
         "package": "camillia",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/camillia_6.15.1_arm64.deb",
-        "md5": "48290e3c1c7d5668345992386e5dbe13",
-        "sha256": "79b4c1205ab26192fc101a2d7233d0fde706d278b7009d7093febf595611d96b",
-        "size": 76629218
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/camillia_6.15.2_arm64.deb",
+        "md5": "a4a66fa0b687d02ee223d411b5bc556e",
+        "sha256": "bf6a8a51cfd74bde43ba0452392eeab7db3e542499e1a052ac49893b5a5fb2c5",
+        "size": 76628414
       },
       "depends": "libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsdl2-2.0-0 (>= 2.0.12), libstdc++6 (>= 12)",
       "permissions": {
