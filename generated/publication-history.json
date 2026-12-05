@@ -656,9 +656,9 @@
     },
     "filmbox": {
       "published_at": "2026-11-26T10:00:36+00:00",
-      "sha256": "dd004baf02ffe0a0b7ec57e3e3b0fe47bf7adb37e35bbfcaccfa5a0950f861e6",
-      "updated_at": "2026-11-27T04:50:08+00:00",
-      "version": "0.9.1"
+      "sha256": "9df2f5c0b3a8d6fd3726ebaf3b4632c61a4b4b4ad706eba13708dbe2b7a61f81",
+      "updated_at": "2026-12-05T02:35:43+00:00",
+      "version": "1.0.0"
     },
     "five": {
       "published_at": "2026-11-13T16:34:24+00:00",
