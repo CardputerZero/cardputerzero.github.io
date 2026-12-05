@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T10:35:43+08:00",
+  "generated_at": "2026-12-05T13:59:33+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -6864,9 +6864,9 @@
         "github": "DD-HIBIKI",
         "display_name": "HIBIKI"
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "published_at": "2026-11-26T10:00:36+00:00",
-      "updated_at": "2026-12-05T02:35:43+00:00",
+      "updated_at": "2026-12-05T05:59:33+00:00",
       "review": {
         "status": "approved"
       },
@@ -6875,10 +6875,10 @@
       "download": {
         "type": "deb",
         "package": "filmbox",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/filmbox_1.0.0_arm64.deb",
-        "md5": "39cefda881141fd6fd3710093718d299",
-        "sha256": "9df2f5c0b3a8d6fd3726ebaf3b4632c61a4b4b4ad706eba13708dbe2b7a61f81",
-        "size": 868252
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/filmbox_1.0.1_arm64.deb",
+        "md5": "e0d0d787a89e90ec1636e876937d51dd",
+        "sha256": "3f5d79b4f77482f970d130fe49ac89386c858a3991a4e41d5ed79c2cac7af301",
+        "size": 883032
       },
       "depends": "libcamera0.8 | libcamera0.7 | libcamera0.6 | libcamera0.5 | libcamera0.4 | libcamera0.3, libturbojpeg0, libegl1, libgles2, alsa-utils, ffmpeg",
       "permissions": {
