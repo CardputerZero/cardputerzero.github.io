@@ -1718,9 +1718,9 @@
     },
     "z-pet": {
       "published_at": "2026-11-27T09:22:12+00:00",
-      "sha256": "cae92e1237b5eaca002edbf251481f426e4618369adf4dc684be474d42623fa0",
-      "updated_at": "2026-11-27T17:37:53+00:00",
-      "version": "1.0.1-1"
+      "sha256": "e99d3dbaa3c62fe7c5c0ffeae97b5658b0c833921e1c2e7d007300965acbebb5",
+      "updated_at": "2026-12-05T20:26:42+00:00",
+      "version": "1.0.2-1"
     },
     "zeno-runner": {
       "published_at": "2026-08-06T05:00:37+00:00",
