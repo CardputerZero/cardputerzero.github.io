@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T05:56:26+08:00",
+  "generated_at": "2026-12-07T07:34:39+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1412,7 +1412,7 @@
       "share_code": "BLKL",
       "title": "BlackLight",
       "summary": "Control your CPZ from any browser: store, remote screen, files, chat",
-      "description": "BlackLight turns your phone or PC into a companion for the CardputerZero: it runs in any browser, with nothing to install on the phone or PC. Open BlackLight on the CPZ and scan the QR code.\r\n\r\n- Store: browse the official catalogue with screenshots, categories, search, trending and most installed apps, and install or update with one tap. You can also install a .deb file from your phone or PC, and BlackLight warns you before installing an app that needs a camera the CPZ doesn't have\r\n- Remote screen: see the CPZ screen live (about 25 fps measured on home Wi-Fi in a worst-case test), with sharp upscaling, sound from the CPZ speaker, a full replica of the CPZ keyboard (or type on your PC keyboard), \"Paste text\" to type text or code from your phone straight onto the CPZ, plus screenshots and video recording that you can save on your phone or PC, on the CPZ, or both\r\n- Terminal: a real shell on the CPZ from your phone or PC, like SSH, with copyable output and the keys phones lack (Esc, Tab, Ctrl, arrows). Off by default\r\n- Chat: URC rooms and private messages in a Discord-style view, with /msg, /r, /profile and /clear (installs URC if you don't have it)\r\n- Files: upload and download files to and from the CPZ\r\n- Live logs, Wi-Fi, battery, CPU, memory and power controls\r\n- 9 languages, follows your phone or PC language, light and dark themes\r\n\r\nEverything stays on your local network: the CPZ runs a small Python server (standard library only) as your user, never as root. Installing apps, changing Wi-Fi and power actions ask for your CPZ password through the normal sudo; it is kept in memory for 10 minutes and never saved. The terminal gives full access to the CPZ as your user, so it stays off until you turn it on in More > Terminal.\r\n\r\nWHAT'S NEW\r\n\r\n0.6.0\r\n- New: install a .deb from your phone or PC (Installed tab > Install .deb). BlackLight checks the file, shows its name, version and author, and asks you to confirm. Only install files you trust\r\n- New: record the CPZ screen as a video (Screen tab > Record), with the CPZ sound if it is on. Screenshots and recordings can be saved on this device, on the CPZ, or both\r\n- New: installing an app that needs a camera on a CPZ without one now warns you first\r\n0.5.4\r\n- Security: too many wrong pairing tokens block that address for 2 minutes, and requests coming from other websites are refused\r\n\r\n0.5.3\r\n- New: Terminal (More > Terminal). A real shell on the CPZ with copy/select/paste, a key row for Esc, Tab, Ctrl and arrows, adjustable text size, and sessions that survive your phone going to sleep. Off by default and asks before enabling\r\n- New: Paste text (Screen tab). Paste text or code on your phone and BlackLight types it on the CPZ, at a speed you choose\r\n- Chat: commands now work. /help opens a help popup (also the \"/\" button), with suggestions as you type. /r replies to the last private message, /clear clears the room on your screen, and unknown commands are no longer sent to the room\r\n- Chat on phones: online count on each room and a button to change your nick\r\n- Fix: the service now stops within seconds, so shutting down or restarting the CPZ is no longer held up by BlackLight\r\n- Fix: \"signal\" on the Home Wi-Fi card was not translated. Thanks to pretired for reporting it\r\n\r\n0.5.2\r\n- Fix: installing or updating apps while another package operation is running no longer fails with \"Unable to acquire the dpkg frontend lock\". BlackLight waits for the lock and then continues. Thanks to zealicio for reporting it\r\n- New: a \"black box\" records what BlackLight was doing, plus battery voltage and power flags every 10 seconds, so if the CPZ ever restarts unexpectedly the problem report can explain what happened. Thanks to DerkReckel for reporting the reboot\r\n- Problem reports now include the analysis of the previous stop and the black box tail\r\n- Fix: a slow phone connection can no longer stall the other connected devices\r\n\r\n0.5.1\r\n- New: \"Report a problem\" on the Device page builds a GitHub issue with a short anonymised system report, and the Device page checks the package system and offers a Repair button after an interrupted install\r\n- Security: the Wi-Fi password no longer travels on the command line, so it can't end up in the system log\r\n\r\nDesigned and tested by rwr0n1n on real hardware, built with the help of AI coding tools. Free and open source (MIT).",
+      "description": "BlackLight turns your phone or PC into a companion for the CardputerZero: it runs in any browser, with nothing to install on the phone or PC. Open BlackLight on the CPZ and scan the QR code.\r\n\r\n- Store: browse the official catalogue with screenshots, categories, search, trending and most installed apps, and install or update with one tap\r\n- Remote screen: see the CPZ screen live, with sharp upscaling, sound from the CPZ speaker and a full replica of the CPZ keyboard (or type on your PC keyboard)\r\n- Chat: URC rooms and private messages in a Discord-style view (installs URC if you don't have it)\r\n- Files: upload and download files to and from the CPZ\r\n- Live logs, Wi-Fi, battery, CPU, memory and power controls\r\n- 9 languages, follows your phone or PC language, light and dark themes\r\n\r\nEverything stays on your local network: the CPZ runs a small Python server (standard library only) as your user, never as root. Installing apps, changing Wi-Fi and power actions ask for your CPZ password through the normal sudo; it is kept in memory for 10 minutes and never saved.\r\n\r\nDesigned and tested by rwr0n1n on real hardware, built with the help of AI coding tools. Free and open source (MIT).",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -1423,9 +1423,9 @@
         "display_name": "rwr0n1n",
         "github": "rwr0N1N"
       },
-      "version": "0.6.0-1",
+      "version": "0.6.0-2",
       "published_at": "2026-12-01T10:24:35+00:00",
-      "updated_at": "2026-12-06T21:15:02+00:00",
+      "updated_at": "2026-12-06T23:34:39+00:00",
       "review": {
         "status": "approved"
       },
@@ -1434,10 +1434,10 @@
       "download": {
         "type": "deb",
         "package": "blacklight",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/blacklight_0.6.0-1_arm64.deb",
-        "md5": "688323ced49c2809e4eec908ba734984",
-        "sha256": "79d92beba92dad5739cc2c56a2ad104b6bfc0ea1772ec6caf2f60dd9e9de7fd0",
-        "size": 359596
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/blacklight_0.6.0-2_arm64.deb",
+        "md5": "50b9d6eea3beb6a21042e7cd7ac957f7",
+        "sha256": "91671b9710f4c42ad531f59b1ff983b13d1386397c617d7c76b43bfbd840c21a",
+        "size": 361372
       },
       "depends": "python3 (>= 3.11), python3-pil, systemd",
       "permissions": {
@@ -1457,8 +1457,7 @@
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/blacklight/screenshots/screenshot-1.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/blacklight/screenshots/screenshot-2.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/blacklight/screenshots/screenshot-3.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/blacklight/screenshots/screenshot-4.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/blacklight/screenshots/screenshot-5.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/blacklight/screenshots/screenshot-4.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/blacklight/blacklight_icon.png",
@@ -1467,8 +1466,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/blacklight/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/blacklight/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/blacklight/screenshots/screenshot-3.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/blacklight/screenshots/screenshot-4.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/blacklight/screenshots/screenshot-5.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/blacklight/screenshots/screenshot-4.png"
       ]
     },
     {
