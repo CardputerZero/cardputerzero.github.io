@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T15:21:20+08:00",
+  "generated_at": "2026-12-06T20:00:57+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -11615,7 +11615,7 @@
       "share_code": "OCTE",
       "title": "Octet Desktop",
       "summary": "Octet Desktop with windows, desktop, apps, voice and more!",
-      "description": "*** Mouse and HDMI output recommended ***\r\n\r\nOctet Desktop is a windowed desktop made for the CardputerZero's 320x170 screen and its keyboard.\r\n\r\nThe desktop has your drives top left (the SD card, your home folder, USB sticks, the network), Files, and a folder for each kind of app that opens as a drawer. There are four virtual desktops, a Start menu that finds anything as you type, a clock and weather widget, notifications, screensavers, and snow on the desktop at Christmas.\r\n\r\n47 apps, including:\r\n- Office: Write, Sheets, Calendar with reminders, Tasks, Sticky Notes, and Vault for encrypted passwords\r\n- Internet: Web, Mail, Weather, Wi-Fi, FTP, File Server, and LoRa chat with GPS (with the Cap LoRa-1262)\r\n- Media: Music, Video, Photos, Paint and a NAS player\r\n- Music making: Tracker Player, Tracker Studio, a MIDI player and a sequencer\r\n- System: a real Linux terminal, Commander, Drives, Disk Doctor, Users, Backup, Task Manager and Software Update\r\n- Fun: Chess (seven levels), Solitaire, Mines, Boing and Robot City, BASIC, and a talking Assistant\r\n\r\nOctet speaks with its own new speech synthesiser: three voices, and about twice as clear as before.\r\n\r\nPlug in an HDMI screen and the desktop moves to it, bigger and sharp, with windows you can move, resize and maximize. Unplug it and it comes back to the built-in screen, which shows the time meanwhile.\r\n\r\nIt's one small program that needs nothing else installed. Everything works from the keyboard, and a USB mouse works too.\r\n\r\nFree to download. (c) 2026 Software Amusements. All rights reserved.\r\nwww.softwareamusements.com",
+      "description": "*** Mouse & HDMI output recommended ***\r\n\r\nOctet turns the CardputerZero into a real pocket computer, with windows, desktops, 52 apps and a voice of its own.\r\n\r\nOctet is a windowed desktop made for the CardputerZero's 320x170 screen and its keyboard.\r\n\r\nThe desktop has your drives top left (the SD card, your home folder, USB sticks, the network), Files, and a folder for each kind of app that opens as a drawer. There are four virtual desktops, a Start menu that finds anything as you type, widgets (a clock, and on a TV a calendar, now playing, mail, a note, system and network), notifications, screensavers, and snow on the desktop at Christmas.\r\n\r\n52 apps, including:\r\n- Office: Write, Sheets, Card File (contacts and any CSV), Calendar with reminders, Tasks, Sticky Notes, and Vault for encrypted passwords.\r\n- Internet: Web (with pictures and a dictionary), IRC Chat, Telnet, Mail, Weather, Wi-Fi, FTP, File Server, and LoRa chat with GPS (with the Cap LoRa-1262).\r\n- Media: Music, Video, Photos, Paint and a NAS player.\r\n- Music making: Tracker Player, Tracker Studio, a MIDI player and a sequencer.\r\n- System: a real Linux terminal, Commander, Drives, Disk Doctor, Users, Backup, Task Manager and a Wallpaper chooser.\r\n- Fun: Chess (seven levels), Draughts, Backgammon, Solitaire, Mines, Boing and Robot City, BASIC, a scientific Calculator, and a talking Assistant.\r\n\r\nOctet speaks with its own new speech synthesiser: three voices, and about twice as clear as before.\r\n\r\nPlug in an HDMI screen and the desktop moves to it, bigger and sharp, with windows you can move, resize and maximize. Unplug it and it comes back to the built-in screen, which shows the time meanwhile.\r\n\r\nIt's one small program that needs nothing else installed. Everything works from the keyboard, and a USB mouse works too.\r\n\r\nWhat's new in 6.7.1:\r\n- Symbols on the built-in keyboard: sym + a key types the symbol printed on it, in every app.\r\n- BASIC fills a TV screen (scaled up, blocky pixels), and has SCREEN w,h, SCRW and SCRH for a bigger picture.\r\n- Web has a new home page: two search boxes, your favourites first, then news, reference, retro computing, reading, Gopher and Telnet. On a TV it opens full screen.\r\n- On a TV: Cascade and Side by side on the desktop menu, and Calendar, System and Network widgets under the clock. The Matrix rain screensaver fills a wide screen.\r\n- Sleep (Start > Power): screen dark, sound off, everything back with a key.\r\n- Empty the Trash from its desktop icon; Mail checks for new mail by itself; Compress to ZIP in File Explorer; Previous and Next on Photos' menu.\r\n- New games: Draughts (four levels, or two players) and Backgammon (the full rules, with the doubling cube).\r\n- New apps: Card File (your contacts, kept in step with Mail, or any CSV file) and IRC Chat (tabs for channels and private chats).\r\n- The Calculator is scientific: trig, logs, powers and roots, factorials, a memory, and HEX and BIN.\r\n- Web is a proper browser: Back, Forward, Reload and Home buttons, an address bar with suggestions, tabs, favourites with their own bar, cookies so sign-ins stay, pictures in pages, a dictionary, and plain words when a page won't open.\r\n- Drag files between windows and onto the desktop (Move here or Copy here); File Explorer tabs; New window from the taskbar; Commander finds files by name and by the text inside.\r\n- File Server takes whole folders; on a TV, Now playing, Mail and Note widgets and rounded window corners; Report a bug on the desktop's menu.\r\n- Light and dark themes, a wallpaper chooser with previews, widgets you can drag anywhere, and an analogue clock.\r\n\r\nFree to download. (c) 2026 Software Amusements. All rights reserved.\r\nwww.softwareamusements.com",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -11626,9 +11626,9 @@
         "display_name": "Software Amusements",
         "github": "FuzzyDweeb"
       },
-      "version": "5.3",
+      "version": "6.7.1",
       "published_at": "2026-11-13T09:22:59+00:00",
-      "updated_at": "2026-11-16T14:07:53+00:00",
+      "updated_at": "2026-12-06T12:00:57+00:00",
       "review": {
         "status": "approved"
       },
@@ -11637,10 +11637,10 @@
       "download": {
         "type": "deb",
         "package": "octet",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/octet_5.3_arm64.deb",
-        "md5": "b9da4a28236336aec83b52ddcfe11bf5",
-        "sha256": "65befcd9111115a1c225fb335ac91a27764839a6df924d915ebfb64857e8f9ac",
-        "size": 1423414
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/octet_6.7.1_arm64.deb",
+        "md5": "265a97b89572d697756aa2b745cba8b3",
+        "sha256": "ce7726a1b2e873963950affa3f92390f2b40ec31c3645f0012f0031875fe0f02",
+        "size": 1517014
       },
       "depends": "",
       "permissions": {
