@@ -128,9 +128,9 @@
     },
     "blacklight": {
       "published_at": "2026-12-01T10:24:35+00:00",
-      "sha256": "90771a948db003fcddc891306b6a7033a5bdd7f61fe1d579bc190e17ebeebf06",
-      "updated_at": "2026-12-06T00:54:13+00:00",
-      "version": "0.5.3-1"
+      "sha256": "79d92beba92dad5739cc2c56a2ad104b6bfc0ea1772ec6caf2f60dd9e9de7fd0",
+      "updated_at": "2026-12-06T21:15:02+00:00",
+      "version": "0.6.0-1"
     },
     "brucecardputerzero": {
       "published_at": "2026-11-10T08:46:40+00:00",
