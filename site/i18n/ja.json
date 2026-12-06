@@ -10,7 +10,8 @@
     "tutorial": "チュートリアル",
     "documents": "ドキュメント",
     "portal": "開発者ポータル",
-    "support": "サポート"
+    "support": "サポート",
+    "featured": "おすすめ"
   },
   "language": {
     "label": "言語"
@@ -229,5 +230,11 @@
     "additional_hardware": "外部ハードウェアが必要",
     "background_service": "バックグラウンドで継続実行できる",
     "external_display": "外部ディスプレイに対応する"
+  },
+  "featured": {
+    "title": "おすすめアプリ",
+    "lead": "CardputerZero 向けのおすすめアプリをご紹介します。",
+    "empty": "現在おすすめアプリはありません。",
+    "browse": "すべてのアプリを見る"
   }
 }
