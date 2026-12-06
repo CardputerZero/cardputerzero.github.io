@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T05:33:56+08:00",
+  "generated_at": "2026-12-06T08:36:09+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -16778,7 +16778,8 @@
       "locales": {},
       "i18n": {},
       "categories": [
-        "Radio & Comms"
+        "Radio & Comms",
+        "Media"
       ],
       "author": {
         "display_name": "kowloon",
