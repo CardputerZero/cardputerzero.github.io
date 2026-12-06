@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T10:00:44+08:00",
+  "generated_at": "2026-12-06T11:07:34+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -13406,29 +13406,29 @@
       "share_code": "RKZO",
       "title": "Rakazo",
       "summary": "Rakazo AI client with SSE chat, voice STT/TTS, inline images, and PC bridge.",
-      "description": "Native 320x170 LVGL 9.5 client for self-hosted and cloud Rakazo AI teammates on CardputerZero. Sign in with Email + Password or 6-digit email code (OTP), browse organizations, spaces, agents, and group chats, stream live replies over SSE with tool activity display, view inline artifact and web images, and pair CardputerZero automatically as a host computer bridge for bots. Supports bidirectional voice (microphone STT with ES8389 AMIC auto-gain and TTS reply playback), mid-run follow-ups, stop/retry, approval and choice cards, and bot routines. Controls: Up/Down (or F/X) to navigate or scroll, Left/Right (or Z/C) to switch agents in Chat or spaces in Roster, 4/5/6/7/8 for bottom quick actions, Space/V for voice input, P to read aloud, Enter to open or compose, short Esc to go back, and hold Esc to exit. Supports English, Simplified Chinese, and Japanese.",
+      "description": "Native 320x170 LVGL 9.5 client for self-hosted and cloud Rakazo AI teammates on CardputerZero. Sign in with Email + Password or 6-digit email code (OTP), browse organizations, spaces, agents, and group chats, stream live replies over SSE with tool activity display, view inline artifact and web images, and pair CardputerZero automatically as a host computer bridge for bots. Includes a built-in standalone Kandao Focus camera skill and controller (USB UVC XU direct + LAN ESP32 Focus Bridge, synced to Rakazo Agent Skills and provisioned into bot workspaces) so bots can pan/tilt, toggle AI tracking, and capture frames even without the KandaoFocus app installed. Supports bidirectional voice (microphone STT with ES8389 AMIC auto-gain and TTS reply playback), mid-run follow-ups, stop/retry, approval and choice cards, and bot routines. Controls: Up/Down (or F/X) to navigate or scroll, Left/Right (or Z/C) to switch agents in Chat or spaces in Roster, 4/5/6/7/8 for bottom quick actions, Space/V for voice input, P to read aloud, Enter to open or compose, short Esc to go back, and hold Esc to exit. Supports English, Simplified Chinese, and Japanese.",
       "locales": {
         "zh-CN": {
           "title": "Rakazo",
-          "summary": "Rakazo AI 队友客户端，支持流式对话、双向语音、图片显示与自动允许电脑控制。",
-          "description": "面向 CardputerZero（320x170）的原生 LVGL 9.5 Rakazo 客户端。支持自托管或云端服务器的密码与 6 位邮箱验证码登录，浏览组织、空间、智能体与群聊；默认开启流式回复、工具活动展示、聊天内网络与附件图片显示，并支持自动配对并允许 Bot 使用本机电脑（WebSocket 设备桥接）。内置双向语音（ES8389 AMIC 麦克风自动增益语音输入 STT 与回复语音朗读 TTS）、运行中追问、停止/重试、审批与选择卡片及例程管理。按键操作：上下键（或 F/X）选择或滚动消息，左右键（或 Z/C）在聊天页快速切换 Agent、在列表页切换空间，4/5/6/7/8 对应底部快捷栏，Space/V 语音输入，P 朗读最新回复，短按 Esc 返回，长按 Esc 退出。支持中/英/日三语界面。"
+          "summary": "Rakazo AI 队友客户端，内置独立 Kandao Focus 摄像头控制 Skill、流式对话、双向语音与 PC 桥接。",
+          "description": "面向 CardputerZero（320x170）的原生 LVGL 9.5 Rakazo 客户端。支持自托管或云端服务器的密码与 6 位邮箱验证码登录，浏览组织、空间、智能体与群聊；默认开启流式回复、工具活动展示、聊天内网络与附件图片显示，并支持自动配对并允许 Bot 使用本机电脑（WebSocket 设备桥接）。内置独立升级版 Kandao Focus 摄像头 Skill 与原生控制器（USB 直连与局域网桥接双模式），自动同步至 Rakazo 服务端 Agent Skills 与本地 Bot 工作区，即使未安装 KandaoFocus 应用也可直接控制云台、切换 AI 追踪与抓拍画面。内置双向语音（ES8389 AMIC 麦克风自动增益语音输入 STT 与回复语音朗读 TTS）、运行中追问、停止/重试、审批与选择卡片及例程管理。按键操作：上下键（或 F/X）选择或滚动消息，左右键（或 Z/C）在聊天页快速切换 Agent、在列表页切换空间，4/5/6/7/8 对应底部快捷栏，Space/V 语音输入，P 朗读最新回复，短按 Esc 返回，长按 Esc 退出。支持中/英/日三语界面。"
         },
         "ja": {
           "title": "Rakazo",
-          "summary": "SSEチャット・双方向音声・画像表示・PC連携対応の Rakazo クライアント。",
-          "description": "CardputerZero (320x170) 向けのネイティブ LVGL 9.5 Rakazo クライアント。パスワードまたはメール認証コードでサインインし、組織・スペース・エージェント・グループチャットを閲覧できます。SSE ストリーミング返信、ツール活動表示、画像インライン表示、ボット向けローカルPC連携、双方向音声（STT/TTS）、承認カード、ルーチン管理に対応。チャット画面では左右キーでエージェントを素早く切り替えられます。"
+          "summary": "SSEチャット・双方向音声・PC連携・Kandao Focus直接制御スキル内蔵の Rakazo クライアント。",
+          "description": "CardputerZero (320x170) 向けのネイティブ LVGL 9.5 Rakazo クライアント。パスワードまたはメール認証コードでサインインし、組織・スペース・エージェント・グループチャットを閲覧できます。SSE ストリーミング返信、ツール活動表示、画像インライン表示、ボット向けローカルPC連携、KandaoFocusアプリ不要でUSB/LAN経由制御できる内蔵Kandao Focusカメラ制御スキル、双方向音声（STT/TTS）、承認カード、ルーチン管理に対応。チャット画面では左右キーでエージェントを素早く切り替えられます。"
         }
       },
       "i18n": {
         "zh-CN": {
           "title": "Rakazo",
-          "summary": "Rakazo AI 队友客户端，支持流式对话、双向语音、图片显示与自动允许电脑控制。",
-          "description": "面向 CardputerZero（320x170）的原生 LVGL 9.5 Rakazo 客户端。支持自托管或云端服务器的密码与 6 位邮箱验证码登录，浏览组织、空间、智能体与群聊；默认开启流式回复、工具活动展示、聊天内网络与附件图片显示，并支持自动配对并允许 Bot 使用本机电脑（WebSocket 设备桥接）。内置双向语音（ES8389 AMIC 麦克风自动增益语音输入 STT 与回复语音朗读 TTS）、运行中追问、停止/重试、审批与选择卡片及例程管理。按键操作：上下键（或 F/X）选择或滚动消息，左右键（或 Z/C）在聊天页快速切换 Agent、在列表页切换空间，4/5/6/7/8 对应底部快捷栏，Space/V 语音输入，P 朗读最新回复，短按 Esc 返回，长按 Esc 退出。支持中/英/日三语界面。"
+          "summary": "Rakazo AI 队友客户端，内置独立 Kandao Focus 摄像头控制 Skill、流式对话、双向语音与 PC 桥接。",
+          "description": "面向 CardputerZero（320x170）的原生 LVGL 9.5 Rakazo 客户端。支持自托管或云端服务器的密码与 6 位邮箱验证码登录，浏览组织、空间、智能体与群聊；默认开启流式回复、工具活动展示、聊天内网络与附件图片显示，并支持自动配对并允许 Bot 使用本机电脑（WebSocket 设备桥接）。内置独立升级版 Kandao Focus 摄像头 Skill 与原生控制器（USB 直连与局域网桥接双模式），自动同步至 Rakazo 服务端 Agent Skills 与本地 Bot 工作区，即使未安装 KandaoFocus 应用也可直接控制云台、切换 AI 追踪与抓拍画面。内置双向语音（ES8389 AMIC 麦克风自动增益语音输入 STT 与回复语音朗读 TTS）、运行中追问、停止/重试、审批与选择卡片及例程管理。按键操作：上下键（或 F/X）选择或滚动消息，左右键（或 Z/C）在聊天页快速切换 Agent、在列表页切换空间，4/5/6/7/8 对应底部快捷栏，Space/V 语音输入，P 朗读最新回复，短按 Esc 返回，长按 Esc 退出。支持中/英/日三语界面。"
         },
         "ja": {
           "title": "Rakazo",
-          "summary": "SSEチャット・双方向音声・画像表示・PC連携対応の Rakazo クライアント。",
-          "description": "CardputerZero (320x170) 向けのネイティブ LVGL 9.5 Rakazo クライアント。パスワードまたはメール認証コードでサインインし、組織・スペース・エージェント・グループチャットを閲覧できます。SSE ストリーミング返信、ツール活動表示、画像インライン表示、ボット向けローカルPC連携、双方向音声（STT/TTS）、承認カード、ルーチン管理に対応。チャット画面では左右キーでエージェントを素早く切り替えられます。"
+          "summary": "SSEチャット・双方向音声・PC連携・Kandao Focus直接制御スキル内蔵の Rakazo クライアント。",
+          "description": "CardputerZero (320x170) 向けのネイティブ LVGL 9.5 Rakazo クライアント。パスワードまたはメール認証コードでサインインし、組織・スペース・エージェント・グループチャットを閲覧できます。SSE ストリーミング返信、ツール活動表示、画像インライン表示、ボット向けローカルPC連携、KandaoFocusアプリ不要でUSB/LAN経由制御できる内蔵Kandao Focusカメラ制御スキル、双方向音声（STT/TTS）、承認カード、ルーチン管理に対応。チャット画面では左右キーでエージェントを素早く切り替えられます。"
         }
       },
       "categories": [
@@ -13439,9 +13439,9 @@
         "display_name": "Zhu Zhe",
         "github": "zhuzhe1983"
       },
-      "version": "0.3.0-m5stack1",
+      "version": "0.4.0-m5stack1",
       "published_at": "2026-12-01T05:40:24+00:00",
-      "updated_at": "2026-12-01T05:40:24+00:00",
+      "updated_at": "2026-12-06T03:07:34+00:00",
       "review": {
         "status": "approved"
       },
@@ -13450,18 +13450,18 @@
       "download": {
         "type": "deb",
         "package": "rakazo",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/rakazo_0.3.0-m5stack1_arm64.deb",
-        "md5": "c31e561b42339161db180ebd41a313f8",
-        "sha256": "4f540b8caa1b8aeac8d3f762a750065d5503fb4f8fa937e3adaab0e62cd25754",
-        "size": 682564
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/rakazo_0.4.0-m5stack1_arm64.deb",
+        "md5": "4d9fe6306e6af48987425e0b91b01700",
+        "sha256": "a65170dcdd5d3e2ea6815e17b0c40810ec750e7c054ad57fd0d838ce5b719078",
+        "size": 754524
       },
       "depends": "libc6, libstdc++6, libcurl4t64 | libcurl4, libinput10, libxkbcommon0, libudev1, ca-certificates, fonts-dejavu-core",
       "permissions": {
-        "camera": false,
+        "camera": true,
         "microphone": true,
         "imu": false,
         "network": true,
-        "additional_hardware": false,
+        "additional_hardware": true,
         "background_service": false,
         "external_display": false
       },
@@ -13472,7 +13472,7 @@
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rakazo/screenshots/rakazo-roster-320x170.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rakazo/screenshots/rakazo-chat-320x170.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rakazo/screenshots/rakazo-approval-320x170.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rakazo/screenshots/rakazo-settings-320x170.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rakazo/screenshots/rakazo-settings-v04-320x170.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rakazo/screenshots/rakazo-login-320x170.png"
         ]
       },
@@ -13481,7 +13481,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rakazo/screenshots/rakazo-roster-320x170.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rakazo/screenshots/rakazo-chat-320x170.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rakazo/screenshots/rakazo-approval-320x170.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rakazo/screenshots/rakazo-settings-320x170.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rakazo/screenshots/rakazo-settings-v04-320x170.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rakazo/screenshots/rakazo-login-320x170.png"
       ]
     },

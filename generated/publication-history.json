@@ -1346,9 +1346,9 @@
     },
     "rakazo": {
       "published_at": "2026-12-01T05:40:24+00:00",
-      "sha256": "4f540b8caa1b8aeac8d3f762a750065d5503fb4f8fa937e3adaab0e62cd25754",
-      "updated_at": "2026-12-01T05:40:24+00:00",
-      "version": "0.3.0-m5stack1"
+      "sha256": "a65170dcdd5d3e2ea6815e17b0c40810ec750e7c054ad57fd0d838ce5b719078",
+      "updated_at": "2026-12-06T03:07:34+00:00",
+      "version": "0.4.0-m5stack1"
     },
     "raspyjack": {
       "published_at": "2026-10-13T10:08:17+00:00",
