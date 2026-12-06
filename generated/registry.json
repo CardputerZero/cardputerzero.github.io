@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T22:22:12+08:00",
+  "generated_at": "2026-12-07T00:41:05+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5679,21 +5679,39 @@
       "uuid": "bc9ef707-f75d-56ba-9de4-f772af3de2df",
       "share_code": "WASD",
       "title": "WASDF",
-      "summary": "A fast, thumb-driven file manager with WASD and HJKL controls",
-      "description": "A file manager designed for the Cardputer Zero’s compact keyboard, with wasd and hjkl controls.\\n\\nUse wasd to navigate the file list on the left and hjkl to control the function panel on the right. With wasd under your left thumb and hjkl under your right, you can manage and preview files without changing your grip on the Cardputer Zero.\\\\nFiler ops: Copy, move, rename, and create files, or use the command builder.\\nSearch: Quickly find files with incremental search and filtering.\\nPreviews: View documents with syntax highlighting and images(Kitty graphics).\\nTerminal: Shell access with basic terminal multiplexing.\\nMore: Bookmarks, CJK support, display themes, and a settings menu.",
-      "locales": {},
-      "i18n": {},
+      "summary": "A thumb-driven file manager: navigate with wasd and preview with hjkl",
+      "description": "A file manager designed for the Cardputer Zero’s compact keyboard, with wasd and hjkl controls.\nUse wasd to navigate the file list on the left and hjkl to control the function panel on the right. With wasd under your left thumb and hjkl under your right, you can manage and preview files without changing your grip on the Cardputer Zero.\n-Filer ops: Copy, move, rename, and create files, or use the command builder.\n-Search: Quickly find files with incremental search and filtering.\n-Previews: View documents with syntax highlighting and images(Kitty graphics).\n-Terminal: Shell access with basic terminal multiplexing.\n-More: Bookmarks, CJK support, display themes, and a settings menu.",
+      "locales": {
+        "ja": {
+          "summary": "親指操作向けファイラー: wasd で移動、hjkl でプレビュー",
+          "description": "Cardputer Zeroの小さなキーボードに最適な、wasd/hjkl操作のファイルマネージャーです。\nwasdで左側のファイル一覧を、hjklで右側の機能パネルを操作できます。基本操作は左手の親指(wasd)と右手の親指(hjkl)で行えるため、両手でCardputer Zero本体を持った状態で効率的にファイル操作やデータ確認が可能です。\n-ファイル操作: コピー・移動・リネーム・作成・コマンドビルダー\n-検索: 高速なインクリメンタル検索と絞り込み\n-プレビュー: 文書(シンタックスハイライト有り)、画像（Kitty graphics）\n-端末: シェルアクセス、簡易マルチプレクサ\n-その他: ブックマーク、CJK対応、画面テーマ、設定メニュー"
+        },
+        "zh-CN": {
+          "summary": "一款专为拇指操作设计的文件管理器：使用 wasd 导航，hjkl 预览",
+          "description": "专为 Cardputer Zero 的小巧键盘设计，使用 wasd/hjkl 操作的文件管理器。\n用 wasd 浏览左侧的文件列表，用 hjkl 操作右侧的功能面板。左手拇指负责 wasd，右手拇指负责 hjkl，双手握着 Cardputer Zero 就能轻松管理文件、查看内容。\n-文件操作：复制、移动、重命名、新建文件，以及命令构建工具\n-搜索：快速增量搜索与筛选\n-预览：文档（支持语法高亮）和图片（通过 Kitty 图形协议）\n-终端：Shell 访问与简易终端复用\n其他：书签、支持中日韩文字（CJK）、界面主题和设置菜单"
+        }
+      },
+      "i18n": {
+        "ja": {
+          "summary": "親指操作向けファイラー: wasd で移動、hjkl でプレビュー",
+          "description": "Cardputer Zeroの小さなキーボードに最適な、wasd/hjkl操作のファイルマネージャーです。\nwasdで左側のファイル一覧を、hjklで右側の機能パネルを操作できます。基本操作は左手の親指(wasd)と右手の親指(hjkl)で行えるため、両手でCardputer Zero本体を持った状態で効率的にファイル操作やデータ確認が可能です。\n-ファイル操作: コピー・移動・リネーム・作成・コマンドビルダー\n-検索: 高速なインクリメンタル検索と絞り込み\n-プレビュー: 文書(シンタックスハイライト有り)、画像（Kitty graphics）\n-端末: シェルアクセス、簡易マルチプレクサ\n-その他: ブックマーク、CJK対応、画面テーマ、設定メニュー"
+        },
+        "zh-CN": {
+          "summary": "一款专为拇指操作设计的文件管理器：使用 wasd 导航，hjkl 预览",
+          "description": "专为 Cardputer Zero 的小巧键盘设计，使用 wasd/hjkl 操作的文件管理器。\n用 wasd 浏览左侧的文件列表，用 hjkl 操作右侧的功能面板。左手拇指负责 wasd，右手拇指负责 hjkl，双手握着 Cardputer Zero 就能轻松管理文件、查看内容。\n-文件操作：复制、移动、重命名、新建文件，以及命令构建工具\n-搜索：快速增量搜索与筛选\n-预览：文档（支持语法高亮）和图片（通过 Kitty 图形协议）\n-终端：Shell 访问与简易终端复用\n其他：书签、支持中日韩文字（CJK）、界面主题和设置菜单"
+        }
+      },
       "categories": [
-        "System Tools",
-        "Creative & Office"
+        "Creative & Office",
+        "Media"
       ],
       "author": {
         "display_name": "szk",
         "github": "szk"
       },
-      "version": "0.2.1-1",
+      "version": "0.2.2-1",
       "published_at": "2026-12-01T03:22:08+00:00",
-      "updated_at": "2026-12-01T03:22:08+00:00",
+      "updated_at": "2026-12-06T16:41:05+00:00",
       "review": {
         "status": "approved"
       },
@@ -5702,39 +5720,41 @@
       "download": {
         "type": "deb",
         "package": "cz-wasdf",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cz-wasdf_0.2.1-1_arm64.deb",
-        "md5": "4fb6ae8fc397b69035e50c37f9aefd7f",
-        "sha256": "9e0f266bd307ea6c1eb7fa837ac01d43804de4c2fdbf9e51bef77c7106beca33",
-        "size": 3627912
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cz-wasdf_0.2.2-1_arm64.deb",
+        "md5": "7a3950d04730756d55de0e0633da9fb4",
+        "sha256": "a273e4da8dcdbd327a0ab1a67a01bdb3fce81c51cc92da1c57465a32050d2e29",
+        "size": 3745872
       },
       "depends": "libc6 (>= 2.36)",
       "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
         "additional_hardware": false,
         "background_service": false,
-        "camera": false,
-        "external_display": false,
-        "imu": false,
-        "microphone": false,
-        "network": false
+        "external_display": false
       },
       "risk_flags": [],
       "assets": {
-        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/cz-wasdf_icon.png",
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/cz-wasdf.png",
         "screenshots": [
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-0.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-1.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-2.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-3.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-4.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot5.png"
         ]
       },
-      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/cz-wasdf_icon.png",
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/cz-wasdf.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-0.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-1.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-2.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-3.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot-4.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-wasdf/screenshots/screenshot5.png"
       ]
     },
     {

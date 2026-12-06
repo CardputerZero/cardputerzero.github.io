@@ -530,9 +530,9 @@
     },
     "cz-wasdf": {
       "published_at": "2026-12-01T03:22:08+00:00",
-      "sha256": "9e0f266bd307ea6c1eb7fa837ac01d43804de4c2fdbf9e51bef77c7106beca33",
-      "updated_at": "2026-12-01T03:22:08+00:00",
-      "version": "0.2.1-1"
+      "sha256": "a273e4da8dcdbd327a0ab1a67a01bdb3fce81c51cc92da1c57465a32050d2e29",
+      "updated_at": "2026-12-06T16:41:05+00:00",
+      "version": "0.2.2-1"
     },
     "czcam": {
       "published_at": "2026-11-23T10:57:03+00:00",
