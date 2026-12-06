@@ -1400,9 +1400,9 @@
     },
     "scheff-echolink": {
       "published_at": "2026-11-23T06:58:16+00:00",
-      "sha256": "c3763939bbe7f6a628804a70b7752725df985ab1b22a7455fb5b9469abcd5a07",
-      "updated_at": "2026-11-29T16:54:22+00:00",
-      "version": "3.3.0"
+      "sha256": "971eac8726ea1b5162c954eba2e392f8021927dd252c94db5b4c0611447866a9",
+      "updated_at": "2026-12-06T01:35:41+00:00",
+      "version": "3.4.1"
     },
     "scheff-zello": {
       "published_at": "2026-11-23T06:55:06+00:00",
