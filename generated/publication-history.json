@@ -1310,9 +1310,9 @@
     },
     "qso-zero": {
       "published_at": "2026-11-25T09:50:05+00:00",
-      "sha256": "44d50d9e23363b3b791a33ac0ee4e400fcced1c64795166a863bc9574e143b82",
-      "updated_at": "2026-11-29T02:58:41+00:00",
-      "version": "0.2.10"
+      "sha256": "545e08bcba3db47b959fd7c2aeb1f04371fd145c14d0e4567ba761fdf0137d73",
+      "updated_at": "2026-12-06T04:01:21+00:00",
+      "version": "0.2.11"
     },
     "quartermaster": {
       "published_at": "2026-11-23T11:15:13+00:00",
