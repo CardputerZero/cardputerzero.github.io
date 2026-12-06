@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T08:54:13+08:00",
+  "generated_at": "2026-12-06T09:11:02+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -16774,7 +16774,7 @@
       "share_code": "WRDO",
       "title": "WorldRadio",
       "summary": "Discover and play internet radio stations around the world.",
-      "description": "Search Radio Browser by name or location, explore stations on a globe, and save favorites. Use the mini player to control playback from any screen.\r\nv1.1.0: Add Globe Roulette, and bug fixes",
+      "description": "Search Radio Browser by name or location, explore stations on a globe, and save favorites. Use the mini player to control playback from any screen.\r\nv1.1.1: Fixed an issue where searches sometimes failed.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -16785,9 +16785,9 @@
         "display_name": "kowloon",
         "github": "kowloonet"
       },
-      "version": "1.1.0-rev1",
+      "version": "1.1.1-rev1",
       "published_at": "2026-12-01T02:35:39+00:00",
-      "updated_at": "2026-12-05T13:48:56+00:00",
+      "updated_at": "2026-12-06T01:11:02+00:00",
       "review": {
         "status": "approved"
       },
@@ -16796,10 +16796,10 @@
       "download": {
         "type": "deb",
         "package": "worldradioapp",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/worldradioapp_1.1.0-rev1_arm64.deb",
-        "md5": "10358794ba7922de1173a3cb7435955e",
-        "sha256": "3201b6911f2fb21870fe3ff60f1042452c5b741772050f59d6f528b737845c98",
-        "size": 1506304
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/worldradioapp_1.1.1-rev1_arm64.deb",
+        "md5": "67ac0177bd73c00ecb03c72bd6cb7ac1",
+        "sha256": "ff35976ab3c3dcecf8af0e62cdcc09f8913cda6079ea4811bf11e3fdefda8d24",
+        "size": 1506916
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, mpv, libcurl4t64, ca-certificates",
       "permissions": {
