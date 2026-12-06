@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T09:35:41+08:00",
+  "generated_at": "2026-12-06T10:00:44+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -13732,7 +13732,7 @@
       "share_code": "RFID",
       "title": "RFID",
       "summary": "NFC/UHF scan, saved dumps, NTAG emulation and RFID tools",
-      "description": "RFID 1.0.5 for CardputerZero: READ, SAVED, EMU and TOOLS for M5 NFC CAP (SPI), M5 NFC Unit (IIC), PN532, PN532Killer and compatible UHF readers. Includes saved MFC dump writing, MFKey32v2/MFKey64/Staticnested/AutoPwn tools and JSON-backed NTAG emulation. Hardware support varies by function; an external reader is required.\n\n1.0.5 fixes M5 NFC CAP GPIO26 shared-supply and kernel spidev0.2 CS handling (retaining shared supply and restoring pre-launch routing on exit), adds authenticated ST25R MIFARE Classic Dump with live block streaming for CAP and NFC Unit, integrates the MFC AutoPwn recovery engine with firmware-only Hardnested nonce collection, and declares required apt runtime dependencies.\n\nSPI MFC 1K encrypted emulation remains experimental and disabled by default because restart authentication regression is unresolved. Its kernel helper is not installed by this package. Panel-mode recovery remains enabled.",
+      "description": "RFID 1.0.6 for CardputerZero: READ, SAVED, EMU and TOOLS for M5 NFC CAP (SPI), M5 NFC Unit (IIC), PN532, PN532Killer and compatible UHF readers. Includes saved MFC dump writing, MFKey32v2/MFKey64/Staticnested/AutoPwn tools and JSON-backed NTAG emulation. Hardware support varies by function; an external reader is required.\n\n1.0.6 fixes Grove I2C power sequencing on connect, recovery and exit, preventing an unpowered NFC Unit from disrupting the shared keyboard/battery bus. NFC Unit discovery/open now validates the ST25R3916/3916B IC identity without writing GroveNFC configuration bytes. GroveNFC discovery allows firmware startup time and connection retries boot-time NACKs up to 11 times at 100 ms intervals. Verified with U216 at 0x50 on stock APPLaunch and GroveNFC at 0x48 on gh0st. This does not establish a fix for every reported OS cold-boot white screen.\n\n1.0.5 fixes M5 NFC CAP GPIO26 shared-supply and kernel spidev0.2 CS handling (retaining shared supply and restoring pre-launch routing on exit), adds authenticated ST25R MIFARE Classic Dump with live block streaming for CAP and NFC Unit, integrates the MFC AutoPwn recovery engine with firmware-only Hardnested nonce collection, and declares required apt runtime dependencies.\n\nSPI MFC 1K encrypted emulation remains experimental and disabled by default because restart authentication regression is unresolved. Its kernel helper is not installed by this package. Panel-mode recovery remains enabled.",
       "locales": {
         "zh-CN": {
           "title": "RFID",
@@ -13753,9 +13753,9 @@
         "display_name": "whywilson",
         "github": "whywilson"
       },
-      "version": "1.0.5",
+      "version": "1.0.6",
       "published_at": "2026-07-25T14:40:05+00:00",
-      "updated_at": "2026-12-01T11:09:04+00:00",
+      "updated_at": "2026-12-06T02:00:44+00:00",
       "review": {
         "status": "approved"
       },
@@ -13764,10 +13764,10 @@
       "download": {
         "type": "deb",
         "package": "rfid",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/rfid_1.0.5_arm64.deb",
-        "md5": "7ab0824f71969894827e31315f72a1d1",
-        "sha256": "853a099d476d6e360355ea6bec5896594cb47793add54e357efd2b55306fde26",
-        "size": 4819608
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/rfid_1.0.6_arm64.deb",
+        "md5": "73cb89b6bf358299aba4e1bf59f579e8",
+        "sha256": "bd07bb10a4f224f354ac403adeafac509c701ca3486baea21faf177dd079b2aa",
+        "size": 4821432
       },
       "depends": "python3 (>= 3.9), libc6 (>= 2.38), libstdc++6 (>= 12), libgcc-s1, libinput10, libxkbcommon0, libudev1",
       "permissions": {

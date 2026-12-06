@@ -1376,9 +1376,9 @@
     },
     "rfid": {
       "published_at": "2026-07-25T14:40:05+00:00",
-      "sha256": "853a099d476d6e360355ea6bec5896594cb47793add54e357efd2b55306fde26",
-      "updated_at": "2026-12-01T11:09:04+00:00",
-      "version": "1.0.5"
+      "sha256": "bd07bb10a4f224f354ac403adeafac509c701ca3486baea21faf177dd079b2aa",
+      "updated_at": "2026-12-06T02:00:44+00:00",
+      "version": "1.0.6"
     },
     "rtl-sdr-receiver": {
       "published_at": "2026-11-23T09:00:39+00:00",
