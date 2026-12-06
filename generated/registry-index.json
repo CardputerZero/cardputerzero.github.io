@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T03:14:37+08:00",
+  "generated_at": "2026-12-07T04:09:17+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10322,7 +10322,7 @@
       "share_code": "MCZR",
       "title": "MeshCore",
       "summary": "Standalone mesh messaging on your Cardputer Zero. No companion needed.",
-      "description": "Grouped settings with optional Bitcoin donations. Channels and direct messages in one simple inbox, with previews, unread counts and saved history. Offline GPS-centred radar map with local GPSD sharing or direct UART, node distances, bearings and optional GPS location sharing. Cached online MeshCore preset catalog with Hungary and offline fallback; optional experimental SoCal/upper-900 MHz selection with confirmation. Editable region-wide scope and 1/2/3-byte path hashes. Channel options for muting, scope overrides, clearing history and leaving; password-encrypted full backup and restore. Join Public, hashtag or encrypted private channels with a shared key, import/export firmware-compatible private keys, search discovered nodes, prepare display-name replies and view captured message routes, and select regional radio presets including Scotland / ScotMesh (sco scope, 3-byte paths), Slovakia and experimental Japan. Uses the attached SX1262 LoRa CAP directly. One flood advert after startup checks, instant Tab navigation, authenticated repeater status with optional locally saved passwords, offline color emoji, radio echo indicators, optional message chimes, and app-local auto-dim (30s/60s/300s/Never) and battery icon/percentage display. Checks for GitHub updates at startup and offers Update or Later, with staged download progress and timing logs. Early access; supports legacy and current SX1262 CAPs; regional field testing pending outside the US.",
+      "description": "Grouped settings with optional Bitcoin donations. Channels and direct messages in one simple inbox, with previews, unread counts and saved history. Offline GPS-centred radar map with local GPSD sharing or direct UART, node distances, bearings and optional GPS location sharing. Cached online MeshCore preset catalog with Hungary and offline fallback; optional experimental SoCal/upper-900 MHz selection with confirmation. Editable region-wide scope and 1/2/3-byte path hashes. Channel options for muting, scope overrides, clearing history and leaving; password-encrypted full backup and restore. Join Public, hashtag or encrypted private channels with a shared key, import/export firmware-compatible private keys, search discovered nodes, prepare display-name replies and view captured message routes, and select regional radio presets including Scotland / ScotMesh (sco scope, 3-byte paths), Slovakia and experimental Japan. Uses the attached SX1262 LoRa CAP directly. One flood advert after startup checks, instant Tab navigation, authenticated repeater status with optional locally saved passwords, offline color emoji, radio echo indicators, optional message chimes, and app-local auto-dim (30s/60s/300s/Never), optional screen wake for new messages in the open channel and battery icon/percentage display. Checks for GitHub updates at startup and offers Update or Later, with staged download progress and timing logs. Early access; supports legacy and current SX1262 CAPs; regional field testing pending outside the US.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -10333,9 +10333,9 @@
         "github": "unagisan69",
         "display_name": "unagisan69"
       },
-      "version": "0.1.37",
+      "version": "0.1.39",
       "published_at": "2026-11-19T11:58:31+00:00",
-      "updated_at": "2026-12-06T07:21:20+00:00",
+      "updated_at": "2026-12-06T20:09:17+00:00",
       "review": {
         "status": "approved"
       },
@@ -10344,10 +10344,10 @@
       "download": {
         "type": "deb",
         "package": "meshcore-zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/meshcore-zero_0.1.37_arm64.deb",
-        "md5": "85a9c780c2861df543bf784feb6e7860",
-        "sha256": "97ee32d40bb201e885ac204bcde5a25e18f87b62d33e765e37f7b6c830a39844",
-        "size": 14892228
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/meshcore-zero_0.1.39_arm64.deb",
+        "md5": "74dc98aa590319b3a574bc0f18eba35e",
+        "sha256": "b1e76f229322bca74fb98df390f6b9e80f76b9860a7a343625ac1a17fcc14162",
+        "size": 14892744
       },
       "depends": "python3 (>= 3.13), python3 (<< 3.14), python3-pil, python3-numpy, python3-spidev (>= 3.6), fonts-dejavu-core, pulseaudio-utils",
       "permissions": {
