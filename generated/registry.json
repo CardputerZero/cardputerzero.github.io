@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T20:22:48+08:00",
+  "generated_at": "2026-12-07T20:30:17+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -7109,6 +7109,65 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flagpi/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flagpi/screenshots/screenshot-1.png"
+      ]
+    },
+    {
+      "uuid": "63a877f5-3344-5dc0-9fde-7b501a0eb77f",
+      "share_code": "FCZ0",
+      "title": "FlashcardZero",
+      "summary": "Study your own CSV flashcards offline on the Cardputer Zero.",
+      "description": "Turn a plain CSV into a deck you can study on your Cardputer Zero. Try to recall the answer, reveal it, and give yourself one of four grades. Difficult cards come back sooner, and your progress is saved after each grade.\r\n\r\nStart with Morse Characters or Master your Cardputer, or copy your own UTF-8 CSVs to ~/decks/. Add, edit, or remove cards using the Zero’s keyboard. Review one deck or several, filter by tag, or listen to Morse questions through the built-in speaker and replay them before revealing the answer.\r\n\r\nSee your last 30 days of study activity and export your review history to CSV. FlashcardZero works offline: decks, settings and study data stay on the Zero’s system microSD unless you copy them yourself. No accounts, telemetry, cloud sync or app network requests. You can use SSH separately to transfer a deck.\r\n\r\nDeveloped for Tartanleaf.com by Greg Weir VA1GW.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Education"
+      ],
+      "author": {
+        "display_name": "Greg Weir VA1GW",
+        "github": "gregweir"
+      },
+      "version": "0.2.1-1",
+      "published_at": "2026-12-07T12:30:17+00:00",
+      "updated_at": "2026-12-07T12:30:17+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/gregweir/FlashcardZero",
+      "download": {
+        "type": "deb",
+        "package": "flashcardzero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/flashcardzero_0.2.1-1_arm64.deb",
+        "md5": "c3ead5d94cf25f217e4a052c104843b4",
+        "sha256": "7e84a3b2bac3ef4d1369e3626ce8e5da99fb3e621d4d67d2e002950bfe1c12fd",
+        "size": 3292822
+      },
+      "depends": "libc6 (>= 2.38), libstdc++6 (>= 13.2), libgcc-s1",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flashcardzero/flashcardzero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flashcardzero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flashcardzero/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flashcardzero/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flashcardzero/screenshots/screenshot-3.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flashcardzero/flashcardzero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flashcardzero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flashcardzero/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flashcardzero/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flashcardzero/screenshots/screenshot-3.png"
       ]
     },
     {

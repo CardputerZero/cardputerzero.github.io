@@ -678,6 +678,12 @@
       "updated_at": "2026-11-17T16:53:22+00:00",
       "version": "0.2-2"
     },
+    "flashcardzero": {
+      "published_at": "2026-12-07T12:30:17+00:00",
+      "sha256": "7e84a3b2bac3ef4d1369e3626ce8e5da99fb3e621d4d67d2e002950bfe1c12fd",
+      "updated_at": "2026-12-07T12:30:17+00:00",
+      "version": "0.2.1-1"
+    },
     "flight-club": {
       "published_at": "2026-11-19T10:12:55+00:00",
       "sha256": "4ea9e7010b282ba81e6b29c4e465e6d0666c05878cc5c7a3d68aa28a9e675d8e",
