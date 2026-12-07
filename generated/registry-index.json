@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T21:06:35+08:00",
+  "generated_at": "2026-12-07T22:03:30+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -345,9 +345,9 @@
         "display_name": "Bomberman30",
         "github": "bomberman30"
       },
-      "version": "0.5.0",
+      "version": "0.8.0",
       "published_at": "2026-12-07T12:59:06+00:00",
-      "updated_at": "2026-12-07T12:59:06+00:00",
+      "updated_at": "2026-12-07T14:03:30+00:00",
       "review": {
         "status": "approved"
       },
@@ -356,10 +356,10 @@
       "download": {
         "type": "deb",
         "package": "advancepaintercz",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/advancepaintercz_0.5.0_arm64.deb",
-        "md5": "6fef62844f25bfbbcd362b540e3e112e",
-        "sha256": "fa89331b4f875dd38dfff6830f09d8c313ae150cfc402f06d714981cde96d94d",
-        "size": 280892
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/advancepaintercz_0.8.0_arm64.deb",
+        "md5": "3fed24c5c148b0981fae82ebefb9303f",
+        "sha256": "73b77444f32bfbb943a30e72938dc2234c6654fa12cbfae4cb68939f786e5e90",
+        "size": 390708
       },
       "depends": "",
       "permissions": {
@@ -376,13 +376,15 @@
         "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancepaintercz/advancepaintercz_icon.png",
         "screenshots": [
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancepaintercz/screenshots/screenshot-0.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancepaintercz/screenshots/screenshot-1.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancepaintercz/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancepaintercz/screenshots/screenshot-2.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancepaintercz/advancepaintercz_icon.png",
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancepaintercz/screenshots/screenshot-0.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancepaintercz/screenshots/screenshot-1.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancepaintercz/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancepaintercz/screenshots/screenshot-2.png"
       ]
     },
     {
