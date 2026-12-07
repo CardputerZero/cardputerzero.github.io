@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T20:45:58+08:00",
+  "generated_at": "2026-12-07T20:49:18+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4582,6 +4582,63 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/02-menu.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/03-change-disk.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/04-basic.png"
+      ]
+    },
+    {
+      "uuid": "dc6a5ec0-67d1-5e57-9779-4bf73782c81a",
+      "share_code": "SLSK",
+      "title": "Soulseek",
+      "summary": "Search and download music from Soulseek on your CardputerZero.",
+      "description": "Soulseek on the CardputerZero. Sign in with your account, search the network, and queue tracks or whole folders. The transfer list shows progress, speed and queue place; stop or retry a transfer there. Downloads keep going while another app is in front or the screen is dark, and a shell notice says when one finishes. Passwords live in the system keyring, and the download folder is yours to choose.\n\nThis is an unofficial Soulseek client. It searches and downloads; it does not share files or serve uploads yet.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Media"
+      ],
+      "author": {
+        "github": "jmas",
+        "display_name": "Olex Maslakov"
+      },
+      "version": "0.1.2",
+      "published_at": "2026-12-07T12:49:18+00:00",
+      "updated_at": "2026-12-07T12:49:18+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/jmas/gh0st-soulseek-app",
+      "download": {
+        "type": "deb",
+        "package": "cpz-soulseek",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cpz-soulseek_0.1.2_arm64.deb",
+        "md5": "c36470a6eb5cf5e88688cf32d350e03f",
+        "sha256": "583268fe61b152d4f35a213ed6871381ff4e00d0fc22f5c5af21d204b422b915",
+        "size": 820668
+      },
+      "depends": "",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-soulseek/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-soulseek/screenshots/search.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-soulseek/screenshots/downloads.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-soulseek/screenshots/menu.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-soulseek/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-soulseek/screenshots/search.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-soulseek/screenshots/downloads.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-soulseek/screenshots/menu.png"
       ]
     },
     {
