@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T23:31:20+08:00",
+  "generated_at": "2026-12-08T00:21:07+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -3321,9 +3321,9 @@
         "display_name": "TheBeardedHamm",
         "github": "hammwl55-creator"
       },
-      "version": "0.2.0",
+      "version": "0.2.1",
       "published_at": "2026-11-27T08:22:18+00:00",
-      "updated_at": "2026-12-07T04:50:46+00:00",
+      "updated_at": "2026-12-07T16:21:07+00:00",
       "review": {
         "status": "approved"
       },
@@ -3332,10 +3332,10 @@
       "download": {
         "type": "deb",
         "package": "cardstar",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardstar_0.2.0_all.deb",
-        "md5": "ebd195fe593dd0b1ea1d24dfa6da792b",
-        "sha256": "2ba6509534e11ea5353988dbf85e23fe0b5eaa7307b524912edc3730c3ee287c",
-        "size": 96284
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardstar_0.2.1_all.deb",
+        "md5": "60629acfc917371bf3ecec3cb5662ba9",
+        "sha256": "829e0ea6497e68fbd196a0265e927312c834891e7feca00143c3e5aea0efee53",
+        "size": 96776
       },
       "depends": "python3 (>= 3.11), pulseaudio-utils, alsa-utils",
       "permissions": {

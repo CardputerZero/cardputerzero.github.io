@@ -314,9 +314,9 @@
     },
     "cardstar": {
       "published_at": "2026-11-27T08:22:18+00:00",
-      "sha256": "2ba6509534e11ea5353988dbf85e23fe0b5eaa7307b524912edc3730c3ee287c",
-      "updated_at": "2026-12-07T04:50:46+00:00",
-      "version": "0.2.0"
+      "sha256": "829e0ea6497e68fbd196a0265e927312c834891e7feca00143c3e5aea0efee53",
+      "updated_at": "2026-12-07T16:21:07+00:00",
+      "version": "0.2.1"
     },
     "cardterm": {
       "published_at": "2026-11-26T09:36:22+00:00",
