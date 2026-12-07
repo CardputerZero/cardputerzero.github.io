@@ -30,6 +30,12 @@
       "updated_at": "2026-11-23T03:57:18+00:00",
       "version": "0.2.0"
     },
+    "advancepaintercz": {
+      "published_at": "2026-12-07T12:59:06+00:00",
+      "sha256": "fa89331b4f875dd38dfff6830f09d8c313ae150cfc402f06d714981cde96d94d",
+      "updated_at": "2026-12-07T12:59:06+00:00",
+      "version": "0.5.0"
+    },
     "advancewebui": {
       "published_at": "2026-10-22T07:13:16+00:00",
       "sha256": "015d7781571b02ae524c8cf023deb7ab66fcdde8287a9f4f98fc76064d2629b9",

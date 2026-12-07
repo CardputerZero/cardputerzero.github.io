@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T20:49:18+08:00",
+  "generated_at": "2026-12-07T20:59:06+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -327,6 +327,62 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/acidzero/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/acidzero/screenshots/screenshot-1.png"
+      ]
+    },
+    {
+      "uuid": "09bb5bfd-0608-5ebd-8f52-721b9903b167",
+      "share_code": "ADPA",
+      "title": "AdvancePainterCZ",
+      "summary": "A lightweight image painter for Cardputer Zero",
+      "description": "# AdvancePainter\r\n\r\n**A lightweight  bitmap editor for Cardputer Zero.**\r\n\r\nAdvancePainter is a simple yet powerful drawing application designed for the M5Stack Cardputer Zero. It provides an easy way to create pixel art, edit images, and draw directly on your device.\r\n\r\nThe application features a collection of drawing tools, a color palette, customizable canvas sizes, and image loading capabilities.\r\n\r\n## Features\r\n\r\n- **Image Support** – Open PNG and BMP images.\r\n- **Drawing Tools** – Pencil, eraser, line, rectangle, circle, triangle, and fill bucket.\r\n- **Outline Tool** – Create borders around connected areas.\r\n- **Color Palette** – Choose from 16 built-in colors.\r\n- **Custom Canvas** – Create canvases with predefined or custom dimensions.\r\n- **Zoom Controls** – Multiple zoom levels for precise pixel editing.\r\n- **Adjustable Brush** – Change brush size while drawing.\r\n- **Undo System** – Undo previous drawing operations.\r\n- **Shape Filling** – Draw filled or outlined shapes.\r\n- **File Management** – Open and save your artwork.\r\n\r\n\r\n\r\n| Key | Action |\r\n|---|---|\r\n| F / X | Move Up / Down |\r\n| Z / C | Move Left / Right |\r\n| SPACE / ENTER | Draw / Select |\r\n| TAB | Switch between canvas, colors and tools |\r\n| ESC | Open menus |\r\n| P | Toggle pen mode |\r\n| B | Change brush size |\r\n| G | Toggle shape filling |\r\n| S | Save |\r\n| U | Undo |\r\n| H | Help |\r\n\r\n\r\n## Built With\r\n\r\n- C++\r\n- raylib\r\n- Cardputer Zero SDK\r\n\r\n## License\r\nMIT\r\n\r\nSee the repository license for usage and distribution terms.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools",
+        "Media"
+      ],
+      "author": {
+        "display_name": "Bomberman30",
+        "github": "bomberman30"
+      },
+      "version": "0.5.0",
+      "published_at": "2026-12-07T12:59:06+00:00",
+      "updated_at": "2026-12-07T12:59:06+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/bomberman30/AdvancePainter-For-Cardpuer-Zero",
+      "download": {
+        "type": "deb",
+        "package": "advancepaintercz",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/advancepaintercz_0.5.0_arm64.deb",
+        "md5": "6fef62844f25bfbbcd362b540e3e112e",
+        "sha256": "fa89331b4f875dd38dfff6830f09d8c313ae150cfc402f06d714981cde96d94d",
+        "size": 280892
+      },
+      "depends": "",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancepaintercz/advancepaintercz_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancepaintercz/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancepaintercz/screenshots/screenshot-1.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancepaintercz/advancepaintercz_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancepaintercz/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancepaintercz/screenshots/screenshot-1.png"
       ]
     },
     {
