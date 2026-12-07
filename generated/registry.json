@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T22:03:30+08:00",
+  "generated_at": "2026-12-07T23:31:20+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -8115,9 +8115,9 @@
         "display_name": "olp5735-sys",
         "github": "olp5735-sys"
       },
-      "version": "0.2.0",
+      "version": "0.3.3",
       "published_at": "2026-12-07T12:22:48+00:00",
-      "updated_at": "2026-12-07T12:22:48+00:00",
+      "updated_at": "2026-12-07T15:31:20+00:00",
       "review": {
         "status": "approved"
       },
@@ -8126,10 +8126,10 @@
       "download": {
         "type": "deb",
         "package": "godbox",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/godbox_0.2.0_arm64.deb",
-        "md5": "5134c9fa5615a4bb944f68ce943e387f",
-        "sha256": "828ba11c8a86aefc556afc0ab152b49e598ca41a396affbfd7bf5a3acd07014f",
-        "size": 371796
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/godbox_0.3.3_arm64.deb",
+        "md5": "f982bcc6f61741388c2e84e715c98c94",
+        "sha256": "9aa8f0ad3b4a9144efb78058ea2a87893dd8ad29d0c872f1a4c1b31bfb1596e0",
+        "size": 386920
       },
       "depends": "libc6, libstdc++6, libgcc-s1",
       "permissions": {

@@ -770,9 +770,9 @@
     },
     "godbox": {
       "published_at": "2026-12-07T12:22:48+00:00",
-      "sha256": "828ba11c8a86aefc556afc0ab152b49e598ca41a396affbfd7bf5a3acd07014f",
-      "updated_at": "2026-12-07T12:22:48+00:00",
-      "version": "0.2.0"
+      "sha256": "9aa8f0ad3b4a9144efb78058ea2a87893dd8ad29d0c872f1a4c1b31bfb1596e0",
+      "updated_at": "2026-12-07T15:31:20+00:00",
+      "version": "0.3.3"
     },
     "gomokuzero": {
       "published_at": "2026-09-16T10:22:27+00:00",
