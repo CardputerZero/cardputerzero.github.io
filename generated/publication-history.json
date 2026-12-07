@@ -1356,6 +1356,12 @@
       "updated_at": "2026-11-26T13:05:02+00:00",
       "version": "0.1.0-1"
     },
+    "radioswiss": {
+      "published_at": "2026-12-07T12:45:58+00:00",
+      "sha256": "bc6df3c9cd4224a10818b830174cdfd889b04d70e167c4bbe77e7eb8af26ee6f",
+      "updated_at": "2026-12-07T12:45:58+00:00",
+      "version": "0.1.0"
+    },
     "rakazo": {
       "published_at": "2026-12-01T05:40:24+00:00",
       "sha256": "a65170dcdd5d3e2ea6815e17b0c40810ec750e7c054ad57fd0d838ce5b719078",
