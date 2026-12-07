@@ -596,9 +596,9 @@
     },
     "dalicam": {
       "published_at": "2026-11-23T12:36:29+00:00",
-      "sha256": "75f8b032a1e2d3814c7385b4870f2ff87443f681de8adc9599f18da21cacaeaa",
-      "updated_at": "2026-11-23T12:36:29+00:00",
-      "version": "0.1.0-rev1"
+      "sha256": "17c11d7fd492228273cd1ae35920964d4d22b2bfafdc5ffb40237b2bb88a482b",
+      "updated_at": "2026-12-07T20:40:06+00:00",
+      "version": "0.1.1-rev1"
     },
     "daw-zero": {
       "published_at": "2026-11-26T12:07:36+00:00",
