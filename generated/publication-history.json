@@ -750,6 +750,12 @@
       "updated_at": "2026-12-01T06:11:45+00:00",
       "version": "1.0.0"
     },
+    "godbox": {
+      "published_at": "2026-12-07T12:22:48+00:00",
+      "sha256": "828ba11c8a86aefc556afc0ab152b49e598ca41a396affbfd7bf5a3acd07014f",
+      "updated_at": "2026-12-07T12:22:48+00:00",
+      "version": "0.2.0"
+    },
     "gomokuzero": {
       "published_at": "2026-09-16T10:22:27+00:00",
       "sha256": "3372d680185a1a30c5567eabd9d4adba04bdbcea11b4366a6d0003a5066502c3",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T20:08:33+08:00",
+  "generated_at": "2026-12-07T20:22:48+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -7924,6 +7924,65 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/glitchcam/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/glitchcam/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/glitchcam/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "e6522b2c-97c7-5c6b-a4cb-f5a5d6849363",
+      "share_code": "GDBX",
+      "title": "GodBox",
+      "summary": "A pocket-sized god simulator and civilization sandbox built for M5Stack Cardpute",
+      "description": "GodBox is a lightweight C++17 sandbox civilization simulator crafted specifically for the 320×170 LCD and 46-key keyboard of M5Stack Cardputer Zero — with zero third-party runtime dependencies and smooth 50 FPS-ready performance.\r\n\r\nKey Features:\r\n\r\n4 Distinct Races & Advanced Heroes: Play alongside Humans, Elves, Orcs, and Dwarves — each with unique combat styles (Shield Bash, Twin-Volley Arrows, Berserk Cleave, Runic Quake-Slam) and combat/barracks XP promotion into Elite & Champion tiers.\r\nLiving Cities & Upgrades (Lv.1 → Lv.5): Settlements organically gather Food, Wood, Stone, and Metal, unlock Smithies, Barracks, Dockyards, Windmills, Markets, and Temples, renovate multi-style Houses into manors, and fortify Lv.5 capitals with Stone Walls and working City Gates.\r\nTech Tree & Strategic AI: Kingdoms research one resource-gated technology at a time, manage Alliance/Truce/War diplomacy, reclaim abandoned ruins, and wage overland or overseas campaigns that prioritize enemy soldiers and breach city walls before leveling rival-race strongholds.\r\nLand, Shallows & Naval Warfare: Units can wade directly across shallow coastal water between nearby islands, while deep-sea voyages deploy Dockyard Fishing Boats, 10-seat Transports (including automatic dockless beach rescue for stranded soldiers), Alliance Trade Ships, and upgradable Warships with escort logic.\r\nPure Software Pixel Art & God Powers: Supports 1x / 2x / 4x zoom & pan, Y-sorted silhouettes, Territory/Strategy overlay (Tab), Unit/City AI inspector (I), World Chronicle, 3 save slots, optional 8-bit ALSA audio, bilingual EN/ZH UI, and classic disasters (Lightning, Meteor, Nuke, Lava, Rain, Plague, Zombies).\r\nGodBox（迷你世界盒子） 是面向 M5Stack Cardputer Zero（320×170 LCD 与 46 键物理键盘）深度定制的纯 C++17 沙盒文明模拟游戏，零第三方运行时依赖，运行轻快流畅。\r\n\r\n核心特色：\r\n\r\n四大种族与高阶传奇兵种：人类、精灵、兽人、矮人各自拥有鲜明的职业分工与战斗特技（剑盾震击、翡翠连射、狂暴顺劈、符文震地锤），战士可通过实战与军营历练晋升至精锐与二阶传奇兵种；平民专职耕作、采矿、伐木与建设，绝不混岗。\r\n城镇演进（Lv.1 聚落 → Lv.5 石墙王城）：聚落随粮/木/石/铁积累升级市政厅，逐步解锁铁匠铺、兵营、船坞、风车磨坊、集市与圣殿；提供多种民居建筑样式，城镇升级后建筑师会主动翻新旧居并扩建功能建筑，Lv.5 王城自动修筑方形/圆形石质城墙与城门。\r\n资源科研与拟真战争 AI：各王国每次专注研发 1 项前置科技并消耗对应资源，动态权衡同盟/停战/宣战外交；跨种族战争会严格优先击杀守军、破除城墙防线并摧毁敌城，无人空城可由邻近势力派兵/殖民重建。\r\n涉水上岛、海战舰队与无码头救援：士兵与平民可直接穿过浅水区跨岛通行；深海远征依赖船坞建造的渔船、贸易船（严格仅与盟友通商补短）、护航升级战舰（轻型战舰 → 黄金无畏旗舰）以及 10 座运输舰，并支持运输舰主动前往无码头孤岛滩头接回被困士兵。\r\n精美像素渲染与丰富神力：支持 1x / 2x / 4x 缩放平移、战略态势图层（Tab）、AI 思维检视（I）、《世界编年史》、多存档槽位、8-bit ALSA 音效、中英双语切换，以及造地、森林、暴雨、落雷、陨石、核弹、熔岩、瘟疫与丧尸等经典神力工具。",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "display_name": "olp5735-sys",
+        "github": "olp5735-sys"
+      },
+      "version": "0.2.0",
+      "published_at": "2026-12-07T12:22:48+00:00",
+      "updated_at": "2026-12-07T12:22:48+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "NOASSERTION",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "godbox",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/godbox_0.2.0_arm64.deb",
+        "md5": "5134c9fa5615a4bb944f68ce943e387f",
+        "sha256": "828ba11c8a86aefc556afc0ab152b49e598ca41a396affbfd7bf5a3acd07014f",
+        "size": 371796
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/godbox/godbox_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/godbox/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/godbox/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/godbox/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/godbox/screenshots/screenshot-3.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/godbox/godbox_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/godbox/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/godbox/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/godbox/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/godbox/screenshots/screenshot-3.png"
       ]
     },
     {
