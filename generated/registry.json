@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T12:03:24+08:00",
+  "generated_at": "2026-12-07T12:50:46+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -3253,7 +3253,7 @@
       "share_code": "CSTR",
       "title": "CardStar",
       "summary": "Unofficial AllStar (IAX2) client: push-to-talk and DTMF for your node",
-      "description": "Connect to your own AllStar node over IAX2. Needs an IAX2 login on a server you are allowed to use. The secret is stored as plain text in a private file. Stop transmitting and quit with q: holding Esc/Home force-quits and can leave the node transmitting until the server times out. A valid amateur radio license is required to transmit. Not affiliated with AllStarLink.",
+      "description": "Connect to your own AllStar node over IAX2. Needs an IAX2 login on a server you are allowed to use, or a private node on an Ampersand hub (logs in by node number, no secret; off by default). Optional 16 kHz audio (slin16, off by default) with ulaw as fallback; the main screen shows your link's codec. Existing setups keep working unchanged. The secret is stored as plain text in a private file. Stop transmitting and quit with q: holding Esc/Home force-quits and can leave the node transmitting until the server times out. A valid amateur radio license is required to transmit. Not affiliated with AllStarLink.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -3263,9 +3263,9 @@
         "display_name": "TheBeardedHamm",
         "github": "hammwl55-creator"
       },
-      "version": "0.1.7",
+      "version": "0.2.0",
       "published_at": "2026-11-27T08:22:18+00:00",
-      "updated_at": "2026-11-27T23:58:58+00:00",
+      "updated_at": "2026-12-07T04:50:46+00:00",
       "review": {
         "status": "approved"
       },
@@ -3274,10 +3274,10 @@
       "download": {
         "type": "deb",
         "package": "cardstar",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardstar_0.1.7_all.deb",
-        "md5": "c097f60064346048e44405eed982579b",
-        "sha256": "e842d10a4bd6654f7a35a04b0a730ad94a972604aa15649f319a33f8a229cbd6",
-        "size": 93172
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardstar_0.2.0_all.deb",
+        "md5": "ebd195fe593dd0b1ea1d24dfa6da792b",
+        "sha256": "2ba6509534e11ea5353988dbf85e23fe0b5eaa7307b524912edc3730c3ee287c",
+        "size": 96284
       },
       "depends": "python3 (>= 3.11), pulseaudio-utils, alsa-utils",
       "permissions": {
