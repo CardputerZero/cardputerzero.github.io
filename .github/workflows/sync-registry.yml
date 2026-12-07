@@ -50,10 +50,35 @@ jobs:
             --overrides registry-overrides.json \
             --out generated
 
+      - name: Record canonical registry source
+        env:
+          DEPLOYMENT_ID: ${{ github.event.client_payload.deployment_id || '' }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, subprocess
+          from pathlib import Path
+
+          def sha256(path):
+              return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+          source = {
+              "schema_version": 1,
+              "packages_sha": subprocess.check_output(
+                  ["git", "-C", "packages-source", "rev-parse", "HEAD"], text=True
+              ).strip(),
+              "index_sha256": sha256("/tmp/Packages"),
+              "registry_sha256": sha256("generated/registry.json"),
+              "deployment_id": os.environ["DEPLOYMENT_ID"],
+          }
+          Path("generated/registry-source.json").write_text(
+              json.dumps(source, indent=2, sort_keys=True) + "\n", encoding="utf-8"
+          )
+          PY
+
       - name: Check for changes
         id: diff
         run: |
-          if git diff --quiet generated/; then
+          if [[ -z "$(git status --porcelain -- generated/)" ]]; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
