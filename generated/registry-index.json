@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T05:23:02+08:00",
+  "generated_at": "2026-12-08T07:26:44+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -334,20 +334,20 @@
       "share_code": "ADPA",
       "title": "AdvancePainterCZ",
       "summary": "A lightweight image painter for Cardputer Zero",
-      "description": "# AdvancePainter\r\n\r\n**A lightweight  bitmap editor for Cardputer Zero.**\r\n\r\nAdvancePainter is a simple yet powerful drawing application designed for the M5Stack Cardputer Zero. It provides an easy way to create pixel art, edit images, and draw directly on your device.\r\n\r\nThe application features a collection of drawing tools, a color palette, customizable canvas sizes, and image loading capabilities.\r\n\r\n## Features\r\n\r\n- **Image Support** – Open PNG and BMP images.\r\n- **Drawing Tools** – Pencil, eraser, line, rectangle, circle, triangle, and fill bucket.\r\n- **Outline Tool** – Create borders around connected areas.\r\n- **Color Palette** – Choose from 16 built-in colors.\r\n- **Custom Canvas** – Create canvases with predefined or custom dimensions.\r\n- **Zoom Controls** – Multiple zoom levels for precise pixel editing.\r\n- **Adjustable Brush** – Change brush size while drawing.\r\n- **Undo System** – Undo previous drawing operations.\r\n- **Shape Filling** – Draw filled or outlined shapes.\r\n- **File Management** – Open and save your artwork.\r\n\r\n\r\n\r\n| Key | Action |\r\n|---|---|\r\n| F / X | Move Up / Down |\r\n| Z / C | Move Left / Right |\r\n| SPACE / ENTER | Draw / Select |\r\n| TAB | Switch between canvas, colors and tools |\r\n| ESC | Open menus |\r\n| P | Toggle pen mode |\r\n| B | Change brush size |\r\n| G | Toggle shape filling |\r\n| S | Save |\r\n| U | Undo |\r\n| H | Help |\r\n\r\n\r\n## Built With\r\n\r\n- C++\r\n- raylib\r\n- Cardputer Zero SDK\r\n\r\n## License\r\nMIT\r\n\r\nSee the repository license for usage and distribution terms.",
+      "description": "# Adv Painter\r\n\r\nA pixel art studio for the M5Stack Cardputer Zero. Draw, layer, and export pixel art on a 320x170 screen, using only the keyboard.\r\n\r\n## Features\r\n\r\n- 10 drawing tools, shape fill, and an adjustable round brush (1-8 px)\r\n- Up to 8 layers (add, delete, rename, hide, reorder)\r\n- Transparent backgrounds with a checkerboard preview\r\n- Zoom up to x8 with an automatic pixel grid\r\n- Undo (up to 5 steps)\r\n- Copy, cut, paste, flip, and outline for selected areas\r\n- Add text, import images and GIF frames\r\n- Export to PNG or BMP\r\n- Resize the canvas by dragging any edge\r\n\r\n## Tools\r\n\r\n| Tool | Key | What it does |\r\n|---|---|---|\r\n| Pencil | N | Freehand drawing. Press P to toggle \"pen down\" and paint while you move |\r\n| Eraser | E | Erases to white, or to transparent on layers above the background |\r\n| Line | K | SPACE for the start point, SPACE again for the end point |\r\n| Rectangle | Q | Two corners. Press R while sizing for a perfect square |\r\n| Circle / Ellipse | O | Two corners. Free ellipse by default, press R for a perfect circle |\r\n| Triangle | Y | Three clicks, one for each corner |\r\n| Fill bucket | W | Flood-fills the area under the cursor |\r\n| Outline | J | Draws a border around the shape under the cursor |\r\n| Eyedropper | I | Picks the visible color under the cursor |\r\n| Select | A | Select an area, then Copy, Cut, Delete, Flip, or Outline |\r\n| Add text | M | Type text (3 sizes), then place it on the canvas |\r\n\r\nExtra tool-panel buttons: zoom in/out, brush size -/+, and shape fill on/off.\r\n\r\n## Controls\r\n\r\n| Key | Action |\r\n|---|---|\r\n| Arrows | Move the cursor (hold to move faster) |\r\n| SPACE / ENTER | Use the current tool |\r\n| TAB | Switch focus: canvas, colors, tools |\r\n| ESC | Focus tools, then open the main menu |\r\n| P | Pen down / up |\r\n| B | Cycle brush size |\r\n| G | Shape fill on / off |\r\n| R / T | Zoom out / zoom in |\r\n| V | Paste |\r\n| L | Layers menu |\r\n| S | Save |\r\n| U | Undo |\r\n| H | Help |\r\n\r\n## Layers\r\n\r\nOpen with L. Arrows select a layer. Press SPACE to grab a layer, then use Up/Down to move it front or back, and press SPACE again to let go. A adds a layer, D deletes, V shows or hides, R renames.\r\n\r\n## Files\r\n\r\n- Save format: `.adp` (keeps all layers, names, and transparency)\r\n- Export: `.png` (keeps transparency) or `.bmp`\r\n- Import: `.png`, `.bmp`, `.gif` (choose a frame)\r\n- Default folder: `~/Pictures/AdvPainter`",
       "locales": {},
       "i18n": {},
       "categories": [
         "System Tools",
-        "Media"
+        "Creative & Office"
       ],
       "author": {
         "display_name": "Bomberman30",
         "github": "bomberman30"
       },
-      "version": "0.8.0",
+      "version": "1.0.0",
       "published_at": "2026-12-07T12:59:06+00:00",
-      "updated_at": "2026-12-07T14:03:30+00:00",
+      "updated_at": "2026-12-07T23:26:44+00:00",
       "review": {
         "status": "approved"
       },
@@ -356,10 +356,10 @@
       "download": {
         "type": "deb",
         "package": "advancepaintercz",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/advancepaintercz_0.8.0_arm64.deb",
-        "md5": "3fed24c5c148b0981fae82ebefb9303f",
-        "sha256": "73b77444f32bfbb943a30e72938dc2234c6654fa12cbfae4cb68939f786e5e90",
-        "size": 390708
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/advancepaintercz_1.0.0_arm64.deb",
+        "md5": "ff1f331b245ac2a4e9013815b6ed77d4",
+        "sha256": "ea2c59346f309a4b37ebaa24cf1bf8a0567cf83b10b56683cdcbab375fa9e1e6",
+        "size": 392832
       },
       "depends": "",
       "permissions": {
