@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T20:59:06+08:00",
+  "generated_at": "2026-12-07T21:06:35+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -19407,6 +19407,93 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerohero/screenshots/list.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerohero/screenshots/running.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerohero/screenshots/done.png"
+      ]
+    },
+    {
+      "uuid": "19f59430-0511-5fb1-a52a-cee10964873f",
+      "share_code": "ZJKP",
+      "title": "ZeroJanKenPon",
+      "summary": "Rock, paper, scissors in big colourful pixel art, with the story of janken",
+      "description": "A tiny rock-paper-scissors for the CardputerZero: big colourful pixel art, an animated jan-ken-pon at launch, and a new random hand at each press of Enter.\n\nThe story (S) is a little demo in eight chapters: where does janken come from? Ming China, the fist games that crossed to Japan, frog-slug-snake and fox-headman-hunter, the birth of rock-paper-scissors and its trip round the world. The help (H) is a demo too. Each has its own chiptune, made by code.\n\nInterface in French, English, Japanese and Simplified Chinese (F2). No connection, no image files.",
+      "locales": {
+        "fr": {
+          "title": "ZeroJanKenPon",
+          "summary": "Pierre, feuille, ciseaux en grand pixel art, avec l'histoire du janken"
+        },
+        "ja": {
+          "title": "ZeroJanKenPon",
+          "summary": "大きなドット絵のじゃんけんと、その歴史"
+        },
+        "zh-CN": {
+          "title": "ZeroJanKenPon",
+          "summary": "大像素画的石头剪刀布，附带它的历史"
+        }
+      },
+      "i18n": {
+        "fr": {
+          "title": "ZeroJanKenPon",
+          "summary": "Pierre, feuille, ciseaux en grand pixel art, avec l'histoire du janken"
+        },
+        "ja": {
+          "title": "ZeroJanKenPon",
+          "summary": "大きなドット絵のじゃんけんと、その歴史"
+        },
+        "zh-CN": {
+          "title": "ZeroJanKenPon",
+          "summary": "大像素画的石头剪刀布，附带它的历史"
+        }
+      },
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "github": "sukoshi1507",
+        "display_name": "sukoshi1507"
+      },
+      "version": "0.1.0-rev1",
+      "published_at": "2026-12-07T13:06:35+00:00",
+      "updated_at": "2026-12-07T13:06:35+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/sukoshi1507/zerojankenpon",
+      "download": {
+        "type": "deb",
+        "package": "zerojankenpon",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerojankenpon_0.1.0-rev1_arm64.deb",
+        "md5": "d4a02c068b5c25a588b40996a2cf8f35",
+        "sha256": "a970668f1f28dcb33d3c3cc26c90bbde870754ccf594bd2b6374ff33768be41c",
+        "size": 638356
+      },
+      "depends": "fonts-noto-cjk",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerojankenpon/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerojankenpon/screenshots/rock-fr.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerojankenpon/screenshots/paper-en.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerojankenpon/screenshots/scissors-ja.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerojankenpon/screenshots/story-mushiken-fr.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerojankenpon/screenshots/help-title-en.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerojankenpon/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerojankenpon/screenshots/rock-fr.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerojankenpon/screenshots/paper-en.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerojankenpon/screenshots/scissors-ja.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerojankenpon/screenshots/story-mushiken-fr.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerojankenpon/screenshots/help-title-en.png"
       ]
     },
     {
