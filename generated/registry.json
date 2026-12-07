@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T19:38:28+08:00",
+  "generated_at": "2026-12-07T20:08:33+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -19052,6 +19052,95 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerohero/screenshots/list.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerohero/screenshots/running.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerohero/screenshots/done.png"
+      ]
+    },
+    {
+      "uuid": "c6ffc6ec-aae4-58fa-b987-86c5d4fdbb0c",
+      "share_code": "ZKWX",
+      "title": "ZeroKiwix",
+      "summary": "Carry Wikipedia offline: download ZIM files and serve them over Wi-Fi",
+      "description": "ZeroKiwix puts a pocket offline library on the CardputerZero. Browse the Kiwix catalog, download ZIM archives (Wikipedia, Wiktionary, Project Gutenberg and more), tick the ones you want and start the server: any phone or computer on the same network reads them in its browser, with no Internet connection.\n\nDownloads resume where they stopped and check the free space first. Downloads and server keep going while you use another app. On Gh0st OS they run on after Fn+K or with the screen dark, and stop when you close the app (downloads start again when you reopen it); elsewhere they run as temporary user units. No service is installed and no sudoers rule is added.\n\nEverything is driven from the keyboard, with a grid of icons, a demoscene help screen and a 3D download screen, both with chiptune music (M mutes it). Interface in French, English, Japanese and Simplified Chinese.\n\nThe System screen scans Wi-Fi, can create an access point called ZeroKiwix and shuts the card down. Be aware that this access point is open (no password) and that the server has no authentication. Wi-Fi networks that need a new key are not supported yet. Your sudo password is typed on the device when needed, kept in memory only and never stored. On Gh0st OS, shutting down, the access point and protected Wi-Fi need Isolation turned off (Settings > Apps > ZeroKiwix).\n\nDownloading needs an Internet connection. Uses kiwix-serve from the kiwix-tools package. ZeroKiwix is not affiliated with the Kiwix project; downloaded content keeps its own licences.",
+      "locales": {
+        "fr": {
+          "title": "ZeroKiwix",
+          "summary": "Wikipédia hors ligne : téléchargez des ZIM et servez-les en Wi-Fi"
+        },
+        "ja": {
+          "title": "ZeroKiwix",
+          "summary": "オフラインの Wikipedia：ZIM をダウンロードして Wi-Fi で配信"
+        },
+        "zh-CN": {
+          "title": "ZeroKiwix",
+          "summary": "离线维基百科：下载 ZIM 文件并通过 Wi-Fi 提供访问"
+        }
+      },
+      "i18n": {
+        "fr": {
+          "title": "ZeroKiwix",
+          "summary": "Wikipédia hors ligne : téléchargez des ZIM et servez-les en Wi-Fi"
+        },
+        "ja": {
+          "title": "ZeroKiwix",
+          "summary": "オフラインの Wikipedia：ZIM をダウンロードして Wi-Fi で配信"
+        },
+        "zh-CN": {
+          "title": "ZeroKiwix",
+          "summary": "离线维基百科：下载 ZIM 文件并通过 Wi-Fi 提供访问"
+        }
+      },
+      "categories": [
+        "Education"
+      ],
+      "author": {
+        "github": "sukoshi1507",
+        "display_name": "sukoshi1507"
+      },
+      "version": "1.0.3-rev1",
+      "published_at": "2026-12-07T12:08:33+00:00",
+      "updated_at": "2026-12-07T12:08:33+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/sukoshi1507/zerokiwix",
+      "download": {
+        "type": "deb",
+        "package": "zerokiwix",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerokiwix_1.0.3-rev1_arm64.deb",
+        "md5": "149f2f23d236702d60e47317191c83fd",
+        "sha256": "d5a602800554190733e58cc4e45fe65115b282c6d1be58c055ea3eacd66455e7",
+        "size": 1279204
+      },
+      "depends": "fonts-noto-cjk, kiwix-tools, curl, network-manager, sudo",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": true,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerokiwix/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerokiwix/screenshots/home-en.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerokiwix/screenshots/help-en.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerokiwix/screenshots/catalog-en.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerokiwix/screenshots/downloads-en.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerokiwix/screenshots/library-en.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerokiwix/screenshots/server-en.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerokiwix/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerokiwix/screenshots/home-en.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerokiwix/screenshots/help-en.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerokiwix/screenshots/catalog-en.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerokiwix/screenshots/downloads-en.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerokiwix/screenshots/library-en.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerokiwix/screenshots/server-en.png"
       ]
     },
     {
