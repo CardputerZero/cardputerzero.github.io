@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T09:13:28+08:00",
+  "generated_at": "2026-12-08T09:55:06+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -14427,9 +14427,9 @@
         "github": "oumike",
         "display_name": "oumike"
       },
-      "version": "4.0.0",
+      "version": "4.1.0",
       "published_at": "2026-11-23T06:58:16+00:00",
-      "updated_at": "2026-12-06T19:14:37+00:00",
+      "updated_at": "2026-12-08T01:55:06+00:00",
       "review": {
         "status": "approved"
       },
@@ -14438,10 +14438,10 @@
       "download": {
         "type": "deb",
         "package": "scheff-echolink",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/scheff-echolink_4.0.0_arm64.deb",
-        "md5": "ea9db763966705b0b342e297d55684ed",
-        "sha256": "e06c578a83a6a15bd6b61643c60e331b5be20fdceeb291c9d72cba10bdb6b05d",
-        "size": 529336
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/scheff-echolink_4.1.0_arm64.deb",
+        "md5": "04d387d1165b42bc50c8f2215135b78b",
+        "sha256": "88ba9e0e78553e291aca7a8de5d7213bbd0606f1c54cd18b3421b8793721bbcc",
+        "size": 533736
       },
       "depends": "libpulse0, libexpat1, libcjson1, libsdl2-2.0-0 (>= 2.26)",
       "permissions": {
