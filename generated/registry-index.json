@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T14:06:11+08:00",
+  "generated_at": "2026-12-08T14:43:50+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10660,9 +10660,9 @@
         "github": "jpmartineau",
         "display_name": "Jean-Pierre Martineau"
       },
-      "version": "1.0.2-1",
+      "version": "1.0.3-1",
       "published_at": "2026-10-13T10:08:17+00:00",
-      "updated_at": "2026-11-28T20:38:22+00:00",
+      "updated_at": "2026-12-08T06:43:50+00:00",
       "review": {
         "status": "approved"
       },
@@ -10671,10 +10671,10 @@
       "download": {
         "type": "deb",
         "package": "meshterm",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/meshterm_1.0.2-1_arm64.deb",
-        "md5": "87faae8fc6924b47edc97535d2fdfc14",
-        "sha256": "3014a60848bed50c5a7261ec959c18af52a1ea4f6ddf6fc62ed6993b7628fa04",
-        "size": 15862276
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/meshterm_1.0.3-1_arm64.deb",
+        "md5": "980f133aa98e5c9e57042c08c3732378",
+        "sha256": "804ae8816b819628bea6fdd0489ee0208d0a704bfa11c165684c85329279d6bc",
+        "size": 16112928
       },
       "depends": "python3 (>= 3.13), python3 (<< 3.14)",
       "permissions": {
