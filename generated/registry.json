@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T15:50:32+08:00",
+  "generated_at": "2026-12-08T16:31:33+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -18269,6 +18269,94 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-weather/screenshots/main.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-weather/screenshots/settings.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-weather/screenshots/search-results.png"
+      ]
+    },
+    {
+      "uuid": "d7280f15-6b0b-53ee-885d-d0dc7bc83ab9",
+      "share_code": "ZAIC",
+      "title": "ZeroAIComposer",
+      "summary": "A tiny neural network invents new melodies, right on the CardputerZero",
+      "description": "A small neural network writes melodies note by note on the device, over chords: no connection, no samples. Its network (118,538 parameters, 124 KB) was trained on pieces written by our own rules, then fine-tuned on MIDI transcriptions of game music and on scores of the PDMX collection, many of which cover protected songs.\n\nSixteen styles, a second one to mix in, boldness in five steps, any key. Pieces of 8, 16 or 37 bars, solo or with a band (chords, bass, drums) that follows the sections of the piece. Seven sounds: Bontempi reed organ, chip, FM, and the emulated sound chips of the NES, Game Boy, Master System and Mega Drive. Export to MIDI, NES and Game Boy ROMs and music files, or Sega VGM. Keep the ones you like as MIDI and WAV files.\n\nThe help (H) is a small demo showing the network at work, with its own tune whose lead the network wrote. Interface in French, English, Japanese and Simplified Chinese (F2).",
+      "locales": {
+        "fr": {
+          "title": "ZeroAIComposer",
+          "summary": "Un petit réseau de neurones invente des mélodies, sur le CardputerZero"
+        },
+        "ja": {
+          "title": "ZeroAIComposer",
+          "summary": "小さなニューラルネットがCardputerZero上で新しい曲を作る"
+        },
+        "zh-CN": {
+          "title": "ZeroAIComposer",
+          "summary": "小小的神经网络在 CardputerZero 上创作全新旋律"
+        }
+      },
+      "i18n": {
+        "fr": {
+          "title": "ZeroAIComposer",
+          "summary": "Un petit réseau de neurones invente des mélodies, sur le CardputerZero"
+        },
+        "ja": {
+          "title": "ZeroAIComposer",
+          "summary": "小さなニューラルネットがCardputerZero上で新しい曲を作る"
+        },
+        "zh-CN": {
+          "title": "ZeroAIComposer",
+          "summary": "小小的神经网络在 CardputerZero 上创作全新旋律"
+        }
+      },
+      "categories": [
+        "Media",
+        "AI"
+      ],
+      "author": {
+        "github": "sukoshi1507",
+        "display_name": "sukoshi1507"
+      },
+      "version": "0.5.0-rev3",
+      "published_at": "2026-12-08T08:31:33+00:00",
+      "updated_at": "2026-12-08T08:31:33+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/sukoshi1507/zeroaicomposer",
+      "download": {
+        "type": "deb",
+        "package": "zeroaicomposer",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroaicomposer_0.5.0-rev3_arm64.deb",
+        "md5": "299cb4f391d20c743f2a45869de873f9",
+        "sha256": "b0dea85a4e239969611a2d9da90e12bd80ea019fcaf34fd50410fd9f61410866",
+        "size": 882484
+      },
+      "depends": "fonts-noto-cjk",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroaicomposer/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroaicomposer/screenshots/studio-en.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroaicomposer/screenshots/player-en.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroaicomposer/screenshots/help-brain-en.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroaicomposer/screenshots/help-title-en.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroaicomposer/screenshots/export-en.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroaicomposer/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroaicomposer/screenshots/studio-en.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroaicomposer/screenshots/player-en.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroaicomposer/screenshots/help-brain-en.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroaicomposer/screenshots/help-title-en.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroaicomposer/screenshots/export-en.png"
       ]
     },
     {
