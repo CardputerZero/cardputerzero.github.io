@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T17:36:57+08:00",
+  "generated_at": "2026-12-08T18:13:58+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -12941,9 +12941,9 @@
         "display_name": "SpeakMic",
         "github": "matbar87"
       },
-      "version": "0.1.16-1",
+      "version": "0.2.0-1",
       "published_at": "2026-12-08T08:51:00+00:00",
-      "updated_at": "2026-12-08T08:51:00+00:00",
+      "updated_at": "2026-12-08T10:13:58+00:00",
       "review": {
         "status": "approved"
       },
@@ -12952,10 +12952,10 @@
       "download": {
         "type": "deb",
         "package": "pocket-walkie",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pocket-walkie_0.1.16-1_arm64.deb",
-        "md5": "470254bc39e4cc0573337b016c6f2174",
-        "sha256": "d0d7f0b6ef6e44669ba39f9240a27df2f47b4d8ec48e69588f8c5bc41524a6d2",
-        "size": 20194606
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pocket-walkie_0.2.0-1_arm64.deb",
+        "md5": "1dc76a10b2d44dac07caebe5f659ced4",
+        "sha256": "ca75358cc00e6c34bd0c8468830f6fcf9cd335cb170ed56febc3966aa54ad993",
+        "size": 20195200
       },
       "depends": "nodejs (>= 20), alsa-utils",
       "permissions": {

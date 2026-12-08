@@ -1304,9 +1304,9 @@
     },
     "pocket-walkie": {
       "published_at": "2026-12-08T08:51:00+00:00",
-      "sha256": "d0d7f0b6ef6e44669ba39f9240a27df2f47b4d8ec48e69588f8c5bc41524a6d2",
-      "updated_at": "2026-12-08T08:51:00+00:00",
-      "version": "0.1.16-1"
+      "sha256": "ca75358cc00e6c34bd0c8468830f6fcf9cd335cb170ed56febc3966aa54ad993",
+      "updated_at": "2026-12-08T10:13:58+00:00",
+      "version": "0.2.0-1"
     },
     "pocket-zero-tools": {
       "published_at": "2026-10-29T04:33:47+00:00",
