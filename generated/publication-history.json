@@ -492,6 +492,12 @@
       "updated_at": "2026-12-02T02:23:03+00:00",
       "version": "0.8.1"
     },
+    "cybervaras-recon": {
+      "published_at": "2026-12-08T12:02:49+00:00",
+      "sha256": "9e7fa5a2c045b627ad5224731deb61cdbbf5eeb2ec70fd41e178d0f71c4ae981",
+      "updated_at": "2026-12-08T12:02:49+00:00",
+      "version": "1.3.8"
+    },
     "cz-atext": {
       "published_at": "2026-11-26T09:57:43+00:00",
       "sha256": "1873b7f415ae5dd28f66b7b7a92eea5c53049ebcb0f201958cbb6cf629d1eed5",

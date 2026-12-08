@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T19:59:47+08:00",
+  "generated_at": "2026-12-08T20:02:49+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5141,6 +5141,66 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cybercam/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cybercam/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cybercam/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "c0ec501d-7268-57fb-ae78-22a9ca776af4",
+      "share_code": "CVRC",
+      "title": "CyberVaras Recon",
+      "summary": "nmap network recon and quick audit on the LCD. Authorized networks only.",
+      "description": "CyberVaras Recon (CV-Recon) turns the CardputerZero into a pocket network auditor built on nmap. No laptop, no typing nmap flags: everything is read on the device's own screen.\r\n\r\n- One-click defaults: \"Scan my network\" finds the connected network (WiFi or USB-Ethernet), discovers live hosts and scans their top 100 ports. Every profile has timeouts and retry limits, so a scan cannot hang the device.\r\n- Readable results: hosts are ranked by risk with colored severity chips (C critical, A high, M medium, B low) instead of a wall of port lines.\r\n- Findings in plain language: Telnet, FTP, SMB, VNC, RDP, exposed databases, weak SSH algorithms, obsolete TLS, expired or self-signed certificates and NSE VULNERABLE results, each with what is wrong and what to do.\r\n- Targeted scans on any known host: services, OS, web, SSH, SMB, UDP, all ports or NSE vulnerabilities.\r\n- Live progress: progress bar, time left and hosts found.\r\n- Reports saved as Markdown and JSON, and a list of known hosts.\r\n- Scope guard: keeps a list of authorized networks and asks for confirmation before scanning a new one.\r\n- English and Spanish interface.\r\n\r\nLight on purpose: about 25 MB of RAM, about 6-8% CPU for the interface during a scan, 190 KB package, no background service, runs as a normal user (never root).\r\n\r\nNetwork scans use a private copy of nmap with file capabilities (cap_net_raw, cap_net_admin, cap_net_bind_service) set by the package's postinst, so no root or sudo is needed. If capabilities cannot be set, the app falls back to a limited mode.\r\n\r\nEducational and defensive use only. Scan only networks you own or are explicitly authorized to test.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Security",
+        "Education"
+      ],
+      "author": {
+        "display_name": "nicsanchezr",
+        "github": "nicsanchezr"
+      },
+      "version": "1.3.8",
+      "published_at": "2026-12-08T12:02:49+00:00",
+      "updated_at": "2026-12-08T12:02:49+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/nicsanchezr/cyberrecon-cardputerzero",
+      "download": {
+        "type": "deb",
+        "package": "cybervaras-recon",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cybervaras-recon_1.3.8_arm64.deb",
+        "md5": "11533fa80e47a5c42ec381c739e586eb",
+        "sha256": "9e7fa5a2c045b627ad5224731deb61cdbbf5eeb2ec70fd41e178d0f71c4ae981",
+        "size": 189304
+      },
+      "depends": "python3 (>= 3.9), python3-pil, nmap, iproute2, libcap2-bin",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cybervaras-recon/cybervaras-recon_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cybervaras-recon/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cybervaras-recon/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cybervaras-recon/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cybervaras-recon/screenshots/screenshot-3.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cybervaras-recon/cybervaras-recon_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cybervaras-recon/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cybervaras-recon/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cybervaras-recon/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cybervaras-recon/screenshots/screenshot-3.png"
       ]
     },
     {
