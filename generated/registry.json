@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T07:26:44+08:00",
+  "generated_at": "2026-12-08T08:42:54+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1219,9 +1219,9 @@
         "display_name": "yutacar",
         "github": "yutacar"
       },
-      "version": "1.2.0-1",
+      "version": "1.2.1-1",
       "published_at": "2026-07-15T07:52:55+00:00",
-      "updated_at": "2026-12-05T07:09:39+00:00",
+      "updated_at": "2026-12-08T00:42:54+00:00",
       "review": {
         "status": "approved"
       },
@@ -1230,10 +1230,10 @@
       "download": {
         "type": "deb",
         "package": "battleship",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/battleship_1.2.0-1_arm64.deb",
-        "md5": "a9d16d52c13d8b562177d06a23518cf0",
-        "sha256": "a940221e0a76ab8e8a06067a4ec6c5595c3a661beb7456276048d1e43b78c8c9",
-        "size": 1032516
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/battleship_1.2.1-1_arm64.deb",
+        "md5": "d1b9393de950a14fa7906f8405321ee0",
+        "sha256": "0a6a2b8fe8c659a51f1e135be810f63c8d72cc54105267606514144b7b15e82d",
+        "size": 1032634
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libsystemd0",
       "permissions": {
