@@ -422,9 +422,9 @@
     },
     "cp0-wallpaper": {
       "published_at": "2026-12-01T07:16:39+00:00",
-      "sha256": "b9804e8136938fffd34d9dd4ee755633b22cdf27f7285379c6b22c26e89f8ff5",
-      "updated_at": "2026-12-01T07:16:39+00:00",
-      "version": "0.1.1"
+      "sha256": "cfcc50bb7a4fe886d62004da2ae8750de533604878741f2ecaae5a0fe264a685",
+      "updated_at": "2026-12-08T07:50:32+00:00",
+      "version": "0.1.2"
     },
     "cp64": {
       "published_at": "2026-12-01T06:16:44+00:00",
