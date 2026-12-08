@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T20:53:51+08:00",
+  "generated_at": "2026-12-08T20:56:42+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1917,6 +1917,65 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardbili/screenshots/live.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardbili/screenshots/comments.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardbili/screenshots/voice.png"
+      ]
+    },
+    {
+      "uuid": "96b7a551-9417-51ba-8ebb-e72b7e9eefde",
+      "share_code": "CBMX",
+      "title": "CardBMX",
+      "summary": "BMX game inspired by Elastomania: 40 levels, star times, free ride.",
+      "description": "A BMX game for the Cardputer Zero, inspired by the classic Elastomania. Ride your bike through tracks full of hills, ramps, gaps, traps and apples. Collect the apples, reach the finish, and chase the fastest time.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "display_name": "startera",
+        "github": "Startera88"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-08T12:56:42+00:00",
+      "updated_at": "2026-12-08T12:56:42+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Startera88/cardbmx",
+      "download": {
+        "type": "deb",
+        "package": "cardbmx",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardbmx_1.0.0_arm64.deb",
+        "md5": "260748c217ea6eb56976d5dd19aa11ff",
+        "sha256": "dc481d9ef1c6091cacf8f8200322fca54285bcef49b9b8c18bb4a695943b8a63",
+        "size": 97992
+      },
+      "depends": "libbox2d2, libasound2t64",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardbmx/cardbmx_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardbmx/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardbmx/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardbmx/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardbmx/screenshots/screenshot-3.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardbmx/cardbmx_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardbmx/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardbmx/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardbmx/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardbmx/screenshots/screenshot-3.png"
       ]
     },
     {

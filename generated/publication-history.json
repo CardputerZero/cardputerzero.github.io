@@ -186,6 +186,12 @@
       "updated_at": "2026-12-08T04:38:29+00:00",
       "version": "0.3.0"
     },
+    "cardbmx": {
+      "published_at": "2026-12-08T12:56:42+00:00",
+      "sha256": "dc481d9ef1c6091cacf8f8200322fca54285bcef49b9b8c18bb4a695943b8a63",
+      "updated_at": "2026-12-08T12:56:42+00:00",
+      "version": "1.0.0"
+    },
     "cardenza-zero": {
       "published_at": "2026-11-26T09:45:48+00:00",
       "sha256": "b523c7d6cd0fee441495610fd8d5438fd281338d46167d03ee10076036e08265",
