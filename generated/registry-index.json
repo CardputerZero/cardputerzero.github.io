@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T18:13:58+08:00",
+  "generated_at": "2026-12-08T19:11:01+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -8089,6 +8089,63 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/godbox/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/godbox/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/godbox/screenshots/screenshot-3.png"
+      ]
+    },
+    {
+      "uuid": "ec19d265-1b72-560e-bf87-c713a8f8e14e",
+      "share_code": "GRKC",
+      "title": "Grok Bots",
+      "summary": "Chat with your Grok bots on CardputerZero",
+      "description": "Send a message from the CardputerZero to a Grok bot webhook. The bot replies over Tailscale to this device on port 47615. Only Tailscale addresses are accepted. The bot list, optional reply URL, and bearer keys live in ~/.config/grok-bots/ on the device. The packaged list is an example with an empty webhook.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "AI"
+      ],
+      "author": {
+        "display_name": "pickcurious",
+        "github": "Pickcurious"
+      },
+      "version": "0.3.0-1",
+      "published_at": "2026-12-08T11:11:01+00:00",
+      "updated_at": "2026-12-08T11:11:01+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Pickcurious/cardputerzero-grok-chat",
+      "download": {
+        "type": "deb",
+        "package": "grok-bots",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/grok-bots_0.3.0-1_arm64.deb",
+        "md5": "89cc3502632d18ea9f1d60469d5d71c5",
+        "sha256": "2234e1431d290c54ef7e97188869ad6dfbdad5c083ade309a6dd1f54bc93c384",
+        "size": 29386
+      },
+      "depends": "python3",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/grok-bots/grok-bots_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/grok-bots/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/grok-bots/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/grok-bots/screenshots/screenshot-2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/grok-bots/grok-bots_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/grok-bots/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/grok-bots/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/grok-bots/screenshots/screenshot-2.png"
       ]
     },
     {

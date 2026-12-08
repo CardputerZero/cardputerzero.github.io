@@ -780,6 +780,12 @@
       "updated_at": "2026-09-16T10:22:27+00:00",
       "version": "0.1.0"
     },
+    "grok-bots": {
+      "published_at": "2026-12-08T11:11:01+00:00",
+      "sha256": "2234e1431d290c54ef7e97188869ad6dfbdad5c083ade309a6dd1f54bc93c384",
+      "updated_at": "2026-12-08T11:11:01+00:00",
+      "version": "0.3.0-1"
+    },
     "hamlog": {
       "published_at": "2026-11-20T11:07:29+00:00",
       "sha256": "a5fb458f88ead818fafd9963ce091116047edaf95ce04f588aa6656e9c4aae18",
