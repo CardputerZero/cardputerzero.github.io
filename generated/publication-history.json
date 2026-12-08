@@ -56,9 +56,9 @@
     },
     "airkeys-zero": {
       "published_at": "2026-12-02T09:10:22+00:00",
-      "sha256": "1e07c8f761a834aa23609b683441be0543bb4348c78f9e5948384ba07b6b898e",
-      "updated_at": "2026-12-04T12:28:56+00:00",
-      "version": "0.2.2"
+      "sha256": "f8f3f93d2416807f9e8eab170ee3243fa559d86ad5868eb9dfbb40cd44ccad67",
+      "updated_at": "2026-12-08T15:10:03+00:00",
+      "version": "0.3.0"
     },
     "airsim-cardputer": {
       "published_at": "2026-11-18T06:24:22+00:00",

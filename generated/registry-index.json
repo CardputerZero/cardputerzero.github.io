@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T21:25:19+08:00",
+  "generated_at": "2026-12-08T23:10:03+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -574,20 +574,20 @@
       "uuid": "07e157b1-869a-5235-b088-88a9c65b298f",
       "share_code": "AIRK",
       "title": "AirKeys Zero",
-      "summary": "Bluetooth keyboard, media remote and air mouse for Windows and Linux PCs",
-      "description": "AirKeys Zero turns the CardputerZero into a wireless Bluetooth keyboard, media remote and mouse. Windows and Linux PCs pair with it like any Bluetooth keyboard, with no PC software; when you pair a PC you choose whether it runs Windows or Linux, and AirKeys remembers it for each PC. Type with every key, including the Sym and Fn layers and the media keys, with the Spanish or US PC layout. Switch to mouse mode with Ctrl+Alt+M and point with the gyroscope (air mouse), by tilting the device, or with the arrow keys. English and Spanish interface. The first time, AirKeys sets up Bluetooth for it, which may ask for your password; classic Bluetooth keyboards and mice can then no longer connect to the CardputerZero, and you can undo it from the menu. AirKeys turns on WiFi/Bluetooth coexistence on the CardputerZero's radio chip (a small background service without root) so Bluetooth stays steady while WiFi is on; you can turn it off in the menu. AirKeys tells you when the Store has a newer version and can install it from its menu (it may ask for your password). Internet is only used to check the CardputerZero Store for a newer AirKeys: it downloads the Store's public app list (about 0.3 MB) over HTTPS from the Store's servers (or its China mirror), at most once a day while AirKeys is open (a check that fails is tried again an hour later), or when you check by hand. When you choose to update, it reads the app list again, downloads the new AirKeys package from the Store's official release files (on GitHub, or its China mirror) and checks it before installing. Nothing you type, no account or device ID, and nothing about your PC is sent. You can turn the check off in the menu, and the code is open. Note: pairing with AirKeys also lets the PC use the CardputerZero's built-in Bluetooth speaker; that audio comes from the CardputerZero itself, not from AirKeys.",
+      "summary": "Bluetooth keyboard and mouse with offline voice dictation for Windows/Linux PCs",
+      "description": "AirKeys Zero turns your CardputerZero into a Bluetooth keyboard, mouse and media remote for Windows and Linux PCs, with offline voice dictation. No PC software needed. In English and Spanish.\n\nHow to use it\n• Pair: pick Windows or Linux in AirKeys, then “AirKeys Zero” in your PC's Bluetooth settings.\n• Type: every key works, on PCs with the Spanish (Spain) or US layout.\n• Mouse: Ctrl+Alt+M. Point by turning or tilting the device, or with the arrow keys.\n• Menu: Ctrl+Alt+Esc. Exit: Ctrl+Alt+Q.\n\nVoice dictation\n• Off by default: turn it on in Menu > Voice dictation. Then press Ctrl+Alt+V to start and again to finish.\n• Your voice is recognized on the CardputerZero itself, in Spanish or English. You can dictate punctuation too.\n• Two engines: Accurate (Moonshine) makes fewer mistakes; Light (Vosk) uses less processor. Each voice model (27 to 41 MB) is downloaded once, only if you accept.\n• To keep up with your voice, dictating pauses the CardputerZero's HDMI desktop until you close AirKeys. Apps open on that desktop close: save your work first. It can also pause services of other apps; it asks you first. You can change it in the menu.\n\nPrivacy\n• The microphone is only on while its red icon shows. Audio and text are never saved.\n• Internet is only used for updates (you can turn off the automatic check) and to download the voice models. Nothing you type or say is sent.\n• Open source (MIT).\n\nGood to know\n• The first time, it applies a Bluetooth setting: classic Bluetooth keyboards, mice and gamepads can no longer connect to the CardputerZero (audio still works). AirKeys needs it; you can undo it in Menu > Connection. It may ask for your password.\n• A small service makes WiFi and Bluetooth take turns on their shared radio, also while the app is closed. You can turn it off in Menu > Connection.\n• Once paired, your PC can also use the CardputerZero as a Bluetooth speaker and play its sound there. It is a feature of the CardputerZero itself; you choose the sound output on the PC.",
       "locales": {
         "es": {
           "title": "AirKeys Zero",
-          "summary": "Teclado Bluetooth, mando multimedia y ratón aéreo para PC con Windows y Linux",
-          "description": "AirKeys Zero convierte el CardputerZero en un teclado, mando multimedia y ratón Bluetooth. Los PC con Windows y Linux lo emparejan como cualquier teclado Bluetooth, sin instalar nada en el PC; al emparejar cada PC eliges si usa Windows o Linux y AirKeys lo recuerda. Escribe con todas las teclas (capas Sym y Fn, teclas multimedia) con distribución española o US. Pasa a modo ratón con Ctrl+Alt+M y apunta con el giroscopio, inclinando el dispositivo o con las flechas. Interfaz en español e inglés. La primera vez, AirKeys prepara el Bluetooth, para lo que puede pedir tu contraseña; después los teclados y ratones Bluetooth clásicos ya no pueden conectarse al CardputerZero, y se puede deshacer desde el menú. AirKeys activa la coexistencia WiFi/Bluetooth en el chip de radio del CardputerZero (un pequeño servicio en segundo plano sin root) para que el Bluetooth vaya estable con el WiFi encendido; se puede quitar desde el menú. AirKeys te avisa cuando la Store tiene una versión nueva y puede instalarla desde su menú (puede pedir tu contraseña). Internet solo se usa para comprobar si la Store de CardputerZero tiene una versión más reciente de AirKeys: se descarga la lista pública de apps de la Store (unos 0,3 MB) por HTTPS desde los servidores de la Store (o su réplica en China), como mucho una vez al día mientras AirKeys está abierta (si falla, se vuelve a intentar una hora después), o cuando lo compruebas a mano. Si eliges actualizar, AirKeys vuelve a leer la lista, descarga el paquete nuevo de los archivos oficiales de versiones de la Store (en GitHub o en su réplica en China) y lo comprueba antes de instalarlo. No se envía nada de lo que escribes, ningún dato de cuenta ni identificador del dispositivo, ni nada sobre tu PC. Puedes desactivar la comprobación en el menú, y el código es abierto. Nota: al emparejarlo con AirKeys, el PC también puede usar el altavoz Bluetooth integrado del CardputerZero; ese audio lo aporta el propio CardputerZero, no AirKeys."
+          "summary": "Teclado y ratón Bluetooth con dictado por voz sin internet para PC Windows/Linux",
+          "description": "AirKeys Zero convierte tu CardputerZero en un teclado, ratón y mando multimedia Bluetooth para PC con Windows o Linux, con dictado por voz sin internet. No hay que instalar nada en el PC. En español e inglés.\n\nCómo se usa\n• Emparejar: elige Windows o Linux en AirKeys y luego «AirKeys Zero» en el Bluetooth del PC.\n• Escribir: funcionan todas las teclas, en PC con distribución de España o de EE. UU.\n• Ratón: Ctrl+Alt+M. Apunta girando o inclinando el dispositivo, o con las flechas.\n• Menú: Ctrl+Alt+Esc. Salir: Ctrl+Alt+Q.\n\nDictado por voz\n• Viene desactivado: actívalo en Menú > Dictado por voz. Después, pulsa Ctrl+Alt+V para empezar y otra vez para terminar.\n• Tu voz se reconoce en el propio CardputerZero, en español o en inglés. También puedes dictar la puntuación.\n• Dos motores: Preciso (Moonshine) se equivoca menos; Ligero (Vosk) usa menos procesador. Cada modelo de voz (de 27 a 41 MB) se descarga una vez, solo si lo aceptas.\n• Para seguir el ritmo de tu voz, al dictar pausa el escritorio HDMI del CardputerZero hasta que cierres AirKeys. Las apps abiertas en él se cierran: guarda antes tu trabajo. También puede pausar servicios de otras apps; te lo pregunta antes. Se cambia en el menú.\n\nPrivacidad\n• El micrófono solo está abierto mientras ves su icono rojo. El audio y el texto nunca se guardan.\n• Internet solo se usa para las actualizaciones (la búsqueda automática se puede desactivar) y para descargar los modelos de voz. No se envía nada de lo que escribes o dices.\n• Código abierto (MIT).\n\nA tener en cuenta\n• La primera vez aplica un ajuste de Bluetooth: los teclados, ratones y mandos Bluetooth clásicos dejan de conectarse al CardputerZero (el audio sigue funcionando). AirKeys lo necesita; se deshace en Menú > Conexión. Puede pedirte la contraseña.\n• Un pequeño servicio hace que el WiFi y el Bluetooth se turnen la radio, también con la app cerrada. Se quita en Menú > Conexión.\n• Una vez emparejado, el PC también puede usar el CardputerZero como altavoz Bluetooth y sonar por él. Es una función del propio CardputerZero; la salida de sonido se elige en el PC."
         }
       },
       "i18n": {
         "es": {
           "title": "AirKeys Zero",
-          "summary": "Teclado Bluetooth, mando multimedia y ratón aéreo para PC con Windows y Linux",
-          "description": "AirKeys Zero convierte el CardputerZero en un teclado, mando multimedia y ratón Bluetooth. Los PC con Windows y Linux lo emparejan como cualquier teclado Bluetooth, sin instalar nada en el PC; al emparejar cada PC eliges si usa Windows o Linux y AirKeys lo recuerda. Escribe con todas las teclas (capas Sym y Fn, teclas multimedia) con distribución española o US. Pasa a modo ratón con Ctrl+Alt+M y apunta con el giroscopio, inclinando el dispositivo o con las flechas. Interfaz en español e inglés. La primera vez, AirKeys prepara el Bluetooth, para lo que puede pedir tu contraseña; después los teclados y ratones Bluetooth clásicos ya no pueden conectarse al CardputerZero, y se puede deshacer desde el menú. AirKeys activa la coexistencia WiFi/Bluetooth en el chip de radio del CardputerZero (un pequeño servicio en segundo plano sin root) para que el Bluetooth vaya estable con el WiFi encendido; se puede quitar desde el menú. AirKeys te avisa cuando la Store tiene una versión nueva y puede instalarla desde su menú (puede pedir tu contraseña). Internet solo se usa para comprobar si la Store de CardputerZero tiene una versión más reciente de AirKeys: se descarga la lista pública de apps de la Store (unos 0,3 MB) por HTTPS desde los servidores de la Store (o su réplica en China), como mucho una vez al día mientras AirKeys está abierta (si falla, se vuelve a intentar una hora después), o cuando lo compruebas a mano. Si eliges actualizar, AirKeys vuelve a leer la lista, descarga el paquete nuevo de los archivos oficiales de versiones de la Store (en GitHub o en su réplica en China) y lo comprueba antes de instalarlo. No se envía nada de lo que escribes, ningún dato de cuenta ni identificador del dispositivo, ni nada sobre tu PC. Puedes desactivar la comprobación en el menú, y el código es abierto. Nota: al emparejarlo con AirKeys, el PC también puede usar el altavoz Bluetooth integrado del CardputerZero; ese audio lo aporta el propio CardputerZero, no AirKeys."
+          "summary": "Teclado y ratón Bluetooth con dictado por voz sin internet para PC Windows/Linux",
+          "description": "AirKeys Zero convierte tu CardputerZero en un teclado, ratón y mando multimedia Bluetooth para PC con Windows o Linux, con dictado por voz sin internet. No hay que instalar nada en el PC. En español e inglés.\n\nCómo se usa\n• Emparejar: elige Windows o Linux en AirKeys y luego «AirKeys Zero» en el Bluetooth del PC.\n• Escribir: funcionan todas las teclas, en PC con distribución de España o de EE. UU.\n• Ratón: Ctrl+Alt+M. Apunta girando o inclinando el dispositivo, o con las flechas.\n• Menú: Ctrl+Alt+Esc. Salir: Ctrl+Alt+Q.\n\nDictado por voz\n• Viene desactivado: actívalo en Menú > Dictado por voz. Después, pulsa Ctrl+Alt+V para empezar y otra vez para terminar.\n• Tu voz se reconoce en el propio CardputerZero, en español o en inglés. También puedes dictar la puntuación.\n• Dos motores: Preciso (Moonshine) se equivoca menos; Ligero (Vosk) usa menos procesador. Cada modelo de voz (de 27 a 41 MB) se descarga una vez, solo si lo aceptas.\n• Para seguir el ritmo de tu voz, al dictar pausa el escritorio HDMI del CardputerZero hasta que cierres AirKeys. Las apps abiertas en él se cierran: guarda antes tu trabajo. También puede pausar servicios de otras apps; te lo pregunta antes. Se cambia en el menú.\n\nPrivacidad\n• El micrófono solo está abierto mientras ves su icono rojo. El audio y el texto nunca se guardan.\n• Internet solo se usa para las actualizaciones (la búsqueda automática se puede desactivar) y para descargar los modelos de voz. No se envía nada de lo que escribes o dices.\n• Código abierto (MIT).\n\nA tener en cuenta\n• La primera vez aplica un ajuste de Bluetooth: los teclados, ratones y mandos Bluetooth clásicos dejan de conectarse al CardputerZero (el audio sigue funcionando). AirKeys lo necesita; se deshace en Menú > Conexión. Puede pedirte la contraseña.\n• Un pequeño servicio hace que el WiFi y el Bluetooth se turnen la radio, también con la app cerrada. Se quita en Menú > Conexión.\n• Una vez emparejado, el PC también puede usar el CardputerZero como altavoz Bluetooth y sonar por él. Es una función del propio CardputerZero; la salida de sonido se elige en el PC."
         }
       },
       "categories": [
@@ -598,9 +598,9 @@
         "github": "nikeon6",
         "display_name": "nikeon6"
       },
-      "version": "0.2.2",
+      "version": "0.3.0",
       "published_at": "2026-12-02T09:10:22+00:00",
-      "updated_at": "2026-12-04T12:28:56+00:00",
+      "updated_at": "2026-12-08T15:10:03+00:00",
       "review": {
         "status": "approved"
       },
@@ -609,15 +609,15 @@
       "download": {
         "type": "deb",
         "package": "airkeys-zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/airkeys-zero_0.2.2_all.deb",
-        "md5": "5f03ca0de2ca90fc9f774f273a817134",
-        "sha256": "1e07c8f761a834aa23609b683441be0543bb4348c78f9e5948384ba07b6b898e",
-        "size": 146764
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/airkeys-zero_0.3.0_arm64.deb",
+        "md5": "1c7e1cae0b57cbfbbc725a4b92647fde",
+        "sha256": "f8f3f93d2416807f9e8eab170ee3243fa559d86ad5868eb9dfbb40cd44ccad67",
+        "size": 11720712
       },
-      "depends": "python3 (>= 3.11), python3-dbus, python3-gi, python3-pil, python3-numpy, bluez, fonts-dejavu-core, systemd",
+      "depends": "python3 (>= 3.11), python3-dbus, python3-gi, python3-pil, python3-numpy, bluez, fonts-dejavu-core, systemd, libc6 (>= 2.34), libgcc-s1, libstdc++6 (>= 11)",
       "permissions": {
         "camera": false,
-        "microphone": false,
+        "microphone": true,
         "imu": true,
         "network": true,
         "additional_hardware": false,
@@ -630,7 +630,8 @@
         "screenshots": [
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airkeys-zero/screenshots/keyboard.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airkeys-zero/screenshots/mouse.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airkeys-zero/screenshots/menu.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airkeys-zero/screenshots/voice.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airkeys-zero/screenshots/menu-top.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airkeys-zero/screenshots/pair.png"
         ]
       },
@@ -638,7 +639,8 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airkeys-zero/screenshots/keyboard.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airkeys-zero/screenshots/mouse.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airkeys-zero/screenshots/menu.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airkeys-zero/screenshots/voice.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airkeys-zero/screenshots/menu-top.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airkeys-zero/screenshots/pair.png"
       ]
     },
