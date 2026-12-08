@@ -360,6 +360,12 @@
       "updated_at": "2026-11-27T23:32:22+00:00",
       "version": "0.7.0"
     },
+    "codex-cardputer": {
+      "published_at": "2026-12-08T11:59:47+00:00",
+      "sha256": "75193fa4e4039786ac790082dc22935900c8466509108fdc4473c5a585b15ab8",
+      "updated_at": "2026-12-08T11:59:47+00:00",
+      "version": "1:0.0.5~beta1"
+    },
     "coinflip": {
       "published_at": "2026-11-19T12:07:04+00:00",
       "sha256": "0014ee9e3de7bd03561efd040cd2ad0ebcc45bb240fd65c9ebd0852e4a290ad3",

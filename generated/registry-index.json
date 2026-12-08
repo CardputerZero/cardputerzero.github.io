@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T19:55:01+08:00",
+  "generated_at": "2026-12-08T19:59:47+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -3797,6 +3797,66 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawputer/screenshots/4-start.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawputer/screenshots/5-history.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawputer/screenshots/6-signin.png"
+      ]
+    },
+    {
+      "uuid": "51b04188-17bb-51d4-bd9b-3e0fe5f1387e",
+      "share_code": "KEYS",
+      "title": "Keystack",
+      "summary": "A keyboard-first Codex client for CardputerZero, currently in beta.",
+      "description": "Keystack brings Codex sessions to the CardputerZero's small screen and keyboard. Start conversations in a project on the device, or connect to a paired computer over SSH and work in a project there. The app supports streaming responses, session history, turn interruption, and approval prompts, with a QR code for device sign-in. Sessions and project files stay on the machine running Codex.\r\n\r\nBeta: Keystack is under active development and is not yet a final release. Some workflows, including a complete on-device coding task and remote pairing on real hardware, still need end-to-end verification.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Development",
+        "AI"
+      ],
+      "author": {
+        "display_name": "DavisW9",
+        "github": "DavisW9"
+      },
+      "version": "1:0.0.5~beta1",
+      "published_at": "2026-12-08T11:59:47+00:00",
+      "updated_at": "2026-12-08T11:59:47+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/DavisW9/Keystack",
+      "download": {
+        "type": "deb",
+        "package": "codex-cardputer",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/codex-cardputer_1.0.0.5.beta1_arm64.deb",
+        "md5": "36493d7b945300ffe908e9c5f7b1ce8a",
+        "sha256": "75193fa4e4039786ac790082dc22935900c8466509108fdc4473c5a585b15ab8",
+        "size": 1966456
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, python3, openssh-client, ca-certificates",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/codex-cardputer/codex-cardputer_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/codex-cardputer/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/codex-cardputer/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/codex-cardputer/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/codex-cardputer/screenshots/screenshot-3.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/codex-cardputer/codex-cardputer_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/codex-cardputer/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/codex-cardputer/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/codex-cardputer/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/codex-cardputer/screenshots/screenshot-3.png"
       ]
     },
     {
