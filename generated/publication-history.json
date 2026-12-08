@@ -906,6 +906,12 @@
       "updated_at": "2026-12-01T07:57:05+00:00",
       "version": "0.1.13-1"
     },
+    "kandao-focus": {
+      "published_at": "2026-12-08T12:30:11+00:00",
+      "sha256": "b6338c9b01c561aadab88938006ff608021b243b51c204418694e60fc0f4e1d1",
+      "updated_at": "2026-12-08T12:30:11+00:00",
+      "version": "0.1.0-m5stack1"
+    },
     "kanstl": {
       "published_at": "2026-11-15T17:22:52+00:00",
       "sha256": "bef4e6c04b65730e806276fcd1519a356692c98aeac17d77edafaac1bed9da74",
