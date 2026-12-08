@@ -182,9 +182,9 @@
     },
     "cardbili": {
       "published_at": "2026-11-15T16:41:20+00:00",
-      "sha256": "9bf9cef29a02714d69895dd5e9390bcee45447540f41e0c18f0718adcd357a3f",
-      "updated_at": "2026-11-25T13:50:29+00:00",
-      "version": "0.2.5"
+      "sha256": "9a9bb15551ffa76edadb275fef1d973a3f679763b456a69b8586510f3a1c1598",
+      "updated_at": "2026-12-08T04:38:29+00:00",
+      "version": "0.3.0"
     },
     "cardenza-zero": {
       "published_at": "2026-11-26T09:45:48+00:00",

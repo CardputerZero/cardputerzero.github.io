@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T10:25:10+08:00",
+  "generated_at": "2026-12-08T12:38:29+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1943,9 +1943,9 @@
         "display_name": "journey-ad",
         "github": "journey-ad"
       },
-      "version": "0.2.5",
+      "version": "0.3.0",
       "published_at": "2026-11-15T16:41:20+00:00",
-      "updated_at": "2026-11-25T13:50:29+00:00",
+      "updated_at": "2026-12-08T04:38:29+00:00",
       "review": {
         "status": "approved"
       },
@@ -1954,10 +1954,10 @@
       "download": {
         "type": "deb",
         "package": "cardbili",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardbili_0.2.5_arm64.deb",
-        "md5": "ff9aa8a3c24cff68a73f4810eaa17ad7",
-        "sha256": "9bf9cef29a02714d69895dd5e9390bcee45447540f41e0c18f0718adcd357a3f",
-        "size": 6870472
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardbili_0.3.0_arm64.deb",
+        "md5": "f69893c50bf7986419f36f211771c7f6",
+        "sha256": "9a9bb15551ffa76edadb275fef1d973a3f679763b456a69b8586510f3a1c1598",
+        "size": 6942528
       },
       "depends": "ca-certificates, pulseaudio-utils, alsa-utils, libc6 (>= 2.41), libgcc-s1, libcurl4t64, libopus0, libssl3t64",
       "permissions": {
