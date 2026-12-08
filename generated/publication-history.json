@@ -1302,6 +1302,12 @@
       "updated_at": "2026-11-16T18:14:21+00:00",
       "version": "1.0.4"
     },
+    "pocket-walkie": {
+      "published_at": "2026-12-08T08:51:00+00:00",
+      "sha256": "d0d7f0b6ef6e44669ba39f9240a27df2f47b4d8ec48e69588f8c5bc41524a6d2",
+      "updated_at": "2026-12-08T08:51:00+00:00",
+      "version": "0.1.16-1"
+    },
     "pocket-zero-tools": {
       "published_at": "2026-10-29T04:33:47+00:00",
       "sha256": "2958ee3e1177574b7fecc461397656931091c02cdfa1354016f1530fb713721a",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T16:31:33+08:00",
+  "generated_at": "2026-12-08T16:51:00+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -12923,6 +12923,66 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-trail/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-trail/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-trail/screenshots/screenshot-4.png"
+      ]
+    },
+    {
+      "uuid": "ef396183-eb51-5e25-8e05-50167a42d657",
+      "share_code": "SMPW",
+      "title": "Pocket Walkie by SpeakMic",
+      "summary": "Walkie-talkie for SpeakMic rooms: hold Space to talk, chat, make rooms",
+      "description": "Turn your CardputerZero into a pocket walkie-talkie.\r\n\r\nJoin a SpeakMic room by typing its code (or pick one of your recent rooms), hold Space to talk and release to listen. Only one person speaks at a time; you can queue for your turn, adjust the volume and see who is in the room.\r\n\r\n- Create your own room in a few keys and share its code or QR\r\n- Text chat in every room\r\n- Works with rooms made in the SpeakMic web app and on Android\r\n- English, Polish and Spanish\r\n- Arrows: F up, X down, Z left, C right. Hold Esc for 3 seconds to exit\r\n\r\nNeeds Wi-Fi. The app sends no account or device identifier.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Radio & Comms",
+        "Lifestyle"
+      ],
+      "author": {
+        "display_name": "SpeakMic",
+        "github": "matbar87"
+      },
+      "version": "0.1.16-1",
+      "published_at": "2026-12-08T08:51:00+00:00",
+      "updated_at": "2026-12-08T08:51:00+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "All Rights Reserved",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "pocket-walkie",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pocket-walkie_0.1.16-1_arm64.deb",
+        "md5": "470254bc39e4cc0573337b016c6f2174",
+        "sha256": "d0d7f0b6ef6e44669ba39f9240a27df2f47b4d8ec48e69588f8c5bc41524a6d2",
+        "size": 20194606
+      },
+      "depends": "nodejs (>= 20), alsa-utils",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": true,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-walkie/pocket-walkie_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-walkie/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-walkie/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-walkie/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-walkie/screenshots/screenshot-3.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-walkie/pocket-walkie_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-walkie/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-walkie/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-walkie/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-walkie/screenshots/screenshot-3.png"
       ]
     },
     {
