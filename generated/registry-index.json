@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T20:46:19+08:00",
+  "generated_at": "2026-12-08T20:53:51+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -8503,6 +8503,68 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamcanzero/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamcanzero/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamcanzero/screenshots/screenshot-4.png"
+      ]
+    },
+    {
+      "uuid": "1bb8e218-036e-5203-bfad-acc44cf9fdf4",
+      "share_code": "HEUZ",
+      "title": "HamExamUSZero",
+      "summary": "Practise U.S. Technician, General and Amateur Extra exams offline.",
+      "description": "Study for your U.S. amateur radio exam on the Cardputer Zero. Pick a topic, answer with the keyboard and see the result right away. HamExamUSZero includes the Technician, General and Amateur Extra NCVEC pools (1,431 questions and 14 figures). Practise with 35-question Technician or General exams, or a 50-question Extra exam, then see how you did by section. Bookmark questions to revisit and zoom into diagrams when you need a closer look. No internet, account or add-on hardware needed. Your bookmarks and latest practice results stay on your Zero.\r\n\r\nQuestion text and figures come from the public-domain NCVEC pools distributed by ARRL VEC and packaged by HamExamTrainer. Separate upstream attribution and licenses: https://github.com/gregweir/HamExamUSZero/blob/main/data/SOURCES.md .\r\n\r\nDeveloped for Tartanleaf.com by Greg Weir VA1GW.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Radio & Comms",
+        "Education"
+      ],
+      "author": {
+        "display_name": "Greg Weir VA1GW",
+        "github": "gregweir"
+      },
+      "version": "1.0.0-1",
+      "published_at": "2026-12-08T12:53:51+00:00",
+      "updated_at": "2026-12-08T12:53:51+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/gregweir/HamExamUSZero",
+      "download": {
+        "type": "deb",
+        "package": "hamexamuszero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/hamexamuszero_1.0.0-1_arm64.deb",
+        "md5": "3b937f1334da6a5629397f055fbbaa94",
+        "sha256": "e27c009b8bbe253151f294d18c2b2dd04d02b641c97490e2ce765837f2297900",
+        "size": 979044
+      },
+      "depends": "libc6 (>= 2.38), libstdc++6 (>= 13.2), libgcc-s1",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamuszero/hamexamuszero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamuszero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamuszero/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamuszero/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamuszero/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamuszero/screenshots/screenshot-4.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamuszero/hamexamuszero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamuszero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamuszero/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamuszero/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamuszero/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamuszero/screenshots/screenshot-4.png"
       ]
     },
     {
