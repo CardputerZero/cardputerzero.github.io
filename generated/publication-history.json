@@ -32,9 +32,9 @@
     },
     "advancepaintercz": {
       "published_at": "2026-12-07T12:59:06+00:00",
-      "sha256": "ea2c59346f309a4b37ebaa24cf1bf8a0567cf83b10b56683cdcbab375fa9e1e6",
-      "updated_at": "2026-12-07T23:26:44+00:00",
-      "version": "1.0.0"
+      "sha256": "07ecedc9f2bad1e5f207c8b5679d90adfec8663b0d0a619ae62d51af24fc0feb",
+      "updated_at": "2026-12-08T21:14:48+00:00",
+      "version": "1.1.0"
     },
     "advancewebui": {
       "published_at": "2026-10-22T07:13:16+00:00",
