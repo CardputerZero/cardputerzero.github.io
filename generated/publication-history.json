@@ -1614,6 +1614,12 @@
       "updated_at": "2026-11-15T16:41:20+00:00",
       "version": "0.1.7-1"
     },
+    "ugly-games": {
+      "published_at": "2026-12-08T11:23:03+00:00",
+      "sha256": "9c501b1aff826f8a53ec7437c8cdcc4510012a532a523a7d1943ed1f52a60063",
+      "updated_at": "2026-12-08T11:23:03+00:00",
+      "version": "0.2.6"
+    },
     "ultimate-flasher-cardputerzero": {
       "published_at": "2026-11-19T11:17:13+00:00",
       "sha256": "3cf299df878e892646e0c8e02eddb70e9c58cbb3d4419ceb5331ea7f3ea5c323",

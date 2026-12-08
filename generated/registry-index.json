@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T19:11:01+08:00",
+  "generated_at": "2026-12-08T19:23:03+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -16146,6 +16146,69 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tyrell-video/screenshots/02-lcd-player-preview.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tyrell-video/screenshots/03-tracks-preview.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tyrell-video/screenshots/04-hdmi-controller-preview.png"
+      ]
+    },
+    {
+      "uuid": "f1dd9ba8-4ac5-58cf-bff8-49aaa5bc5f92",
+      "share_code": "UGLY",
+      "title": "Ugly Games",
+      "summary": "Online arcade: Chess, Tetris, Poker, Stratego, Bomberman, shared with the web",
+      "description": "Ugly Games is an online arcade hub for the CardputerZero. The home screen lists the public rooms waiting for players across all games, live.\r\n\r\nGames: Tetris, Chess (online, 1-day or live), Blackjack, Poker (with bots), Stratego, Scorch and Bomberman.\r\n\r\nRooms are shared with uglygames.online and the Cardputer ADV, so you can play against people on a PC, a phone or another device. Rooms can be public or private (4-letter code). No registration needed: choose a nickname; an optional free site account adds the chess ranking.\r\n\r\nKeys: F up, Z left, X down, C right, Space/Enter confirm, Esc back. Requires Wi-Fi.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "display_name": "uglygames.online",
+        "github": "colcyber"
+      },
+      "version": "0.2.6",
+      "published_at": "2026-12-08T11:23:03+00:00",
+      "updated_at": "2026-12-08T11:23:03+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "Proprietary",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "ugly-games",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/ugly-games_0.2.6_arm64.deb",
+        "md5": "3f3940123e4d73f17074059e0e67a390",
+        "sha256": "9c501b1aff826f8a53ec7437c8cdcc4510012a532a523a7d1943ed1f52a60063",
+        "size": 739664
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libcurl4, libssl3, ca-certificates",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ugly-games/ugly-games_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ugly-games/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ugly-games/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ugly-games/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ugly-games/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ugly-games/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ugly-games/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ugly-games/ugly-games_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ugly-games/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ugly-games/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ugly-games/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ugly-games/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ugly-games/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ugly-games/screenshots/screenshot-5.png"
       ]
     },
     {
