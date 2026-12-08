@@ -600,6 +600,12 @@
       "updated_at": "2026-11-23T05:31:47+00:00",
       "version": "0.3.1"
     },
+    "czwall": {
+      "published_at": "2026-12-08T12:12:28+00:00",
+      "sha256": "e7592c3fed7d32625b4f1721a28e0f8bcc832302da7fe9f8c2fd1b228ac048c1",
+      "updated_at": "2026-12-08T12:12:28+00:00",
+      "version": "0.2.2-rev1"
+    },
     "czweather": {
       "published_at": "2026-11-23T10:52:06+00:00",
       "sha256": "e6fd863e3fa753ff064d9eeabd6ab76c36d807dae472bc95245feb4a9687a905",
