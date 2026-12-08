@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T20:30:11+08:00",
+  "generated_at": "2026-12-08T20:46:19+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -8441,6 +8441,68 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/grok-bots/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/grok-bots/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/grok-bots/screenshots/screenshot-2.png"
+      ]
+    },
+    {
+      "uuid": "73d0920d-d22a-5b80-8534-09468de78bae",
+      "share_code": "HECZ",
+      "title": "HamExamCanZero",
+      "summary": "Practise Canadian Basic and Advanced ham exams offline in English or French.",
+      "description": "Study for your Canadian amateur radio exam on the Cardputer Zero. Pick a topic, answer with the keyboard and see the result right away. HamExamCanZero includes the Basic and Advanced ISED question banks in English and French (984 Basic and 549 Advanced questions in each language). Try a 100-question Basic or 50-question Advanced practice exam, review your results by section, or bookmark questions to come back to later. No internet, account or add-on hardware needed. Your bookmarks and latest practice results stay on your Zero.\r\n\r\nThe question banks are Crown copyright and separate from the MIT app code. See https://github.com/gregweir/HamExamCanZero/blob/main/data/SOURCES.md . HamExamCanZero is an independent study tool and is not endorsed by ISED.\r\n\r\nDeveloped for Tartanleaf.com by Greg Weir VA1GW.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Radio & Comms",
+        "Education"
+      ],
+      "author": {
+        "display_name": "Greg Weir VA1GW",
+        "github": "gregweir"
+      },
+      "version": "1.0.0-1",
+      "published_at": "2026-12-08T12:46:19+00:00",
+      "updated_at": "2026-12-08T12:46:19+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/gregweir/HamExamCanZero",
+      "download": {
+        "type": "deb",
+        "package": "hamexamcanzero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/hamexamcanzero_1.0.0-1_arm64.deb",
+        "md5": "468ebd51e707e09571de9f9fb636958d",
+        "sha256": "355b7b863f104ed8eae5c08cc5b33ffa34550ef771c9bd7ebece6b90a8ebf24b",
+        "size": 962104
+      },
+      "depends": "libc6 (>= 2.38), libstdc++6 (>= 13.2), libgcc-s1",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamcanzero/hamexamcanzero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamcanzero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamcanzero/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamcanzero/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamcanzero/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamcanzero/screenshots/screenshot-4.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamcanzero/hamexamcanzero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamcanzero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamcanzero/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamcanzero/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamcanzero/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hamexamcanzero/screenshots/screenshot-4.png"
       ]
     },
     {
