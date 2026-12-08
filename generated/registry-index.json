@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T19:31:19+08:00",
+  "generated_at": "2026-12-08T19:38:31+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -15184,6 +15184,61 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/square-sdr/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/square-sdr/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/square-sdr/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "88828351-df3d-5645-9a60-f617100e62a7",
+      "share_code": "PSTV",
+      "title": "SSTV Postcard Zero",
+      "summary": "Decode Robot 36 colour images offline with the Zero’s built-in mic.",
+      "description": "Hear the tones, then watch a colour postcard appear on your Cardputer Zero. SSTV Postcard Zero listens through the built-in microphone and builds a Robot 36 image line by line.\r\n\r\nTry the silent Cape Breton sample first. For a live decode, choose Listen and play a Robot 36 recording from the beginning near the Zero, or place it near a radio speaker receiving Robot 36 audio. Save a completed image as a 320 × 240 PNG.\r\n\r\nThis is a receive-only Robot 36 decoder, not a transmitter. No Wi-Fi, account, cap or external microphone is required. Audio is processed locally; the app saves a picture only when you ask it to.\r\n\r\nDeveloped for Tartanleaf.com by Greg Weir VA1GW.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Radio & Comms"
+      ],
+      "author": {
+        "display_name": "Greg Weir VA1GW",
+        "github": "gregweir"
+      },
+      "version": "0.1.8-1",
+      "published_at": "2026-12-08T11:38:31+00:00",
+      "updated_at": "2026-12-08T11:38:31+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/gregweir/SSTVPostcardZero",
+      "download": {
+        "type": "deb",
+        "package": "sstvpostcardzero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sstvpostcardzero_0.1.8-1_arm64.deb",
+        "md5": "fda6cd456fdf18e3b3d299c36fe8e7fd",
+        "sha256": "9c818dedde3d5d6f2d05d015b96e408b6a35ef59a619fee429defe7d3e47c63e",
+        "size": 2271138
+      },
+      "depends": "libc6 (>= 2.34), libstdc++6 (>= 13), libgcc-s1, libpng16-16t64, libpulse0",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": true,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sstvpostcardzero/sstvpostcardzero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sstvpostcardzero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sstvpostcardzero/screenshots/screenshot-1.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sstvpostcardzero/sstvpostcardzero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sstvpostcardzero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sstvpostcardzero/screenshots/screenshot-1.png"
       ]
     },
     {

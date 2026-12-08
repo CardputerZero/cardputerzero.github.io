@@ -1518,6 +1518,12 @@
       "updated_at": "2026-11-23T08:05:41+00:00",
       "version": "0.3.1"
     },
+    "sstvpostcardzero": {
+      "published_at": "2026-12-08T11:38:31+00:00",
+      "sha256": "9c818dedde3d5d6f2d05d015b96e408b6a35ef59a619fee429defe7d3e47c63e",
+      "updated_at": "2026-12-08T11:38:31+00:00",
+      "version": "0.1.8-1"
+    },
     "stickzero": {
       "published_at": "2026-11-23T12:41:14+00:00",
       "sha256": "8008f6505d10dea5128e756cbd89d499f7f605980859220e978790d53cbe5329",
