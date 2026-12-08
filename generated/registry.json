@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T20:12:28+08:00",
+  "generated_at": "2026-12-08T20:16:27+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -16106,6 +16106,65 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/talktome/screenshots/ukrainian.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/talktome/screenshots/keyboard-en.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/talktome/screenshots/keyboard-uk.png"
+      ]
+    },
+    {
+      "uuid": "1d35f730-9edc-50f1-8159-55141f95ed06",
+      "share_code": "TSZ0",
+      "title": "TaskZero",
+      "summary": "Offline tasks and notes you can keep in plain text.",
+      "description": "Keep a task list on the Cardputer Zero without another account or sync service. Use the built-in keyboard to add a task or jot down a note, set priorities, filter by project or context, and see what’s due. Complete a task and find it later in the Done archive.\r\n\r\nTaskZero saves ordinary todo.txt files on the Zero’s system microSD. You can open them in a plain-text editor or any compatible todo.txt tool on your computer. You can also copy them yourself over SSH if you choose; TaskZero itself runs offline, with no network calls, telemetry or cloud sync.\r\n\r\nDeveloped for Tartanleaf.com by Greg Weir VA1GW.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Creative & Office"
+      ],
+      "author": {
+        "display_name": "Greg Weir VA1GW",
+        "github": "gregweir"
+      },
+      "version": "1.0.0-1",
+      "published_at": "2026-12-08T12:16:27+00:00",
+      "updated_at": "2026-12-08T12:16:27+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/gregweir/TaskZero",
+      "download": {
+        "type": "deb",
+        "package": "taskzero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/taskzero_1.0.0-1_arm64.deb",
+        "md5": "b0f83d3835285514d1fa8428f0fdca29",
+        "sha256": "59cbe1b94643e401a8922b18486746ad9ccf6f9ad836d7f7e7a9bb165ccf663a",
+        "size": 3156160
+      },
+      "depends": "libc6 (>= 2.38), libstdc++6 (>= 13.2), libgcc-s1",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/taskzero/taskzero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/taskzero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/taskzero/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/taskzero/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/taskzero/screenshots/screenshot-3.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/taskzero/taskzero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/taskzero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/taskzero/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/taskzero/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/taskzero/screenshots/screenshot-3.png"
       ]
     },
     {
