@@ -1934,9 +1934,9 @@
     },
     "zerogotchi": {
       "published_at": "2026-11-20T10:27:16+00:00",
-      "sha256": "5a4fe0609bb9ce94717b19a839d56319cbd1b939b59ee61005beee5a4690da4a",
-      "updated_at": "2026-11-29T17:25:37+00:00",
-      "version": "0.4.27"
+      "sha256": "e8f1d2c3f7507529f90a2636ff09e96e5e17075c9d9f1bedab48ca3d5a3a1223",
+      "updated_at": "2026-12-08T00:57:36+00:00",
+      "version": "0.4.28"
     },
     "zerogps": {
       "published_at": "2026-11-23T06:29:43+00:00",
