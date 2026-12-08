@@ -1340,9 +1340,9 @@
     },
     "pocketshelf": {
       "published_at": "2026-12-08T11:31:19+00:00",
-      "sha256": "f6e0618a2a5dfebbd978ab1d51da2835b564bb9ee69e44b97bb369171fc9b98b",
-      "updated_at": "2026-12-08T11:31:19+00:00",
-      "version": "1.0.0-rev1"
+      "sha256": "8ec0a09e3190c02e6289d5d787731b8b080005f015f84dfa2e9f79209935d772",
+      "updated_at": "2026-12-08T11:55:01+00:00",
+      "version": "1.0.1-rev1"
     },
     "pwr": {
       "published_at": "2026-11-30T08:08:14+00:00",
