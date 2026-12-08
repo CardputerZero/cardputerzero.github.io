@@ -926,9 +926,9 @@
     },
     "kali-cyberdeck-installer": {
       "published_at": "2026-12-01T07:57:05+00:00",
-      "sha256": "f51c3d74bcb80b69b49224738366f8961b3b620b8a6ae0f89b6e30da66b5a55e",
-      "updated_at": "2026-12-01T07:57:05+00:00",
-      "version": "0.1.13-1"
+      "sha256": "da7fd52b5c50e2c9457e257761521da32a6edca1c8574b6825bd3ed232706de4",
+      "updated_at": "2026-12-08T22:00:03+00:00",
+      "version": "0.1.14-1"
     },
     "kandao-focus": {
       "published_at": "2026-12-08T12:30:11+00:00",
