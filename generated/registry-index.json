@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T20:56:42+08:00",
+  "generated_at": "2026-12-08T21:03:59+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4818,6 +4818,65 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-soulseek/screenshots/search.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-soulseek/screenshots/downloads.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-soulseek/screenshots/menu.png"
+      ]
+    },
+    {
+      "uuid": "d9ce4716-09f9-5e0b-8f02-1496202226ae",
+      "share_code": "HL01",
+      "title": "CPZDB",
+      "summary": "Card Database for M5Stack CardputerZero",
+      "description": "A card database app for the M5Stack CardputerZero.\r\nStart it from the CardputerZero launcher (APPLaunch) as \"CPZDB\".\r\n\r\n## Features\r\n\r\n| Feature | How |\r\n|---|---|\r\n| Design your own form (add, delete, reorder and rename fields) | Field design screen (`G`) |\r\n| Free placement of fields on the form, fixed text, boxes and lines | Form layout screen (`L` on the design screen, or the menu) |\r\n| Field types | Text / Number / Date / Time / Check / Radio / Category / Note |\r\n| List view and card (form) view | `Enter` in the list; `Esc` / `Tab` on the card |\r\n| Multiple views (columns, 3 sort keys, filter) | Select view `V`, edit `E`, switch with number keys |\r\n| SMART filters | `[Author] = Jack* AND NOT [Read]` etc. (see below) |\r\n| Find (F2 Find) and find next | `S` / `N` |\r\n| Notes (long text per record) | Note field with a multi-line editor |\r\n| Categories (multiple choice from a list) | Pick with `Space`, confirm with `Enter` |\r\n| Smart clips (format a record) | Run with `L`, append to clip.txt with `W`, export the whole view with `A` |\r\n| Add, duplicate and delete records | `A` / `P` / `D` |\r\n| Exchange with other formats | CSV import (new database / append) and export (view / all fields) |\r\n| Multiple database files | File list (`O`): create, open, delete |\r\n\r\nThe interface (menus, help, messages, type names, etc.) is in English. Data (field names and\r\nvalues) is shown exactly as entered.\r\n\r\nOn first launch the app creates an English sample database, \"Books\" (8 public-domain classics).",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Creative & Office"
+      ],
+      "author": {
+        "display_name": "halasun",
+        "github": "MinoruInachi"
+      },
+      "version": "0.1.2-1",
+      "published_at": "2026-12-08T13:03:59+00:00",
+      "updated_at": "2026-12-08T13:03:59+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/MinoruInachi/cpzdb.git",
+      "download": {
+        "type": "deb",
+        "package": "cpzdb",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cpzdb_0.1.2-1_arm64.deb",
+        "md5": "cb938b32f43a7af2bf7553da9a857325",
+        "sha256": "6646a1c01f9874e2fc9f0bf8aca10f2d51d9da24b5986c7f2183d770f354b643",
+        "size": 781888
+      },
+      "depends": "",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzdb/cpzdb_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzdb/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzdb/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzdb/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzdb/screenshots/screenshot-3.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzdb/cpzdb_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzdb/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzdb/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzdb/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzdb/screenshots/screenshot-3.png"
       ]
     },
     {
