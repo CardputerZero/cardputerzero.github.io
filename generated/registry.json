@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T09:55:06+08:00",
+  "generated_at": "2026-12-08T10:25:10+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10570,9 +10570,9 @@
         "github": "unagisan69",
         "display_name": "unagisan69"
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "published_at": "2026-11-19T11:58:31+00:00",
-      "updated_at": "2026-12-08T01:13:28+00:00",
+      "updated_at": "2026-12-08T02:25:10+00:00",
       "review": {
         "status": "approved"
       },
@@ -10581,10 +10581,10 @@
       "download": {
         "type": "deb",
         "package": "meshcore-zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/meshcore-zero_1.0.0_arm64.deb",
-        "md5": "3f93f85320f395e33779d7506b838b8a",
-        "sha256": "c74945d69e40fa3c76f5692564adfa9f0e2de8a0abcfdfa05fe56833a7a4f5bd",
-        "size": 14927820
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/meshcore-zero_1.0.1_arm64.deb",
+        "md5": "4fe83a37d347145e5652902d36a3e4de",
+        "sha256": "2463f8389bd54379d64a900bf9c99acc5ab6b7d5cd462364a30f75608c521958",
+        "size": 14927828
       },
       "depends": "python3 (>= 3.13), python3 (<< 3.14), python3-pil, python3-numpy, python3-spidev (>= 3.6), fonts-dejavu-core, pulseaudio-utils",
       "permissions": {
