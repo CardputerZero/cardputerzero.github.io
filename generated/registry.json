@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T00:19:31+08:00",
+  "generated_at": "2026-12-09T00:45:03+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -16725,9 +16725,9 @@
         "display_name": "pondycrane",
         "github": "pondycrane"
       },
-      "version": "0.1.0-1",
+      "version": "0.1.1-1",
       "published_at": "2026-12-04T02:19:08+00:00",
-      "updated_at": "2026-12-04T02:19:08+00:00",
+      "updated_at": "2026-12-08T16:45:03+00:00",
       "review": {
         "status": "approved"
       },
@@ -16736,9 +16736,9 @@
       "download": {
         "type": "deb",
         "package": "tinyhermes",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/tinyhermes_0.1.0-1_arm64.deb",
-        "md5": "0b8e360811bc1fecc3d473f60f69d49e",
-        "sha256": "0bd455c0c589b248a5e0fa7745276dc52f142e6f5a7b8d15f45a9e3d4b160ddc",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/tinyhermes_0.1.1-1_arm64.deb",
+        "md5": "ac10abe9a68bf8b186d92d485ed857f0",
+        "sha256": "681518af4f1084c5202a3d0cf1ac8c423eceb523a753373224dc39d45d1e2211",
         "size": 1782252
       },
       "depends": "",
@@ -16755,12 +16755,16 @@
       "assets": {
         "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tinyhermes/tinyhermes_icon.png",
         "screenshots": [
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tinyhermes/screenshots/screenshot-0.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tinyhermes/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tinyhermes/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tinyhermes/screenshots/screenshot-2.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tinyhermes/tinyhermes_icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tinyhermes/screenshots/screenshot-0.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tinyhermes/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tinyhermes/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tinyhermes/screenshots/screenshot-2.png"
       ]
     },
     {
