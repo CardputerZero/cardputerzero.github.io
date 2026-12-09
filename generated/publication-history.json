@@ -2144,9 +2144,9 @@
     },
     "zerogps": {
       "published_at": "2026-11-23T06:29:43+00:00",
-      "sha256": "536e2c431859d6ae95b0c65fcfd903db7e2ae5f32989ca734de5024b73a6d1e2",
-      "updated_at": "2026-11-23T06:29:43+00:00",
-      "version": "0.5.0-rev1"
+      "sha256": "61bf2846eaf008e0faf05ccf370fc1b4be6d9c18cc01c2c25d5cdf685738e515",
+      "updated_at": "2026-12-09T15:37:22+00:00",
+      "version": "0.6.0-rev1"
     },
     "zerohero": {
       "published_at": "2026-11-27T07:44:01+00:00",

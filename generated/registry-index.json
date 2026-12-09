@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T22:40:11+08:00",
+  "generated_at": "2026-12-09T23:37:22+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -21474,7 +21474,7 @@
       "share_code": "ZGPS",
       "title": "IGN GPS",
       "summary": "GPS with Spain's IGN maps: live position, satellites, GPX tracks, offline",
-      "description": "For the Cap LoRa-1262 (LoRa + GNSS). Spain only: the maps come from Spain's Instituto Geográfico Nacional (IGN), and the interface is in Spanish.\n\n- Map: your position on the IGN topographic map, PNOA aerial imagery or IGN Base (key M), with the track you are recording and any track you open. Q/A zoom, arrows pan, ENTER centres on you. It remembers where you were and shows your last known position while the GNSS gets a fix (~13 s).\n- Satellites: sky plot with every satellite by constellation (GPS, Galileo, GLONASS, BeiDou, QZSS, SBAS), fix type, latitude, longitude, altitude, approximate accuracy, HDOP/VDOP and UTC time.\n- Tracks: record GPX (keeps recording on other screens), list, open on the map, delete.\n- Offline maps: download an area (radius or ready-made mountain ranges) for the three maps at once, with tile count, size and free space shown before starting. Online mode (key O) fetches only the missing tiles over Wi-Fi.\n\nBattery friendly: the GNSS is only powered while the map or the satellites are open (or while recording), and the map refresh rate depends on the zoom. Ships with Sierra de Guadarrama tiles.\n\nMap data © Instituto Geográfico Nacional de España (CC-BY 4.0).",
+      "description": "For the Cap LoRa-1262 (LoRa + GNSS). Spain only: the maps come from Spain's Instituto Geográfico Nacional (IGN). The interface is in English and Spanish: it follows the system language and L, on the menu, switches between them.\n\n- Map: your position on the IGN topographic map, PNOA aerial imagery or IGN Base (key M), with the track you are recording and any track you open. Q/A zoom, arrows pan, ENTER centres on you. It remembers where you were and shows your last known position while the GNSS gets a fix (~13 s).\n- Satellites: sky plot with every satellite by constellation (GPS, Galileo, GLONASS, BeiDou, QZSS, SBAS), fix type, latitude, longitude, altitude, approximate accuracy, HDOP/VDOP and UTC time.\n- Tracks: record GPX (keeps recording on other screens), list, open on the map, delete.\n- Offline maps: download an area (radius or ready-made mountain ranges) for the three maps at once, with tile count, size and free space shown before starting. Online mode (key O) fetches only the missing tiles over Wi-Fi.\n\nBattery friendly: the GNSS is only powered while the map or the satellites are open (or while recording), and the map refresh rate depends on the zoom. Ships with Sierra de Guadarrama tiles.\n\nMap data © Instituto Geográfico Nacional de España (CC-BY 4.0).",
       "locales": {
         "es": {
           "title": "IGN GPS",
@@ -21511,9 +21511,9 @@
         "github": "baltamir1978",
         "display_name": "baltamir1978"
       },
-      "version": "0.5.0-rev1",
+      "version": "0.6.0-rev1",
       "published_at": "2026-11-23T06:29:43+00:00",
-      "updated_at": "2026-11-23T06:29:43+00:00",
+      "updated_at": "2026-12-09T15:37:22+00:00",
       "review": {
         "status": "approved"
       },
@@ -21522,10 +21522,10 @@
       "download": {
         "type": "deb",
         "package": "zerogps",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerogps_0.5.0-rev1_arm64.deb",
-        "md5": "0b2adf15e74bc1e6ed289aaed04eabb8",
-        "sha256": "536e2c431859d6ae95b0c65fcfd903db7e2ae5f32989ca734de5024b73a6d1e2",
-        "size": 9375904
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerogps_0.6.0-rev1_arm64.deb",
+        "md5": "d39506a3db0199e1072c4e779ebc56fc",
+        "sha256": "61bf2846eaf008e0faf05ccf370fc1b4be6d9c18cc01c2c25d5cdf685738e515",
+        "size": 9382716
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, curl",
       "permissions": {
