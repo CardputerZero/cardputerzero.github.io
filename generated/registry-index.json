@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T20:34:58+08:00",
+  "generated_at": "2026-12-09T20:45:46+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9556,6 +9556,63 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "76ae6dab-860e-542c-9199-0b7c61571a7c",
+      "share_code": "HLZR",
+      "title": "HL Zero",
+      "summary": "Half-Life on the Cardputer Zero panel, with mouse, gamepad, sound and no Fn",
+      "description": "HL Zero runs Half-Life and GoldSrc games on the Cardputer Zero's 320x170 panel with the Xash3D FWGS software renderer.\n\nIt reads the device keyboard, mice and gamepads directly, supports mouse look and PlayStation controllers, plays sound through PipeWire, and keeps the screen on while a game runs. The keyboard layout needs no Fn: WASD moves, IJKL looks and turns, J/L turns, Space jumps, Enter or mouse 1 fires. A DualShock 4 or DualSense works over USB or Bluetooth: the left stick moves, the right stick looks, Cross jumps, Circle uses, Square reloads, Triangle is the flashlight, and the shoulders fire and crouch.\n\n**Game data is not included.** Copy your own Half-Life `valve/` folder to `~/Games/Half-Life/valve`. The app copies the aarch64 game libraries and the keyboard layout into that folder on first start. The free Half-Life: Uplink demo works for the Uplink campaign; the Hazard Course needs the full game's weapon models.\n\nOn the first start, allow Direct keyboard with Always, so the engine can read the device's keyboard, mice and gamepads.\n\nSource and patches: https://github.com/jmas/hl-zero",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "display_name": "jmas",
+        "github": "jmas"
+      },
+      "version": "1.0.6",
+      "published_at": "2026-12-09T12:45:46+00:00",
+      "updated_at": "2026-12-09T12:45:46+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-3.0-or-later",
+      "source_repo": "https://github.com/jmas/hl-zero",
+      "download": {
+        "type": "deb",
+        "package": "hl-zero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/hl-zero_1.0.6_arm64.deb",
+        "md5": "ab71f432e3d245206aca0fb4bf4cf3da",
+        "sha256": "ed286987f4e2f06f035cb68921969d6ee7d658bd44ac11126d6bc2485f5ae3c6",
+        "size": 11625884
+      },
+      "depends": "libc6, libsdl2-2.0-0, libasound2t64, libstdc++6, libgcc-s1",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hl-zero/hlzero-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hl-zero/screenshots/menu.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hl-zero/screenshots/corridor.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hl-zero/screenshots/hud.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hl-zero/hlzero-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hl-zero/screenshots/menu.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hl-zero/screenshots/corridor.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hl-zero/screenshots/hud.png"
       ]
     },
     {

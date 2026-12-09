@@ -936,6 +936,12 @@
       "updated_at": "2026-08-17T07:26:08+00:00",
       "version": "0.1.0"
     },
+    "hl-zero": {
+      "published_at": "2026-12-09T12:45:46+00:00",
+      "sha256": "ed286987f4e2f06f035cb68921969d6ee7d658bd44ac11126d6bc2485f5ae3c6",
+      "updated_at": "2026-12-09T12:45:46+00:00",
+      "version": "1.0.6"
+    },
     "httpaudit": {
       "published_at": "2026-12-01T12:05:06+00:00",
       "sha256": "7a3ffa510fc6f6ab5390b1701495e1d1fc3bc276aff37f6b9121540bccff5b3b",
