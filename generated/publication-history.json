@@ -828,6 +828,12 @@
       "updated_at": "2026-11-15T08:29:29+00:00",
       "version": "1.0.2-m5stack1"
     },
+    "gainsec-gitm": {
+      "published_at": "2026-12-09T12:34:58+00:00",
+      "sha256": "631bae7405dcf444ec76f70c3af65ea2a7c365c99878f13a6bac27b3ec4060a5",
+      "updated_at": "2026-12-09T12:34:58+00:00",
+      "version": "0.2.2-1"
+    },
     "geminilive": {
       "published_at": "2026-11-04T13:05:19+00:00",
       "sha256": "5144d129f75582095232e695a9c18ad677532ca47262a8c8b8bbbc05aecb9388",

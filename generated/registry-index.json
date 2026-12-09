@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T20:32:28+08:00",
+  "generated_at": "2026-12-09T20:34:58+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -8694,6 +8694,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fxcam/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fxcam/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fxcam/screenshots/screenshot-3.png"
+      ]
+    },
+    {
+      "uuid": "4298dbaa-38f0-5e92-b7a2-3a112270f1d5",
+      "share_code": "GITM",
+      "title": "GainSec in the Middle",
+      "summary": "Implementation of Man-in-the-Middle (MiTM) Router / Access Point (AP).",
+      "description": "GITM operates an authorized WPA2 research AP with DHCP, DNS, physical Ethernet WAN and NAT. It provides selectable full-packet capture, live traffic metadata, SSLsplit interception with local or validated custom CAs, all twelve recovered eMudhra lab profiles, timestamped lease events, Android certificate preparation and Burp exports. All six native GUI pages and the CLI operate these implemented features.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Hardware & IoT",
+        "Security"
+      ],
+      "author": {
+        "display_name": "Jon \"GainSec\" Gaines",
+        "github": "J-GainSec"
+      },
+      "version": "0.2.2-1",
+      "published_at": "2026-12-09T12:34:58+00:00",
+      "updated_at": "2026-12-09T12:34:58+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/GainSec/GITM-CardputorZero",
+      "download": {
+        "type": "deb",
+        "package": "gainsec-gitm",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/gainsec-gitm_0.2.2-1_arm64.deb",
+        "md5": "4257ba1fb0d829203b04a440daea481e",
+        "sha256": "631bae7405dcf444ec76f70c3af65ea2a7c365c99878f13a6bac27b3ec4060a5",
+        "size": 255036
+      },
+      "depends": "python3 (>= 3.11), python3-pygame, hostapd, dnsmasq-base, network-manager, nftables, iw, iproute2, sudo, sslsplit, tcpdump, openssl, python3-cryptography",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/gainsec-gitm_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/gainsec-gitm_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/screenshots/screenshot-5.png"
       ]
     },
     {
