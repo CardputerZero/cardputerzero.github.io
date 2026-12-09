@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T18:48:42+08:00",
+  "generated_at": "2026-12-09T18:56:02+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -20530,6 +20530,95 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerofin/screenshots/player.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerofin/screenshots/search.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerofin/screenshots/series.png"
+      ]
+    },
+    {
+      "uuid": "87ce7bc0-cbea-5b46-b6ff-ab03271b8e37",
+      "share_code": "ZFLP",
+      "title": "ZeroFlipper",
+      "summary": "A pinball with six tables, from synthwave to a rock concert",
+      "description": "A pinball for the CardputerZero with six tables. Zero Stage, a concert: two loudspeakers that thump on the beat, a roaming follow spot and a crowd to work up until it calls for an encore. Zero Legends, a forest at night: light the standing stones to wake the dragon, dodge its fire and win its hoard. Zero Club, an Art Deco jazz room: a turning record that drags the ball, a piano keyboard and a jam session at the bar. Zero Arcade, in big pixels: a wall of bricks to break level after level, warp pipes and a mystery slot. Zero Odyssey, an original space opera in three acts: a squadron to shoot down, hyperspace jumps, a fortress with turning shields and a multiball finale. Neon, in synthwave dress: a 320x600 table followed by the camera, three flippers, a plunger, three pop bumpers, slingshots, a spinner, a saucer and its three ball multiball, Z-E-R-O lamps with a skill shot, drop targets, a kickback, combos, nudge and tilt. On the Cardputers that have a motion sensor, a knock on the device nudges the table; the others use the keys. Music written on the device by the engine of ZeroAIComposer, synthesised effects. French, English, Japanese and Simplified Chinese (F2).",
+      "locales": {
+        "fr": {
+          "title": "ZeroFlipper",
+          "summary": "Un flipper à six tables, du synthwave au concert"
+        },
+        "ja": {
+          "title": "ZeroFlipper",
+          "summary": "シンセウェーブからライブまで、六台のピンボール"
+        },
+        "zh": {
+          "title": "ZeroFlipper",
+          "summary": "从合成器浪潮到摇滚现场，六张弹珠台"
+        }
+      },
+      "i18n": {
+        "fr": {
+          "title": "ZeroFlipper",
+          "summary": "Un flipper à six tables, du synthwave au concert"
+        },
+        "ja": {
+          "title": "ZeroFlipper",
+          "summary": "シンセウェーブからライブまで、六台のピンボール"
+        },
+        "zh": {
+          "title": "ZeroFlipper",
+          "summary": "从合成器浪潮到摇滚现场，六张弹珠台"
+        }
+      },
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "github": "sukoshi1507",
+        "display_name": "sukoshi1507"
+      },
+      "version": "0.10.0-rev1",
+      "published_at": "2026-12-09T10:56:02+00:00",
+      "updated_at": "2026-12-09T10:56:02+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/sukoshi1507/zeroflipper",
+      "download": {
+        "type": "deb",
+        "package": "zeroflipper",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroflipper_0.10.0-rev1_arm64.deb",
+        "md5": "39fcfc1d9537c5f03ee568d365cebba8",
+        "sha256": "aceeb428450a6eb596c91b25d8365840edb1ce818d0c6ccd57494a80991f85b1",
+        "size": 921884
+      },
+      "depends": "",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": true,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroflipper/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroflipper/screenshots/multiball.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroflipper/screenshots/odyssey.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroflipper/screenshots/arcade.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroflipper/screenshots/club.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroflipper/screenshots/legends.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroflipper/screenshots/stage.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroflipper/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroflipper/screenshots/multiball.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroflipper/screenshots/odyssey.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroflipper/screenshots/arcade.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroflipper/screenshots/club.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroflipper/screenshots/legends.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroflipper/screenshots/stage.png"
       ]
     },
     {

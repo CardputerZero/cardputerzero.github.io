@@ -2058,6 +2058,12 @@
       "updated_at": "2026-11-27T18:35:12+00:00",
       "version": "1.1.0"
     },
+    "zeroflipper": {
+      "published_at": "2026-12-09T10:56:02+00:00",
+      "sha256": "aceeb428450a6eb596c91b25d8365840edb1ce818d0c6ccd57494a80991f85b1",
+      "updated_at": "2026-12-09T10:56:02+00:00",
+      "version": "0.10.0-rev1"
+    },
     "zerogallery": {
       "published_at": "2026-11-18T06:57:07+00:00",
       "sha256": "e589a4ec7b79e8f37b8892df9ec2ba8c9d664843d5a74a61d052a6799bcd203a",
