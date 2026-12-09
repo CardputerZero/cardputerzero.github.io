@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T19:47:03+08:00",
+  "generated_at": "2026-12-09T19:57:30+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4359,6 +4359,72 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-audio/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-audio/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-audio/screenshots/screenshot-2.png"
+      ]
+    },
+    {
+      "uuid": "1a7aa8ef-d9bc-5c25-b234-ffaf53770c30",
+      "share_code": "JPIM",
+      "title": "JP Terminal",
+      "summary": "Japanese input (Romaji + Anthy) for CardputerZero LCD terminal",
+      "description": "JP Terminal (cp0-ime) is a lightweight, zero-dependency Rust PTY front-end processor that brings Romaji-to-Kana/Kanji Japanese input directly to CardputerZero's built-in 1.9-inch LCD terminal without needing HDMI or a desktop session.\n\nIt renders compact inline mode badges ([あ] / [ア]), preedit text, and Anthy conversion candidates right at the cursor, leaving all 10 visible rows usable.\n\nCONTROLS\nCtrl+J - Toggle Japanese input ON/OFF\nCtrl+K - Switch Hiragana / Katakana\nSpace - Start conversion / Next candidate\nUp / Down (Ctrl+P / Ctrl+N) - Previous / Next candidate\nLeft / Right (Fn+Z / Fn+C or Ctrl+B / Ctrl+F) - Move segment\nTab / > / < - Expand / Shrink active segment\nEnter - Commit text\nEsc / Ctrl+G - Cancel",
+      "locales": {
+        "ja": {
+          "title": "日本語ターミナル (cp0-ime)",
+          "summary": "内蔵LCDターミナルで使える軽量Rust製日本語入力(Anthy対応)"
+        }
+      },
+      "i18n": {
+        "ja": {
+          "title": "日本語ターミナル (cp0-ime)",
+          "summary": "内蔵LCDターミナルで使える軽量Rust製日本語入力(Anthy対応)"
+        }
+      },
+      "categories": [
+        "System Tools",
+        "Development"
+      ],
+      "author": {
+        "github": "lafine1211",
+        "display_name": "lafine1211"
+      },
+      "version": "0.1.4",
+      "published_at": "2026-12-09T11:57:30+00:00",
+      "updated_at": "2026-12-09T11:57:30+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/lafine1211/cp0-ime",
+      "download": {
+        "type": "deb",
+        "package": "cp0-ime",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-ime_0.1.4_arm64.deb",
+        "md5": "92615163f19494bb9a31d09ed613e735",
+        "sha256": "47dfa563ffcaad1a0f72ba4b590682f4704fe884afee642f529e38702e8f9ef5",
+        "size": 132128
+      },
+      "depends": "libc6 (>= 2.34), anthy, libanthy1t64 | libanthy1",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ime/cp0-ime_256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ime/screenshots/01_japanese_input.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ime/screenshots/02_conversion.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ime/cp0-ime_256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ime/screenshots/01_japanese_input.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ime/screenshots/02_conversion.png"
       ]
     },
     {
