@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T18:56:02+08:00",
+  "generated_at": "2026-12-09T19:33:51+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -7522,6 +7522,63 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ethernet-tester/screenshots/peers.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ethernet-tester/screenshots/mdns.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ethernet-tester/screenshots/dhcp.png"
+      ]
+    },
+    {
+      "uuid": "14cba111-d45a-5c07-91c4-8848da8f8e74",
+      "share_code": "FDZ0",
+      "title": "Famidash Zero",
+      "summary": "Famidash, the real NES game, in a NES core",
+      "description": "Famidash Zero runs the real Famidash ROM in QuickNES, so the menu, all 195 huge-ROM levels, the portals, the physics and the music are the game's own.\n\n**The ROM is not included.** Put famidash.nes in ~/.local/share/famidash-zero/, or run `famidash-zero-rom` to fetch the official huge nightly. The huge ROM has every level and song.\n\nControls: Space or Enter jump, Tab Start (pause in a level), S Select (leave a paused level to the level select), Fn+F/X/Z/C arrows, Esc pause and leave, F changes the view.\n\nThe game and its art are Famidash by TFDSoft; QuickNES is Shay Green's LGPL emulator. The ROM is not part of this package.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "display_name": "jmas",
+        "github": "jmas"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-09T11:33:51+00:00",
+      "updated_at": "2026-12-09T11:33:51+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "LGPL-2.1-or-later",
+      "source_repo": "https://github.com/jmas/famidash-zero",
+      "download": {
+        "type": "deb",
+        "package": "famidash-zero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/famidash-zero_1.0.0_arm64.deb",
+        "md5": "72aa68a483391d7624f029b6e6174604",
+        "sha256": "8f168303ddfdac017fe0cdbc72b1a0cae50c64b2b05f2d5ecbf8628edbc7958f",
+        "size": 801176
+      },
+      "depends": "pulseaudio-utils, curl, unzip",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/famidash-zero/famidash-zero.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/famidash-zero/screenshots/menu.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/famidash-zero/screenshots/level.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/famidash-zero/screenshots/select.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/famidash-zero/famidash-zero.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/famidash-zero/screenshots/menu.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/famidash-zero/screenshots/level.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/famidash-zero/screenshots/select.png"
       ]
     },
     {

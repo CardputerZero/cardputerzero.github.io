@@ -720,6 +720,12 @@
       "updated_at": "2026-11-23T08:37:42+00:00",
       "version": "1.0.0-rev1"
     },
+    "famidash-zero": {
+      "published_at": "2026-12-09T11:33:51+00:00",
+      "sha256": "8f168303ddfdac017fe0cdbc72b1a0cae50c64b2b05f2d5ecbf8628edbc7958f",
+      "updated_at": "2026-12-09T11:33:51+00:00",
+      "version": "1.0.0"
+    },
     "filmbox": {
       "published_at": "2026-11-26T10:00:36+00:00",
       "sha256": "3f5d79b4f77482f970d130fe49ac89386c858a3991a4e41d5ed79c2cac7af301",
