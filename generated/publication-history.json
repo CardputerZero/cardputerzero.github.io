@@ -2184,6 +2184,12 @@
       "updated_at": "2026-12-02T10:32:56+00:00",
       "version": "0.1.9-rev1"
     },
+    "zeroprobe": {
+      "published_at": "2026-12-09T12:32:28+00:00",
+      "sha256": "f50a7400c68f3eb786e6bc03effdfe127a8c4883c67ee73f9c899fd1c799e97a",
+      "updated_at": "2026-12-09T12:32:28+00:00",
+      "version": "0.5.6-1"
+    },
     "zeroptimize": {
       "published_at": "2026-12-01T05:51:34+00:00",
       "sha256": "399c56b1d4a5406ce478ec9335ea4dfbaa6f330ce1bf975c6425b0e29bc09ad0",
