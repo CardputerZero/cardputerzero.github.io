@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T19:33:51+08:00",
+  "generated_at": "2026-12-09T19:41:08+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -17223,6 +17223,67 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tic80-c0/screenshots/04-fire.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tic80-c0/screenshots/05-p3d.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tic80-c0/screenshots/06-car.png"
+      ]
+    },
+    {
+      "uuid": "fe48e6b0-43c8-568f-86c2-acafd5e72abf",
+      "share_code": "HSTR",
+      "title": "History Card 历史卡片",
+      "summary": "随机抽一张历史卡：同一年，中国线与世界线对照",
+      "description": "按下 Enter，应用会为某一年随机抽取一张历史时间线卡。\r\n当这一年发生了来自世界另一端的事件时，卡片会显示一个对照标记 (对照)，按下 Space 可以切换到对应的事件。\r\n每张卡片都保留完整的原文内容，可在 320x170 面板上滚动查看。\r\n按 Space 切换中/外对照，Up/Down 滚动整张卡片，Left/Right 走到相邻年份（跳到的新卡会在背景中查找同年的对照事件），按 1-9 可打开人物页面并查看简短传记。\r\n下一张卡片会在后台预加载，所以连续抽取时感觉几乎是即时的。\r\n 控制键 Enter - 抽取随机卡片 Space - 切换中/外对照\r\n Up, Down - 滚动卡片\r\n Left, Right - 上一年/下一年 \r\n1 到 9 - 打开卡片上的人物 \r\nH - 按键说明 \r\nEsc - 返回上一页；长按 Esc 退出 \r\n卡片来自原应用使用的 timeline.fan API，需要 Wi-Fi 连接。其他功能均可离线运行。",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Education"
+      ],
+      "author": {
+        "display_name": "nimadoji",
+        "github": "nimadoji"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-09T11:41:08+00:00",
+      "updated_at": "2026-12-09T11:41:08+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "timeline",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/timeline_1.0.0_all.deb",
+        "md5": "adb9a2da3e187e8c94214ea80229d4e9",
+        "sha256": "aec50c66ef0cc7e1f955f7b3b8f38863f0a58d60ad15fe482f31a10ed4aeaccf",
+        "size": 1228022
+      },
+      "depends": "python3 (>= 3.11), python3-pil, python3-numpy",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timeline/timeline_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timeline/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timeline/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timeline/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timeline/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timeline/screenshots/screenshot-4.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timeline/timeline_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timeline/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timeline/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timeline/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timeline/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timeline/screenshots/screenshot-4.png"
       ]
     },
     {
