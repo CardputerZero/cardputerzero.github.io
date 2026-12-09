@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T20:14:45+08:00",
+  "generated_at": "2026-12-09T20:20:43+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2180,6 +2180,79 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-4.png"
+      ]
+    },
+    {
+      "uuid": "10fc98bf-bf86-58d7-b71a-fffbc1c67e81",
+      "share_code": "CPHN",
+      "title": "CardPhone",
+      "summary": "Phone calls and text messages over SIP (voip.ms) with baresip",
+      "description": "CardPhone turns your CardputerZero into a pocket phone with its own number.\n\n- Add your SIP account right on the Cardputer: server, username, password (Settings > SIP account), and see at once if the server accepts it\n- A background service keeps baresip registered to your SIP provider (tested with voip.ms) and restarts it when the network changes\n- Incoming call screen pops up over the home screen: caller number (North American format) or name, Enter to answer, Esc to decline\n- In call: timer, M to mute the microphone, up/down for volume, Esc to hang up\n- Dial any number from the keyboard, or call back from the history\n- Text messages (SMS) with voip.ms: conversations and replies; a new text opens over the home screen\n- Contacts, and the caller's region (city, province or state, country), offline\n- Call history with missed, declined and outgoing calls, and a missed-call counter\n- Choose the caller name people see when you call\n- Do not disturb mode\n\nYou need a SIP account with a phone number (for example a voip.ms sub-account and DID). The password stays on the Cardputer, readable by your user only. A headset is recommended: there is no echo cancellation yet. Not for emergency calls.\n\nEnglish and French (Settings page).",
+      "locales": {
+        "fr": {
+          "title": "CardPhone",
+          "summary": "Appels et textos par SIP (voip.ms) avec baresip"
+        }
+      },
+      "i18n": {
+        "fr": {
+          "title": "CardPhone",
+          "summary": "Appels et textos par SIP (voip.ms) avec baresip"
+        }
+      },
+      "categories": [
+        "Radio & Comms"
+      ],
+      "author": {
+        "github": "marc-antoineduc",
+        "display_name": "McFLIR1"
+      },
+      "version": "0.4.1",
+      "published_at": "2026-12-09T12:20:43+00:00",
+      "updated_at": "2026-12-09T12:20:43+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/marc-antoineduc/cardphone",
+      "download": {
+        "type": "deb",
+        "package": "cardphone",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardphone_0.4.1_arm64.deb",
+        "md5": "82211d804049d5eb4bb220f9c97d75df",
+        "sha256": "b77aef25bcf19c76c28714ba31e094b90b30d9c50a39bc30d991c638c0153574",
+        "size": 163616
+      },
+      "depends": "python3, python3-pil, python3-numpy, python3-evdev, fonts-dejavu-core, baresip-core, wireplumber, iproute2",
+      "permissions": {
+        "camera": false,
+        "microphone": true,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": true,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/screenshots/1_phone.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/screenshots/9_call_incoming.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/screenshots/7d_conversation.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/screenshots/7_history.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/screenshots/8l_settings_caller_name.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/screenshots/8g_account_typing.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/screenshots/1_phone.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/screenshots/9_call_incoming.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/screenshots/7d_conversation.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/screenshots/7_history.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/screenshots/8l_settings_caller_name.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/screenshots/8g_account_typing.png"
       ]
     },
     {
