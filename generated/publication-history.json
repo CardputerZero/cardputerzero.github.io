@@ -432,6 +432,12 @@
       "updated_at": "2026-11-26T10:05:13+00:00",
       "version": "0.2.0-1"
     },
+    "cp0-off": {
+      "published_at": "2026-12-09T11:47:03+00:00",
+      "sha256": "5f800afb3d8975078de94417ca9b76689ecff85dbc75bbbe37aa8ae5a870c9ce",
+      "updated_at": "2026-12-09T11:47:03+00:00",
+      "version": "1.0.0"
+    },
     "cp0-screen-cast": {
       "published_at": "2026-11-27T08:25:37+00:00",
       "sha256": "faec714bfdd5d5d6f2782dd5a2cd1fbdf4a8648e268d8ac194f714ee0878e4aa",

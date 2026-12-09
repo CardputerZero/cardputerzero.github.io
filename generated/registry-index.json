@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T19:41:08+08:00",
+  "generated_at": "2026-12-09T19:47:03+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4583,6 +4583,59 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ngspice/screenshots/02d_scope_bode.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ngspice/screenshots/04_netlist.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ngspice/screenshots/05_manual_zh.png"
+      ]
+    },
+    {
+      "uuid": "408dcd46-2b0d-5c29-bb94-a3171dc026ed",
+      "share_code": "0OFF",
+      "title": "Power Off",
+      "summary": "Instant, zero-GUI software shutdown for the M5Stack Cardputer Zero.",
+      "description": "Power off safely from APPLaunch without terminal commands to prevent SD card corruption.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools"
+      ],
+      "author": {
+        "display_name": "Hyp0t3nu53",
+        "github": "Hyp0t3nu53"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-09T11:47:03+00:00",
+      "updated_at": "2026-12-09T11:47:03+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Hyp0t3nu53/CP0-off",
+      "download": {
+        "type": "deb",
+        "package": "cp0-off",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-off_1.0.0_all.deb",
+        "md5": "765a28fa4456eaa034e002b4a95c2b83",
+        "sha256": "5f800afb3d8975078de94417ca9b76689ecff85dbc75bbbe37aa8ae5a870c9ce",
+        "size": 8084
+      },
+      "depends": "bash",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-off/cp0-off_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-off/screenshots/screenshot-0.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-off/cp0-off_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-off/screenshots/screenshot-0.png"
       ]
     },
     {
