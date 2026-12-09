@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T19:57:30+08:00",
+  "generated_at": "2026-12-09T20:07:09+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -13320,6 +13320,66 @@
       ]
     },
     {
+      "uuid": "d5c74aed-11ec-5ab6-b240-b0c1c2b5a8c1",
+      "share_code": "OTRZ",
+      "title": "OTRZero Radio",
+      "summary": "Old Time Radio Streamer with the ability to add your own direct stream URLs.",
+      "description": "Old-time radio streaming app for CardputerZero with station    \r\n browsing, playback controls, custom stream URLs, and a         \r\n vintage-style radio view.                                      \r\n                                                                \r\n Full description                                               \r\n                                                                \r\n OTRZero is a CardputerZero old-time radio streamer built as a  \r\n normal AppLaunch foreground app. It is designed to run         \r\n alongside other launcher apps and provide a simple, on-device  \r\n way to browse and play live old-time radio streams.            \r\n                                                                \r\n The app includes:                                              \r\n - a station list with built-in OTR stations                    \r\n - play / stop controls                                         \r\n - next / previous station navigation                           \r\n - volume control with on-screen feedback                       \r\n - mute support                                                 \r\n - a vintage-style alternate radio view                         \r\n - a settings menu for view and theme selection                 \r\n - several simple color themes                                  \r\n - a custom stream URL entry field for adding your own direct   \r\n   audio stream links                                           \r\n - a screensaver setting with timeout options                   \r\n - a manual screen-blank hotkey                                 \r\n                                                                \r\n OTRZero currently uses direct audio stream URLs and plays them \r\n through the device’s normal audio output.    \r\n                                                                \r\n The built-in station library focuses on old-time radio and     \r\n related spoken-word content, including comedy, mystery, drama, \r\n suspense, science fiction, horror, noir, police procedurals,   \r\n and classic radio selections. The app also supports adding     \r\n custom stations so users can extend the list as needed.        \r\n                                                                \r\n OTRZero is intentionally kept simple and practical for V1,     \r\n with the core goal of making classic radio streaming easy to   \r\n use directly from the CardputerZero launcher. Future ideas may \r\n include additional skins, Bluetooth-related features, more     \r\n station categories, better station management, and a WebUI,    \r\n but the current release is a complete and usable V1 app.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Radio & Comms",
+        "Media"
+      ],
+      "author": {
+        "display_name": "coreymillia",
+        "github": "Coreymillia"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-09T12:07:09+00:00",
+      "updated_at": "2026-12-09T12:07:09+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Coreymillia/OTRZero",
+      "download": {
+        "type": "deb",
+        "package": "otrzero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/otrzero_1.0.0_arm64.deb",
+        "md5": "a1c1f63fb1098b36019462f22f2b08e0",
+        "sha256": "02b6e1b4104489683a46a2ff13df59c1e8461e22560f4ee1e22204f11702d285",
+        "size": 322492
+      },
+      "depends": "ffmpeg,libpulse0,pulseaudio-utils",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/otrzero/otrzero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/otrzero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/otrzero/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/otrzero/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/otrzero/screenshots/screenshot-3.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/otrzero/otrzero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/otrzero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/otrzero/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/otrzero/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/otrzero/screenshots/screenshot-3.png"
+      ]
+    },
+    {
       "uuid": "bd9c4db1-20db-5044-bb55-0a2a378d0208",
       "share_code": "P4WN",
       "title": "P4wnP1 A.L.O.A.",
@@ -16261,6 +16321,80 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sonic-r-zero/screenshots/04-reactive-factory.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sonic-r-zero/screenshots/05-course-select.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sonic-r-zero/screenshots/06-character-select.png"
+      ]
+    },
+    {
+      "uuid": "04210e31-e62b-5e08-9c96-ad045c1722df",
+      "share_code": "SPSC",
+      "title": "SP-Scanner",
+      "summary": "SP-Scanner for Android: scan a USB-connected phone with ClamAV",
+      "description": "SP-Scanner for Android checks an Android phone connected by USB before you take it online. Some low-cost phones ship with malware preinstalled. Over adb (no root) it reads the apps and the core system files of the phone and scans them with the Android signatures of ClamAV, then lists firmware signed with test keys, special permissions (accessibility, notification access, device admin, installing other apps), apps installed outside the Play Store, and system apps with unfamiliar names.\n\nNothing is copied to the SD card: small files are streamed into ClamAV and large files are checked by hashes computed on the phone. Nothing is sent anywhere.\n\nMODES\nQuick - settings and permissions only\nUser apps only\nOne app - one app and its permissions\nDefault - user apps, unfamiliar system apps, core files\nDeep - everything in the system\n\nCONNECT\nSet the USB Switch on the left to Host, connect the phone to the left USB-A port, and allow USB debugging on the phone.\n\nA match means a known Android malware signature; no match does not prove the phone is safe.\n\nAndroid is a trademark of Google LLC.",
+      "locales": {
+        "ja": {
+          "title": "SP-Scanner",
+          "summary": "USB でつないだ Android を、ネットに出す前に ClamAV で調べる"
+        }
+      },
+      "i18n": {
+        "ja": {
+          "title": "SP-Scanner",
+          "summary": "USB でつないだ Android を、ネットに出す前に ClamAV で調べる"
+        }
+      },
+      "categories": [
+        "Security",
+        "System Tools"
+      ],
+      "author": {
+        "github": "lafine1211",
+        "display_name": "lafine1211"
+      },
+      "version": "0.1.0",
+      "published_at": "2026-12-09T12:07:09+00:00",
+      "updated_at": "2026-12-09T12:07:09+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/lafine1211/sp-scanner",
+      "download": {
+        "type": "deb",
+        "package": "sp-scanner",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sp-scanner_0.1.0_arm64.deb",
+        "md5": "b4c77f904abc6a6f05ccac46960e042a",
+        "sha256": "d98e580b932042568dea9ed440d23e769c0cee60aa2816eca9ff0252398ff3ea",
+        "size": 380796
+      },
+      "depends": "libc6 (>= 2.34), adb, clamav, fonts-noto-cjk",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sp-scanner/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sp-scanner/screenshots/1-menu.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sp-scanner/screenshots/2-how-to-connect.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sp-scanner/screenshots/3-scanning.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sp-scanner/screenshots/4-result.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sp-scanner/screenshots/5-device-info.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sp-scanner/screenshots/6-signatures.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sp-scanner/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sp-scanner/screenshots/1-menu.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sp-scanner/screenshots/2-how-to-connect.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sp-scanner/screenshots/3-scanning.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sp-scanner/screenshots/4-result.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sp-scanner/screenshots/5-device-info.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sp-scanner/screenshots/6-signatures.png"
       ]
     },
     {

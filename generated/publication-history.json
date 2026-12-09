@@ -1326,6 +1326,12 @@
       "updated_at": "2026-11-28T02:27:07+00:00",
       "version": "2.1.17"
     },
+    "otrzero": {
+      "published_at": "2026-12-09T12:07:09+00:00",
+      "sha256": "02b6e1b4104489683a46a2ff13df59c1e8461e22560f4ee1e22204f11702d285",
+      "updated_at": "2026-12-09T12:07:09+00:00",
+      "version": "1.0.0"
+    },
     "p4wnp1-panel": {
       "published_at": "2026-12-09T10:28:00+00:00",
       "sha256": "e84d5805d29a948ee27b62a875be7240fafb74a29fa033e63bc671af7fc13702",
@@ -1613,6 +1619,12 @@
       "sha256": "b2a245549b0f6edd99d4d8a5e0e8e1b94d659408e4dc2dfee09900940fa0a52c",
       "updated_at": "2026-11-27T07:56:15+00:00",
       "version": "1.0.0-6"
+    },
+    "sp-scanner": {
+      "published_at": "2026-12-09T12:07:09+00:00",
+      "sha256": "d98e580b932042568dea9ed440d23e769c0cee60aa2816eca9ff0252398ff3ea",
+      "updated_at": "2026-12-09T12:07:09+00:00",
+      "version": "0.1.0"
     },
     "sparrow": {
       "published_at": "2026-11-18T07:36:23+00:00",
