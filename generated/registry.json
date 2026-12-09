@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T21:48:43+08:00",
+  "generated_at": "2026-12-09T22:40:11+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -22348,9 +22348,9 @@
         "github": "baltamir1978",
         "display_name": "baltamir1978"
       },
-      "version": "0.5.0-rev1",
+      "version": "0.5.1-rev1",
       "published_at": "2026-11-26T09:25:28+00:00",
-      "updated_at": "2026-12-02T10:32:56+00:00",
+      "updated_at": "2026-12-09T14:40:11+00:00",
       "review": {
         "status": "approved"
       },
@@ -22359,10 +22359,10 @@
       "download": {
         "type": "deb",
         "package": "zeroremote",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroremote_0.5.0-rev1_arm64.deb",
-        "md5": "7e2ac333678592f536b396a9bfab0034",
-        "sha256": "b4a0a06b437ec1fa7e1b98ce62f02c4596d459287515ef9097c1a5361ae30ee0",
-        "size": 1124312
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroremote_0.5.1-rev1_arm64.deb",
+        "md5": "57480640cbdf4dcffd3ff646d4721c35",
+        "sha256": "babfac173c32a094c6a6bfcb1ff41131692edbe7c8253f6aa6de150daded882f",
+        "size": 1124452
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, python3 (>= 3.11)",
       "permissions": {
