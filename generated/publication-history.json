@@ -1758,6 +1758,12 @@
       "updated_at": "2026-07-15T08:20:17+00:00",
       "version": "0.1.0-noirsonance2"
     },
+    "wake-zero": {
+      "published_at": "2026-12-09T10:14:33+00:00",
+      "sha256": "488b9d4e7e7f0435723fbb8998032594ed46b2ec3f7a713edae1c67b2d6d7d2a",
+      "updated_at": "2026-12-09T10:14:33+00:00",
+      "version": "0.6.2"
+    },
     "wallpaper": {
       "published_at": "2026-11-16T13:56:32+00:00",
       "sha256": "ebce4aca3629f4124030ce77b32dc72e87d51f07b5b29f67e9c1e5fe5e4d4805",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T18:10:03+08:00",
+  "generated_at": "2026-12-09T18:14:33+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -17644,6 +17644,92 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/voice-input/screenshots/settings.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/voice-input/screenshots/help.png"
+      ]
+    },
+    {
+      "uuid": "9c6db816-b09b-5024-9e59-06626f77aac9",
+      "share_code": "WZRO",
+      "title": "Wake Zero",
+      "summary": "Your movement, painted live: six camera-reactive shader scenes",
+      "description": "Point the CardputerZero's camera at movement and Wake turns it into abstract art in real time, at a steady 30 fps on the GPU. Six scenes: Ink (a real fluid simulation you stir by moving), Strata, Lattice, Ripple (a water surface your motion disturbs), Echo and Thermal.\n\nThe camera picture itself is never shown, saved or sent: only the art is.\n\nKeys: 1-6 or Fn+arrows change scene, F flips the camera, M mirrors it, S saves a PNG (to ~/Pictures/wake), V records an MP4 (to ~/Videos/wake), D shows the frame rate, Q or Esc quits.\n\nNDI output: press L and Wake appears on your network as an NDI source called \"Wake Zero\", ready for OBS, NDI Studio Monitor, TouchDesigner or Resolume. NDI's library isn't included (it's under NDI's own licence); install it once over SSH with: sudo /usr/share/APPLaunch/lib/wake-zero/install-ndi.sh\n\nNDI is a registered trademark of Vizrt NDI AB. Built with Claude (Anthropic's AI): designed, directed and tested on the device by Andy Bates.",
+      "locales": {
+        "zh-CN": {
+          "title": "Wake Zero",
+          "summary": "你的动作，实时化为艺术：六个随摄像头而变的着色器场景",
+          "description": "把 CardputerZero 的摄像头对准运动的画面，Wake 会在 GPU 上以稳定的 30 fps 实时把它变成抽象艺术。共六个场景：Ink（随你的动作搅动的真实流体模拟）、Strata、Lattice、Ripple（被你的动作扰动的水面）、Echo 和 Thermal。\n\n摄像头画面本身从不显示、保存或发送，只有生成的艺术画面会。\n\n按键：1-6 或 Fn+方向键切换场景，F 将摄像头画面旋转 180 度，M 左右镜像，S 保存 PNG（~/Pictures/wake），V 录制 MP4（~/Videos/wake），D 显示帧率，Q 或 Esc 退出。\n\nNDI 输出：按 L，Wake 会以名为“Wake Zero”的 NDI 源出现在网络上，可直接用于 OBS、NDI Studio Monitor、TouchDesigner 或 Resolume。NDI 库不随应用附带（受 NDI 自己的许可协议约束），请通过 SSH 运行一次安装：sudo /usr/share/APPLaunch/lib/wake-zero/install-ndi.sh\n\nNDI 是 Vizrt NDI AB 的注册商标。本应用借助 Claude（Anthropic 的 AI）开发，由 Andy Bates 设计、指导并在真机上测试。"
+        },
+        "ja": {
+          "title": "Wake Zero",
+          "summary": "あなたの動きをリアルタイムでアートに：カメラに反応する6つのシェーダーシーン",
+          "description": "CardputerZero のカメラを動きに向けると、Wake が GPU 上で安定した 30 fps でリアルタイムに抽象アートへと変えます。シーンは6つ：Ink（動きでかき混ぜる本物の流体シミュレーション）、Strata、Lattice、Ripple（動きで波立つ水面）、Echo、Thermal。\n\nカメラの映像そのものは表示・保存・送信されません。生成されたアートだけです。\n\nキー操作：1〜6 または Fn+矢印キーでシーン切り替え、F でカメラ映像を 180 度回転、M で左右反転、S で PNG を保存（~/Pictures/wake）、V で MP4 を録画（~/Videos/wake）、D でフレームレート表示、Q または Esc で終了。\n\nNDI 出力：L を押すと、Wake が「Wake Zero」という名前の NDI ソースとしてネットワーク上に現れ、OBS、NDI Studio Monitor、TouchDesigner、Resolume などで受信できます。NDI ライブラリは同梱されていません（NDI 独自のライセンスのため）。SSH で一度だけ次を実行してインストールしてください：sudo /usr/share/APPLaunch/lib/wake-zero/install-ndi.sh\n\nNDI は Vizrt NDI AB の登録商標です。Claude（Anthropic の AI）を使って開発し、Andy Bates が設計・監修し、実機でテストしました。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Wake Zero",
+          "summary": "你的动作，实时化为艺术：六个随摄像头而变的着色器场景",
+          "description": "把 CardputerZero 的摄像头对准运动的画面，Wake 会在 GPU 上以稳定的 30 fps 实时把它变成抽象艺术。共六个场景：Ink（随你的动作搅动的真实流体模拟）、Strata、Lattice、Ripple（被你的动作扰动的水面）、Echo 和 Thermal。\n\n摄像头画面本身从不显示、保存或发送，只有生成的艺术画面会。\n\n按键：1-6 或 Fn+方向键切换场景，F 将摄像头画面旋转 180 度，M 左右镜像，S 保存 PNG（~/Pictures/wake），V 录制 MP4（~/Videos/wake），D 显示帧率，Q 或 Esc 退出。\n\nNDI 输出：按 L，Wake 会以名为“Wake Zero”的 NDI 源出现在网络上，可直接用于 OBS、NDI Studio Monitor、TouchDesigner 或 Resolume。NDI 库不随应用附带（受 NDI 自己的许可协议约束），请通过 SSH 运行一次安装：sudo /usr/share/APPLaunch/lib/wake-zero/install-ndi.sh\n\nNDI 是 Vizrt NDI AB 的注册商标。本应用借助 Claude（Anthropic 的 AI）开发，由 Andy Bates 设计、指导并在真机上测试。"
+        },
+        "ja": {
+          "title": "Wake Zero",
+          "summary": "あなたの動きをリアルタイムでアートに：カメラに反応する6つのシェーダーシーン",
+          "description": "CardputerZero のカメラを動きに向けると、Wake が GPU 上で安定した 30 fps でリアルタイムに抽象アートへと変えます。シーンは6つ：Ink（動きでかき混ぜる本物の流体シミュレーション）、Strata、Lattice、Ripple（動きで波立つ水面）、Echo、Thermal。\n\nカメラの映像そのものは表示・保存・送信されません。生成されたアートだけです。\n\nキー操作：1〜6 または Fn+矢印キーでシーン切り替え、F でカメラ映像を 180 度回転、M で左右反転、S で PNG を保存（~/Pictures/wake）、V で MP4 を録画（~/Videos/wake）、D でフレームレート表示、Q または Esc で終了。\n\nNDI 出力：L を押すと、Wake が「Wake Zero」という名前の NDI ソースとしてネットワーク上に現れ、OBS、NDI Studio Monitor、TouchDesigner、Resolume などで受信できます。NDI ライブラリは同梱されていません（NDI 独自のライセンスのため）。SSH で一度だけ次を実行してインストールしてください：sudo /usr/share/APPLaunch/lib/wake-zero/install-ndi.sh\n\nNDI は Vizrt NDI AB の登録商標です。Claude（Anthropic の AI）を使って開発し、Andy Bates が設計・監修し、実機でテストしました。"
+        }
+      },
+      "categories": [
+        "Creative & Office",
+        "Media"
+      ],
+      "author": {
+        "github": "b8z-io",
+        "display_name": "Andy Bates"
+      },
+      "version": "0.6.2",
+      "published_at": "2026-12-09T10:14:33+00:00",
+      "updated_at": "2026-12-09T10:14:33+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/b8z-io/wake-zero",
+      "download": {
+        "type": "deb",
+        "package": "wake-zero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/wake-zero_0.6.2_arm64.deb",
+        "md5": "f980861895ee9926848de7b64c5a076b",
+        "sha256": "488b9d4e7e7f0435723fbb8998032594ed46b2ec3f7a713edae1c67b2d6d7d2a",
+        "size": 70406
+      },
+      "depends": "libc6, libegl1, libgles2, libgbm1, libegl-mesa0, libgomp1, rpicam-apps-lite | rpicam-apps-core | rpicam-apps",
+      "permissions": {
+        "camera": true,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wake-zero/icon_256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wake-zero/screenshots/1-ink.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wake-zero/screenshots/2-strata.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wake-zero/screenshots/3-lattice.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wake-zero/screenshots/4-ripple.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wake-zero/screenshots/5-echo.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wake-zero/screenshots/6-thermal.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wake-zero/icon_256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wake-zero/screenshots/1-ink.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wake-zero/screenshots/2-strata.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wake-zero/screenshots/3-lattice.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wake-zero/screenshots/4-ripple.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wake-zero/screenshots/5-echo.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wake-zero/screenshots/6-thermal.png"
       ]
     },
     {
