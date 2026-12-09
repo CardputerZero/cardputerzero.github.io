@@ -1086,6 +1086,12 @@
       "updated_at": "2026-11-23T11:20:30+00:00",
       "version": "1.0"
     },
+    "meshcore-companion": {
+      "published_at": "2026-12-09T10:02:48+00:00",
+      "sha256": "18d58ed8f34216ad437916c7fb8c3e5cee98985362e2b59cdb66c2373df8bf35",
+      "updated_at": "2026-12-09T10:02:48+00:00",
+      "version": "1.19.0.cardputer.zero.6"
+    },
     "meshcore-zero": {
       "published_at": "2026-11-19T11:58:31+00:00",
       "sha256": "5c774c2831c98a9b902a7f77316139f43b4d2e699a58eb9c07b7f389db62f23b",
