@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T09:51:25+08:00",
+  "generated_at": "2026-12-09T15:55:57+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -12497,9 +12497,9 @@
         "display_name": "Software Amusements",
         "github": "FuzzyDweeb"
       },
-      "version": "6.7.1",
+      "version": "7.0",
       "published_at": "2026-11-13T09:22:59+00:00",
-      "updated_at": "2026-12-06T12:00:57+00:00",
+      "updated_at": "2026-12-09T07:55:57+00:00",
       "review": {
         "status": "approved"
       },
@@ -12508,10 +12508,10 @@
       "download": {
         "type": "deb",
         "package": "octet",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/octet_6.7.1_arm64.deb",
-        "md5": "265a97b89572d697756aa2b745cba8b3",
-        "sha256": "ce7726a1b2e873963950affa3f92390f2b40ec31c3645f0012f0031875fe0f02",
-        "size": 1517014
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/octet_7.0_arm64.deb",
+        "md5": "c589b003d6703dea22ced2527e3120c1",
+        "sha256": "880cc0ee1c72a90f537727f011222424c38f069f95792f7563eca1bc9d4675da",
+        "size": 2807660
       },
       "depends": "",
       "permissions": {
