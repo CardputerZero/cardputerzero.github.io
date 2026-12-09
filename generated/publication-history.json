@@ -516,6 +516,12 @@
       "updated_at": "2026-11-26T09:57:43+00:00",
       "version": "1.0"
     },
+    "cz-audiobook": {
+      "published_at": "2026-12-09T10:10:03+00:00",
+      "sha256": "6ea2a984e76cef77b7e4afaa93a2f343e781061e302a8e3115ea99818eaf0dbf",
+      "updated_at": "2026-12-09T10:10:03+00:00",
+      "version": "0.1.2-m5stack1"
+    },
     "cz-battery-saver": {
       "published_at": "2026-11-18T08:45:58+00:00",
       "sha256": "9057d65c16e2718ee9c1da946ca99f2c301e41a4664514bc187734fdb89cfec8",

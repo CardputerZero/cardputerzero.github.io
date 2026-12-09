@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T18:02:48+08:00",
+  "generated_at": "2026-12-09T18:10:03+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5398,6 +5398,83 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-atext/screenshots/02-thread.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-atext/screenshots/03-new-message.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-atext/screenshots/04-keys.png"
+      ]
+    },
+    {
+      "uuid": "bf3a7eb9-9058-5972-8786-4af194aab5fc",
+      "share_code": "AUBK",
+      "title": "CPZ-Audiobook",
+      "summary": "Lightweight, battery-first .m4b audiobook player for microSD & USB drives",
+      "description": "CPZ-Audiobook is a lightweight, battery-first, zero-database audiobook player designed specifically for the M5Stack CardputerZero (320x170 LCD, 46-key keyboard).\n\nHIGHLIGHTS\n- Native .m4b / .m4a / .opus chapter support (ffprobe + built-in pure-Python MP4 chpl parser + mpv chapters) plus multi-file .mp3 / .flac / .ogg audiobook folders.\n- Explicit start choices every time: Resume (with optional 3s smart rewind), Play from start of chapter, Play from start of book, or Choose chapter.\n- Reads books from ~/Audiobooks on microSD and mounted USB flash drives (flip the left-side USB switch to Host mode), using mount-path-independent fingerprints so replugging USB never loses your spot.\n- Zero-database atomic JSON progress storage (~5 KB) with automatic .bak recovery.\n- Pitch-corrected playback speed from 0.50x to 3.00x via memory-tuned headless mpv.\n- On-demand Bluetooth headphone pairing/switching with AVRCP media buttons working even while pocket-locked.\n- Battery-first direct framebuffer UI with automatic LCD backlight sleep (0 redraws/sec while sleeping), pocket lock (TAB then ENTER), sleep timer, and battery readout.\n\nCONTROLS\n- F / X or Up / Down: Navigate / Adjust speed (Now Playing)\n- Z / C or Left / Right: Skip -15s / +30s\n- ENTER / SPACE: Open / Select / Play-Pause\n- 4 / 5 / 6 / 7 / 8: Context bar (-15s, +30s, Speed+, Chapters, Menu)\n- fn + Q / W / E: Play-Pause / Prev Chapter / Next Chapter\n- fn + A / S / D: Mute / Volume Down / Volume Up\n- fn + U / I: Brightness Down / Up\n- TAB: Pocket Lock (TAB then ENTER to unlock)\n- fn + H: Controls Help\n- Short ESC / Hold ESC: Back / Exit to HOME",
+      "locales": {
+        "zh-CN": {
+          "title": "CPZ-Audiobook",
+          "summary": "轻量省电的 .m4b 有声书播放器，支持 microSD 与 U 盘"
+        },
+        "ja": {
+          "title": "CPZ-Audiobook",
+          "summary": "microSD・USB 対応の軽量省電力 .m4b オーディオブック再生アプリ"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "CPZ-Audiobook",
+          "summary": "轻量省电的 .m4b 有声书播放器，支持 microSD 与 U 盘"
+        },
+        "ja": {
+          "title": "CPZ-Audiobook",
+          "summary": "microSD・USB 対応の軽量省電力 .m4b オーディオブック再生アプリ"
+        }
+      },
+      "categories": [
+        "Media"
+      ],
+      "author": {
+        "github": "FelixATR",
+        "display_name": "Felix Atter"
+      },
+      "version": "0.1.2-m5stack1",
+      "published_at": "2026-12-09T10:10:03+00:00",
+      "updated_at": "2026-12-09T10:10:03+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/FelixATR/CPZ-Audiobook",
+      "download": {
+        "type": "deb",
+        "package": "cz-audiobook",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cz-audiobook_0.1.2-m5stack1_arm64.deb",
+        "md5": "8e3b877649b3dfd8a8ed552471daabbf",
+        "sha256": "6ea2a984e76cef77b7e4afaa93a2f343e781061e302a8e3115ea99818eaf0dbf",
+        "size": 37136
+      },
+      "depends": "python3, python3-pil, python3-evdev, mpv",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-audiobook/cz-audiobook.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-audiobook/screenshots/playing.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-audiobook/screenshots/library.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-audiobook/screenshots/start_modal.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-audiobook/screenshots/menu.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-audiobook/cz-audiobook.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-audiobook/screenshots/playing.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-audiobook/screenshots/library.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-audiobook/screenshots/start_modal.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-audiobook/screenshots/menu.png"
       ]
     },
     {
