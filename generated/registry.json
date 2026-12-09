@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T20:07:09+08:00",
+  "generated_at": "2026-12-09T20:14:45+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5075,7 +5075,7 @@
       "share_code": "HL01",
       "title": "CPZDB",
       "summary": "Card Database for M5Stack CardputerZero",
-      "description": "A card database app for the M5Stack CardputerZero.\r\nStart it from the CardputerZero launcher (APPLaunch) as \"CPZDB\".\r\n\r\nFeatures\r\n--------\r\n\r\n* Design your own form (add, delete, reorder and rename fields)\r\n  - Field design screen (`G`)\r\n* Free placement of fields on the form, fixed text, boxes and lines\r\n  - Form layout screen (`L` on the design screen, or the menu)\r\n* Field types\r\n  - Text / Number / Date / Time / Check / Radio / Category / Note\r\n* List view and card (form) view\r\n  - `Enter` in the list; `Esc` / `Tab` on the card\r\n* Multiple views (columns, 3 sort keys, filter)\r\n  - Select view `V`, edit `E`, switch with number keys\r\n* SMART filters\r\n  - `[Author] = Jack* AND NOT [Read]` etc. (see below)\r\n* Find (F2 Find) and find next\r\n  - `S` / `N`\r\n* Notes (long text per record) \r\n  - Note field with a multi-line editor\r\n* Categories (multiple choice from a list)\r\n  - Pick with `Space`, confirm with `Enter`\r\n* Smart clips (format a record)\r\n  - Run with `L`, append to clip.txt with `W`, export the whole view with `A`\r\n* Add, duplicate and delete records\r\n  - `A` / `P` / `D`\r\n* Exchange with other formats\r\n  - CSV import (new database / append) and export (view / all fields)\r\n* Multiple database files\r\n  - File list (`O`): create, open, delete\r\n\r\nThe interface (menus, help, messages, type names, etc.) is in English. Data (field names and values) is shown exactly as entered.\r\n\r\nOn first launch the app creates an English sample database, \"Books\" (8 public-domain classics).",
+      "description": "A card database app for the M5Stack CardputerZero.\r\nStart it from the CardputerZero launcher (APPLaunch) as \"CPZDB\".\r\n\r\nFeatures\r\n--------\r\n\r\n* Design your own form (add, delete, reorder and rename fields)\r\n　- Field design screen (`G`)\r\n* Free placement of fields on the form, fixed text, boxes and lines\r\n　- Form layout screen (`L` on the design screen, or the menu)\r\n* Field types\r\n　- Text / Number / Date / Time / Check / Radio / Category / Note\r\n* List view and card (form) view\r\n　- `Enter` in the list; `Esc` / `Tab` on the card\r\n* Multiple views (columns, 3 sort keys, filter)\r\n　- Select view `V`, edit `E`, switch with number keys\r\n* SMART filters\r\n　- `[Author] = Jack* AND NOT [Read]` etc. (see below)\r\n* Find (F2 Find) and find next\r\n　- `S` / `N`\r\n* Notes (long text per record) \r\n　- Note field with a multi-line editor\r\n* Categories (multiple choice from a list)\r\n　- Pick with `Space`, confirm with `Enter`\r\n* Smart clips (format a record)\r\n　- Run with `L`, append to clip.txt with `W`, export the whole view with `A`\r\n* Add, duplicate and delete records\r\n　- `A` / `P` / `D`\r\n* Exchange with other formats\r\n　- CSV import (new database / append) and export (view / all fields)\r\n* Multiple database files\r\n　- File list (`O`): create, open, delete\r\n\r\nThe interface (menus, help, messages, type names, etc.) is in English. Data (field names and values) is shown exactly as entered.\r\n\r\nOn first launch the app creates an English sample database, \"Books\" (8 public-domain classics).",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -5085,9 +5085,9 @@
         "display_name": "halasun",
         "github": "MinoruInachi"
       },
-      "version": "0.1.2-1",
+      "version": "0.2.1-1",
       "published_at": "2026-12-08T13:03:59+00:00",
-      "updated_at": "2026-12-08T13:03:59+00:00",
+      "updated_at": "2026-12-09T12:14:45+00:00",
       "review": {
         "status": "approved"
       },
@@ -5096,10 +5096,10 @@
       "download": {
         "type": "deb",
         "package": "cpzdb",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cpzdb_0.1.2-1_arm64.deb",
-        "md5": "cb938b32f43a7af2bf7553da9a857325",
-        "sha256": "6646a1c01f9874e2fc9f0bf8aca10f2d51d9da24b5986c7f2183d770f354b643",
-        "size": 781888
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cpzdb_0.2.1-1_arm64.deb",
+        "md5": "9076c4a6bc47904a980559c10966a473",
+        "sha256": "1503d471298efe63067e340d9c7f23dc5bc7763ffc0260cdee07896a9e4c98ca",
+        "size": 711864
       },
       "depends": "",
       "permissions": {

@@ -482,9 +482,9 @@
     },
     "cpzdb": {
       "published_at": "2026-12-08T13:03:59+00:00",
-      "sha256": "6646a1c01f9874e2fc9f0bf8aca10f2d51d9da24b5986c7f2183d770f354b643",
-      "updated_at": "2026-12-08T13:03:59+00:00",
-      "version": "0.1.2-1"
+      "sha256": "1503d471298efe63067e340d9c7f23dc5bc7763ffc0260cdee07896a9e4c98ca",
+      "updated_at": "2026-12-09T12:14:45+00:00",
+      "version": "0.2.1-1"
     },
     "craps": {
       "published_at": "2026-11-16T17:02:31+00:00",
