@@ -282,6 +282,12 @@
       "updated_at": "2026-10-21T07:15:32+00:00",
       "version": "1.0.1"
     },
+    "cardputerzero-calendar": {
+      "published_at": "2026-12-09T10:48:42+00:00",
+      "sha256": "bdd8894baebb87be21e0f441a29f7de25c40c3a1c618b50630e972ec25c56529",
+      "updated_at": "2026-12-09T10:48:42+00:00",
+      "version": "0.1.6-m5stack1"
+    },
     "cardputerzero-pwnagotchi": {
       "published_at": "2026-06-30T11:39:27+00:00",
       "sha256": "ac7218fd81ea5d63393dc9f6b2d233a8221a93190f595fd9b6636b90295c8480",
@@ -365,6 +371,12 @@
       "sha256": "e7e9a5c914d06dcd3d28fa1107b0c4e340e123bb97facfc9010d9a03e8a08d5a",
       "updated_at": "2026-11-27T23:32:22+00:00",
       "version": "0.7.0"
+    },
+    "cnrw": {
+      "published_at": "2026-12-09T10:48:42+00:00",
+      "sha256": "d3a9fd27e3f65e09b3d11eeff31671ddf6c2cf6ac07c11e668b6bc22c406e644",
+      "updated_at": "2026-12-09T10:48:42+00:00",
+      "version": "1.0.1"
     },
     "codex-cardputer": {
       "published_at": "2026-12-08T11:59:47+00:00",

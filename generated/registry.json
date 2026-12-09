@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T18:40:53+08:00",
+  "generated_at": "2026-12-09T18:48:42+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2926,6 +2926,78 @@
       ]
     },
     {
+      "uuid": "ff2ee91e-c334-5a5d-8b91-725c59c08294",
+      "share_code": "CALE",
+      "title": "Calendar",
+      "summary": "Compact calendar with ICS sync, lunar dates, regional holidays, and almanac.",
+      "description": "Calendar for CardputerZero with a compact month view, online ICS subscriptions, lunar dates, regional holidays, almanac and weather feeds. Manage optional subscriptions and choose English, Simplified Chinese or Japanese. Use F/Z/X/C to move through dates, Enter to open management and Esc to return; hold Esc to exit. Network access is used only for enabled online calendar feeds; cached data remains available offline.",
+      "locales": {
+        "zh-CN": {
+          "title": "日历",
+          "summary": "支持 ICS 订阅、农历、各地节假日、黄历和天气的便携日历。",
+          "description": "在 CardputerZero 上查看月历、农历和订阅日程；节假日、黄历和天气可按需启用。提供中、英、日界面，支持离线缓存。使用 F/Z/X/C 移动日期，Enter 打开管理，短按 Esc 返回，长按 Esc 退出。联网仅用于已启用的在线订阅。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "日历",
+          "summary": "支持 ICS 订阅、农历、各地节假日、黄历和天气的便携日历。",
+          "description": "在 CardputerZero 上查看月历、农历和订阅日程；节假日、黄历和天气可按需启用。提供中、英、日界面，支持离线缓存。使用 F/Z/X/C 移动日期，Enter 打开管理，短按 Esc 返回，长按 Esc 退出。联网仅用于已启用的在线订阅。"
+        }
+      },
+      "categories": [
+        "System Tools",
+        "Lifestyle"
+      ],
+      "author": {
+        "display_name": "Zhu Zhe",
+        "github": "zhuzhe1983"
+      },
+      "version": "0.1.6-m5stack1",
+      "published_at": "2026-12-09T10:48:42+00:00",
+      "updated_at": "2026-12-09T10:48:42+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/CardputerZero/Calendar",
+      "download": {
+        "type": "deb",
+        "package": "cardputerzero-calendar",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardputerzero-calendar_0.1.6-m5stack1_arm64.deb",
+        "md5": "dc99009f7a12e30b9a4daf421282149a",
+        "sha256": "bdd8894baebb87be21e0f441a29f7de25c40c3a1c618b50630e972ec25c56529",
+        "size": 721452
+      },
+      "depends": "libc6 (>= 2.38), libstdc++6, libgcc-s1, libinput10, libxkbcommon0, libudev1, curl, ca-certificates, fonts-dejavu-core",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputerzero-calendar/calendar.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputerzero-calendar/screenshots/calendar-status-320x170.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputerzero-calendar/screenshots/calendar-subscriptions-zh-320x170.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputerzero-calendar/screenshots/calendar-source-edit-zh-320x170.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputerzero-calendar/screenshots/calendar-status-20260825-055239-320x170.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputerzero-calendar/calendar.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputerzero-calendar/screenshots/calendar-status-320x170.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputerzero-calendar/screenshots/calendar-subscriptions-zh-320x170.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputerzero-calendar/screenshots/calendar-source-edit-zh-320x170.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputerzero-calendar/screenshots/calendar-status-20260825-055239-320x170.png"
+      ]
+    },
+    {
       "uuid": "74b07cee-42ed-41c4-bce9-e11e3c3016f1",
       "share_code": "PWNA",
       "title": "Pwnagotchi",
@@ -3858,6 +3930,63 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawputer/screenshots/4-start.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawputer/screenshots/5-history.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawputer/screenshots/6-signin.png"
+      ]
+    },
+    {
+      "uuid": "935846ec-6ef7-5dfe-bd44-64cf230b9dff",
+      "share_code": "CNRW",
+      "title": "cnrw 中文读写",
+      "summary": "点阵中文阅读与笔记，支持 TXT、EPUB、PDF",
+      "description": "读写（cnrw）是 Cardputer Zero 上的点阵阅读器和笔记，按TAB切换两种功能。\r\n书放在 ~/Books，笔记在 ~/Notes。\\n\\nTXT 与文字版 PDF 按屏幕重排；扫描版 PDF 和 EPUB 插图按页看图，可放大平移。文字版 PDF 会去掉排版硬回车。EPUB 可跳目录。支持书签、全文搜索、进度百分比和最近阅读。\r\n中文输入依赖软件商店里的拼音输入法（cardputer-pinyin / Pinyin Input），请先在商店安装后再使用 Ctrl+Space 切换中英文。\r\n组字时 Fn+Z/C 选字，Fn+F/X 翻候选。光标用 Fn+方向移动，Fn+L/M 翻页。PDF 依赖 poppler-utils（pdftotext / pdftoppm），安装包已声明该依赖。",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Creative & Office"
+      ],
+      "author": {
+        "display_name": "nimadoji",
+        "github": "nimadoji"
+      },
+      "version": "1.0.1",
+      "published_at": "2026-12-09T10:48:42+00:00",
+      "updated_at": "2026-12-09T10:48:42+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "cnrw",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cnrw_1.0.1_arm64.deb",
+        "md5": "acab3197aa4da125d64a03c9978b2fa7",
+        "sha256": "d3a9fd27e3f65e09b3d11eeff31671ddf6c2cf6ac07c11e668b6bc22c406e644",
+        "size": 356972
+      },
+      "depends": "python3, python3-pil, poppler-utils",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cnrw/cnrw_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cnrw/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cnrw/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cnrw/screenshots/screenshot-2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cnrw/cnrw_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cnrw/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cnrw/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cnrw/screenshots/screenshot-2.png"
       ]
     },
     {
