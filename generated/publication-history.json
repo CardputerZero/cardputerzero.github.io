@@ -2192,9 +2192,9 @@
     },
     "zeropower": {
       "published_at": "2026-11-23T11:56:08+00:00",
-      "sha256": "8c89c74673a011f70d3e35b7bdfef8d415252a7e032d4bf18e45bf28d4dfa3e4",
-      "updated_at": "2026-12-02T10:32:56+00:00",
-      "version": "0.1.9-rev1"
+      "sha256": "64f5ef9c16fbc0cd56b3f0f5d9dba7dbf2629abe9b1db7fcb41173ee9c5824ce",
+      "updated_at": "2026-12-09T13:42:10+00:00",
+      "version": "0.2.0-rev1"
     },
     "zeroprobe": {
       "published_at": "2026-12-09T12:32:28+00:00",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T21:14:07+08:00",
+  "generated_at": "2026-12-09T21:42:10+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -21987,7 +21987,7 @@
       "share_code": "ZPWR",
       "title": "ZeroPower",
       "summary": "Battery saver: live power draw, turn off Ethernet, HDMI, BT, services",
-      "description": "Make the Cardputer Zero last longer. See the live power draw from the battery gauge, then turn off for good what a handheld does not need, and undo it just as easily.\n\n- Battery: average draw over the last 30 s, charge, voltage and time left, with the last minute as bars. R restarts the average, so you can see what each setting saves.\n- Hardware: internal USB Ethernet (On / Auto-suspend / Off, ~90 mA less), Wi-Fi, Bluetooth, the HDMI desktop (lightdm), the GPU memory split (16 MB is enough for the built-in screen: 48 MB more RAM), a CPU speed cap, the status LED and the 5 V outputs of the Grove port and the GPIO header. With Desk Mode, its HDMI desktop can close itself once HDMI is unplugged.\n- Services, each on its own switch: Tailscale, NFS client (rpcbind), Avahi (.local names), daily apt updates, the man page index, the disk scrub timer and system logs in RAM.\n- Power saving (zeropowerd, a service running as the device user, not root): screen off sleeps the sound card and pauses the launcher (each one on its own switch) after a delay you choose (a key wakes it), quiet launcher (no key sounds), a clean power-off at low battery (with an on-screen warning first; plugging in the charger cancels it), and a screen timeout that turns the screen off after a few minutes without a key, as a safety net for when the launcher or an app leaves it on.\n\nSettings stay in the system itself and survive reboots. Uninstalling ZeroPower puts every changed setting back. System changes go through a small helper that accepts a fixed list of settings, run with the device user's sudo: passwordless as set up by Raspberry Pi Imager, or ZeroPower asks for the password on screen (never stored); no sudoers file is installed.\n\nMeasured on a Cardputer Zero with the screen off: 301 mA -> 209 mA just with Ethernet auto-suspend. Ideas and first measurements from cz-battery-saver by InstantComet (MIT).",
+      "description": "Make the Cardputer Zero last longer. See the live power draw from the battery gauge, then turn off for good what a handheld does not need, and undo it just as easily.\n\n- Battery: average draw over the last 30 s, charge, voltage and time left, with the last minute as bars. R restarts the average, so you can see what each setting saves.\n- Profiles: one set of settings when plugged in and another on battery, like a laptop. With Auto profiles on, zeropowerd switches CPU speed, USB Ethernet, Bluetooth, the HDMI desktop, the status LED, daily apt updates, screen timeout and launcher sounds when the charger goes in or out. If sudo needs a password, it asks for it on screen (never stored).\n- Hardware: internal USB Ethernet (On / Auto-suspend / Off, ~90 mA less), Wi-Fi, Bluetooth, the HDMI desktop (lightdm), the GPU memory split (16 MB is enough for the built-in screen: 48 MB more RAM), a CPU speed cap, the status LED and the 5 V outputs of the Grove port and the GPIO header. With Desk Mode, its HDMI desktop can close itself once HDMI is unplugged.\n- Services, each on its own switch: Tailscale, NFS client (rpcbind), Avahi (.local names), daily apt updates, the man page index, the disk scrub timer and system logs in RAM.\n- Power saving (zeropowerd, a service running as the device user, not root): screen off sleeps the sound card and pauses the launcher (each one on its own switch) after a delay you choose (a key wakes it), quiet launcher (no key sounds), a clean power-off at low battery (with an on-screen warning first; plugging in the charger cancels it), and a screen timeout that turns the screen off after a few minutes without a key, as a safety net for when the launcher or an app leaves it on.\n\nSettings stay in the system itself and survive reboots. Uninstalling ZeroPower puts every changed setting back. System changes go through a small helper that accepts a fixed list of settings, run with the device user's sudo: passwordless as set up by Raspberry Pi Imager, or ZeroPower asks for the password on screen (never stored); no sudoers file is installed.\n\nMeasured on a Cardputer Zero with the screen off: 301 mA -> 209 mA just with Ethernet auto-suspend. Ideas and first measurements from cz-battery-saver by InstantComet (MIT).",
       "locales": {
         "es": {
           "title": "ZeroPower",
@@ -22023,9 +22023,9 @@
         "github": "baltamir1978",
         "display_name": "baltamir1978"
       },
-      "version": "0.1.9-rev1",
+      "version": "0.2.0-rev1",
       "published_at": "2026-11-23T11:56:08+00:00",
-      "updated_at": "2026-12-02T10:32:56+00:00",
+      "updated_at": "2026-12-09T13:42:10+00:00",
       "review": {
         "status": "approved"
       },
@@ -22034,10 +22034,10 @@
       "download": {
         "type": "deb",
         "package": "zeropower",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeropower_0.1.9-rev1_arm64.deb",
-        "md5": "6ddaf268bdcd4dbc73d2d6271cf7882b",
-        "sha256": "8c89c74673a011f70d3e35b7bdfef8d415252a7e032d4bf18e45bf28d4dfa3e4",
-        "size": 1088762
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeropower_0.2.0-rev1_arm64.deb",
+        "md5": "3fd9e0178e9b10ebcf8aac1cce9a1018",
+        "sha256": "64f5ef9c16fbc0cd56b3f0f5d9dba7dbf2629abe9b1db7fcb41173ee9c5824ce",
+        "size": 1158410
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, sudo, pulseaudio-utils",
       "permissions": {
@@ -22054,6 +22054,7 @@
         "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeropower/icon.png",
         "screenshots": [
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeropower/screenshots/battery.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeropower/screenshots/profiles.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeropower/screenshots/hardware.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeropower/screenshots/saving.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeropower/screenshots/home.png"
@@ -22062,6 +22063,7 @@
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeropower/icon.png",
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeropower/screenshots/battery.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeropower/screenshots/profiles.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeropower/screenshots/hardware.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeropower/screenshots/saving.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeropower/screenshots/home.png"
