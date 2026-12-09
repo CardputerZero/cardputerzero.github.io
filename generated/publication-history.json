@@ -1370,9 +1370,9 @@
     },
     "pfadfinder": {
       "published_at": "2026-12-02T08:58:01+00:00",
-      "sha256": "88c2b8766b49f1c8bc6c8343b0f45eb9c7885c47aebdf0f9a5b46cad4a877b5e",
-      "updated_at": "2026-12-02T08:58:01+00:00",
-      "version": "0.1.1"
+      "sha256": "8450504075dbc87b0b012c9c3bfea1448af3990b1216616e78f0b3bda2eb5335",
+      "updated_at": "2026-12-09T17:16:13+00:00",
+      "version": "0.1.2"
     },
     "phimtho": {
       "published_at": "2026-12-03T10:02:05+00:00",
