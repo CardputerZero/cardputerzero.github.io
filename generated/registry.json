@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T18:33:12+08:00",
+  "generated_at": "2026-12-09T18:40:53+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -13627,6 +13627,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-lorascan/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-lorascan/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-lorascan/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "1cb9bad9-ef88-5ea2-9f74-a08c9d250a38",
+      "share_code": "PWJJ",
+      "title": "Market Deck Zero",
+      "summary": "US, Hong Kong and A-share watchlists, charts and tilt controls.",
+      "description": "Market Deck Zero is a stock watchlist built for Cardputer Zero. Follow US, Hong Kong and mainland China A-share stocks from a keyboard-first watchlist, focus cards, or a color-coded heatmap.\r\n\r\nSwitch between line and candlestick charts across 5D, daily, weekly, monthly, and yearly views. Browse cards and navigate the heatmap with optional tilt controls. Scan a QR code to add, remove, or reorder stocks from your phone on the same Wi-Fi network.\r\n\r\nSupports English and Simplified Chinese, with selectable red-up or green-up colors. Internet access is required for market data.\r\n\r\n简体中文\r\n\r\n口袋行情卡是为 Cardputer Zero 设计的自选股看板。支持美股、港股和 A 股，可用实体键盘在自选列表、卡牌和涨跌云图之间切换。\r\n\r\n详情页支持近五日、日线、周线、月线和年线，可切换折线与 K 线。开启体感后，可倾斜设备浏览卡牌或在云图中选股。手机与 Zero 连到同一个 Wi-Fi 后，扫码即可添加、删除和重新排序自选股。\r\n\r\n支持英文和简体中文，可选择红涨绿跌或绿涨红跌。获取行情需要联网。",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Development",
+        "Lifestyle"
+      ],
+      "author": {
+        "display_name": "panpanweijie",
+        "github": "panpanweijie"
+      },
+      "version": "0.1.1",
+      "published_at": "2026-12-09T10:40:53+00:00",
+      "updated_at": "2026-12-09T10:40:53+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/panpanweijie/market-deck-zero.git",
+      "download": {
+        "type": "deb",
+        "package": "pocket-market-zero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pocket-market-zero_0.1.1_all.deb",
+        "md5": "11e3f6aa07b922b750e76f150eb5b90a",
+        "sha256": "304258f8815bb334e361af7d5673ad72f1419cae634909902cf2949572a1010c",
+        "size": 68106
+      },
+      "depends": "python3 (>= 3.9), python3-pygame, python3-qrcode, python3-evdev, fonts-noto-cjk, fonts-dejavu-core, ca-certificates, tzdata, network-manager",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": true,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-market-zero/pocket-market-zero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-market-zero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-market-zero/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-market-zero/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-market-zero/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-market-zero/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-market-zero/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-market-zero/pocket-market-zero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-market-zero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-market-zero/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-market-zero/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-market-zero/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-market-zero/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocket-market-zero/screenshots/screenshot-5.png"
       ]
     },
     {
