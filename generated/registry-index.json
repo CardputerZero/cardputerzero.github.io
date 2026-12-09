@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T02:08:58+08:00",
+  "generated_at": "2026-12-10T03:10:44+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -11810,7 +11810,7 @@
       "share_code": "MCZP",
       "title": "MeshCore for M5 CardputerZero",
       "summary": "MeshCore messaging with a background Companion that starts at boot",
-      "description": "MeshCore Companion runs in the background, even when the GUI is closed. The Full package installs the Companion service and the MeshCore interface. It starts Companion after installation and enables it at boot. Open MeshCore from AppLaunch to read and send messages.\r\n\r\nUse channels and direct messages, view saved conversations, and manage contacts. In Setup, you can start or stop Companion and separately choose whether it starts at boot.\r\n\r\nRequires a Cardputer Zero with a CAP LoRa-1262. For first-time radio setup, connect the official MeshCore mobile app to Companion over Bluetooth and configure it for your local mesh.\r\n\r\nThis is an independent Linux port based on the upstream MeshCore Companion. For setup instructions and bug reports, see the project’s GitHub repository.",
+      "description": "On a fresh install, the package starts MeshCore Companion immediately and enables it at boot. Upgrades preserve the existing service and autostart settings. Companion runs in the background while the interface is closed. Open MeshCore from AppLaunch to read and send messages.\r\n\r\nWhat’s new in .7 (GUI 0.2.0)\r\n- Set up your radio on the Cardputer Zero with the new guided wizard.\r\n- Edit frequency, bandwidth, spreading factor, and coding rate directly in Manual setup.\r\n- Set the path hash length and Flood scope separately. Discover scopes from nearby repeaters or enter one manually.\r\n- Check GNSS status, share your position with a channel or contact, or include coordinates in a Flood or Zero-hop Advert. Location sharing requires confirmation.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -11821,9 +11821,9 @@
         "display_name": "Aleksei Rads",
         "github": "narcolo"
       },
-      "version": "1.19.0.cardputer.zero.6",
+      "version": "1.19.0.cardputer.zero.7",
       "published_at": "2026-12-09T10:02:48+00:00",
-      "updated_at": "2026-12-09T10:02:48+00:00",
+      "updated_at": "2026-12-09T19:10:44+00:00",
       "review": {
         "status": "approved"
       },
@@ -11832,10 +11832,10 @@
       "download": {
         "type": "deb",
         "package": "meshcore-companion",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/meshcore-companion_1.19.0.cardputer.zero.6_arm64.deb",
-        "md5": "e2838c6f8098a1e66d039bedaffdb1c2",
-        "sha256": "18d58ed8f34216ad437916c7fb8c3e5cee98985362e2b59cdb66c2373df8bf35",
-        "size": 1230256
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/meshcore-companion_1.19.0.cardputer.zero.7_arm64.deb",
+        "md5": "4e4ae519a0e76abaa76e5739da1f9235",
+        "sha256": "2ac2753ca6a403e5b8818c9e0661981b7cce20cb8fdc9e8620672204d32ba944",
+        "size": 1286190
       },
       "depends": "systemd, sudo, bash, coreutils, tar, util-linux, procps",
       "permissions": {
@@ -11853,14 +11853,18 @@
         "screenshots": [
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshcore-companion/screenshots/screenshot-0.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshcore-companion/screenshots/screenshot-1.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshcore-companion/screenshots/screenshot-2.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshcore-companion/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshcore-companion/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshcore-companion/screenshots/screenshot-4.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshcore-companion/meshcore-companion_icon.png",
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshcore-companion/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshcore-companion/screenshots/screenshot-1.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshcore-companion/screenshots/screenshot-2.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshcore-companion/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshcore-companion/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshcore-companion/screenshots/screenshot-4.png"
       ]
     },
     {

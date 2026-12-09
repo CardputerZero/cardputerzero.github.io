@@ -1148,9 +1148,9 @@
     },
     "meshcore-companion": {
       "published_at": "2026-12-09T10:02:48+00:00",
-      "sha256": "18d58ed8f34216ad437916c7fb8c3e5cee98985362e2b59cdb66c2373df8bf35",
-      "updated_at": "2026-12-09T10:02:48+00:00",
-      "version": "1.19.0.cardputer.zero.6"
+      "sha256": "2ac2753ca6a403e5b8818c9e0661981b7cce20cb8fdc9e8620672204d32ba944",
+      "updated_at": "2026-12-09T19:10:44+00:00",
+      "version": "1.19.0.cardputer.zero.7"
     },
     "meshcore-zero": {
       "published_at": "2026-11-19T11:58:31+00:00",
