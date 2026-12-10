@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T17:17:04+08:00",
+  "generated_at": "2026-12-10T17:19:58+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10802,9 +10802,9 @@
         "github": "x22j",
         "display_name": "LAN Devil"
       },
-      "version": "0.3.2",
+      "version": "0.3.3",
       "published_at": "2026-11-25T12:34:20+00:00",
-      "updated_at": "2026-11-27T23:34:50+00:00",
+      "updated_at": "2026-12-10T09:19:58+00:00",
       "review": {
         "status": "approved"
       },
@@ -10813,10 +10813,10 @@
       "download": {
         "type": "deb",
         "package": "landevil",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/landevil_0.3.2_all.deb",
-        "md5": "1938fb8d46ee2a786741bd573d95102a",
-        "sha256": "335d339a170fe7fa685e14be0884c088f411b30723965f13c50db3e5827935d4",
-        "size": 77132
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/landevil_0.3.3_all.deb",
+        "md5": "54b03b0aeec14da9907b3c5dd956b486",
+        "sha256": "f4c165120f7235a9b2259613a662b6abffe2cd131a3a5080db97d18e78206334",
+        "size": 77740
       },
       "depends": "python3 (>= 3.9), python3-pil, python3-numpy, fonts-dejavu-core, iputils-ping, iproute2",
       "permissions": {
