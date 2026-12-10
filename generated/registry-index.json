@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T03:26:26+08:00",
+  "generated_at": "2026-12-11T03:32:07+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -3583,9 +3583,9 @@
         "github": "fsender",
         "display_name": "fsender"
       },
-      "version": "1.5.0",
+      "version": "1.5.1",
       "published_at": "2026-11-26T09:36:22+00:00",
-      "updated_at": "2026-12-07T21:23:02+00:00",
+      "updated_at": "2026-12-10T19:32:07+00:00",
       "review": {
         "status": "approved"
       },
@@ -3594,10 +3594,10 @@
       "download": {
         "type": "deb",
         "package": "cardterm",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardterm_1.5.0_arm64.deb",
-        "md5": "86323bb28bf4e798312f0cbf26c192db",
-        "sha256": "689a5a07cc9410d08e32559660bf59d744b787875ddabb20de6a22f4e70b4c99",
-        "size": 1920762
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardterm_1.5.1_arm64.deb",
+        "md5": "226173016766b179494a4cecec4b1f0b",
+        "sha256": "a22564350fb45077f9f9c7e2bfc0d8a39f6154ac078e3c9724bcde2e45177cba",
+        "size": 1915408
       },
       "depends": "tmux",
       "permissions": {
@@ -3613,7 +3613,7 @@
       "assets": {
         "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardterm/cardterm_256.png",
         "screenshots": [
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardterm/screenshots/screenshot-20261129-041505.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardterm/screenshots/screenshot-20261211-032336.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardterm/screenshots/screenshot-20261129-040235.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardterm/screenshots/screenshot-20261129-035533.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardterm/screenshots/screenshot-20261129-040149.png",
@@ -3622,7 +3622,7 @@
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardterm/cardterm_256.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardterm/screenshots/screenshot-20261129-041505.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardterm/screenshots/screenshot-20261211-032336.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardterm/screenshots/screenshot-20261129-040235.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardterm/screenshots/screenshot-20261129-035533.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardterm/screenshots/screenshot-20261129-040149.png",

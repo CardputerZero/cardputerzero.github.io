@@ -344,9 +344,9 @@
     },
     "cardterm": {
       "published_at": "2026-11-26T09:36:22+00:00",
-      "sha256": "689a5a07cc9410d08e32559660bf59d744b787875ddabb20de6a22f4e70b4c99",
-      "updated_at": "2026-12-07T21:23:02+00:00",
-      "version": "1.5.0"
+      "sha256": "a22564350fb45077f9f9c7e2bfc0d8a39f6154ac078e3c9724bcde2e45177cba",
+      "updated_at": "2026-12-10T19:32:07+00:00",
+      "version": "1.5.1"
     },
     "cardtube": {
       "published_at": "2026-11-23T06:27:17+00:00",
