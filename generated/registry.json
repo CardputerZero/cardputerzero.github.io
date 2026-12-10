@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T18:13:51+08:00",
+  "generated_at": "2026-12-10T18:43:37+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5086,6 +5086,68 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/02-menu.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/03-change-disk.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/04-basic.png"
+      ]
+    },
+    {
+      "uuid": "a908d129-9437-51d7-b0dc-3de56dc0e14c",
+      "share_code": "PRES",
+      "title": "HDMI Presenter",
+      "summary": "Present PDF/PPTX slides on HDMI, with presenter view, notes and zoom.",
+      "description": "Turn your CardputerZero into a pocket presentation remote. Put PDF or PowerPoint (PPTX) files in ~/Documents, pick one, and the slides go full screen on an HDMI display while the built-in LCD shows a presenter view.\r\n\r\nFEATURES\r\n- Full-screen slides on HDMI (up to 1920x1080), hot-plug aware\r\n- Presenter view on the LCD: current and next slide, elapsed time, clock, speaker notes\r\n- PPTX support via LibreOffice (converted once, then cached); speaker notes are read from the PPTX\r\n- Zoom up to 4x and pan around the slide\r\n- Black / white screen, jump to any page by number\r\n- Mouse support (USB/Bluetooth): red laser pointer, click to advance, wheel to zoom, drag to pan\r\n- USB presentation clickers (PageUp/PageDown) work out of the box\r\n\r\nCONTROLS\r\nLeft/Right, Space, Enter - previous / next slide\r\nnumber + Enter - go to page\r\nI / O - zoom in / out (arrows pan while zoomed)\r\nB / W - black / white screen\r\nTab - speaker notes on the LCD (J/K scroll)\r\nT - reset timer\r\nEsc - back to actual size / file list / quit\r\nfn+H - help\r\n\r\nPPTX files need LibreOffice (sudo apt install libreoffice-impress). PDF works out of the box.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Creative & Office",
+        "Media"
+      ],
+      "author": {
+        "display_name": "Shuichi ONISHI",
+        "github": "ShuichiOnishi"
+      },
+      "version": "0.1.0-1",
+      "published_at": "2026-12-10T10:43:37+00:00",
+      "updated_at": "2026-12-10T10:43:37+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "cpz-present",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cpz-present_0.1.0-1_all.deb",
+        "md5": "5e64c39edb7979d87947d5579aeebfc4",
+        "sha256": "92fdd4c3c698592d0ebd1c78947986e5891a09ab22be529fe5a2e440e57be869",
+        "size": 24704
+      },
+      "depends": "python3, python3-pil, python3-numpy, poppler-utils",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-present/cpz-present_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-present/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-present/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-present/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-present/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-present/screenshots/screenshot-4.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-present/cpz-present_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-present/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-present/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-present/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-present/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-present/screenshots/screenshot-4.png"
       ]
     },
     {
