@@ -1724,9 +1724,9 @@
     },
     "taskzero": {
       "published_at": "2026-12-08T12:16:27+00:00",
-      "sha256": "59cbe1b94643e401a8922b18486746ad9ccf6f9ad836d7f7e7a9bb165ccf663a",
-      "updated_at": "2026-12-08T12:16:27+00:00",
-      "version": "1.0.0-1"
+      "sha256": "4724e1548b166853363c393d060cadb702d5a0bc7df324bf948cc65b3b549147",
+      "updated_at": "2026-12-10T09:17:04+00:00",
+      "version": "1.0.1-1"
     },
     "teevee": {
       "published_at": "2026-11-27T10:29:06+00:00",
