@@ -1058,9 +1058,9 @@
     },
     "kvxputerzero": {
       "published_at": "2026-11-19T13:24:54+00:00",
-      "sha256": "5ed1ab49c3166d7b997722e953264ed5ba2dbbbada2184c48aa4adf24eb3647a",
-      "updated_at": "2026-12-05T00:09:04+00:00",
-      "version": "0.1.0-rev13"
+      "sha256": "ef86bd37cfb07f27e5b6940a7adb32a7b249b2bbab125b9a91d75531925f13c6",
+      "updated_at": "2026-12-10T19:26:26+00:00",
+      "version": "0.1.0-rev15"
     },
     "lan-proxy": {
       "published_at": "2026-11-19T12:49:28+00:00",
