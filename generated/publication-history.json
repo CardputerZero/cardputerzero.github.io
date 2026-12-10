@@ -1178,9 +1178,9 @@
     },
     "meshcore-zero": {
       "published_at": "2026-11-19T11:58:31+00:00",
-      "sha256": "99a00abdc8b37849c8ce49db9ca51994f73372942f46f13977f8e655414029ba",
-      "updated_at": "2026-12-10T06:35:56+00:00",
-      "version": "1.0.5"
+      "sha256": "e9449d7db988cbb3ebf4b4f0d363b5c4c074dcfaad4086739e54403fe7f5eaf2",
+      "updated_at": "2026-12-10T17:53:11+00:00",
+      "version": "1.0.6"
     },
     "meshtandem": {
       "published_at": "2026-11-23T06:22:58+00:00",
