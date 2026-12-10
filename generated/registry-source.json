@@ -1,7 +1,7 @@
 {
-  "deployment_id": "48492096970-1",
+  "deployment_id": "48492722469-1",
   "index_sha256": "481ae61e333613535ed05364c8039671654c3abc7ade2c0c698c283a3553de87",
-  "packages_sha": "0f80a084076e7ebcd181ce6c463fe31caba9a25c",
-  "registry_sha256": "0a871ff503d82f7df86441ba97d06d98c69c46f2967f3794457795ff0ca64381",
+  "packages_sha": "eae2034be3c18c3563b9cb6187a8f2018cad1242",
+  "registry_sha256": "1ad7788e1c38788c950b062486f634f85fb7bb1d1f9e484237b67c6fa542f8f1",
   "schema_version": 1
 }
