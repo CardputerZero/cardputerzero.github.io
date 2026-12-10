@@ -1316,9 +1316,9 @@
     },
     "octet": {
       "published_at": "2026-11-13T09:22:59+00:00",
-      "sha256": "880cc0ee1c72a90f537727f011222424c38f069f95792f7563eca1bc9d4675da",
-      "updated_at": "2026-12-09T07:55:57+00:00",
-      "version": "7.0"
+      "sha256": "f9c2d674af0cc3c5c7cdf2311dfa0fb38497814b38c894c723d6a8c55e4bad96",
+      "updated_at": "2026-12-10T07:26:56+00:00",
+      "version": "7.1"
     },
     "okou": {
       "published_at": "2026-11-27T09:16:33+00:00",
