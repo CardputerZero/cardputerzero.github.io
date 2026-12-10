@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T11:46:36+08:00",
+  "generated_at": "2026-12-10T13:34:26+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -14210,9 +14210,9 @@
         "display_name": "panpanweijie",
         "github": "panpanweijie"
       },
-      "version": "0.1.1",
+      "version": "0.1.2",
       "published_at": "2026-12-09T10:40:53+00:00",
-      "updated_at": "2026-12-09T10:40:53+00:00",
+      "updated_at": "2026-12-10T05:34:26+00:00",
       "review": {
         "status": "approved"
       },
@@ -14221,10 +14221,10 @@
       "download": {
         "type": "deb",
         "package": "pocket-market-zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pocket-market-zero_0.1.1_all.deb",
-        "md5": "11e3f6aa07b922b750e76f150eb5b90a",
-        "sha256": "304258f8815bb334e361af7d5673ad72f1419cae634909902cf2949572a1010c",
-        "size": 68106
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pocket-market-zero_0.1.2_all.deb",
+        "md5": "9198153fdf9c80d3c456fe0e55e3b078",
+        "sha256": "a3cbf3332b31626e5e014ea86223448116f973a66eb448af68a24152fc64e872",
+        "size": 70304
       },
       "depends": "python3 (>= 3.9), python3-pygame, python3-qrcode, python3-evdev, fonts-noto-cjk, fonts-dejavu-core, ca-certificates, tzdata, network-manager",
       "permissions": {

@@ -1418,9 +1418,9 @@
     },
     "pocket-market-zero": {
       "published_at": "2026-12-09T10:40:53+00:00",
-      "sha256": "304258f8815bb334e361af7d5673ad72f1419cae634909902cf2949572a1010c",
-      "updated_at": "2026-12-09T10:40:53+00:00",
-      "version": "0.1.1"
+      "sha256": "a3cbf3332b31626e5e014ea86223448116f973a66eb448af68a24152fc64e872",
+      "updated_at": "2026-12-10T05:34:26+00:00",
+      "version": "0.1.2"
     },
     "pocket-notes": {
       "published_at": "2026-12-02T12:13:46+00:00",
