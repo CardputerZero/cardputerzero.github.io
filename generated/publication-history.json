@@ -446,9 +446,9 @@
     },
     "cp0-off": {
       "published_at": "2026-12-09T11:47:03+00:00",
-      "sha256": "5f800afb3d8975078de94417ca9b76689ecff85dbc75bbbe37aa8ae5a870c9ce",
-      "updated_at": "2026-12-09T11:47:03+00:00",
-      "version": "1.0.0"
+      "sha256": "0ec8d2500383e075d8b452a940b92a6ce2bf2a91d44e7a5047625a9a164d456c",
+      "updated_at": "2026-12-10T10:13:51+00:00",
+      "version": "1.2.0"
     },
     "cp0-screen-cast": {
       "published_at": "2026-11-27T08:25:37+00:00",
