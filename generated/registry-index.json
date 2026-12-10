@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T19:15:26+08:00",
+  "generated_at": "2026-12-10T19:24:30+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -20498,6 +20498,60 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-stocks/screenshots/main.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-stocks/screenshots/kline.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-stocks/screenshots/add.png"
+      ]
+    },
+    {
+      "uuid": "63c0748b-d7b1-573e-8f48-e9289d104fc0",
+      "share_code": "THRM",
+      "title": "Theremin",
+      "summary": "Uses Zero's built-in 6-axis IMU to play like a theremin 用 Zero 内置六轴传感器，体感模仿特雷门琴",
+      "description": "Spatial theremin for CardputerZero using onboard BMI270: pitch controls frequency, roll controls volume, twist adds vibrato, shake opens delay/harmonics. Stereo out via ES8389 with live Lissajous scope.\r\n\r\nVoices: SINE / PIANO / EP / VIOLIN / TRUMPET / VOX / BELL / PAD / GLASS / SAW / HAUNT.\r\n\r\nRequires standard / crowdfunding CardputerZero (BMI270). Lite has no IMU.\r\n\r\nKeys: H help, M tuning, G FREE/HYST/HARD, V voice, A 432/440, Sym+/- octave, Fn+S/D gain, Enter pause, C pose zero, Q quit.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Creative & Office",
+        "Media"
+      ],
+      "author": {
+        "display_name": "nimadoji",
+        "github": "nimadoji"
+      },
+      "version": "1.2.9",
+      "published_at": "2026-12-10T11:24:30+00:00",
+      "updated_at": "2026-12-10T11:24:30+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "zero-theremin",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zero-theremin_1.2.9_arm64.deb",
+        "md5": "cdb4b0240284fdbde1fde81b403bb177",
+        "sha256": "0d066072acaa19d0f7628daa8aa8eff22b12709bf0e880534c28c4d90f31f985",
+        "size": 385108
+      },
+      "depends": "libasound2",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": true,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-theremin/zero-theremin_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-theremin/screenshots/screenshot-0.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-theremin/zero-theremin_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-theremin/screenshots/screenshot-0.png"
       ]
     },
     {
