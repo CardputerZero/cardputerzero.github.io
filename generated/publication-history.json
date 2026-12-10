@@ -480,6 +480,12 @@
       "updated_at": "2026-12-01T06:16:44+00:00",
       "version": "1.0.0-1"
     },
+    "cpz-leeksearch": {
+      "published_at": "2026-12-10T11:00:29+00:00",
+      "sha256": "77aac921bc6a80efb940da7d63208dbeeff7de0122c52b5e3cd638bd49392279",
+      "updated_at": "2026-12-10T11:00:29+00:00",
+      "version": "1.0.1"
+    },
     "cpz-present": {
       "published_at": "2026-12-10T10:43:37+00:00",
       "sha256": "92fdd4c3c698592d0ebd1c78947986e5891a09ab22be529fe5a2e440e57be869",

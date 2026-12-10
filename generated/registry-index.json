@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T18:43:37+08:00",
+  "generated_at": "2026-12-10T19:00:29+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5086,6 +5086,67 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/02-menu.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/03-change-disk.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/04-basic.png"
+      ]
+    },
+    {
+      "uuid": "1e821de5-d1aa-52ea-8887-752b4d908cff",
+      "share_code": "LEEK",
+      "title": "LeekSearch",
+      "summary": "Search breach data for leaked credentials, on the device.",
+      "description": "Search the ProxyNova COMB corpus over HTTPS, or a local .txt combo file fully offline, for a user, domain or email. Email on top, password beneath; hide passwords with one key. Pin hits so they stay on the home screen, copy a line, or export the whole set to a file.\n\nFor authorised testing and checking your own exposure.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Security"
+      ],
+      "author": {
+        "github": "therezor",
+        "display_name": "therezor"
+      },
+      "version": "1.0.1",
+      "published_at": "2026-12-10T11:00:29+00:00",
+      "updated_at": "2026-12-10T11:00:29+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/therezor/LeekSearchZero",
+      "download": {
+        "type": "deb",
+        "package": "cpz-leeksearch",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cpz-leeksearch_1.0.1_arm64.deb",
+        "md5": "83416a951429603ce276188446d8bdb6",
+        "sha256": "77aac921bc6a80efb940da7d63208dbeeff7de0122c52b5e3cd638bd49392279",
+        "size": 578248
+      },
+      "depends": "curl, ca-certificates",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-leeksearch/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-leeksearch/screenshots/results.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-leeksearch/screenshots/prompt.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-leeksearch/screenshots/pinned.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-leeksearch/screenshots/masked.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-leeksearch/screenshots/offline.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-leeksearch/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-leeksearch/screenshots/results.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-leeksearch/screenshots/prompt.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-leeksearch/screenshots/pinned.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-leeksearch/screenshots/masked.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-leeksearch/screenshots/offline.png"
       ]
     },
     {
