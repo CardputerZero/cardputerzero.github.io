@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T19:00:29+08:00",
+  "generated_at": "2026-12-10T19:07:40+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -7717,6 +7717,114 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/edgecam/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/edgecam/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/edgecam/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "8d29f1ff-6b5c-5ec4-be9d-ca6461c9dcb5",
+      "share_code": "ERRA",
+      "title": "Errant Map",
+      "summary": "Offline Protomaps tiles on your card, your position from the Cap LoRa-1262.",
+      "description": "Vector maps from Protomaps PMTiles archives in ~/maps, drawn on the device -- downloaded on the device itself: a country or state, or the four map pieces around you -- with your position from the Cap LoRa-1262's GNSS receiver. Labels, a day and night palette that follows the sun, panning, full screen, and the receiver's detail. The last good fix is kept and shown before the next one. In seven languages, by LANG: English, Chinese, Japanese, Spanish, Portuguese, French and Italian. The map code is Errant Moving Map for M5Tab5's, built unchanged.",
+      "locales": {
+        "zh-CN": {
+          "title": "Errant Map",
+          "summary": "卡上的离线 Protomaps 地图，位置来自 Cap LoRa-1262。"
+        },
+        "ja": {
+          "title": "Errant Map",
+          "summary": "カード上のオフライン Protomaps 地図。位置は Cap LoRa-1262 から。"
+        },
+        "es": {
+          "title": "Errant Map",
+          "summary": "Mapas Protomaps sin conexión en tu tarjeta; tu posición, del Cap LoRa-1262."
+        },
+        "pt": {
+          "title": "Errant Map",
+          "summary": "Mapas Protomaps offline no seu cartão; sua posição, do Cap LoRa-1262."
+        },
+        "fr": {
+          "title": "Errant Map",
+          "summary": "Cartes Protomaps hors ligne sur ta carte ; ta position, du Cap LoRa-1262."
+        },
+        "it": {
+          "title": "Errant Map",
+          "summary": "Mappe Protomaps offline sulla scheda; la tua posizione, dal Cap LoRa-1262."
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Errant Map",
+          "summary": "卡上的离线 Protomaps 地图，位置来自 Cap LoRa-1262。"
+        },
+        "ja": {
+          "title": "Errant Map",
+          "summary": "カード上のオフライン Protomaps 地図。位置は Cap LoRa-1262 から。"
+        },
+        "es": {
+          "title": "Errant Map",
+          "summary": "Mapas Protomaps sin conexión en tu tarjeta; tu posición, del Cap LoRa-1262."
+        },
+        "pt": {
+          "title": "Errant Map",
+          "summary": "Mapas Protomaps offline no seu cartão; sua posição, do Cap LoRa-1262."
+        },
+        "fr": {
+          "title": "Errant Map",
+          "summary": "Cartes Protomaps hors ligne sur ta carte ; ta position, du Cap LoRa-1262."
+        },
+        "it": {
+          "title": "Errant Map",
+          "summary": "Mappe Protomaps offline sulla scheda; la tua posizione, dal Cap LoRa-1262."
+        }
+      },
+      "categories": [
+        "Hardware & IoT",
+        "Lifestyle"
+      ],
+      "author": {
+        "github": "Sudrien",
+        "display_name": "Sudrien"
+      },
+      "version": "0.3.0",
+      "published_at": "2026-12-10T11:07:40+00:00",
+      "updated_at": "2026-12-10T11:07:40+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Sudrien/errant-moving-map",
+      "download": {
+        "type": "deb",
+        "package": "errant-map",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/errant-map_0.3.0_arm64.deb",
+        "md5": "a8ece1f368afab8466f5150991589fb9",
+        "sha256": "3653f27d210b4185126f8aab8eedbc583cac511ec256051816d2b877a3ae1ae0",
+        "size": 2324606
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, libcurl4t64 | libcurl4",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/errant-map/errant.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/errant-map/screenshots/errant-map-light.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/errant-map/screenshots/errant-map-dark.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/errant-map/screenshots/errant-map-download.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/errant-map/errant.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/errant-map/screenshots/errant-map-light.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/errant-map/screenshots/errant-map-dark.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/errant-map/screenshots/errant-map-download.png"
       ]
     },
     {
