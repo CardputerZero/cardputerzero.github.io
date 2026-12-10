@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T19:12:57+08:00",
+  "generated_at": "2026-12-10T19:15:26+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -20182,6 +20182,92 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-news/screenshots/detail.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-news/screenshots/settings.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-news/screenshots/my-feeds.png"
+      ]
+    },
+    {
+      "uuid": "56cf783f-564a-5186-8128-ecbb7e85eac3",
+      "share_code": "ZNOT",
+      "title": "Zero Notes",
+      "summary": "Voice notes that turn into text, fully offline on the CardputerZero.",
+      "description": "Zero Notes is a voice recorder that writes down what you said. Press R, talk, press OK: the note is saved, and a few seconds later its words appear under it. Everything happens on the CardputerZero itself. There is no account, no internet connection and no cloud service, so your notes never leave the device.\n\nRECORD\n- R starts a recording, OK saves it, ESC throws it away.\n- Up to 10 minutes per note, with a live level meter and a big timer while you speak.\n- Saved as a 16 kHz mono .wav. The app levels the sound on save (it trims the click at the start and raises quiet speech), so the CardputerZero's small microphone plays back clearly.\n- Works with the stock sound setup (PulseAudio / PipeWire) and falls back to recording straight from the audio chip when no sound server is running.\n\nTRANSCRIBE (on the device)\n- Speech-to-text by whisper.cpp with OpenAI's Whisper \"tiny.en\" model, both bundled in the package: nothing to download and no setup.\n- Runs in the background, one note at a time, oldest first. You can keep recording, playing and browsing while it works, and the list shows each note's progress.\n- Speed: about real time on the CardputerZero (an 11-second clip is written out in about 12 seconds), using around 60 MB of memory. It waits if the device is short on memory instead of slowing everything down.\n- English only for now.\n- If a note can't be written out, T tries again.\n\nPLAY\n- Space plays a note and pauses it; left / right jump 5 seconds.\n\nEDIT AND SEARCH\n- E opens the transcript in an editor: fix a word, add a line; your text replaces the machine's and is kept.\n- S searches every note by what was said.\n- D deletes a note (it asks first, naming the note).\n\nYOUR FILES\n- Notes are ordinary files in ~/Notes/Audio: <date>-<time>.wav and a .txt with the words next to it. Copy them to a PC with scp, a USB drive or any file app.\n\nKEYS\n- Arrows: F X Z C (no Fn needed), or Fn + ; . , /\n- R record, OK open / save, Space play, E edit, S search, D delete, T retry, M sound effects, ESC back. Hold ESC to quit.\n\nMade for the 320x170 screen: black background, crisp pixel fonts, red only while recording.",
+      "locales": {
+        "zh-CN": {
+          "title": "Zero Notes 语音笔记",
+          "summary": "录音笔记，自动转成文字，完全离线在 CardputerZero 上运行。"
+        },
+        "zh-TW": {
+          "title": "Zero Notes 語音筆記",
+          "summary": "錄音筆記，自動轉成文字，完全離線在 CardputerZero 上執行。"
+        },
+        "ja": {
+          "title": "Zero Notes ボイスメモ",
+          "summary": "録音したメモを自動で文字に。CardputerZero 上で完全オフライン。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Zero Notes 语音笔记",
+          "summary": "录音笔记，自动转成文字，完全离线在 CardputerZero 上运行。"
+        },
+        "zh-TW": {
+          "title": "Zero Notes 語音筆記",
+          "summary": "錄音筆記，自動轉成文字，完全離線在 CardputerZero 上執行。"
+        },
+        "ja": {
+          "title": "Zero Notes ボイスメモ",
+          "summary": "録音したメモを自動で文字に。CardputerZero 上で完全オフライン。"
+        }
+      },
+      "categories": [
+        "Creative & Office",
+        "AI"
+      ],
+      "author": {
+        "github": "zedward856-spec",
+        "display_name": "sl01220"
+      },
+      "version": "0.1.6",
+      "published_at": "2026-12-10T11:15:26+00:00",
+      "updated_at": "2026-12-10T11:15:26+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "zero-notes",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zero-notes_0.1.6_arm64.deb",
+        "md5": "a80b3d24df5453ccb97bdf7b9e078d2b",
+        "sha256": "c114cee8e57dd9aeb4e796e6104dcc350fa804a671d3828f0f7964e07ed7332a",
+        "size": 29129040
+      },
+      "depends": "libc6, libfreetype6, libjpeg62-turbo, libpng16-16t64, zlib1g",
+      "permissions": {
+        "camera": false,
+        "microphone": true,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-notes/icon-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-notes/screenshots/1-list.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-notes/screenshots/2-record.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-notes/screenshots/3-note.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-notes/screenshots/4-edit.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-notes/icon-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-notes/screenshots/1-list.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-notes/screenshots/2-record.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-notes/screenshots/3-note.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-notes/screenshots/4-edit.png"
       ]
     },
     {

@@ -2016,6 +2016,12 @@
       "updated_at": "2026-11-13T22:25:00+00:00",
       "version": "1.0.2"
     },
+    "zero-notes": {
+      "published_at": "2026-12-10T11:15:26+00:00",
+      "sha256": "c114cee8e57dd9aeb4e796e6104dcc350fa804a671d3828f0f7964e07ed7332a",
+      "updated_at": "2026-12-10T11:15:26+00:00",
+      "version": "0.1.6"
+    },
     "zero-one": {
       "published_at": "2026-12-01T03:57:51+00:00",
       "sha256": "950499e7083a124d99debc899f73e7e6f3b1515e2328b826fbda92b73764eec5",
