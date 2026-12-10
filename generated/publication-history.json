@@ -488,9 +488,9 @@
     },
     "cpzdb": {
       "published_at": "2026-12-08T13:03:59+00:00",
-      "sha256": "1503d471298efe63067e340d9c7f23dc5bc7763ffc0260cdee07896a9e4c98ca",
-      "updated_at": "2026-12-09T12:14:45+00:00",
-      "version": "0.2.1-1"
+      "sha256": "168cb1b076513e2f6b679ae50dec8cc760961b8dc8fb7dd4f244d5466012c0e0",
+      "updated_at": "2026-12-10T03:17:45+00:00",
+      "version": "0.2.2-1"
     },
     "craps": {
       "published_at": "2026-11-16T17:02:31+00:00",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T11:05:37+08:00",
+  "generated_at": "2026-12-10T11:17:45+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5160,9 +5160,9 @@
         "display_name": "halasun",
         "github": "MinoruInachi"
       },
-      "version": "0.2.1-1",
+      "version": "0.2.2-1",
       "published_at": "2026-12-08T13:03:59+00:00",
-      "updated_at": "2026-12-09T12:14:45+00:00",
+      "updated_at": "2026-12-10T03:17:45+00:00",
       "review": {
         "status": "approved"
       },
@@ -5171,10 +5171,10 @@
       "download": {
         "type": "deb",
         "package": "cpzdb",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cpzdb_0.2.1-1_arm64.deb",
-        "md5": "9076c4a6bc47904a980559c10966a473",
-        "sha256": "1503d471298efe63067e340d9c7f23dc5bc7763ffc0260cdee07896a9e4c98ca",
-        "size": 711864
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cpzdb_0.2.2-1_arm64.deb",
+        "md5": "ad866ca18e5e2b199daeee4fe45f383e",
+        "sha256": "168cb1b076513e2f6b679ae50dec8cc760961b8dc8fb7dd4f244d5466012c0e0",
+        "size": 711808
       },
       "depends": "",
       "permissions": {
