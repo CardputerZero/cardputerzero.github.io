@@ -2348,9 +2348,9 @@
     },
     "zread": {
       "published_at": "2026-11-23T09:57:23+00:00",
-      "sha256": "dae84beda5cdb97dfbe6f28892503138bef476c9d9513828c66b96c8a5109ec9",
-      "updated_at": "2026-11-30T04:11:06+00:00",
-      "version": "0.4.5-1"
+      "sha256": "6c0f6c6c1fb283b65449bd95bacc7c7516b315dfea88f38554788fabc7c836dc",
+      "updated_at": "2026-12-11T06:13:18+00:00",
+      "version": "0.4.6-1"
     },
     "zrterm": {
       "published_at": "2026-12-01T07:54:20+00:00",
