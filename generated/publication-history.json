@@ -758,9 +758,9 @@
     },
     "errant-map": {
       "published_at": "2026-12-10T11:07:40+00:00",
-      "sha256": "59c6ae883a9990d73fdeb2bfc7ac71595a1b527f1524f54a0441a77041e3d2dd",
-      "updated_at": "2026-12-10T21:42:15+00:00",
-      "version": "0.3.2"
+      "sha256": "9ed250d2b565d2313d8157d40cf504b0b0e6d356ac2af66566564752d9161e2b",
+      "updated_at": "2026-12-11T20:03:30+00:00",
+      "version": "0.3.3"
     },
     "esp32c5-spectrum": {
       "published_at": "2026-11-18T06:24:22+00:00",
