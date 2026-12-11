@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T14:24:04+08:00",
+  "generated_at": "2026-12-11T14:52:37+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -15327,7 +15327,7 @@
       "share_code": "WARD",
       "title": "Quartermaster",
       "summary": "Wi-Fi, Bluetooth, aircraft and LoRa mesh wardriver: WiGLE logs, auto uploads",
-      "description": "Quartermaster turns the CardputerZero into a wardriver for every supported radio you plug in. Every supported USB Wi-Fi adapter scans at once across 2.4, 5 and 6 GHz, next to the built-in radio and Bluetooth, and it still wardrives with no adapter at all. Add ESP32-C5, C3, C6 and S3 boards as Quartermaster Nodes, up to 20, plugged in or wireless through one hub node, and the channels are shared out between them. Wireless nodes relay for each other, and the hub also takes justcallmekoko's Dual Band Wardriver nodes and Piglet nodes. With a 6 GHz USB adapter, Quartermaster can also be the 6 GHz node of a Biscuit, Biscuit Pro or Biscuit Ultra, as the Pager node by GSHD and CodeHedge is, or of justcallmekoko's Dual Band Wardriver in Core mode, as his Pager node is, from the Node tile on the menu. Flash a node from the Cardputer itself. With an RTL-SDR stick it logs the aircraft around you, and with the Cap LoRa-1262 it logs the Meshtastic and MeshCore nodes it hears. It only listens. GPS comes from a USB receiver, the Cap LoRa-1262, a Grove GPS unit or gpsd, found by itself. Each device is counted once, with only its closest and its furthest sighting. Logs are WigleWifi-1.6 CSV files, and finished logs go by themselves to WiGLE, WDGWars and Wardrift whenever the Cardputer is online. Aircraft and mesh nodes go to WDGWars and Wardrift only. Add your keys by scanning a QR code with your phone or by typing them, and test each one from the device. The Stats tile shows your own numbers and ranks on all three sites, with a full page for each. While you wardrive, Drive Alerts can warn you with a banner and one of 17 tones about Flock cameras, body cameras, camera glasses and the other kinds you pick, from what the scan already hears and without slowing it, and a Dragon Detector on USB adds its own detections. Recon is a separate mode that watches for ALPR and Flock cameras, body cameras, doorbell and security cameras, camera glasses, trackers such as AirTag and SmartTag, Remote ID drones and more, warns you, tells you if a device seems to follow you, and has a signal finder. Deep scan, off by default, lets a spare USB adapter listen in monitor mode during a wardrive or Recon: it only listens, adds every network it hears to the log, and finds Flock cameras from their probes, disconnect floods and evil twins. Large live counters, a log browser with the upload state of every site, a hardware screen for every radio, four themes, and Check for updates. GPL-3.0 open source.",
+      "description": "Quartermaster turns the CardputerZero into a wardriver for every supported radio you plug in. Every supported USB Wi-Fi adapter scans at once across 2.4, 5 and 6 GHz, next to the built-in radio and Bluetooth, and it still wardrives with no adapter at all. Add ESP32-C5, C3, C6 and S3 boards as Quartermaster Nodes, up to 20, plugged in or wireless through one hub node, and the channels are shared out between them. Wireless nodes relay for each other, and the hub also takes justcallmekoko's Dual Band Wardriver nodes and Piglet nodes. With a 6 GHz USB adapter, Quartermaster can also be the 6 GHz node of a Biscuit, Biscuit Pro or Biscuit Ultra, as the Pager node by GSHD and CodeHedge is, or of justcallmekoko's Dual Band Wardriver in Core mode, as his Pager node is, from the Node tile on the menu. Flash a node from the Cardputer itself. With an RTL-SDR stick it logs the aircraft around you, and with the Cap LoRa-1262 it logs the Meshtastic and MeshCore nodes it hears. A wardrive only listens. Outside one you can read the public chat and, once you turn sending on, send a public message. GPS comes from a USB receiver, the Cap LoRa-1262, a Grove GPS unit or gpsd, found by itself. Each device is counted once, with only its closest and its furthest sighting. Logs are WigleWifi-1.6 CSV files, and finished logs go by themselves to WiGLE, WDGWars and Wardrift whenever the Cardputer is online. Aircraft and mesh nodes go to WDGWars and Wardrift only. Add your keys by scanning a QR code with your phone or by typing them, and test each one from the device. The Stats tile shows your own numbers and ranks on all three sites, with a full page for each. While you wardrive, Drive Alerts can warn you with a banner and one of 22 tones about Flock cameras, body cameras, camera glasses and the other kinds you pick, from what the scan already hears and without slowing it, and a Dragon Detector on USB adds its own detections. Recon is a separate mode that watches for ALPR and Flock cameras, body cameras, doorbell and security cameras, camera glasses, trackers such as AirTag and SmartTag, Remote ID drones and more, warns you, tells you if a device seems to follow you, and has a signal finder. Deep scan, off by default, lets a spare USB adapter listen in monitor mode during a wardrive or Recon: it only listens, adds every network it hears to the log, and finds Flock cameras from their probes, disconnect floods and evil twins. Large live counters, a log browser with the upload state of every site, a hardware screen for every radio, four themes, and Check for updates. GPL-3.0 open source.",
       "locales": {
         "zh-CN": {
           "title": "Quartermaster",
@@ -15349,16 +15349,16 @@
         }
       },
       "categories": [
-        "Radio & Comms",
-        "Security"
+        "Security",
+        "Radio & Comms"
       ],
       "author": {
         "github": "valleytechsolutions",
         "display_name": "Valleytech Solutions"
       },
-      "version": "1.4.23",
+      "version": "1.5.2",
       "published_at": "2026-11-23T11:15:13+00:00",
-      "updated_at": "2026-12-05T18:34:52+00:00",
+      "updated_at": "2026-12-11T06:52:37+00:00",
       "review": {
         "status": "approved"
       },
@@ -15367,41 +15367,41 @@
       "download": {
         "type": "deb",
         "package": "quartermaster",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/quartermaster_1.4.23_all.deb",
-        "md5": "312f1b79ede8e39122a9a8fc1b2c3a58",
-        "sha256": "e1c7441bc3e2c3bba08f870daaa5b02234447e3fe2fe0a145c324539e0e9ea11",
-        "size": 3110984
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/quartermaster_1.5.2_all.deb",
+        "md5": "a40a13483f72b0680b75622b723b6156",
+        "sha256": "59c4059802ed1b200f742d4d2ca4df0d32a0f0e5e9c96d2f6ec5210fbc744d9a",
+        "size": 3424696
       },
       "depends": "python3 (>= 3.9), python3-pil, python3-numpy, python3-serial, python3-dbus, iw, iproute2, ca-certificates, network-manager, bluez, alsa-utils, rtl-sdr, python3-spidev, python3-smbus | python3-smbus2, python3-libgpiod, python3-cryptography, usb-modeswitch, firmware-realtek | gh0st-wifi, firmware-mediatek | gh0st-wifi, firmware-atheros | gh0st-wifi",
       "permissions": {
-        "camera": false,
-        "microphone": false,
-        "imu": false,
-        "network": true,
         "additional_hardware": true,
         "background_service": true,
-        "external_display": false
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
       },
       "risk_flags": [],
       "assets": {
-        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/icon.png",
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/quartermaster_icon.png",
         "screenshots": [
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/wardrive-mesh.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/home.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/hardware-mesh.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/nodes.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/logs-mesh.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/recon.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-5.png"
         ]
       },
-      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/icon.png",
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/quartermaster_icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/wardrive-mesh.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/home.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/hardware-mesh.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/nodes.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/logs-mesh.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/recon.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-5.png"
       ]
     },
     {
