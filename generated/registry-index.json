@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T16:09:01+08:00",
+  "generated_at": "2026-12-11T17:06:51+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5707,6 +5707,77 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cwtrainerzero/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cwtrainerzero/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cwtrainerzero/screenshots/screenshot-4.png"
+      ]
+    },
+    {
+      "uuid": "48bf46bb-4928-58e3-ba34-1eca29401382",
+      "share_code": "CEYE",
+      "title": "Cyber Eye",
+      "summary": "Live camera as Matrix rain, ASCII, GameBoy, pseudo-thermal & night vision",
+      "description": "Turns the CardputerZero 8 MP camera into a real-time cyberpunk viewfinder. Styles: Matrix code rain built from live luminance, classic ASCII, GameBoy Camera 4-shade dither, 1-bit dither, Predator-style pseudo-thermal (brightness mapped to a heat palette, not a real thermal sensor) with HUD telemetry, night-vision green and neon edges. Freeze frame, contrast control and animated GIF recording. Keyboard only, English and Ukrainian.",
+      "locales": {
+        "uk": {
+          "summary": "Камера наживо: дощ Matrix, ASCII, GameBoy, псевдо-тепловізор, нічне бачення"
+        }
+      },
+      "i18n": {
+        "uk": {
+          "summary": "Камера наживо: дощ Matrix, ASCII, GameBoy, псевдо-тепловізор, нічне бачення"
+        }
+      },
+      "categories": [
+        "Media"
+      ],
+      "author": {
+        "github": "DOKUA",
+        "display_name": "Andrusevych"
+      },
+      "version": "0.1.1-rev1",
+      "published_at": "2026-12-11T09:06:51+00:00",
+      "updated_at": "2026-12-11T09:06:51+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/DOKUA/cyber-eye",
+      "download": {
+        "type": "deb",
+        "package": "cyber-eye",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cyber-eye_0.1.1-rev1_arm64.deb",
+        "md5": "cb3f09cd4c82b1d4f16cc3c42011e353",
+        "sha256": "3308788410d2a7df04842e52ad59c9898c33c54ac2b87483a5d83564be3799da",
+        "size": 1933058
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, libfmt10",
+      "permissions": {
+        "camera": true,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyber-eye/cyber-eye_256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyber-eye/screenshots/matrix.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyber-eye/screenshots/thermal.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyber-eye/screenshots/gameboy.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyber-eye/screenshots/nvg.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyber-eye/screenshots/ascii.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyber-eye/screenshots/edges.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyber-eye/cyber-eye_256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyber-eye/screenshots/matrix.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyber-eye/screenshots/thermal.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyber-eye/screenshots/gameboy.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyber-eye/screenshots/nvg.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyber-eye/screenshots/ascii.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyber-eye/screenshots/edges.png"
       ]
     },
     {
