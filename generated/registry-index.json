@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T01:02:49+08:00",
+  "generated_at": "2026-12-12T02:49:10+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -14096,9 +14096,9 @@
         "github": "at0m-b0mb",
         "display_name": "at0m-b0mb"
       },
-      "version": "0.9.8-rev1",
+      "version": "0.9.9-rev1",
       "published_at": "2026-12-09T10:28:00+00:00",
-      "updated_at": "2026-12-11T14:27:36+00:00",
+      "updated_at": "2026-12-11T18:49:10+00:00",
       "review": {
         "status": "approved"
       },
@@ -14107,10 +14107,10 @@
       "download": {
         "type": "deb",
         "package": "p4wnp1-panel",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/p4wnp1-panel_0.9.8-rev1_arm64.deb",
-        "md5": "3e4180b19eea62976920f23c90ca7334",
-        "sha256": "91847e977d34ba17bbf747bf354dfc5b03cb4eda39516aeab05fefa99231d585",
-        "size": 13346748
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/p4wnp1-panel_0.9.9-rev1_arm64.deb",
+        "md5": "81b3bd75a211c8babba773541ae24ed4",
+        "sha256": "40c6646789dbb5ef1409e345dbff29a55434e6106ef1abe15b9748b1b6f3fa2e",
+        "size": 13346718
       },
       "depends": "network-manager, systemd, libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libfmt10 (>= 10.1.1+ds1), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 3.0), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 11)",
       "permissions": {
