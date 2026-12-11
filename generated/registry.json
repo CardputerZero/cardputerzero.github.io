@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T08:35:32+08:00",
+  "generated_at": "2026-12-11T09:44:43+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4805,9 +4805,9 @@
         "display_name": "Hyp0t3nu53",
         "github": "Hyp0t3nu53"
       },
-      "version": "1.2.0",
+      "version": "1.2.1",
       "published_at": "2026-12-09T11:47:03+00:00",
-      "updated_at": "2026-12-10T10:13:51+00:00",
+      "updated_at": "2026-12-11T01:44:43+00:00",
       "review": {
         "status": "approved"
       },
@@ -4816,10 +4816,10 @@
       "download": {
         "type": "deb",
         "package": "cp0-off",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-off_1.2.0_all.deb",
-        "md5": "e35e596d18f07ba3b2383f149bd69b87",
-        "sha256": "0ec8d2500383e075d8b452a940b92a6ce2bf2a91d44e7a5047625a9a164d456c",
-        "size": 9392
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-off_1.2.1_all.deb",
+        "md5": "a97c59cef5e26fa0ceb17c69786e39ad",
+        "sha256": "8d95ddb233ddd1271b59ce07f0da5e312fb354018d1a321d724542ce60901959",
+        "size": 8660
       },
       "depends": "",
       "permissions": {
