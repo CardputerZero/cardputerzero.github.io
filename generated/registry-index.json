@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T06:12:42+08:00",
+  "generated_at": "2026-12-11T08:35:32+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -20089,9 +20089,9 @@
         "github": "zedward856-spec",
         "display_name": "sl01220"
       },
-      "version": "0.1.12",
+      "version": "0.1.14",
       "published_at": "2026-11-27T10:22:26+00:00",
-      "updated_at": "2026-11-28T02:24:33+00:00",
+      "updated_at": "2026-12-11T00:35:32+00:00",
       "review": {
         "status": "approved"
       },
@@ -20100,10 +20100,10 @@
       "download": {
         "type": "deb",
         "package": "zero-net-mon",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zero-net-mon_0.1.12_arm64.deb",
-        "md5": "e0bb95b3cc463c6537f186a723dfbfa8",
-        "sha256": "f51487de4dc057bbeecd114a60ae7b49f5f53c9abb2cb5fa0855024a088140c0",
-        "size": 924088
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zero-net-mon_0.1.14_arm64.deb",
+        "md5": "336b11814d21314e6fd5f2abba6d62e8",
+        "sha256": "c4f3cde6e37f1617b24b6af67cf7f1cbba5911eafe5664ccae285673af410fca",
+        "size": 1482940
       },
       "depends": "libc6, libfreetype6, libjpeg62-turbo, libpng16-16t64, zlib1g",
       "permissions": {
