@@ -48,6 +48,12 @@
       "updated_at": "2026-11-11T21:20:09+00:00",
       "version": "1.1.0"
     },
+    "agentzero": {
+      "published_at": "2026-12-11T10:08:55+00:00",
+      "sha256": "d7b589c65e646f61204cf98d676aac873bd65bb10cdaf83d09f82c4d990f329f",
+      "updated_at": "2026-12-11T10:08:55+00:00",
+      "version": "0.1.0"
+    },
     "ai-wars": {
       "published_at": "2026-11-20T10:56:20+00:00",
       "sha256": "5c5059f1250b64b67465719e2b701d3ed0cafdcc2dbd99bded1767319ea87da2",

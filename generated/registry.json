@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T17:06:51+08:00",
+  "generated_at": "2026-12-11T18:08:55+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -505,6 +505,64 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancewebui/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancewebui/screenshots/screenshot-1.png"
+      ]
+    },
+    {
+      "uuid": "3db392b7-9618-515d-88ab-e49d847d00e2",
+      "share_code": "AZER",
+      "title": "AgentZero",
+      "summary": "Pi coding agent for CardputerZero",
+      "description": "AgentZero is a device-first Pi coding agent for CardputerZero.\r\n\r\nIt starts a bundled Pi session directly on the device and mirrors the same live terminal in a web browser. This lets you work directly on the hardware while keeping a second view available on a PC or phone.\r\n\r\nThe current build is optimized for the CardputerZero display, with a narrow, readable terminal layout and automatic line wrapping.\r\n\r\n**Getting Started**\r\n- Use `/login` to authenticate with your AI provider.\r\n- Use `/model` to select your preferred model.\r\n- Start coding directly from the device.\r\n\r\n**Terminal Navigation**\r\n- Use `FN + PGUP` to scroll up through terminal history.\r\n- Use `FN + PGDN` to scroll down through terminal history.\r\nCardputer only. \r\n**Browser Mirror**\r\nThe browser mirror displays the same live session running on your CardputerZero.\r\n\r\nTo access it:\r\n1. Make sure your computer or phone is connected to the same network as the CardputerZero.\r\n2. Find the device's IP address.\r\n3. Open a browser and enter `http://DEVICE-IP:3000`, replacing `DEVICE-IP` with the CardputerZero's actual IP address.\r\n\r\nThe browser mirror provides a convenient second view of your live terminal while coding on the device.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Development",
+        "AI"
+      ],
+      "author": {
+        "display_name": "coreymillia",
+        "github": "Coreymillia"
+      },
+      "version": "0.1.0",
+      "published_at": "2026-12-11T10:08:55+00:00",
+      "updated_at": "2026-12-11T10:08:55+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Coreymillia/AgentZero",
+      "download": {
+        "type": "deb",
+        "package": "agentzero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/agentzero_0.1.0_arm64.deb",
+        "md5": "433a762a569f183d6cd57c051413b2cc",
+        "sha256": "d7b589c65e646f61204cf98d676aac873bd65bb10cdaf83d09f82c4d990f329f",
+        "size": 74000336
+      },
+      "depends": "",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/agentzero/agentzero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/agentzero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/agentzero/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/agentzero/screenshots/screenshot-2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/agentzero/agentzero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/agentzero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/agentzero/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/agentzero/screenshots/screenshot-2.png"
       ]
     },
     {
