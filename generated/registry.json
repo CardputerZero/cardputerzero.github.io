@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T23:29:55+08:00",
+  "generated_at": "2026-12-12T00:45:01+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -11144,7 +11144,7 @@
       "share_code": "KYMA",
       "title": "KyoteiMania",
       "summary": "Boat race trifecta picks from the day-before program: 4 boats, 6 combos, stars",
-      "description": "KyoteiMania predicts every boat race trifecta in Japan using only information known the day before: the official race program, the racers' period statistics, the meeting grade, and each racer's record at the venue. Exhibition times, weather and odds are not used.\n\nFor each race it shows the four boats most likely to finish in the top three, a six-combination main line chosen from those four boats, and a confidence level from 1 to 5 stars with the hit rate observed for that level.\n\nEach device downloads the official files and a daily table of meeting grades and racer-by-venue results (published with this app's GitHub releases), and computes the prediction locally. There is no betting function. On a year of races not used for training, the main line hit 36.3% of races with a 79.2% return; no way of betting returned more than 100%.\n\nA yellow star marks races where the four-boat box looked a little better in past data (about 4 points higher return, still under 100%, and still being verified). Other stars are grey.\n\nCONTROLS\nF / X - Up / Down (select)\nEnter - Open\nEsc - Back (quit on the venue list)\nZ / C - Left / Right (previous / next race)\nB - Main line / 4-boat box\n1-6 - Mark a scratched boat and predict again\nS - Deadline alert (5 and 3 minutes before)\nT - Today / tomorrow / yesterday (results)\nM / V - Mute / volume\nH - Help\nQ - Quit",
+      "description": "KyoteiMania predicts every boat race trifecta in Japan using only information known the day before: the official race program, the racers' period statistics, the meeting grade, and each racer's record at the venue. Exhibition times, weather and odds are not used.\n\nFor each race it shows the four boats most likely to finish in the top three, a six-combination main line chosen from those four boats, and a confidence level from 1 to 5 stars with the hit rate observed for that level.\n\nEach device downloads the official files and a daily table of meeting grades and racer-by-venue results (published with this app's GitHub releases), and computes the prediction locally. There is no betting function. On a year of races not used for training, the main line hit 36.3% of races with a 79.2% return; no way of betting returned more than 100%.\n\nA yellow star marks races where the four-boat box looked a little better in past data (about 4 points higher return, still under 100%, and still being verified). Other stars are grey.\n\nCONTROLS\nF / X - Up / Down (select)\nEnter - Open\nEsc - Back (quit on the venue list)\nZ / C - Left / Right (previous / next race)\nTab - Venue list / upcoming races by time / all races by time / yellow-star races only\nB - Main line / 4-boat box\n1-6 - Mark a scratched boat and predict again\nS - Deadline alert (5 and 3 minutes before)\nT - Today / tomorrow / yesterday (results)\nM / V - Mute / volume\nH - Help\nQ - Quit",
       "locales": {
         "ja": {
           "title": "KyoteiMania(ボートレース3連単予想)",
@@ -11164,9 +11164,9 @@
         "github": "lafine1211",
         "display_name": "lafine1211"
       },
-      "version": "0.2.3",
+      "version": "0.3.0",
       "published_at": "2026-12-11T10:16:55+00:00",
-      "updated_at": "2026-12-11T15:29:55+00:00",
+      "updated_at": "2026-12-11T16:45:01+00:00",
       "review": {
         "status": "approved"
       },
@@ -11175,10 +11175,10 @@
       "download": {
         "type": "deb",
         "package": "kyoteimania",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/kyoteimania_0.2.3_arm64.deb",
-        "md5": "532c3e8dc4ffacd9a5e781f0ce9a0805",
-        "sha256": "9dc7a5a62d71a8b0c78ea2b9982430f3c2f4b02902163c9d8a46b5f02818af5d",
-        "size": 729224
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/kyoteimania_0.3.0_arm64.deb",
+        "md5": "621d01e1eed0867d88231d54a8267a24",
+        "sha256": "89e077a23bd317ca47d71734e237e5ba551a9306061b31b39e77a94c25266bbc",
+        "size": 743564
       },
       "depends": "libc6 (>= 2.34), curl, fonts-noto-cjk",
       "permissions": {
