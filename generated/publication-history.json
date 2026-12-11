@@ -50,9 +50,9 @@
     },
     "agentzero": {
       "published_at": "2026-12-11T10:08:55+00:00",
-      "sha256": "d7b589c65e646f61204cf98d676aac873bd65bb10cdaf83d09f82c4d990f329f",
-      "updated_at": "2026-12-11T10:08:55+00:00",
-      "version": "0.1.0"
+      "sha256": "4200d7ffdd1abd1a6953b3d4c68666055160deefb490a35ef878eeb4f9ca8ee6",
+      "updated_at": "2026-12-11T17:02:49+00:00",
+      "version": "0.1.1"
     },
     "ai-wars": {
       "published_at": "2026-11-20T10:56:20+00:00",

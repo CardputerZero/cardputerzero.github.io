@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T00:45:01+08:00",
+  "generated_at": "2026-12-12T01:02:49+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -511,8 +511,8 @@
       "uuid": "3db392b7-9618-515d-88ab-e49d847d00e2",
       "share_code": "AZER",
       "title": "AgentZero",
-      "summary": "Pi coding agent for CardputerZero",
-      "description": "AgentZero is a device-first Pi coding agent for CardputerZero.\r\n\r\nIt starts a bundled Pi session directly on the device and mirrors the same live terminal in a web browser. This lets you work directly on the hardware while keeping a second view available on a PC or phone.\r\n\r\nThe current build is optimized for the CardputerZero display, with a narrow, readable terminal layout and automatic line wrapping.\r\n\r\n**Getting Started**\r\n- Use `/login` to authenticate with your AI provider.\r\n- Use `/model` to select your preferred model.\r\n- Start coding directly from the device.\r\n\r\n**Terminal Navigation**\r\n- Use `FN + PGUP` to scroll up through terminal history.\r\n- Use `FN + PGDN` to scroll down through terminal history.\r\nCardputer only. \r\n**Browser Mirror**\r\nThe browser mirror displays the same live session running on your CardputerZero.\r\n\r\nTo access it:\r\n1. Make sure your computer or phone is connected to the same network as the CardputerZero.\r\n2. Find the device's IP address.\r\n3. Open a browser and enter `http://DEVICE-IP:3000`, replacing `DEVICE-IP` with the CardputerZero's actual IP address.\r\n\r\nThe browser mirror provides a convenient second view of your live terminal while coding on the device.",
+      "summary": "Pi mono coding agent for CardputerZero",
+      "description": "AgentZero is a device-first CardputerZero app built around Pi Mono, an AI coding agent. It runs Pi Mono directly on the device while providing a custom terminal layout optimized for the CardputerZero display and a browser interface for accessing and controlling the same live session.\r\n\r\nThe goal is to preserve Pi Mono's existing functionality as much as possible, with the primary additions being the CardputerZero-specific display layout, device controls, browser access, and basic file transfer support for the device workspace.\r\n\r\n## How to Use\r\n\r\n- On first launch, wait approximately 30–45 seconds for the session to start.\r\n- Use the Cardputer as the primary control surface.\r\n- To log in, run `/login`.\r\n- Use `Fn + Up / Down` to navigate and select options in Pi menus, including provider lists, login options, and other selections.\r\n- The device menu is intentionally compact. You will generally see one option at a time while navigating selections.\r\n- After choosing a provider, enter your API key or use another available sign-in method.\r\n- To select a model, run `/model`.\r\n- Model selection uses the same `Fn + Up / Down` navigation.\r\n- When a chatbot response fills the screen, use `Fn + PgUp / PgDn` to scroll backward and forward through terminal text history.\r\n\r\n## Browser Access\r\n\r\n- AgentZero includes a browser interface that mirrors the same live Pi Mono session running on the CardputerZero.\r\n- Connect your computer or phone to the same network as the device.\r\n- Find the CardputerZero's IP address and enter it in your browser using port `3000`.\r\n- Example: `http://DEVICE-IP:3000`\r\n- The browser provides a larger interface for typing, pasting, interacting with the session, and continuing your coding work.\r\n\r\n## Providers\r\n\r\n- AgentZero uses Pi Mono's standard login flow and provider selection system.\r\n- It is designed to work with the available Pi providers and authentication methods exposed through `/login` and `/model`.\r\n\r\n## Updates\r\n\r\n- AgentZero receives updates through the CardputerZero app store.\r\n- Pi Mono is bundled with AgentZero at a specific tested version and does not automatically update when newer Pi Mono releases become available.\r\n- The standard `pi update` command is not currently supported through the CardputerZero app.\r\n- Future AgentZero releases may incorporate newer Pi Mono versions after testing for compatibility.\r\n\r\n## Important: Use With Care\r\n\r\nAgentZero provides an AI-powered coding environment with access to the device workspace. As with any AI coding agent, responses and proposed changes are not guaranteed to be correct.\r\n\r\n- AI models can make mistakes, misunderstand instructions, or introduce unintended changes.\r\n- Less capable models may be more prone to errors, particularly when modifying important files or system configurations.\r\n- Review proposed changes before allowing them to affect important files.\r\n- Keep backups of important projects and configurations.\r\n- Avoid granting an AI agent permission to modify critical system files unless you understand the potential consequences.\r\n\r\nUse caution when working with important data. You are responsible for reviewing and approving changes made through the coding agent.\r\n\r\n## Development\r\n\r\nAgentZero was developed with the assistance of Pi Mono, the same coding agent that powers the application.\r\n\r\nPi Mono provides the underlying AI coding functionality, while AgentZero adapts it for the CardputerZero with a custom device interface, terminal layout, browser mirror, and hardware-specific controls.\r\n\r\n## Notes\r\n\r\n- Designed for reliable operation directly on the CardputerZero.\r\n- Pi Mono provides the underlying coding-agent functionality; AgentZero adds the device-specific interface and browser controls.\r\n- Device menus are intentionally compact, displaying selections one at a time.\r\n- `Fn + Up / Down` navigates menus and selections.\r\n- `Fn + PgUp / PgDn` scrolls through chatbot responses and terminal history.\r\n\r\n**Project Clarification:** AgentZero is an independent CardputerZero project built around Pi Mono. It is not affiliated with or related to the separate, unrelated Agent Zero project.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -523,9 +523,9 @@
         "display_name": "coreymillia",
         "github": "Coreymillia"
       },
-      "version": "0.1.0",
+      "version": "0.1.1",
       "published_at": "2026-12-11T10:08:55+00:00",
-      "updated_at": "2026-12-11T10:08:55+00:00",
+      "updated_at": "2026-12-11T17:02:49+00:00",
       "review": {
         "status": "approved"
       },
@@ -534,10 +534,10 @@
       "download": {
         "type": "deb",
         "package": "agentzero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/agentzero_0.1.0_arm64.deb",
-        "md5": "433a762a569f183d6cd57c051413b2cc",
-        "sha256": "d7b589c65e646f61204cf98d676aac873bd65bb10cdaf83d09f82c4d990f329f",
-        "size": 74000336
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/agentzero_0.1.1_arm64.deb",
+        "md5": "de9d47dd041e16aa3ccb6a066964880d",
+        "sha256": "4200d7ffdd1abd1a6953b3d4c68666055160deefb490a35ef878eeb4f9ca8ee6",
+        "size": 74002440
       },
       "depends": "",
       "permissions": {
