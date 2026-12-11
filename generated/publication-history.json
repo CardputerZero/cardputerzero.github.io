@@ -1190,9 +1190,9 @@
     },
     "meshcore-companion": {
       "published_at": "2026-12-09T10:02:48+00:00",
-      "sha256": "2ac2753ca6a403e5b8818c9e0661981b7cce20cb8fdc9e8620672204d32ba944",
-      "updated_at": "2026-12-09T19:10:44+00:00",
-      "version": "1.19.0.cardputer.zero.7"
+      "sha256": "a4fac4819f51807081ec67d156a33ef906c54e25165c4af720f097b303c9e31f",
+      "updated_at": "2026-12-11T23:32:58+00:00",
+      "version": "1.19.0.gui0.2.1"
     },
     "meshcore-zero": {
       "published_at": "2026-11-19T11:58:31+00:00",
