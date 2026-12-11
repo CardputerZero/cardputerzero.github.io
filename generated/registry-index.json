@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T11:31:26+08:00",
+  "generated_at": "2026-12-11T11:42:30+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -13016,9 +13016,9 @@
         "github": "T0-M",
         "display_name": "T0-M"
       },
-      "version": "1.4.1",
+      "version": "1.4.2",
       "published_at": "2026-12-01T10:54:06+00:00",
-      "updated_at": "2026-12-01T10:54:06+00:00",
+      "updated_at": "2026-12-11T03:42:30+00:00",
       "review": {
         "status": "approved"
       },
@@ -13027,10 +13027,10 @@
       "download": {
         "type": "deb",
         "package": "nethack-cz",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/nethack-cz_1.4.1_arm64.deb",
-        "md5": "7a949bd75a86211621cd634b1b47f679",
-        "sha256": "91360f1ad58971fc840cc2aaa470c615b1a35894667e6cf59bcda69cb70297a5",
-        "size": 61840
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/nethack-cz_1.4.2_arm64.deb",
+        "md5": "61625cddea979117d3dfcc61f9927b94",
+        "sha256": "23c570177698aabda6203df6c6c989f8df2e73d1626c084aae58c67a63ed3db6",
+        "size": 69086
       },
       "depends": "libc6 (>= 2.34), nethack-console, openssh-client",
       "permissions": {

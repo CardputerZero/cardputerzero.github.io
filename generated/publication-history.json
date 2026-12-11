@@ -1262,9 +1262,9 @@
     },
     "nethack-cz": {
       "published_at": "2026-12-01T10:54:06+00:00",
-      "sha256": "91360f1ad58971fc840cc2aaa470c615b1a35894667e6cf59bcda69cb70297a5",
-      "updated_at": "2026-12-01T10:54:06+00:00",
-      "version": "1.4.1"
+      "sha256": "23c570177698aabda6203df6c6c989f8df2e73d1626c084aae58c67a63ed3db6",
+      "updated_at": "2026-12-11T03:42:30+00:00",
+      "version": "1.4.2"
     },
     "netshares": {
       "published_at": "2026-12-01T05:33:36+00:00",
