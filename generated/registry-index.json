@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T09:44:43+08:00",
+  "generated_at": "2026-12-11T09:59:04+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4795,7 +4795,7 @@
       "share_code": "0OFF",
       "title": "Power Off",
       "summary": "Instant, zero-GUI software shutdown for the M5Stack Cardputer Zero.",
-      "description": "Power off safely from APPLaunch without terminal commands to prevent SD card corruption.",
+      "description": "Power off safely from APPLaunch without terminal commands to prevent SD card corruption. After clicking the tile, wait until the screen goes black and the only light left on is the green one under the escape key. Then it is safe to power off with the red power switch.",
       "locales": {},
       "i18n": {},
       "categories": [
