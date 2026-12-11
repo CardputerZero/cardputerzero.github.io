@@ -1340,9 +1340,9 @@
     },
     "octet": {
       "published_at": "2026-11-13T09:22:59+00:00",
-      "sha256": "f9c2d674af0cc3c5c7cdf2311dfa0fb38497814b38c894c723d6a8c55e4bad96",
-      "updated_at": "2026-12-10T07:26:56+00:00",
-      "version": "7.1"
+      "sha256": "4885c2b6a01e50714632eb03078074fce5588048f0d212913fabafbce5180ebf",
+      "updated_at": "2026-12-11T08:09:01+00:00",
+      "version": "7.2"
     },
     "okou": {
       "published_at": "2026-11-27T09:16:33+00:00",
