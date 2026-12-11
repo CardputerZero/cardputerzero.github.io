@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T19:07:39+08:00",
+  "generated_at": "2026-12-11T19:24:07+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -20296,7 +20296,7 @@
         "status": "approved"
       },
       "license": "MIT",
-      "source_repo": "",
+      "source_repo": "https://github.com/zedward856-spec/zero-net-mon",
       "download": {
         "type": "deb",
         "package": "zero-net-mon",
