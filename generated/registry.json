@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T19:24:07+08:00",
+  "generated_at": "2026-12-11T19:36:14+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1596,7 +1596,7 @@
       "share_code": "BLKL",
       "title": "BlackLight",
       "summary": "Control your CPZ from any browser: store, remote screen, files, chat",
-      "description": "BlackLight turns your phone or PC into a companion for the CardputerZero: it runs in any browser, with nothing to install on the phone or PC. Open BlackLight on the CPZ and scan the QR code.\r\n\r\n- Store: browse the official catalogue with screenshots, categories, search, trending and most installed apps, and install or update with one tap\r\n- Remote screen: see the CPZ screen live, with sharp upscaling, sound from the CPZ speaker and a full replica of the CPZ keyboard (or type on your PC keyboard)\r\n- Chat: URC rooms and private messages in a Discord-style view (installs URC if you don't have it)\r\n- Files: upload and download files to and from the CPZ\r\n- Live logs, Wi-Fi, battery, CPU, memory and power controls\r\n- 9 languages, follows your phone or PC language, light and dark themes\r\n\r\nEverything stays on your local network: the CPZ runs a small Python server (standard library only) as your user, never as root. Installing apps, changing Wi-Fi and power actions ask for your CPZ password through the normal sudo; it is kept in memory for 10 minutes and never saved.\r\n\r\nDesigned and tested by rwr0n1n on real hardware, built with the help of AI coding tools. Free and open source (MIT).",
+      "description": "Control your CPZ from any browser: store, remote screen, terminal, files, chat\r\n\r\nBlackLight turns your phone or PC into a companion for the CardputerZero: it runs in any browser, with nothing to install on the phone or PC. Open BlackLight on the CPZ and scan the QR code, or type its short code on a PC.\r\n\r\n- Store: browse the official catalogue with screenshots, categories, search, trending and most installed apps, and install or update with one tap. You can also install a .deb file from your phone or PC, and BlackLight warns you before installing an app that needs a camera the CPZ doesn't have\r\n- Remote screen: see the CPZ screen live (about 25 fps measured on home Wi-Fi in a worst-case test), with sharp upscaling, sound from the CPZ speaker, a full replica of the CPZ keyboard (or type on your PC keyboard), \"Paste text\" to type text or code from your phone straight onto the CPZ, plus screenshots and video recording that you can save on your phone or PC, on the CPZ, or both\r\n- Terminal: a real shell on the CPZ from your phone or PC, like SSH, with copyable output and the keys phones lack (Esc, Tab, Ctrl, arrows). Off by default\r\n- Chat: URC rooms and private messages in a Discord-style view, with /msg, /r, /profile and /clear (installs URC if you don't have it)\r\n- Files: upload and download files to and from the CPZ\r\n- ESP32: plug a Cardputer ADV or another ESP32 into the CPZ over USB and flash it from your phone. Browse the Launcher Hub firmware catalogue, back up and restore the flash, or send firmware to the ADV's SD card over Wi-Fi through the Launcher WebUI (needs esptool on the CPZ)\r\n- Live logs, Wi-Fi, battery, CPU, memory and power controls\r\n- 9 languages, follows your phone or PC language, light and dark themes\r\n\r\nEverything stays on your local network: the CPZ runs a small Python server (standard library only) as your user, never as root. Installing apps, changing Wi-Fi and power actions ask for your CPZ password through the normal sudo; it is kept in memory for 10 minutes and never saved. The terminal gives full access to the CPZ as your user, so it stays off until you turn it on in More > Terminal.\r\n\r\nWHAT'S NEW\r\n\r\n0.7.1\r\n- New: short pairing code. Connecting a PC or another phone no longer means typing the long access code: run blacklight-url (or look at the BlackLight screen on the CPZ) and type the short code, like ABCD-EFGH. It works once and expires after 10 minutes\r\n\r\n0.7.0\r\n- New: ESP32 tab. Flash an ESP32 plugged into the CPZ from your phone: it detects the chip, lists the Launcher Hub firmware catalogue (newest version first), downloads only when you ask, flashes with live progress, and can back up and restore the ESP32 flash. On a Cardputer ADV running the Launcher it can also send firmware to the SD card over Wi-Fi through the Launcher WebUI. Needs esptool (sudo apt install esptool). Firmware catalogue from Launcher Hub; method follows Launcher ESP Flasher by bmorcelli\r\n- Fix: the pairing screen showed the old command name, it is blacklight-url. Thanks to NekoSosu\r\n- Changed: the firmware catalogue leaves the RAM after 5 minutes without use\r\n\r\n0.6.0\r\n- New: install a .deb from your phone or PC (Installed tab > Install .deb). BlackLight checks the file, shows its name, version and author, and asks you to confirm. Only install files you trust\r\n- New: record the CPZ screen as a video (Screen tab > Record), with the CPZ sound if it is on. Screenshots and recordings can be saved on this device, on the CPZ, or both\r\n- New: installing an app that needs a camera on a CPZ without one now warns you first\r\n\r\n0.5.4\r\n- Security: too many wrong pairing tokens block that address for 2 minutes, and requests coming from other websites are refused\r\n\r\n0.5.3\r\n- New: Terminal (More > Terminal). A real shell on the CPZ with copy/select/paste, a key row for Esc, Tab, Ctrl and arrows, adjustable text size, and sessions that survive your phone going to sleep. Off by default and asks before enabling\r\n- New: Paste text (Screen tab). Paste text or code on your phone and BlackLight types it on the CPZ, at a speed you choose\r\n- Chat: commands now work. /help opens a help popup (also the \"/\" button), with suggestions as you type. /r replies to the last private message, /clear clears the room on your screen, and unknown commands are no longer sent to the room\r\n- Chat on phones: online count on each room and a button to change your nick\r\n- Fix: the service now stops within seconds, so shutting down or restarting the CPZ is no longer held up by BlackLight\r\n- Fix: \"signal\" on the Home Wi-Fi card was not translated. Thanks to pretired for reporting it\r\n\r\n0.5.2\r\n- Fix: installing or updating apps while another package operation is running no longer fails with \"Unable to acquire the dpkg frontend lock\". BlackLight waits for the lock and then continues. Thanks to zealicio for reporting it\r\n- New: a \"black box\" records what BlackLight was doing, plus battery voltage and power flags every 10 seconds, so if the CPZ ever restarts unexpectedly the problem report can explain what happened. Thanks to DerkReckel for reporting the reboot\r\n- Problem reports now include the analysis of the previous stop and the black box tail\r\n- Fix: a slow phone connection can no longer stall the other connected devices\r\n\r\n0.5.1\r\n- New: \"Report a problem\" on the Device page builds a GitHub issue with a short anonymised system report, and the Device page checks the package system and offers a Repair button after an interrupted install\r\n- Security: the Wi-Fi password no longer travels on the command line, so it can't end up in the system log\r\n\r\nDesigned and tested by rwr0n1n on real hardware, built with the help of AI coding tools. Free and open source (MIT).",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -1607,9 +1607,9 @@
         "display_name": "rwr0n1n",
         "github": "rwr0N1N"
       },
-      "version": "0.6.0-2",
+      "version": "0.7.1-1",
       "published_at": "2026-12-01T10:24:35+00:00",
-      "updated_at": "2026-12-06T23:34:39+00:00",
+      "updated_at": "2026-12-11T11:36:14+00:00",
       "review": {
         "status": "approved"
       },
@@ -1618,10 +1618,10 @@
       "download": {
         "type": "deb",
         "package": "blacklight",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/blacklight_0.6.0-2_arm64.deb",
-        "md5": "50b9d6eea3beb6a21042e7cd7ac957f7",
-        "sha256": "91671b9710f4c42ad531f59b1ff983b13d1386397c617d7c76b43bfbd840c21a",
-        "size": 361372
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/blacklight_0.7.1-1_arm64.deb",
+        "md5": "587522578c6afc15cecc3cb998c7bf02",
+        "sha256": "353eac84e555302d502c6149fa3750685d7a2e79adb09fde119d6c39aeba76b0",
+        "size": 385692
       },
       "depends": "python3 (>= 3.11), python3-pil, systemd",
       "permissions": {
