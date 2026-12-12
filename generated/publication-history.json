@@ -2024,9 +2024,9 @@
     },
     "zero-net-mon": {
       "published_at": "2026-11-27T10:22:26+00:00",
-      "sha256": "c4f3cde6e37f1617b24b6af67cf7f1cbba5911eafe5664ccae285673af410fca",
-      "updated_at": "2026-12-11T00:35:32+00:00",
-      "version": "0.1.14"
+      "sha256": "9f8db2aa259366f8e5ecc0b02187bc664aaa3e105bbf0d30ca11f438381d5875",
+      "updated_at": "2026-12-12T11:54:02+00:00",
+      "version": "0.1.15"
     },
     "zero-news": {
       "published_at": "2026-11-13T09:22:59+00:00",
