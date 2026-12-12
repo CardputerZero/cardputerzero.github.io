@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T07:31:55+08:00",
+  "generated_at": "2026-12-13T07:55:14+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4855,7 +4855,7 @@
       "share_code": "0OFF",
       "title": "Power Off",
       "summary": "Instant, zero-GUI software shutdown for the M5Stack Cardputer Zero.",
-      "description": "Power off safely from APPLaunch without terminal commands to prevent SD card corruption. After clicking the tile, wait until the screen goes black and the only light left on is the green one under the escape key. Then it is safe to power off with the red power switch.",
+      "description": "Power off safely from APPLaunch without terminal commands to prevent SD card corruption. After clicking the tile, wait until the screen goes black and the only light left on is the green one under the Escape key (and usb-c2 if charging). Then it is safe to power off with the red power switch. NOTE: At this moment, CP0-Off is not compatible with \"therezor\"\r\nCardPuterZeroOS (Gh0stOS).",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -4865,9 +4865,9 @@
         "display_name": "Hyp0t3nu53",
         "github": "Hyp0t3nu53"
       },
-      "version": "1.2.1",
+      "version": "1.2.3",
       "published_at": "2026-12-09T11:47:03+00:00",
-      "updated_at": "2026-12-11T01:44:43+00:00",
+      "updated_at": "2026-12-12T23:55:14+00:00",
       "review": {
         "status": "approved"
       },
@@ -4876,12 +4876,12 @@
       "download": {
         "type": "deb",
         "package": "cp0-off",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-off_1.2.1_all.deb",
-        "md5": "a97c59cef5e26fa0ceb17c69786e39ad",
-        "sha256": "8d95ddb233ddd1271b59ce07f0da5e312fb354018d1a321d724542ce60901959",
-        "size": 8660
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-off_1.2.3_all.deb",
+        "md5": "5404b225672a898ac6b524d2ac8b21c5",
+        "sha256": "1146a3045257b9327c9f0813974f009067d1dc1c28dd6534c64cc4a749bae93e",
+        "size": 9438
       },
-      "depends": "",
+      "depends": "sudo, systemd",
       "permissions": {
         "additional_hardware": false,
         "background_service": false,
