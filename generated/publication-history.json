@@ -194,9 +194,9 @@
     },
     "cardbili": {
       "published_at": "2026-11-15T16:41:20+00:00",
-      "sha256": "9a9bb15551ffa76edadb275fef1d973a3f679763b456a69b8586510f3a1c1598",
-      "updated_at": "2026-12-08T04:38:29+00:00",
-      "version": "0.3.0"
+      "sha256": "1b55db5ab0218ad22af2f8d4ca1f67c2077321459e829aabaa63200635e8c2ae",
+      "updated_at": "2026-12-12T14:42:00+00:00",
+      "version": "0.3.1"
     },
     "cardbmx": {
       "published_at": "2026-12-08T12:56:42+00:00",
