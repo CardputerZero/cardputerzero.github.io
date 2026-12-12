@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T07:32:58+08:00",
+  "generated_at": "2026-12-12T09:40:04+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1807,9 +1807,9 @@
         "github": "oumike",
         "display_name": "oumike"
       },
-      "version": "7.0.1",
+      "version": "7.0.2",
       "published_at": "2026-11-19T09:58:01+00:00",
-      "updated_at": "2026-12-11T02:28:21+00:00",
+      "updated_at": "2026-12-12T01:40:04+00:00",
       "review": {
         "status": "approved"
       },
@@ -1818,10 +1818,10 @@
       "download": {
         "type": "deb",
         "package": "camillia",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/camillia_7.0.1_arm64.deb",
-        "md5": "d71346b3a568847dfaab333e1c0c687c",
-        "sha256": "4e3dcb3fa4451b00b34a8767c3f64732e410ff4449f0a457075cf354cc6ca581",
-        "size": 40428316
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/camillia_7.0.2_arm64.deb",
+        "md5": "3bf99ae85597501627c7b27613408995",
+        "sha256": "ea3c9bf30570ddac3eceef42b06d6e7d989629c2e0d7657c84f6a3da27736c4d",
+        "size": 40427006
       },
       "depends": "libatkmm-1.6-1v5 (>= 2.28.4), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libcairomm-1.0-1v5 (>= 1.14.5), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.70.0), libglibmm-2.4-1t64 (>= 2.66.8), libgtk-3-0t64 (>= 3.9.10), libgtkmm-3.0-1t64 (>= 3.24.10), libpangomm-1.4-1v5 (>= 2.46.4), libsigc++-2.0-0v5 (>= 2.8.0), libstdc++6 (>= 12)",
       "permissions": {
