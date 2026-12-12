@@ -4,6 +4,8 @@ const REGISTRY_URL = "generated/registry.json";
 const DEFAULT_PAGE_SIZE = 12;
 const PAGE_SIZE_OPTIONS = [12, 24, 48];
 const PAGE_SIZE_STORAGE_KEY = "cz_apps_page_size";
+// Ordered package names make the featured selection easy to maintain. Missing apps are skipped.
+const FEATURED_PACKAGES = ["0freedoom", "2048", "cardenza-zero", "cardputer-zero-radio", "asciicam", "cardterm"];
 const APP_CATEGORIES = [
   "System Tools", "Development", "Hardware & IoT", "Security", "Radio & Comms",
   "AI", "Creative & Office", "Media", "Games", "Emulators", "Education", "Lifestyle", "Other"
@@ -260,13 +262,15 @@ function render() {
   } else if (route.name === "registry") {
     location.replace("#/");
     return;
+  } else if (route.name === "featured") {
+    renderFeatured();
   } else if (route.name === "apps") {
     renderAppsPage();
   } else {
     renderHome();
   }
 
-  if (!["home", "apps", "detail", "share", "documents", "support", "support-editor"].includes(route.name)) {
+  if (!["home", "featured", "apps", "detail", "share", "documents", "support", "support-editor"].includes(route.name)) {
     appRoot.insertAdjacentHTML("afterbegin", renderWipBanner());
   }
   nav.classList.remove("open");
@@ -289,6 +293,7 @@ function parseRoute() {
   const parts = path.split("/").filter(Boolean);
   if (parts[0] === "support-editor") return { name: "support-editor" };
   if (parts[0] === "support") return { name: "support", topic: parts[1] || "", trail: parts[2] || "", invalid: parts.length > 3 };
+  if (parts[0] === "featured") return { name: "featured" };
   if (parts[0] === "apps" && parts[1]) return { name: "detail", id: parts[1] };
   if (parts[0] === "apps") return { name: "apps" };
   if (parts[0] === "s" && parts[1]) return { name: "share", code: parts[1] };
@@ -308,6 +313,21 @@ function updateNav(routeName) {
     if (active) item.setAttribute("aria-current", "page");
     else item.removeAttribute("aria-current");
   });
+}
+
+function renderFeatured() {
+  const appsByPackage = new Map(state.apps.map((app) => [app.download?.package, app]));
+  const featured = FEATURED_PACKAGES.map((name) => appsByPackage.get(name)).filter(Boolean);
+  appRoot.innerHTML = `
+    <section class="route-panel featured-page">
+      <div class="section-head"><div>
+        <h1>${t("featured.title")}</h1>
+        <p class="lead">${t("featured.lead")}</p>
+      </div></div>
+      ${featured.length ? `<div class="app-grid">${featured.map((app) => renderAppCard(app)).join("")}</div>` : `<div class="empty">${t("featured.empty")}</div>`}
+      <div><a class="button secondary" href="#/apps">${t("featured.browse")}</a></div>
+    </section>
+  `;
 }
 
 function renderHome() {
