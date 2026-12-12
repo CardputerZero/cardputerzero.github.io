@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T23:49:03+08:00",
+  "generated_at": "2026-12-13T02:25:39+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4629,19 +4629,19 @@
       "share_code": "IRMS",
       "title": "IR Master",
       "summary": "Native IR universal remote with smart pairing, key-ID match & learn",
-      "description": "IR Master turns your M5Stack CardputerZero into a fast, native infrared remote and learner (320x170 RGB565 directly on /dev/fb0, zero browser or background daemon).\n\nDerived from RealOuO/czirremote (Apache-2.0), redesigned around small-screen physical-keyboard ergonomics:\n\n- 2x2 Scene Dashboard: instant access to My Remotes, Smart Pairing, Key-ID Match, and IR Learning via keys 4-7.\n- Smart Pairing (No Original Remote): manual tap-to-emit pacing with undo, followed by automatic multi-key bucket pruning (OK / Menu / Volume) to lock the exact code set across 13 appliance categories.\n- Key-ID Match (Have Original Remote): press your original power button once to scan local cache, fall back to top-5 brands / manual brand / learning without re-capturing, and narrow multi-set groups with a second distinguishing key.\n- Raw IR Learning & Single-Key Override: lossless LIRC MODE2 capture and direct PULSE playback. Learn a full remote by category, record a standalone one-tap shortcut key, or override any individual misbehaving key on an online remote.\n- Unified My Remotes: dynamic category tabs, code-ID badges, duplicate-save guard, quick room-prefix renaming, and one-tap shortcut firing.\n- Keyboard-First Ergonomics: instant pinyin-initial search on both category and brand screens; split-hand 3x3 remote layout (F/X/Z/C cursor + U/B/H/K/J direct D-pad + category-adaptive footers).\n\nNetwork & Notes: Connects to third-party IRDB endpoints only when pairing (no personal data uploaded; availability depends on upstream service, while cached/learned remotes work offline permanently). Stateful AC coverage varies by brand and runs checksum scripts in a restricted local sandbox. No code tables are bundled or redistributed.",
+      "description": "Control your TV, air conditioner, projector and other infrared appliances with the built-in IR hardware on CardputerZero. IR Master runs as a native 320×170 app.\n\nPair without the original remote by testing one command at a time. If several code sets match, switch candidates and confirm a working key before saving. With the original remote, you can identify a matching code set or learn the buttons directly.\n\nPress R on a standard online remote to record a replacement for one key, preview it or restore the original. On a learned remote, R resumes at the first missing key. You can also save a single button as a shortcut.\n\nIn 1.0.1, favorites keep a separate offline copy of the code set. More than 24 favorites are supported. AC commands go out in the order entered. The display reports transmission status. Check the appliance for its actual state.\n\nNetwork access is used for connectivity checks and third-party code lookups, including missing local data. Saved code sets and learned waveforms work offline. Code sets are fetched on demand and are not bundled. AC compatibility varies by model.\n\nBased on RealOuO/czirremote by @RealOuO (Apache-2.0).",
       "locales": {
         "zh-CN": {
           "title": "红外大师",
           "summary": "CardputerZero 原生全能红外遥控：智能配对、按键识码、录单键/整套与单键补录",
-          "description": "IR Master（红外大师）是一款面向 M5Stack CardputerZero 的原生全能红外遥控应用，直写 /dev/fb0（320×170 RGB565），无浏览器与后台常驻。\n\n本项目基于开源项目 RealOuO/czirremote（Apache-2.0）深度二次开发与重构，针对小屏无触屏与物理键盘握持习惯全新打造：\n\n- 2×2 场景主界面：4 我的遥控器 / 5 智能配对 / 6 按键识码 / 7 红外学习 / 8 全类目，一键直达\n- 智能配对（无原遥控器）：手动点按试码，按一下发一次、支持上一步撤回；电源试通后自动挑出确认/菜单/音量等区分键逐轮精筛，覆盖 13 大品类\n- 按键识码（有原遥控器）：按一下原遥控器电源键秒扫缓存，未命中保留波形支持热门前 5 / 指定品牌 / 转学习，命中多套组自动二轮区分键精准锁定\n- 红外学习与单键补录：LIRC MODE2 原样采集 + PULSE 原样回放；支持随手录单个键（存快捷单键一键直发 / 补录替换在线遥控器失灵键）与整套克隆\n- 我的遥控器统一管理：动态类目 Tab、码库编号辨识、同品牌防重复确认、房间前缀快捷改名\n- 双手分区遥控与免切换搜索：类目页顶部搜索栏 + 品牌页免 TAB 简拼直筛；左手 FXZC 移光标、右手 U/B/H/K/J 直发十字键，按品类自适应底栏\n\n联网与说明：仅配对时联网拉码表，不上传个人数据；在线码库依赖第三方服务不保证长期可用，已缓存及自学遥控器离线永久可用。空调状态型覆盖因品牌协议而异，校验脚本在本机受限环境运行。本软件不内置、不分发任何码库数据。"
+          "description": "用 CardputerZero 自带的红外收发器控制电视、空调、投影仪等家电。IR Master 直接在 320×170 屏幕上运行。\n\n没有原遥控器时，按 5 逐个试发，根据电器反应筛选码表。多个方案无法区分时，可以换键、换方案，确认有响应再保存。有原遥控器时，可用电源键识别码表，也可直接逐键学习。\n\n普通在线遥控器按 R 可补录失灵的按键，支持试发和还原。自学遥控器按 R 从首个缺键继续。常用按钮也可以单独存为快捷键。\n\n1.0.1 为收藏的码表保留独立离线副本，收藏超过 24 个不再挤掉旧记录。空调按输入顺序发码，面板区分目标、已发和失败。实际状态以电器为准。\n\n应用会联网检查连接、查询第三方码库或补取缺失的码表。已保存的码表和自学波形可离线使用。应用不内置第三方码表，空调兼容性因型号而异。\n\n基于 @RealOuO 的 RealOuO/czirremote 开发，遵循 Apache-2.0 许可。"
         }
       },
       "i18n": {
         "zh-CN": {
           "title": "红外大师",
           "summary": "CardputerZero 原生全能红外遥控：智能配对、按键识码、录单键/整套与单键补录",
-          "description": "IR Master（红外大师）是一款面向 M5Stack CardputerZero 的原生全能红外遥控应用，直写 /dev/fb0（320×170 RGB565），无浏览器与后台常驻。\n\n本项目基于开源项目 RealOuO/czirremote（Apache-2.0）深度二次开发与重构，针对小屏无触屏与物理键盘握持习惯全新打造：\n\n- 2×2 场景主界面：4 我的遥控器 / 5 智能配对 / 6 按键识码 / 7 红外学习 / 8 全类目，一键直达\n- 智能配对（无原遥控器）：手动点按试码，按一下发一次、支持上一步撤回；电源试通后自动挑出确认/菜单/音量等区分键逐轮精筛，覆盖 13 大品类\n- 按键识码（有原遥控器）：按一下原遥控器电源键秒扫缓存，未命中保留波形支持热门前 5 / 指定品牌 / 转学习，命中多套组自动二轮区分键精准锁定\n- 红外学习与单键补录：LIRC MODE2 原样采集 + PULSE 原样回放；支持随手录单个键（存快捷单键一键直发 / 补录替换在线遥控器失灵键）与整套克隆\n- 我的遥控器统一管理：动态类目 Tab、码库编号辨识、同品牌防重复确认、房间前缀快捷改名\n- 双手分区遥控与免切换搜索：类目页顶部搜索栏 + 品牌页免 TAB 简拼直筛；左手 FXZC 移光标、右手 U/B/H/K/J 直发十字键，按品类自适应底栏\n\n联网与说明：仅配对时联网拉码表，不上传个人数据；在线码库依赖第三方服务不保证长期可用，已缓存及自学遥控器离线永久可用。空调状态型覆盖因品牌协议而异，校验脚本在本机受限环境运行。本软件不内置、不分发任何码库数据。"
+          "description": "用 CardputerZero 自带的红外收发器控制电视、空调、投影仪等家电。IR Master 直接在 320×170 屏幕上运行。\n\n没有原遥控器时，按 5 逐个试发，根据电器反应筛选码表。多个方案无法区分时，可以换键、换方案，确认有响应再保存。有原遥控器时，可用电源键识别码表，也可直接逐键学习。\n\n普通在线遥控器按 R 可补录失灵的按键，支持试发和还原。自学遥控器按 R 从首个缺键继续。常用按钮也可以单独存为快捷键。\n\n1.0.1 为收藏的码表保留独立离线副本，收藏超过 24 个不再挤掉旧记录。空调按输入顺序发码，面板区分目标、已发和失败。实际状态以电器为准。\n\n应用会联网检查连接、查询第三方码库或补取缺失的码表。已保存的码表和自学波形可离线使用。应用不内置第三方码表，空调兼容性因型号而异。\n\n基于 @RealOuO 的 RealOuO/czirremote 开发，遵循 Apache-2.0 许可。"
         }
       },
       "categories": [
@@ -4652,9 +4652,9 @@
         "github": "wl4s5n",
         "display_name": "wl4s5n"
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "published_at": "2026-12-08T11:42:43+00:00",
-      "updated_at": "2026-12-08T11:42:43+00:00",
+      "updated_at": "2026-12-12T18:25:39+00:00",
       "review": {
         "status": "approved"
       },
@@ -4663,10 +4663,10 @@
       "download": {
         "type": "deb",
         "package": "cp0-ir-master",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-ir-master_1.0.0_arm64.deb",
-        "md5": "cdca2a47965ae48330857e7b7ed1be08",
-        "sha256": "79d19352322f05d6f5bdadff82f9f24b05f1386869a5b99d56795b9234373016",
-        "size": 83416
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-ir-master_1.0.1_arm64.deb",
+        "md5": "62c607749e1a10b3b01627b2db618384",
+        "sha256": "e631eaf3a4635cb49efa840ba76535f68bda314822e77b3ee78a1e3b0ffa7c8a",
+        "size": 106580
       },
       "depends": "python3 (>= 3.11), python3-pil, python3-numpy, fonts-noto-cjk, v4l-utils, openssl, luajit",
       "permissions": {
@@ -4686,7 +4686,8 @@
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/02-my-remotes.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/03-pairing.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/04-remote.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/05-quick-learn.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/05-quick-learn.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/06-override.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/icon.png",
@@ -4695,7 +4696,8 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/02-my-remotes.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/03-pairing.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/04-remote.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/05-quick-learn.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/05-quick-learn.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/06-override.png"
       ]
     },
     {
