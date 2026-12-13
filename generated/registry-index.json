@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T21:09:53+08:00",
+  "generated_at": "2026-12-13T23:06:23+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -15551,16 +15551,16 @@
         }
       },
       "categories": [
-        "Security",
-        "Radio & Comms"
+        "Radio & Comms",
+        "Security"
       ],
       "author": {
         "github": "valleytechsolutions",
         "display_name": "Valleytech Solutions"
       },
-      "version": "1.5.2",
+      "version": "1.5.3",
       "published_at": "2026-11-23T11:15:13+00:00",
-      "updated_at": "2026-12-11T06:52:37+00:00",
+      "updated_at": "2026-12-13T15:06:23+00:00",
       "review": {
         "status": "approved"
       },
@@ -15569,41 +15569,41 @@
       "download": {
         "type": "deb",
         "package": "quartermaster",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/quartermaster_1.5.2_all.deb",
-        "md5": "a40a13483f72b0680b75622b723b6156",
-        "sha256": "59c4059802ed1b200f742d4d2ca4df0d32a0f0e5e9c96d2f6ec5210fbc744d9a",
-        "size": 3424696
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/quartermaster_1.5.3_all.deb",
+        "md5": "fb334762f36586f30cbff584a7c4c7e4",
+        "sha256": "a5d1234d1bdd7cec5ea89071e3ec78862c455cd3078530fd08ceed5fee961d75",
+        "size": 3455540
       },
       "depends": "python3 (>= 3.9), python3-pil, python3-numpy, python3-serial, python3-dbus, iw, iproute2, ca-certificates, network-manager, bluez, alsa-utils, rtl-sdr, python3-spidev, python3-smbus | python3-smbus2, python3-libgpiod, python3-cryptography, usb-modeswitch, firmware-realtek | gh0st-wifi, firmware-mediatek | gh0st-wifi, firmware-atheros | gh0st-wifi",
       "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
         "additional_hardware": true,
         "background_service": true,
-        "camera": false,
-        "external_display": false,
-        "imu": false,
-        "microphone": false,
-        "network": true
+        "external_display": false
       },
       "risk_flags": [],
       "assets": {
-        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/quartermaster_icon.png",
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/icon.png",
         "screenshots": [
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-0.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-1.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-2.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-3.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-4.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-5.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/wardrive-mesh.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/hardware-mesh.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/nodes.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/logs-mesh.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/recon.png"
         ]
       },
-      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/quartermaster_icon.png",
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-0.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-1.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-2.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-3.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-4.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/screenshot-5.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/wardrive-mesh.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/hardware-mesh.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/nodes.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/logs-mesh.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/recon.png"
       ]
     },
     {
