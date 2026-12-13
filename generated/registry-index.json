@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T03:17:58+08:00",
+  "generated_at": "2026-12-14T05:29:00+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -14223,9 +14223,9 @@
         "github": "pfefferle",
         "display_name": "Matthias Pfefferle"
       },
-      "version": "0.1.2",
+      "version": "0.1.3",
       "published_at": "2026-12-02T08:58:01+00:00",
-      "updated_at": "2026-12-09T17:16:13+00:00",
+      "updated_at": "2026-12-13T21:29:00+00:00",
       "review": {
         "status": "approved"
       },
@@ -14234,10 +14234,10 @@
       "download": {
         "type": "deb",
         "package": "pfadfinder",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pfadfinder_0.1.2_all.deb",
-        "md5": "86ba3375bf0f3ff41104d690fa233b0a",
-        "sha256": "8450504075dbc87b0b012c9c3bfea1448af3990b1216616e78f0b3bda2eb5335",
-        "size": 1896464
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pfadfinder_0.1.3_all.deb",
+        "md5": "f529cd0b514e29667fbcff1b1dc3ee59",
+        "sha256": "a368d22723806f433b631064c9fdd376b9b65f725ed4afc47f215cabafa87d50",
+        "size": 1903716
       },
       "depends": "python3 (>= 3.11), python3-pil, python3-numpy, python3-requests, bluez, gpsd, iw, fonts-dejavu-core, rtl-sdr, python3-serial, python3-pycryptodome, python3-yaml, python3-pubsub",
       "permissions": {
