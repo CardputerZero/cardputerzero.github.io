@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T01:59:20+08:00",
+  "generated_at": "2026-12-14T02:06:09+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -11166,9 +11166,9 @@
         "github": "lafine1211",
         "display_name": "lafine1211"
       },
-      "version": "0.7.0",
+      "version": "0.7.1",
       "published_at": "2026-12-11T10:16:55+00:00",
-      "updated_at": "2026-12-13T17:59:20+00:00",
+      "updated_at": "2026-12-13T18:06:09+00:00",
       "review": {
         "status": "approved"
       },
@@ -11177,10 +11177,10 @@
       "download": {
         "type": "deb",
         "package": "kyoteimania",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/kyoteimania_0.7.0_arm64.deb",
-        "md5": "292c46cfdc1fb3686d9e921834c9c278",
-        "sha256": "51377fbd7afce5a9cd1feaea87c9e7f21ac21523c4ea148727a18fb06e6912cd",
-        "size": 794836
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/kyoteimania_0.7.1_arm64.deb",
+        "md5": "4d1d00ad94c3709a63af61e9a60f0ca8",
+        "sha256": "a9dc0ef54f2f1a7203308dff81de2fbc4e7e81ede7fd6a921d4532a8877994a2",
+        "size": 795460
       },
       "depends": "libc6 (>= 2.34), curl, fonts-noto-cjk",
       "permissions": {
