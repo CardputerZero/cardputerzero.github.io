@@ -1076,9 +1076,9 @@
     },
     "kyoteimania": {
       "published_at": "2026-12-11T10:16:55+00:00",
-      "sha256": "c855c4ed590cfb77aade2bdd2adaea554430ae388f1adb7991d2734aa5825f05",
-      "updated_at": "2026-12-13T07:25:52+00:00",
-      "version": "0.4.0"
+      "sha256": "4663a70474ab5bbaa4e5b3bb2fe09cd7833cf8f5ff7eb7a59cae5ccc721dfbad",
+      "updated_at": "2026-12-13T11:09:37+00:00",
+      "version": "0.5.0"
     },
     "lan-proxy": {
       "published_at": "2026-11-19T12:49:28+00:00",
