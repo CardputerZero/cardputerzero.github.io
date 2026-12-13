@@ -1382,9 +1382,9 @@
     },
     "optic-cardputerzero": {
       "published_at": "2026-11-26T11:21:44+00:00",
-      "sha256": "c2e85bed37cb3789aa353abf8e70da1f7563bac31ea0a091a98977aa461182f8",
-      "updated_at": "2026-11-28T02:27:07+00:00",
-      "version": "2.1.17"
+      "sha256": "e1417a9dcc65e6e7aae19d4ecffa009c01256775b01e2facb76b67985d1190d2",
+      "updated_at": "2026-12-13T04:00:20+00:00",
+      "version": "2.1.22"
     },
     "otrzero": {
       "published_at": "2026-12-09T12:07:09+00:00",
