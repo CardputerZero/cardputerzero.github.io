@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T19:08:14+08:00",
+  "generated_at": "2026-12-14T19:12:06+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -23614,7 +23614,7 @@
       "share_code": "ZSND",
       "title": "ZeroSend",
       "summary": "ZeroSend: share files and text with LocalSend apps nearby (unofficial client)",
-      "description": "ZeroSend is a file sharing app for the CardputerZero that speaks the open LocalSend protocol, so it works with the free LocalSend app on Android, iOS, Windows, macOS and Linux. No cloud, no account: files go straight over your Wi-Fi, encrypted (HTTPS).\n\n**Receive**\n- Open ZeroSend and it shows up in LocalSend on your phone or computer under the Cardputer's name.\n- When someone sends files, ZeroSend shows who is sending, the file names and sizes; Y accepts, N declines. Or set it to accept everything.\n- Files and folders are saved to ~/Downloads, with progress and speed on screen.\n- Text messages from LocalSend pop up on the screen; S saves one as a file.\n\n**Send**\n- Nearby devices running LocalSend appear in the list. Pick one, then send files and folders (Space marks several) or type a text message.\n- A adds a device by IP address or name, for networks without multicast, such as Tailscale. Added devices are remembered.\n\n**Setup** (S): the name other devices see, ask first or accept all, address and certificate fingerprint.\n\nZeroSend only runs while it is open: close it and nothing listens on the network.\n\nKeys: F/X move, Enter send/open, Space mark, Y send marked, A add IP, R rescan, S setup, Esc back.\n\nUnofficial: ZeroSend is an independent implementation of the LocalSend protocol and is not affiliated with or endorsed by the LocalSend project.",
+      "description": "ZeroSend is a file sharing app for the CardputerZero that speaks the open LocalSend protocol, so it works with the free LocalSend app on Android, iOS, Windows, macOS and Linux. No cloud, no account: files go straight over your Wi-Fi, encrypted (HTTPS).\n\n**Receive**\n- Open ZeroSend and it shows up in LocalSend on your phone or computer under the Cardputer's name.\n- When someone sends files, ZeroSend shows who is sending, the file names and sizes; 7 accepts, 5 declines. Or set it to accept everything.\n- Files and folders are saved to ~/Downloads, with progress and speed on screen.\n- Text messages from LocalSend pop up on the screen; 6 saves one as a file.\n\n**Send**\n- Nearby devices running LocalSend appear in the list. Pick one, then send files and folders (5 marks several) or type a text message.\n- Add IP (7) adds a device by IP address or name, for networks without multicast, such as Tailscale. Added devices are remembered.\n\n**Setup** (8): the name other devices see, ask first or accept all, address and certificate fingerprint.\n\nZeroSend only runs while it is open: close it and nothing listens on the network.\n\nKeys: each action is labelled at the bottom of the screen, right above the number key (5 to 8) that runs it, as in Gh0st OS. 4 or Esc goes back, F/X move, Enter sends or opens. The letter keys still work: R rescan, A add IP, S setup, Space mark, Y send or accept, N decline.\n\nUnofficial: ZeroSend is an independent implementation of the LocalSend protocol and is not affiliated with or endorsed by the LocalSend project.",
       "locales": {
         "zh-CN": {
           "title": "ZeroSend",
@@ -23634,9 +23634,9 @@
         "github": "InstantComet",
         "display_name": "InstantComet"
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "published_at": "2026-11-19T13:05:01+00:00",
-      "updated_at": "2026-11-19T13:05:01+00:00",
+      "updated_at": "2026-12-14T11:12:06+00:00",
       "review": {
         "status": "approved"
       },
@@ -23645,10 +23645,10 @@
       "download": {
         "type": "deb",
         "package": "zerosend",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerosend_1.0.0_all.deb",
-        "md5": "060b70a351169671fb9f7b548be46d8a",
-        "sha256": "4216fb43fcbfd12d6eb54c107f15b61e313f073dd1d0789ff54c25e8c2e55ccb",
-        "size": 30816
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerosend_1.1.0_all.deb",
+        "md5": "8fb6749e6cac9fdfb116b9fe3c3dea6b",
+        "sha256": "41cd85187ed7c5cbf55ba912a2f272f1c2aaf409f728c393e8c2c571ca99a9a9",
+        "size": 32104
       },
       "depends": "python3 (>= 3.11), python3-pil (>= 9.4), python3-cryptography, iproute2, fonts-dejavu-core",
       "permissions": {

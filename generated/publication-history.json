@@ -2324,9 +2324,9 @@
     },
     "zerosend": {
       "published_at": "2026-11-19T13:05:01+00:00",
-      "sha256": "4216fb43fcbfd12d6eb54c107f15b61e313f073dd1d0789ff54c25e8c2e55ccb",
-      "updated_at": "2026-11-19T13:05:01+00:00",
-      "version": "1.0.0"
+      "sha256": "41cd85187ed7c5cbf55ba912a2f272f1c2aaf409f728c393e8c2c571ca99a9a9",
+      "updated_at": "2026-12-14T11:12:06+00:00",
+      "version": "1.1.0"
     },
     "zerosky": {
       "published_at": "2026-11-02T10:11:44+00:00",
