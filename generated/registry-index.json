@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T17:30:00+08:00",
+  "generated_at": "2026-12-14T18:02:30+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5450,6 +5450,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-soulseek/screenshots/search.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-soulseek/screenshots/downloads.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-soulseek/screenshots/menu.png"
+      ]
+    },
+    {
+      "uuid": "990ece1a-3ee4-5d26-952b-90095588754e",
+      "share_code": "CPZC",
+      "title": "CPZ Cat",
+      "summary": "会跟着你敲键盘的 KuroCat 桌宠 + 蓝牙键盘：6 花色、机械键音、3 台设备切换",
+      "description": "CPZ Cat 一次给你的 M5Stack Cardputer Zero 两样东西：一把能直接给手机、平板、电脑打字的 BLE HID 蓝牙键盘，和一只会跟着你敲键盘的 KuroCat 桌宠。\r\n\r\n手机通过蓝牙配对（HID over GATT，服务 0x1812）后，用 Cardputer 自己的键盘打字：猫会点亮你按下的键帽、抬起爪子、统计 WPM，你停下它就发呆、打哈欠。\r\n\r\n核心特性：\r\n• 2D / 3D 双引擎，1:1 移植 KuroCat：2D 是参数化矢量猫（240 Hz 弹簧脊柱、贝塞尔猫耳、追键目光），3D 是纯程序化网格（GPU 顶点弯腰转头、丝绒棚拍光照、解析式曲面眼睛）。Alt+D 实时切换。\r\n• 6 套官方花色（KURO 黑猫 / TABBY 橘猫 / CALICO 三花 / TUXEDO 奶牛 / RAGDOLL 布偶 / SIAMESE 暹罗），2D 与 3D 各自调色，Alt+C 循环切换。\r\n• 3 个蓝牙主机通道（Alt+1/2/3）：手机、平板、电脑一键切换；切换时先静音旧设备，按键绝不串台。Alt+P 配对新设备，Alt+Backspace 解绑。\r\n• 原生 1× 像素 HUD：BLE 状态、通道灯、主机名、配对码、键帽、KEY/WPM、模式、花色、静音与耳机徽章。\r\n• 机械键音：18 段采样，48 kHz 低延迟混音（PipeWire 约 10 ms，回退 ALSA），Alt+M 静音并记住。\r\n• 3.5 mm 耳机孔硬件检测：插上耳机猫就戴上 RGB 电竞耳机，拔出自动摘掉。\r\n• 不闪屏：以原生全屏应用运行，DesktopGuard 暂停启动器重绘，顶部状态栏不再闪。\r\n• 安全退出：长按 Esc 3 秒（3S/2S/1S 倒计时），或 Alt+Esc / Ctrl+\\；短按 Esc 仍正常发给主机。\r\n• 所有 Alt+ 组合在本地拦截，绝不会发送给配对的手机或电脑。\r\n\r\n按 Alt+/ 可在设备上打开快捷键帮助页。\r\n\r\n全部 320×170 商店截图均由应用自带引擎直接渲染。2D/3D 引擎、美术与机械键音移植自 KuroCat（MIT，© qianyiai 与贡献者），本应用是非官方移植，同样以 MIT 开源。",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools",
+        "Other"
+      ],
+      "author": {
+        "display_name": "HIBIKI",
+        "github": "DD-HIBIKI"
+      },
+      "version": "1.3.1",
+      "published_at": "2026-12-14T10:02:30+00:00",
+      "updated_at": "2026-12-14T10:02:30+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/DD-HIBIKI/cpzcat",
+      "download": {
+        "type": "deb",
+        "package": "cpzcat",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cpzcat_1.3.1_arm64.deb",
+        "md5": "3d57dcecbf05c8378159412260107bf9",
+        "sha256": "e35683989ad8e2d8267b00a7a1ae3d50506558c53bdb0dbf8881e1f436a16fb6",
+        "size": 381048
+      },
+      "depends": "python3, python3-dbus, python3-gi, bluez, libegl1, libgles2, alsa-utils, pipewire-bin",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzcat/cpzcat_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzcat/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzcat/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzcat/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzcat/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzcat/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzcat/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzcat/cpzcat_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzcat/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzcat/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzcat/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzcat/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzcat/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzcat/screenshots/screenshot-5.png"
       ]
     },
     {
