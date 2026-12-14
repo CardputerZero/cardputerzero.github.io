@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T15:22:53+08:00",
+  "generated_at": "2026-12-14T15:30:38+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -345,9 +345,9 @@
         "display_name": "Bomberman30",
         "github": "bomberman30"
       },
-      "version": "0.5.0",
+      "version": "0.6.0",
       "published_at": "2026-12-10T11:12:57+00:00",
-      "updated_at": "2026-12-13T22:49:56+00:00",
+      "updated_at": "2026-12-14T07:30:38+00:00",
       "review": {
         "status": "approved"
       },
@@ -356,10 +356,10 @@
       "download": {
         "type": "deb",
         "package": "advance3d",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/advance3d_0.5.0_arm64.deb",
-        "md5": "ecbff8f7d91df553eec04c3e8deff5f4",
-        "sha256": "507b2e4bad70f7e0463f3e69570df63d2ad88a87e5a0100b99e4d4b82028e1f2",
-        "size": 1072712
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/advance3d_0.6.0_arm64.deb",
+        "md5": "12a86e063fc738212ca619e54b2ab801",
+        "sha256": "63c7bb59470e0dc5a962a52e8901ec286d896090a92b0c1fc6f5d60a33f84e82",
+        "size": 1073932
       },
       "depends": "",
       "permissions": {

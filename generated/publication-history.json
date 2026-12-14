@@ -32,9 +32,9 @@
     },
     "advance3d": {
       "published_at": "2026-12-10T11:12:57+00:00",
-      "sha256": "507b2e4bad70f7e0463f3e69570df63d2ad88a87e5a0100b99e4d4b82028e1f2",
-      "updated_at": "2026-12-13T22:49:56+00:00",
-      "version": "0.5.0"
+      "sha256": "63c7bb59470e0dc5a962a52e8901ec286d896090a92b0c1fc6f5d60a33f84e82",
+      "updated_at": "2026-12-14T07:30:38+00:00",
+      "version": "0.6.0"
     },
     "advancepaintercz": {
       "published_at": "2026-12-07T12:59:06+00:00",
