@@ -2282,9 +2282,9 @@
     },
     "zeronetcdp": {
       "published_at": "2026-12-14T06:28:48+00:00",
-      "sha256": "76ed4d600da1a96618b8d988dd0ad20e1e448840e067bef1a5d0341393d92a0e",
-      "updated_at": "2026-12-14T06:28:48+00:00",
-      "version": "0.5.0"
+      "sha256": "6de10044185d59a2f0c1ba730685c7ffc4e4dd2797f6357e0c129eb3be99d9ea",
+      "updated_at": "2026-12-14T23:47:05+00:00",
+      "version": "0.6.0"
     },
     "zeropower": {
       "published_at": "2026-11-23T11:56:08+00:00",

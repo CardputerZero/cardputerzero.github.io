@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T07:10:22+08:00",
+  "generated_at": "2026-12-15T07:47:05+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -23071,7 +23071,7 @@
       "share_code": "ZNCD",
       "title": "ZeroNetCDP",
       "summary": "Plug in the cable: switch, port and VLAN from CDP and LLDP",
-      "description": "ZeroNetCDP shows the switch, port, VLAN and link at the other end of the Ethernet cable, from CDP and LLDP, and keeps a history.\n\nIt also shows what a port or Wi-Fi network lets through (mask, hosts heard by ARP, DHCP answers), the adapters with their addresses, and runs ping, DNS lookup, TCP port and subnet scan. These tests send packets: use them only on a network you may test.\n\nA small system service captures CDP, LLDP, ARP and DHCP only and sends nothing but a DHCP Discover when asked; the app itself runs without privileges. Slide the slider above the USB-A port to HUB, then reboot once after installing.\n\nTiled menu and 3D help screen. Interface in English and French.",
+      "description": "ZeroNetCDP shows the switch, port, VLAN and link at the other end of the Ethernet cable, from CDP and LLDP, and keeps a history.\n\nIt also shows what a port or Wi-Fi network lets through (mask, hosts heard by ARP, DHCP answers), the adapters with their addresses, and runs ping, DNS lookup, TCP port and subnet scan. These tests send packets: use them only on a network you may test.\n\nA small system service captures CDP, LLDP, ARP and DHCP only and sends nothing but a DHCP Discover when asked; the app itself runs without privileges. Slide the slider above the USB-A port to HUB, then reboot once after installing.\n\nA radar (menu, key w) follows the level of one Wi-Fi access point or Bluetooth device: HOTTER, COLDER, STEADY, a rough distance and optional clicks. Wi-Fi is passive unless you ask for scans; Bluetooth scanning transmits and is asked for each time. The target name and BSSID stay hidden until shown.\n\nTiled menu and 3D help screen. Interface in English and French.",
       "locales": {
         "fr": {
           "title": "ZeroNetCDP",
@@ -23091,9 +23091,9 @@
         "github": "sukoshi1507",
         "display_name": "sukoshi1507"
       },
-      "version": "0.5.0",
+      "version": "0.6.0",
       "published_at": "2026-12-14T06:28:48+00:00",
-      "updated_at": "2026-12-14T06:28:48+00:00",
+      "updated_at": "2026-12-14T23:47:05+00:00",
       "review": {
         "status": "approved"
       },
@@ -23102,12 +23102,12 @@
       "download": {
         "type": "deb",
         "package": "zeronetcdp",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeronetcdp_0.5.0_arm64.deb",
-        "md5": "4494339798edc87be558ab5cdd0040f2",
-        "sha256": "76ed4d600da1a96618b8d988dd0ad20e1e448840e067bef1a5d0341393d92a0e",
-        "size": 781712
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeronetcdp_0.6.0_arm64.deb",
+        "md5": "5a0415cb98feaf84933afd24082df52a",
+        "sha256": "6de10044185d59a2f0c1ba730685c7ffc4e4dd2797f6357e0c129eb3be99d9ea",
+        "size": 821540
       },
-      "depends": "",
+      "depends": "iw",
       "permissions": {
         "camera": false,
         "microphone": false,
@@ -23126,7 +23126,7 @@
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeronetcdp/screenshots/segment.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeronetcdp/screenshots/network.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeronetcdp/screenshots/ping.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeronetcdp/screenshots/help.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeronetcdp/screenshots/radar.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeronetcdp/icon.png",
@@ -23136,7 +23136,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeronetcdp/screenshots/segment.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeronetcdp/screenshots/network.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeronetcdp/screenshots/ping.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeronetcdp/screenshots/help.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeronetcdp/screenshots/radar.png"
       ]
     },
     {
