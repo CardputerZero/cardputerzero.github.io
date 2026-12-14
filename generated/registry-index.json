@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T16:08:17+08:00",
+  "generated_at": "2026-12-14T17:30:00+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10132,6 +10132,69 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hermes-gadget/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "f0a5566b-1aff-5686-9412-80f736286a5f",
+      "share_code": "HEXD",
+      "title": "Hexdice",
+      "summary": "A pocket poker-dice roguelike with rule-bending charms and cursed dice.",
+      "description": "Roll the bones. Curse the odds.\r\n\r\nHexdice is a pocket dice roguelike made for the CardputerZero. Roll five dice, pick the ones you want, and score them as poker-style hands, from a humble Pair to Five of a Kind. Reroll to chase something better, but your hands and rerolls are limited, and every round sets a target you have to beat.\r\n\r\nSurvive eight Antes of three rounds each, with targets that keep climbing. Every third round is a boss that bends the rules against you: it might cut your rerolls, make your sixes worth no chips, or charge you for every reroll.\r\n\r\nBetween rounds, spend your winnings in the shop. Charms give you lasting bonuses, Tomes level up your favourite hands, and special dice replace your plain ones. Stack the right combination and a modest hand can turn into a monster score.\r\n\r\nFeatures\r\n\r\n35 charms to collect, with five slots to fill\r\n10 special dice, including the wild Prism Die, the fragile Glass Die and the cursed Hex Die\r\n9 poker-style hands to score and level up\r\n5 bosses, each with its own twist\r\nEndless mode once you've beaten all eight Antes\r\nRetro sound effects, screen shake and sparks\r\nWorks with gh0st OS.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "display_name": "Solace3xo",
+        "github": "Solace3xo"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-14T09:30:00+00:00",
+      "updated_at": "2026-12-14T09:30:00+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "hexdice",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/hexdice_1.0.0_all.deb",
+        "md5": "55f0aee87d2d99fae880e82d82fb0876",
+        "sha256": "d41251f5afbfa2e3c5a169ac4a4e95bbd5371946dd5196d934999f9b527c916d",
+        "size": 26434
+      },
+      "depends": "python3, python3-pygame, python3-evdev",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hexdice/hexdice_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hexdice/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hexdice/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hexdice/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hexdice/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hexdice/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hexdice/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hexdice/hexdice_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hexdice/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hexdice/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hexdice/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hexdice/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hexdice/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/hexdice/screenshots/screenshot-5.png"
       ]
     },
     {

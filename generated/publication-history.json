@@ -972,6 +972,12 @@
       "updated_at": "2026-12-02T23:53:52+00:00",
       "version": "0.1.5"
     },
+    "hexdice": {
+      "published_at": "2026-12-14T09:30:00+00:00",
+      "sha256": "d41251f5afbfa2e3c5a169ac4a4e95bbd5371946dd5196d934999f9b527c916d",
+      "updated_at": "2026-12-14T09:30:00+00:00",
+      "version": "1.0.0"
+    },
     "hf": {
       "published_at": "2026-08-17T07:26:08+00:00",
       "sha256": "02d82ec299aaf210adfd3af9ae6123176848adbb832b61e1dfe462c39605e05c",
