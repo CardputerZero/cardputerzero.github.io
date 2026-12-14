@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T02:08:11+08:00",
+  "generated_at": "2026-12-15T05:57:48+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -334,7 +334,7 @@
       "share_code": "AD3D",
       "title": "Advance3D",
       "summary": "Advance3D – 3D Model Viewer and Editor for Cardputer Zero",
-      "description": "A lightweight 3D model viewer and editor built with C++ and Raylib for Cardputer Zero. Supports GLTF, GLB, FBX and OBJ models,\r\n\r\nFull feature list:\r\n\r\nViewer\r\n\r\nOpens glTF, GLB and OBJ models with textures Plays skeletal animations and switches between them Four render modes: material, clay, cel shading with outlines, and wireframe Adjustable directional light and ambient level Auto-orbit or manual camera, zoom, and background presets\r\n\r\nScene editor\r\n\r\nStart from an empty scene or an existing file Combine multiple models in one scene Move, rotate and scale each model, with uniform or per-axis scaling Duplicate, delete, frame and select models from a list\r\n\r\nMaterials\r\n\r\nMaterial library that collects every material in the scene Create custom materials with an RGB color editor and quick presets Assign any material to any model, and edit or delete custom materials A model's original materials are always kept, so you can switch back\r\n\r\nRendering\r\n\r\nYou can render your scene up to 2MP size file,(in the edit mode)\r\n\r\nSaving\r\n\r\nSaves scenes as standard GLB files with embedded textures Models stay separate when you reopen a saved scene Name your files, with overwrite confirmation\r\n\r\nBuilt for the Cardputer Zero\r\n\r\nFully keyboard-controlled UI designed for a 240×135 display Also runs on desktop, with mouse-wheel zoom",
+      "description": "A lightweight 3D model viewer and editor built with C++ and Raylib for Cardputer Zero. Supports GLTF, GLB, FBX and OBJ models,\r\n\r\nFull feature list:\r\n\r\nViewer\r\n\r\nOpens glTF, GLB and OBJ models with textures Plays skeletal animations and switches between them Four render modes: material, clay, cel shading with outlines, and wireframe Adjustable directional light and ambient level Auto-orbit or manual camera, zoom, and background presets\r\n\r\nScene editor\r\n\r\nStart from an empty scene or an existing file Combine multiple models in one scene Move,\r\nimport from big 3d models catalog, rotate and scale each model, with uniform or per-axis scaling Duplicate, delete, frame and select models from a list\r\n\r\nMaterials\r\n\r\nMaterial library that collects every material in the scene Create custom materials with an RGB color editor and quick presets Assign any material to any model, and edit or delete custom materials A model's original materials are always kept, so you can switch back\r\n\r\nRendering\r\n\r\nYou can render your scene up to 2MP size file,(in the edit mode)\r\n\r\nSaving\r\n\r\nSaves scenes as standard GLB files with embedded textures Models stay separate when you reopen a saved scene Name your files, with overwrite confirmation\r\n\r\nBuilt for the Cardputer Zero\r\n\r\nFully keyboard-controlled UI designed for a 240×135 display Also runs on desktop, with mouse-wheel zoom",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -345,9 +345,9 @@
         "display_name": "Bomberman30",
         "github": "bomberman30"
       },
-      "version": "0.6.0",
+      "version": "0.7.0",
       "published_at": "2026-12-10T11:12:57+00:00",
-      "updated_at": "2026-12-14T07:30:38+00:00",
+      "updated_at": "2026-12-14T21:57:48+00:00",
       "review": {
         "status": "approved"
       },
@@ -356,10 +356,10 @@
       "download": {
         "type": "deb",
         "package": "advance3d",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/advance3d_0.6.0_arm64.deb",
-        "md5": "12a86e063fc738212ca619e54b2ab801",
-        "sha256": "63c7bb59470e0dc5a962a52e8901ec286d896090a92b0c1fc6f5d60a33f84e82",
-        "size": 1073932
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/advance3d_0.7.0_arm64.deb",
+        "md5": "8cf7a5781821fb315a9984d491f6325c",
+        "sha256": "28bc5394f7d66ccd13453f44de53ee5fa9d64c7658242b459e6d03f3631af131",
+        "size": 6791592
       },
       "depends": "",
       "permissions": {
@@ -378,7 +378,9 @@
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advance3d/screenshots/screenshot-0.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advance3d/screenshots/screenshot-1.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advance3d/screenshots/screenshot-2.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advance3d/screenshots/screenshot-3.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advance3d/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advance3d/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advance3d/screenshots/screenshot-5.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advance3d/advance3d_icon.png",
@@ -386,7 +388,9 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advance3d/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advance3d/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advance3d/screenshots/screenshot-2.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advance3d/screenshots/screenshot-3.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advance3d/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advance3d/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advance3d/screenshots/screenshot-5.png"
       ]
     },
     {
