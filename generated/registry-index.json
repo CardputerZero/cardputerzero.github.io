@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T06:30:12+08:00",
+  "generated_at": "2026-12-15T07:10:22+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -21448,7 +21448,7 @@
       "share_code": "ZAIC",
       "title": "ZeroAIComposer",
       "summary": "A tiny neural network invents new melodies, right on the CardputerZero",
-      "description": "A small neural network writes melodies note by note on the device, over chords: no connection, no samples. Its network (118,538 parameters, 124 KB) was trained on pieces written by our own rules, then fine-tuned on MIDI transcriptions of game music and on scores of the PDMX collection, many of which cover protected songs.\n\nSixteen styles, a second one to mix in, boldness in five steps, any key. Pieces of 8, 16 or 37 bars, solo or with a band (chords, bass, drums) that follows the sections of the piece. Seven sounds: Bontempi reed organ, chip, FM, and the emulated sound chips of the NES, Game Boy, Master System and Mega Drive. Export to MIDI, NES and Game Boy ROMs and music files, or Sega VGM. Keep the ones you like as MIDI and WAV files.\n\nThe help (H) is a small demo showing the network at work, with its own tune whose lead the network wrote. Interface in French, English, Japanese and Simplified Chinese (F2).",
+      "description": "A small neural network writes melodies note by note on the device, over chords: no connection, no samples. Its network (118,538 parameters, 124 KB) was trained on pieces written by our own rules, then fine-tuned on MIDI transcriptions of game music and on scores of the PDMX collection, many of which cover protected songs.\n\nSixteen styles, a second one to mix in, boldness in five steps, any key. Pieces of 8 to 101 bars, solo or with a band (chords, bass, drums) that follows the sections of the piece, each style with its own drums, pads and echoes. Seven sounds: Bontempi reed organ, chip, FM, and the emulated sound chips of the NES, Game Boy, Master System and Mega Drive. Export to MIDI, NES and Game Boy ROMs and music files, or Sega VGM. Keep the ones you like as MIDI and WAV files.\n\nSurf your melody (G): a 3D track of three lanes that climbs and plunges with the music, notes to pick up and blocks to avoid, four worlds, each with its own road, a tunnel and a great jump in long pieces, a gesture for each world (gates, ravines, ribbons, corkscrews), three levels and your best scores.\n\nThe help (H) is a small demo showing the network at work, with its own tune whose lead the network wrote. Interface in French, English, Japanese and Simplified Chinese (F2).",
       "locales": {
         "fr": {
           "title": "ZeroAIComposer",
@@ -21485,9 +21485,9 @@
         "github": "sukoshi1507",
         "display_name": "sukoshi1507"
       },
-      "version": "0.5.0-rev3",
+      "version": "0.9.1-rev1",
       "published_at": "2026-12-08T08:31:33+00:00",
-      "updated_at": "2026-12-08T08:31:33+00:00",
+      "updated_at": "2026-12-14T23:10:22+00:00",
       "review": {
         "status": "approved"
       },
@@ -21496,10 +21496,10 @@
       "download": {
         "type": "deb",
         "package": "zeroaicomposer",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroaicomposer_0.5.0-rev3_arm64.deb",
-        "md5": "299cb4f391d20c743f2a45869de873f9",
-        "sha256": "b0dea85a4e239969611a2d9da90e12bd80ea019fcaf34fd50410fd9f61410866",
-        "size": 882484
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroaicomposer_0.9.1-rev1_arm64.deb",
+        "md5": "6d30aab76123c777aaecff759af1c016",
+        "sha256": "e91c038e50996740bb5727d51443df3fd52bcfca287fb85bd293765e3fb6e73d",
+        "size": 960348
       },
       "depends": "fonts-noto-cjk",
       "permissions": {
