@@ -1520,9 +1520,9 @@
     },
     "pocketfish": {
       "published_at": "2026-11-25T09:45:15+00:00",
-      "sha256": "fe5fea47f2ab72efad5d1ae440894d4e546837f17ac9634bdc421d329a83a554",
-      "updated_at": "2026-12-14T00:36:54+00:00",
-      "version": "0.7.1"
+      "sha256": "26e97489bb2ac2b6174a94fcb7bf4837c7e291fc20f8b496b19927d8bf230c4a",
+      "updated_at": "2026-12-14T07:33:05+00:00",
+      "version": "0.7.2"
     },
     "pocketshelf": {
       "published_at": "2026-12-08T11:31:19+00:00",
