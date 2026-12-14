@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T15:17:16+08:00",
+  "generated_at": "2026-12-14T15:22:53+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1709,6 +1709,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/brucecardputerzero/screenshots/03-wifi-scan.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/brucecardputerzero/screenshots/04-terminal.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/brucecardputerzero/screenshots/05-theme.png"
+      ]
+    },
+    {
+      "uuid": "9ccf6b2c-9035-5d75-b00e-bc8aaa523fca",
+      "share_code": "BTRD",
+      "title": "BT Radar",
+      "summary": "Passive BLE and classic Bluetooth radar for nearby devices.",
+      "description": "BT Radar turns the Cardputer Zero into a passive Bluetooth radar. It listens to nearby BLE advertisements and classic (BR/EDR) inquiry results through BlueZ and plots them on a phosphor-green terminal radar: closer targets appear nearer the centre, each with signal bars, a distance estimate, its address and, when broadcast, its name.\r\n\r\nThe radar keeps every target it has heard for a while, so devices that stop advertising fade out instead of vanishing. The target list on the right is sorted by signal strength; unnamed devices are shown by address and classic devices appear as amber blips on a fixed ring, since inquiry results usually carry no RSSI.\r\n\r\nEnter opens a four-page detail screen: identity (address type, vendor, device class, first and last seen), radio history (RSSI sparkline with min / average / max, trend and battery when exposed), advertised data (flags, TxPower, appearance, manufacturer and service data, plus the raw AD stream) and advertised service UUIDs with the GATT cache state.\r\n\r\nEverything comes from passive BlueZ discovery. The app never connects, pairs or reads a GATT characteristic; if Bluetooth is off it turns the radio on, keeps the Zero undiscoverable and unpairable, and restores the previous state when you quit.\r\n\r\nCONTROLS\r\nUp / Down - select a target\r\nTAB or F - cycle all / named / unnamed targets\r\nR - restart the scan\r\nEnter or Space - open target details\r\n1 to 4 or Left / Right - switch detail pages\r\nESC - back; hold ESC to quit\r\n\r\nThe UI is English only and drawn directly to the 320x170 LCD, with no desktop session involved.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools",
+        "Radio & Comms"
+      ],
+      "author": {
+        "display_name": "nimadoji",
+        "github": "nimadoji"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-14T07:22:53+00:00",
+      "updated_at": "2026-12-14T07:22:53+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "bt-radar",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/bt-radar_1.0.0_all.deb",
+        "md5": "f5866f6a7020437817b35138efed797a",
+        "sha256": "0d7938cb3e92a1bfe74dc4909dad354f9fc03c34bc539be1d466dfe6d4b7b201",
+        "size": 51056
+      },
+      "depends": "applaunch, bluez, python3 (>= 3.11), python3-dbus, python3-numpy, python3-pil",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-radar/bt-radar_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-radar/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-radar/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-radar/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-radar/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-radar/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-radar/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-radar/bt-radar_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-radar/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-radar/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-radar/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-radar/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-radar/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-radar/screenshots/screenshot-5.png"
       ]
     },
     {

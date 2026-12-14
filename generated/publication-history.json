@@ -156,6 +156,12 @@
       "updated_at": "2026-11-21T00:05:58+00:00",
       "version": "0.2.0-bruce1"
     },
+    "bt-radar": {
+      "published_at": "2026-12-14T07:22:53+00:00",
+      "sha256": "0d7938cb3e92a1bfe74dc4909dad354f9fc03c34bc539be1d466dfe6d4b7b201",
+      "updated_at": "2026-12-14T07:22:53+00:00",
+      "version": "1.0.0"
+    },
     "bunny-hop": {
       "published_at": "2026-12-01T02:59:45+00:00",
       "sha256": "10bd0eba8e3a820f2c2a2ee227dc1fabc4054d8304be52ca407715eb74b2fa22",
