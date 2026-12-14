@@ -536,9 +536,9 @@
     },
     "crazero-golf": {
       "published_at": "2026-12-02T09:25:09+00:00",
-      "sha256": "817a55b3bb528200d18a34527281debbeb81a1e6f876ae2bf3a1427b2e18b7be",
-      "updated_at": "2026-12-14T11:36:33+00:00",
-      "version": "1.5.1"
+      "sha256": "737f92f96acb8c25164fa0df1dd2f17ff1153aa77ca0c742a589e5f142a6b645",
+      "updated_at": "2026-12-14T18:08:11+00:00",
+      "version": "1.6.0"
     },
     "creative-pressure": {
       "published_at": "2026-07-15T08:20:17+00:00",
