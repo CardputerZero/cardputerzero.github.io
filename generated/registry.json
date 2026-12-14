@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T14:50:24+08:00",
+  "generated_at": "2026-12-14T15:17:16+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -15680,6 +15680,88 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/nodes.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/logs-mesh.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/recon.png"
+      ]
+    },
+    {
+      "uuid": "0d8c7199-27ab-5d74-bd9a-daf679926221",
+      "share_code": "QISH",
+      "title": "Quish",
+      "summary": "Read a QR code before your phone does: see where it goes, graded A to F",
+      "description": "Point the camera at a QR code and Quish shows you what it says before anything opens it: the domain a link really lands on, the network a Wi-Fi code would join, the account a payment code would pay. Then it grades it, A to F, and says why, finding by finding.\n\nIt catches what QR phishing relies on: a sticker over the meter's real code (two codes in view on something that takes money), lookalike domains such as paypa1, a brand worn as a subdomain, link shorteners and dynamic-QR redirects that hide the destination, cheap domain endings, open or WEP Wi-Fi, a payee name that claims a bank its account does not, and crypto requests nobody can reverse. A link from a text or an email can be typed in by hand and checked the same way.\n\nBy default Quish reads the code, never the website: nothing is opened or sent. When you want more, press O on a verdict for the online check. Only after you confirm, it follows the link's redirects to where it really ends, reads that page without running it, and looks up how old the domain is; a brand-new domain or a login page imitating a brand lowers the grade. The online check can only lower a grade, never raise it, and the word safe never appears. Press D for ten built-in demo codes.",
+      "locales": {
+        "zh-CN": {
+          "title": "Quish",
+          "summary": "在手机打开之前先读懂二维码：看清它通向哪里，并给出 A 到 F 的评级"
+        },
+        "ja": {
+          "title": "Quish",
+          "summary": "スマホより先にQRコードを読む：行き先を表示し、AからFで評価"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Quish",
+          "summary": "在手机打开之前先读懂二维码：看清它通向哪里，并给出 A 到 F 的评级"
+        },
+        "ja": {
+          "title": "Quish",
+          "summary": "スマホより先にQRコードを読む：行き先を表示し、AからFで評価"
+        }
+      },
+      "categories": [
+        "Security",
+        "Education"
+      ],
+      "author": {
+        "github": "at0m-b0mb",
+        "display_name": "at0m-b0mb"
+      },
+      "version": "0.3.2-rev1",
+      "published_at": "2026-12-14T07:17:16+00:00",
+      "updated_at": "2026-12-14T07:17:16+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/at0m-b0mb/Quish-CardputerZero",
+      "download": {
+        "type": "deb",
+        "package": "quish",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/quish_0.3.2-rev1_arm64.deb",
+        "md5": "2f7470aa7de99d6c68e6a13659735473",
+        "sha256": "32b2d1a69cb1aa917c57226efb87390a79fc2d1c003fbb4415532bcbd5944c72",
+        "size": 1500840
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, libcurl4t64 | libcurl4, ca-certificates, rpicam-apps-lite | rpicam-apps-core | rpicam-apps, libfmt10",
+      "permissions": {
+        "camera": true,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quish/store-icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quish/screenshots/02-sticker-over-meter.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quish/screenshots/03-why.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quish/screenshots/18-online-result.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quish/screenshots/19-online-found.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quish/screenshots/11-parcel-dark.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quish/screenshots/16-online-ask.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quish/store-icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quish/screenshots/02-sticker-over-meter.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quish/screenshots/03-why.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quish/screenshots/18-online-result.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quish/screenshots/19-online-found.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quish/screenshots/11-parcel-dark.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quish/screenshots/16-online-ask.png"
       ]
     },
     {
