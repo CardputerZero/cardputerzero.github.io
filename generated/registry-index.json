@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T14:28:48+08:00",
+  "generated_at": "2026-12-14T14:50:24+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5898,6 +5898,88 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cybercam/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cybercam/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cybercam/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "76c386c2-0461-5e54-aed4-bfe20436a0ff",
+      "share_code": "CYBR",
+      "title": "Cyberspace",
+      "summary": "Read, reply and write on cyberspace.online, on the panel and on HDMI.",
+      "description": "A full cyberspace.online client for the Cardputer Zero keyboard. Read the feed, topics, notices, forums and saved entries; open long entries with markdown, code blocks, quotes and pictures; reply, write, send C-Mail and talk in cIRC chat rooms.\n\nPlug in an HDMI screen and the app shows on both screens at once: a compact layout on the 320x170 panel and a wide layout with a side menu on the TV, up to 1080p, each with its own text size. Songs and YouTube links in entries play on the device, and videos play full screen on HDMI.\n\nAfter the first login you pick the eight sections for your side menu. Sixteen themes, from VT320 amber to C64 blue. Press ? for every shortcut.\n\nYou need a cyberspace.online account, made on the website. The app keeps only the session token on the device, never the password. Network use: cyberspace.online, its picture host, and the media hosts of links in entries (such as YouTube). External display: the HDMI output. Setup guide: https://github.com/jadflat/cyberspace/blob/main/docs/SETUP.md\n\nAn independent client, not made by cyberspace.online.",
+      "locales": {
+        "zh-CN": {
+          "title": "Cyberspace",
+          "summary": "cyberspace.online 客户端：在小屏和 HDMI 上阅读、回复和发帖"
+        },
+        "ja": {
+          "title": "Cyberspace",
+          "summary": "cyberspace.online クライアント。本体画面と HDMI で読む・返信・投稿"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Cyberspace",
+          "summary": "cyberspace.online 客户端：在小屏和 HDMI 上阅读、回复和发帖"
+        },
+        "ja": {
+          "title": "Cyberspace",
+          "summary": "cyberspace.online クライアント。本体画面と HDMI で読む・返信・投稿"
+        }
+      },
+      "categories": [
+        "Radio & Comms",
+        "Lifestyle"
+      ],
+      "author": {
+        "display_name": "jadflat",
+        "github": "jadflat"
+      },
+      "version": "0.8.9",
+      "published_at": "2026-12-14T06:50:24+00:00",
+      "updated_at": "2026-12-14T06:50:24+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/jadflat/cyberspace",
+      "download": {
+        "type": "deb",
+        "package": "cyberspace",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cyberspace_0.8.9_arm64.deb",
+        "md5": "07cea4fb822abbdc02e461c84388add6",
+        "sha256": "7f5b50c98c99ce45dfe2b39e64f5a24ec5c64be1223e73e8d89dc77822426293",
+        "size": 711672
+      },
+      "depends": "python3 (>= 3.11), python3-pil, python3-evdev, fonts-dejavu-core",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyberspace/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyberspace/screenshots/feed.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyberspace/screenshots/entry.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyberspace/screenshots/notices.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyberspace/screenshots/chat.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyberspace/screenshots/compose.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyberspace/screenshots/menupick.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyberspace/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyberspace/screenshots/feed.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyberspace/screenshots/entry.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyberspace/screenshots/notices.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyberspace/screenshots/chat.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyberspace/screenshots/compose.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cyberspace/screenshots/menupick.png"
       ]
     },
     {

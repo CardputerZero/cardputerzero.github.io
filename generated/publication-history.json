@@ -564,6 +564,12 @@
       "updated_at": "2026-12-02T02:23:03+00:00",
       "version": "0.8.1"
     },
+    "cyberspace": {
+      "published_at": "2026-12-14T06:50:24+00:00",
+      "sha256": "7f5b50c98c99ce45dfe2b39e64f5a24ec5c64be1223e73e8d89dc77822426293",
+      "updated_at": "2026-12-14T06:50:24+00:00",
+      "version": "0.8.9"
+    },
     "cybervaras-recon": {
       "published_at": "2026-12-08T12:02:49+00:00",
       "sha256": "2f743af9e2afca9fc1c6f327e69a64b45bc5cffdd18a39c4276baeda82c8410f",
