@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T08:36:54+08:00",
+  "generated_at": "2026-12-14T08:42:22+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -15203,7 +15203,7 @@
       "uuid": "42f3aea6-492a-5553-8c15-b659b491cc08",
       "share_code": "FISH",
       "title": "PocketFish",
-      "summary": "A quiet pocket aquarium for CardputerZero (beta).",
+      "summary": "A quiet pocket aquarium for CardputerZero.",
       "description": "A quiet pocket aquarium. One fish, a little water, some music, and you.\r\n\r\nTap a key to drop a crumb at the matching spot in the water:\r\n\r\n    4 5 6 7 8\r\n    E R T Y U\r\n    D F G H J\r\n    Z X C V B\r\n\r\nYour fish takes a moment to notice, then swims over to eat.\r\nFeed your fish at least every 5 days! Otherwise...\r\n\r\nPress tab to meet your fish in MyFish and look around.\r\nThe longer you stay, the more you'll find :).\r\n\r\nPlay PocketFish in your browser at https://pocketfish.fyi/\r\n\r\nPocketFish is in beta, still growing, like your fish.\r\nThings may change. From 0.3.0 on, your fish and days are kept along the way.",
       "locales": {},
       "i18n": {},
