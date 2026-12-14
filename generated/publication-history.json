@@ -188,9 +188,9 @@
     },
     "card-pi": {
       "published_at": "2026-11-25T12:04:58+00:00",
-      "sha256": "95d0efae14ef48cc64079ea66938c4fb23cc1f88e24824d686ed0abcb5a479b2",
-      "updated_at": "2026-11-26T17:01:53+00:00",
-      "version": "0.0.6"
+      "sha256": "492fcac19672747f8a2634a05b5422adced9858a4bde47c8b3562338e467bb2f",
+      "updated_at": "2026-12-14T03:11:33+00:00",
+      "version": "0.0.7"
     },
     "cardbili": {
       "published_at": "2026-11-15T16:41:20+00:00",
