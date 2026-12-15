@@ -2258,9 +2258,9 @@
     },
     "zerokiwix": {
       "published_at": "2026-12-07T12:08:33+00:00",
-      "sha256": "d5a602800554190733e58cc4e45fe65115b282c6d1be58c055ea3eacd66455e7",
-      "updated_at": "2026-12-07T12:08:33+00:00",
-      "version": "1.0.3-rev1"
+      "sha256": "64a499948b00dc146bc1a771b83bfbfa76c9224df8a814f8b5da734878af837f",
+      "updated_at": "2026-12-15T06:57:44+00:00",
+      "version": "1.1.0-rev1"
     },
     "zeroled": {
       "published_at": "2026-11-26T10:41:25+00:00",

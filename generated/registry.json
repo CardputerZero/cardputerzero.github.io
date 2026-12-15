@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T14:23:06+08:00",
+  "generated_at": "2026-12-15T14:57:44+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -22888,9 +22888,9 @@
         "github": "sukoshi1507",
         "display_name": "sukoshi1507"
       },
-      "version": "1.0.3-rev1",
+      "version": "1.1.0-rev1",
       "published_at": "2026-12-07T12:08:33+00:00",
-      "updated_at": "2026-12-07T12:08:33+00:00",
+      "updated_at": "2026-12-15T06:57:44+00:00",
       "review": {
         "status": "approved"
       },
@@ -22899,10 +22899,10 @@
       "download": {
         "type": "deb",
         "package": "zerokiwix",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerokiwix_1.0.3-rev1_arm64.deb",
-        "md5": "149f2f23d236702d60e47317191c83fd",
-        "sha256": "d5a602800554190733e58cc4e45fe65115b282c6d1be58c055ea3eacd66455e7",
-        "size": 1279204
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerokiwix_1.1.0-rev1_arm64.deb",
+        "md5": "0bcdec005289e29290664681cae32af2",
+        "sha256": "64a499948b00dc146bc1a771b83bfbfa76c9224df8a814f8b5da734878af837f",
+        "size": 1271372
       },
       "depends": "fonts-noto-cjk, kiwix-tools, curl, network-manager, sudo",
       "permissions": {
