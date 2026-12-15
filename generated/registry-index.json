@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T02:57:17+08:00",
+  "generated_at": "2026-12-16T03:21:48+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -8129,7 +8129,7 @@
       "share_code": "ERRA",
       "title": "Errant Map",
       "summary": "Offline Protomaps tiles on your card, your position from the Cap LoRa-1262.",
-      "description": "Vector maps from Protomaps PMTiles archives in ~/maps, drawn on the device -- downloaded on the device itself: a country or state, or the four map pieces around you -- with your position from the Cap LoRa-1262's GNSS receiver. Labels, a day and night palette that follows the sun, panning, full screen, and the receiver's detail. Saved points, named as you like, with a pin and an arrow to the one you are going to. The last good fix is kept and shown before the next one. In the background: after the map ends, a small process keeps the Cap powered for a few minutes (5 by default; off, 1, 5 or 15 in settings), so starting the map again fixes in seconds instead of half a minute, then switches it off. In seven languages, by LANG: English, Chinese, Japanese, Spanish, Portuguese, French and Italian. The map code is Errant Moving Map for M5Tab5's, built unchanged.",
+      "description": "Vector maps in Protomaps' PMTiles format in ~/maps, drawn on the device -- downloaded on the device itself: a country, region, or the 4 tiles closest to your location according to your Cap LoRa-1262's GNSS receiver.\n\nLabels, a day and night palette that follows the sun, panning, full screen, and the GNSS technical details.\n\nSave points, and get guidance back to them. (NOT turn by turn. Yet.)\n\nIn the background: after the app is closed, a small process keeps the Cap powered for a few minutes (5 by default; off, 1, 5 or 15 in settings), so starting the map again fixes your location in seconds instead of half a minute, then switches it off.\n\nIn seven languages, following system LANG: English, Chinese, Japanese, Spanish, Portuguese, French and Italian.\n\nAlso available for M5Tab5 + M135.",
       "locales": {
         "zh-CN": {
           "title": "Errant Map",
@@ -8190,9 +8190,9 @@
         "github": "Sudrien",
         "display_name": "Sudrien"
       },
-      "version": "0.3.3",
+      "version": "0.3.4",
       "published_at": "2026-12-10T11:07:40+00:00",
-      "updated_at": "2026-12-11T20:03:30+00:00",
+      "updated_at": "2026-12-15T19:21:48+00:00",
       "review": {
         "status": "approved"
       },
@@ -8201,10 +8201,10 @@
       "download": {
         "type": "deb",
         "package": "errant-map",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/errant-map_0.3.3_arm64.deb",
-        "md5": "d5c29ffb6c47298dde20ba74365fd579",
-        "sha256": "9ed250d2b565d2313d8157d40cf504b0b0e6d356ac2af66566564752d9161e2b",
-        "size": 2368944
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/errant-map_0.3.4_arm64.deb",
+        "md5": "a35e114f707b31bf1322013344ba6bdb",
+        "sha256": "36634120edcbeeaaae58b936747b03495158c194cdbc5ceb5b3c4bedcecc7160",
+        "size": 2373354
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, libcurl4t64 | libcurl4",
       "permissions": {
