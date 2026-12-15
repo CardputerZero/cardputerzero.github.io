@@ -920,9 +920,9 @@
     },
     "grok-bots": {
       "published_at": "2026-12-08T11:11:01+00:00",
-      "sha256": "a2c2de05c9753d6e9ed57400c4700a6e11e16259269a5004aee43f20f5349457",
-      "updated_at": "2026-12-15T14:14:40+00:00",
-      "version": "0.3.2-1"
+      "sha256": "407a84bd5a720a9cc28c06ab612caf90a8f1dbea145b5f87e1c6a495448c96cc",
+      "updated_at": "2026-12-15T15:20:48+00:00",
+      "version": "0.3.3-2"
     },
     "hamexamcanzero": {
       "published_at": "2026-12-08T12:46:19+00:00",

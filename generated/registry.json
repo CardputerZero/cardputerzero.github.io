@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T22:52:49+08:00",
+  "generated_at": "2026-12-15T23:20:48+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9670,7 +9670,7 @@
       "share_code": "GRKC",
       "title": "Grok Bots",
       "summary": "Chat with your Grok bots on CardputerZero",
-      "description": "Send a message from the CardputerZero to a Grok bot webhook. The bot replies over Tailscale to this device on port 47615. Only Tailscale addresses are accepted. The bot list, optional reply URL, and bearer keys live in ~/.config/grok-bots/ on the device. The packaged list is an example with an empty webhook. The header shows Wi-Fi signal and battery level. Ctrl+L clears the chat after a confirm. After 60 seconds with no keys the backlight dims, and after 120 seconds it turns off. A key or a bot reply wakes it. Set \"idle\": false in that config to leave the backlight on.",
+      "description": "Send a message from the CardputerZero to a Grok bot webhook. The bot replies over Tailscale to this device on port 47615. Only Tailscale addresses are accepted. The bot list, optional reply URL, and bearer keys live in ~/.config/grok-bots/ on the device. The packaged list is an example with an empty webhook. The header shows Wi-Fi signal and battery level. Ctrl+L clears the chat after a confirm. After 60 seconds with no keys the backlight dims, and after 120 seconds it turns off. A key or a bot reply wakes it. Set \"idle\": false in that config to leave the backlight on. Voice input: hold Tab, talk, and let go. Your words land in the chat box. It runs fully on the device and works offline. One-time setup over SSH: /usr/share/grok-bots/setup-voice.sh downloads a free 40 MB speech model. On 512 MB devices the first voice use is slow while the model loads.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -9680,21 +9680,21 @@
         "display_name": "pickcurious",
         "github": "Pickcurious"
       },
-      "version": "0.3.2-1",
+      "version": "0.3.3-2",
       "published_at": "2026-12-08T11:11:01+00:00",
-      "updated_at": "2026-12-15T14:14:40+00:00",
+      "updated_at": "2026-12-15T15:20:48+00:00",
       "review": {
         "status": "approved"
       },
       "license": "MIT",
-      "source_repo": "https://github.com/Pickcurious/cardputerzero-grok-chat",
+      "source_repo": "https://github.com/Pickcurious/cardputer_zero_grok_bot",
       "download": {
         "type": "deb",
         "package": "grok-bots",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/grok-bots_0.3.2-1_arm64.deb",
-        "md5": "e6bb1b05ea1c42db847eab71ea5e9813",
-        "sha256": "a2c2de05c9753d6e9ed57400c4700a6e11e16259269a5004aee43f20f5349457",
-        "size": 47904
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/grok-bots_0.3.3-2_arm64.deb",
+        "md5": "e063430099ee0a1f7fa6bab47bfa9a3a",
+        "sha256": "407a84bd5a720a9cc28c06ab612caf90a8f1dbea145b5f87e1c6a495448c96cc",
+        "size": 54536
       },
       "depends": "python3",
       "permissions": {
@@ -9703,7 +9703,7 @@
         "camera": false,
         "external_display": false,
         "imu": false,
-        "microphone": false,
+        "microphone": true,
         "network": true
       },
       "risk_flags": [],
