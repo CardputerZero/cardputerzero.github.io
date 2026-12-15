@@ -2204,9 +2204,9 @@
     },
     "zeroflipper": {
       "published_at": "2026-12-09T10:56:02+00:00",
-      "sha256": "aceeb428450a6eb596c91b25d8365840edb1ce818d0c6ccd57494a80991f85b1",
-      "updated_at": "2026-12-09T10:56:02+00:00",
-      "version": "0.10.0-rev1"
+      "sha256": "c11b9395c11f20c409f0404f1d5d87271cc16ee907e01a31e6fb89477f938c3f",
+      "updated_at": "2026-12-15T06:23:06+00:00",
+      "version": "0.10.1-rev1"
     },
     "zerogallery": {
       "published_at": "2026-11-18T06:57:07+00:00",

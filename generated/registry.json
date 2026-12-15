@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T12:10:58+08:00",
+  "generated_at": "2026-12-15T14:23:06+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -22222,9 +22222,9 @@
         "github": "sukoshi1507",
         "display_name": "sukoshi1507"
       },
-      "version": "0.10.0-rev1",
+      "version": "0.10.1-rev1",
       "published_at": "2026-12-09T10:56:02+00:00",
-      "updated_at": "2026-12-09T10:56:02+00:00",
+      "updated_at": "2026-12-15T06:23:06+00:00",
       "review": {
         "status": "approved"
       },
@@ -22233,10 +22233,10 @@
       "download": {
         "type": "deb",
         "package": "zeroflipper",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroflipper_0.10.0-rev1_arm64.deb",
-        "md5": "39fcfc1d9537c5f03ee568d365cebba8",
-        "sha256": "aceeb428450a6eb596c91b25d8365840edb1ce818d0c6ccd57494a80991f85b1",
-        "size": 921884
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroflipper_0.10.1-rev1_arm64.deb",
+        "md5": "c14c6e410c35f28787a41a0fa0596b46",
+        "sha256": "c11b9395c11f20c409f0404f1d5d87271cc16ee907e01a31e6fb89477f938c3f",
+        "size": 966328
       },
       "depends": "",
       "permissions": {
