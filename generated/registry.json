@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T20:21:29+08:00",
+  "generated_at": "2026-12-15T21:32:57+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9670,7 +9670,7 @@
       "share_code": "GRKC",
       "title": "Grok Bots",
       "summary": "Chat with your Grok bots on CardputerZero",
-      "description": "Send a message from the CardputerZero to a Grok bot webhook. The bot replies over Tailscale to this device on port 47615. Only Tailscale addresses are accepted. The bot list, optional reply URL, and bearer keys live in ~/.config/grok-bots/ on the device. The packaged list is an example with an empty webhook.",
+      "description": "Send a message from the CardputerZero to a Grok bot webhook. The bot replies over Tailscale to this device on port 47615. Only Tailscale addresses are accepted. The bot list, optional reply URL, and bearer keys live in ~/.config/grok-bots/ on the device. The packaged list is an example with an empty webhook. After 60 seconds with no keys the backlight dims, and after 120 seconds it turns off. A key or a bot reply wakes it. Set \"idle\": false in that config to leave the backlight on.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -9680,9 +9680,9 @@
         "display_name": "pickcurious",
         "github": "Pickcurious"
       },
-      "version": "0.3.0-1",
+      "version": "0.3.1-1",
       "published_at": "2026-12-08T11:11:01+00:00",
-      "updated_at": "2026-12-08T11:11:01+00:00",
+      "updated_at": "2026-12-15T13:32:57+00:00",
       "review": {
         "status": "approved"
       },
@@ -9691,10 +9691,10 @@
       "download": {
         "type": "deb",
         "package": "grok-bots",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/grok-bots_0.3.0-1_arm64.deb",
-        "md5": "89cc3502632d18ea9f1d60469d5d71c5",
-        "sha256": "2234e1431d290c54ef7e97188869ad6dfbdad5c083ade309a6dd1f54bc93c384",
-        "size": 29386
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/grok-bots_0.3.1-1_arm64.deb",
+        "md5": "e2e04188ba7ac3bbb662b62956ddd79c",
+        "sha256": "7cee4b03af25d94658d6a7d3c38e7569d183429f4da63ba40f61a5672e8cce9e",
+        "size": 45446
       },
       "depends": "python3",
       "permissions": {
