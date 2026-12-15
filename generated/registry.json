@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T22:14:40+08:00",
+  "generated_at": "2026-12-15T22:39:57+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -8892,9 +8892,9 @@
         "github": "marivaaldo",
         "display_name": "Flint Devices"
       },
-      "version": "0.0.79",
+      "version": "0.0.80",
       "published_at": "2026-06-14T06:33:03+00:00",
-      "updated_at": "2026-12-13T21:38:49+00:00",
+      "updated_at": "2026-12-15T14:39:57+00:00",
       "review": {
         "status": "approved"
       },
@@ -8903,10 +8903,10 @@
       "download": {
         "type": "deb",
         "package": "flint",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/flint_0.0.79_arm64.deb",
-        "md5": "bef004580da74a3bf5319f2f16ab76c6",
-        "sha256": "1b124f62aa2c536c6e106349e9c8ef66f1b68f23a7bae61a80e9e2d1f857e19c",
-        "size": 6370916
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/flint_0.0.80_arm64.deb",
+        "md5": "cd5af912c90877abab532e1bc8bc539b",
+        "sha256": "c924022f96433d057d7698dcb7d5f3b3e65a9d13c26191e4f9d95ce4108637bc",
+        "size": 6374060
       },
       "depends": "python3 (>= 3.11), python3-pip, python3-venv,\npython3-pil, python3-pygame, python3-numpy,\npython3-evdev, python3-yaml, python3-setuptools,\npython3-rpi.gpio, python3-spidev,\npython3-websockets, python3-bleak, python3-scapy,\npython3-aiohttp, python3-cryptography, python3-qrcode,\nlibjpeg62-turbo | libjpeg8, libfreetype6, libsdl2-2.0-0, libsdl2-image-2.0-0,\nreaver, bluez, iw",
       "permissions": {
