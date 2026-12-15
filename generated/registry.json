@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T14:57:44+08:00",
+  "generated_at": "2026-12-15T15:33:31+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5643,18 +5643,18 @@
       "uuid": "9756146c-a6f8-56c1-8f54-61b472390d0d",
       "share_code": "GOLF",
       "title": "Crazero Golf",
-      "summary": "63 holes of 3D crazy golf, daft golfers, dinosaurs and Wi-Fi parties with phones",
-      "description": "Proper 3D crazy golf in your pocket: 63 holes over seven courses, a daft golfer editor, and Wi-Fi parties where your friends play on their phones.\n\nNEW: DINO LAND\n• A seventh course with 9 new holes: hatching eggs, a stampede, a pterodactyl taxi, swinging tails and a volcano\n• Putt up the ramp of a giant ammonite shell and watch the ball spiral down to the hole\n• The finale: feed your ball to a snapping T-Rex and it pops out of its tail\n\nWI-FI PARTIES\n• Your CP0 becomes a Wi-Fi hotspot - no router or internet needed\n• Friends scan two QR codes and play in their phone's browser - nothing to install, iPhone or Android\n• Take turns like real crazy golf while everyone else strolls round the course watching\n• Up to 8 players in a game, and more can watch and join the next round\n• Chat, hole-in-one replays for everyone, and a rage quit\n\nSEVEN COURSES\n• Beginner Greens, Seaside Links, Funfair, the Summit, Pirate Cove, Neon Nights and Dino Land - finish one to unlock the next\n• Slopes, mounds and bowls, sand, water, ice and rocky ravines\n• Windmills, bumpers, drop tunnels, a rocking pirate ship, cannons, drawbridges, laser gates, boost pads and warp portals\n\nWAYS TO PLAY\n• Solo, practise any hole, or take the Daily Challenge\n• Pass and play with up to four friends\n• Online with other CP0s over Wi-Fi or LoRa (Cap LoRa-1262), with a live scoresheet\n\nAND THERE'S MORE\n• A golfer editor with silly hair, hats and trousers, parody presets and a Random button\n• Bluetooth game controllers such as the 8BitDo Micro (D mode), with remappable buttons\n• Plug in a TV over HDMI for the big screen, with the sound through the TV\n• Scenery, spectators and wildlife on every course, sunsets, snow, background sounds and a shuffled soundtrack\n\nGETTING STARTED\n• Make your player under Your golfer, then Play solo on Beginner Greens\n• Z and C aim, ENTER starts the power bar, ENTER again putts\n• To host a Wi-Fi party on Gh0st OS, first turn Isolation off for Crazero Golf (Settings > Apps) and set the hotspot name and password once (Settings > Hotspot). On the standard system the game asks for the admin password instead.",
+      "summary": "72 holes of 3D crazy golf: dinosaurs, sweets, daft golfers and Wi-Fi parties",
+      "description": "Proper 3D crazy golf in your pocket: 72 holes over eight courses, a daft golfer editor, and Wi-Fi parties where your friends play on their phones.\n\nNEW: SWEET SHOP\n• An eighth course with 9 new holes: chocolate rivers that carry your ball, wobbly jellies, a sweet factory of conveyor belts and candy-cane presses, a cake and an ice cream sundae\n• Roll into a giant gumball machine and it pops your ball out of one of three chutes\n• Putt up a lollipop stick and spiral round the swirl to the cup\n\nDINO LAND\n• A seventh course with 9 new holes: hatching eggs, a stampede, a pterodactyl taxi, swinging tails and a volcano\n• Putt up the ramp of a giant ammonite shell and watch the ball spiral down to the hole\n• The finale: feed your ball to a snapping T-Rex and it pops out of its tail\n\nWI-FI PARTIES\n• Your CP0 becomes a Wi-Fi hotspot - no router or internet needed\n• Friends scan two QR codes and play in their phone's browser - nothing to install, iPhone or Android\n• Take turns like real crazy golf while everyone else strolls round the course watching\n• Up to 8 players in a game, and more can watch and join the next round\n• Chat, hole-in-one replays for everyone, and a rage quit\n\nEIGHT COURSES\n• Beginner Greens, Seaside Links, Funfair, the Summit, Pirate Cove, Neon Nights, Dino Land and Sweet Shop - finish one to unlock the next\n• Slopes, mounds and bowls, sand, water, ice and rocky ravines\n• Windmills, bumpers, drop tunnels, a rocking pirate ship, cannons, drawbridges, laser gates, boost pads and warp portals\n\nWAYS TO PLAY\n• Solo, practise any hole, or take the Daily Challenge\n• Pass and play with up to four friends\n• Online with other CP0s over Wi-Fi or LoRa (Cap LoRa-1262), with a live scoresheet\n\nAND THERE'S MORE\n• A golfer editor with silly hair, hats and trousers, parody presets and a Random button\n• Bluetooth game controllers such as the 8BitDo Micro (D mode), with remappable buttons\n• Plug in a TV over HDMI for the big screen, with the sound through the TV\n• Scenery, spectators and wildlife on every course, sunsets, snow, background sounds and a shuffled soundtrack\n\nGETTING STARTED\n• Make your player under Your golfer, then Play solo on Beginner Greens\n• Z and C aim, ENTER starts the power bar, ENTER again putts\n• To host a Wi-Fi party on Gh0st OS, first turn Isolation off for Crazero Golf (Settings > Apps) and set the hotspot name and password once (Settings > Hotspot). On the standard system the game asks for the admin password instead.",
       "locales": {
         "zh-CN": {
           "title": "Crazero 迷你高尔夫",
-          "summary": "63 洞 3D 迷你高尔夫：风车、水池、冰面和搞怪球手"
+          "summary": "72 洞 3D 迷你高尔夫：风车、水池、冰面和搞怪球手"
         }
       },
       "i18n": {
         "zh-CN": {
           "title": "Crazero 迷你高尔夫",
-          "summary": "63 洞 3D 迷你高尔夫：风车、水池、冰面和搞怪球手"
+          "summary": "72 洞 3D 迷你高尔夫：风车、水池、冰面和搞怪球手"
         }
       },
       "categories": [
@@ -5664,9 +5664,9 @@
         "github": "MrGJones",
         "display_name": "Glenn Jones"
       },
-      "version": "1.6.0",
+      "version": "1.7.0",
       "published_at": "2026-12-02T09:25:09+00:00",
-      "updated_at": "2026-12-14T18:08:11+00:00",
+      "updated_at": "2026-12-15T07:33:31+00:00",
       "review": {
         "status": "approved"
       },
@@ -5675,10 +5675,10 @@
       "download": {
         "type": "deb",
         "package": "crazero-golf",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/crazero-golf_1.6.0_arm64.deb",
-        "md5": "93bd2e66ee677ee1103d6b297ffb3aa7",
-        "sha256": "737f92f96acb8c25164fa0df1dd2f17ff1153aa77ca0c742a589e5f142a6b645",
-        "size": 9494074
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/crazero-golf_1.7.0_arm64.deb",
+        "md5": "5c2877972e8b78405baf751d1e327a9c",
+        "sha256": "3e91eb9461e25f35beaac2a9ebdcd03362ca218152dc16ce3d7519013723fb89",
+        "size": 7493100
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g",
       "permissions": {
@@ -5695,8 +5695,8 @@
         "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/crazero-golf_store.png",
         "screenshots": [
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-1-title.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-9-sweet.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-8-dino.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-2-neon.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-4-golfer.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-6-sheet.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-7-party.png"
@@ -5705,8 +5705,8 @@
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/crazero-golf_store.png",
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-1-title.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-9-sweet.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-8-dino.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-2-neon.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-4-golfer.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-6-sheet.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-7-party.png"
