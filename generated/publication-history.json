@@ -2150,9 +2150,9 @@
     },
     "zerocart": {
       "published_at": "2026-11-27T09:39:47+00:00",
-      "sha256": "8beab1fb6e2f71a082c8e7fe804512195667bd28e2442baa446668a3479d18f6",
-      "updated_at": "2026-12-13T19:17:58+00:00",
-      "version": "1.3.1-rev1"
+      "sha256": "594418fd21514be7227f10370295f1b38687e026cfa595e0e6f959d8c5a63b46",
+      "updated_at": "2026-12-15T00:03:15+00:00",
+      "version": "1.4.0-rev1"
     },
     "zerocast": {
       "published_at": "2026-11-27T07:59:34+00:00",
