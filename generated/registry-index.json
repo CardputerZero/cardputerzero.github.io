@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T01:36:52+08:00",
+  "generated_at": "2026-12-16T01:42:43+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -17489,9 +17489,9 @@
         "github": "lafine1211",
         "display_name": "lafine1211"
       },
-      "version": "0.3.0",
+      "version": "0.3.2",
       "published_at": "2026-12-09T12:07:09+00:00",
-      "updated_at": "2026-12-15T17:21:51+00:00",
+      "updated_at": "2026-12-15T17:42:43+00:00",
       "review": {
         "status": "approved"
       },
@@ -17500,10 +17500,10 @@
       "download": {
         "type": "deb",
         "package": "sp-scanner",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sp-scanner_0.3.0_arm64.deb",
-        "md5": "3bc9147f2bcd4a13db6f3ea1b6a06ed6",
-        "sha256": "d720c8193784ebfd7ec8a13ad1b18467cc2f8c429d4e1ee0faea6933c17a5c96",
-        "size": 439192
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sp-scanner_0.3.2_arm64.deb",
+        "md5": "2f5e0d1134ee8c998a7f900fd754fb13",
+        "sha256": "9b04b53a6a4e5efe13a82d510db9414656121107132e0e5e291523601e72aaf5",
+        "size": 449724
       },
       "depends": "libc6 (>= 2.34), adb, clamav, fonts-noto-cjk",
       "permissions": {

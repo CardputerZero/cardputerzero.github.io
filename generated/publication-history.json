@@ -1718,9 +1718,9 @@
     },
     "sp-scanner": {
       "published_at": "2026-12-09T12:07:09+00:00",
-      "sha256": "d720c8193784ebfd7ec8a13ad1b18467cc2f8c429d4e1ee0faea6933c17a5c96",
-      "updated_at": "2026-12-15T17:21:51+00:00",
-      "version": "0.3.0"
+      "sha256": "9b04b53a6a4e5efe13a82d510db9414656121107132e0e5e291523601e72aaf5",
+      "updated_at": "2026-12-15T17:42:43+00:00",
+      "version": "0.3.2"
     },
     "sparrow": {
       "published_at": "2026-11-18T07:36:23+00:00",
