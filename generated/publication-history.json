@@ -2354,9 +2354,9 @@
     },
     "zerotag": {
       "published_at": "2026-11-20T09:22:59+00:00",
-      "sha256": "21ed9e17a710ae22663030372e892769a3bf682410845a303851b2ec77c6a7f7",
-      "updated_at": "2026-12-03T16:39:22+00:00",
-      "version": "1.0.4-rev1"
+      "sha256": "ddc67a723bcbb172bf24041290813ddacb430f05daf612e776535b973ae945f1",
+      "updated_at": "2026-12-15T14:50:09+00:00",
+      "version": "1.0.5-rev1"
     },
     "zeroterrarium": {
       "published_at": "2026-12-01T05:47:03+00:00",
