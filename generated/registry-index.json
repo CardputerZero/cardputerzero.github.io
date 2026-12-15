@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T01:05:10+08:00",
+  "generated_at": "2026-12-16T01:21:51+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -17468,7 +17468,7 @@
       "share_code": "SPSC",
       "title": "SP-Scanner",
       "summary": "SP-Scanner for Android: scan a USB-connected phone with ClamAV",
-      "description": "SP-Scanner for Android checks an Android phone connected by USB before you take it online. Some low-cost phones ship with malware preinstalled. Over adb (no root) it reads the apps and the core system files of the phone and scans them with the Android signatures of ClamAV, then lists firmware signed with test keys, special permissions (accessibility, notification access, device admin, installing other apps), apps installed outside the Play Store, and system apps with unfamiliar names.\n\nFiles are pulled from the phone over adb into memory (/tmp in RAM) and checked by ClamAV in batches. Nothing is written to the SD card while scanning; if /tmp is not in memory, files are not extracted and are checked by whole-file hashes instead. Native libraries and executables (.so, bin) are also checked against ELF signatures of ClamAV, and you can add your own signature files (hdb, hsb, ldb, ndb, yar). Files too large for the free memory are checked by whole-file hashes only. Nothing is sent anywhere.\n\nMODES\nQuick - settings and permissions only\nUser apps only\nOne app - one app and its permissions\nDefault - user apps, unfamiliar system apps, core files\nDeep - everything in the system\n\nCONNECT\nSet the USB Switch on the left to Host, connect the phone to the left USB-A port, and allow USB debugging on the phone.\n\nA match means a known Android malware signature; no match does not prove the phone is safe.\n\nAndroid is a trademark of Google LLC.",
+      "description": "SP-Scanner for Android checks an Android phone connected by USB before you take it online. Some low-cost phones ship with malware preinstalled. Over adb (no root) it reads the apps and the core system files of the phone and scans them with the Android signatures of ClamAV, then lists firmware signed with test keys, special permissions (accessibility, notification access, device admin, installing other apps), apps installed outside the Play Store, and system apps with unfamiliar names.\n\nFiles are pulled from the phone over adb into memory (/tmp in RAM) and checked by ClamAV in batches. Nothing is written to the SD card while scanning; if /tmp is not in memory, files are not extracted and are checked by whole-file hashes instead. Native libraries and executables (.so, bin) are also checked against ELF signatures of ClamAV, and you can add your own signature files (hdb, hsb, ldb, ndb, yar). Files too large for the free memory are checked by whole-file hashes only. In Deep mode, the code inside large APKs (classes.dex, native libraries) is also unpacked one entry at a time and checked. System apps with unfamiliar names are grouped by evidence (overlays, platform-signed, updated from /data) so that the ones worth a look come first. When something matches, the result says what to do next for that kind of file (a user app, a system app, or the Android core); the app never removes anything itself. Nothing is sent anywhere.\n\nMODES\nQuick - settings and permissions only\nUser apps only\nOne app - one app and its permissions\nDefault - user apps, unfamiliar system apps, core files\nDeep - everything in the system\n\nCONNECT\nSet the USB Switch on the left to Host, connect the phone to the left USB-A port, and allow USB debugging on the phone.\n\nA match means a known Android malware signature; no match does not prove the phone is safe.\n\nAndroid is a trademark of Google LLC.",
       "locales": {
         "ja": {
           "title": "SP-Scanner",
@@ -17489,9 +17489,9 @@
         "github": "lafine1211",
         "display_name": "lafine1211"
       },
-      "version": "0.2.2",
+      "version": "0.3.0",
       "published_at": "2026-12-09T12:07:09+00:00",
-      "updated_at": "2026-12-15T11:49:10+00:00",
+      "updated_at": "2026-12-15T17:21:51+00:00",
       "review": {
         "status": "approved"
       },
@@ -17500,10 +17500,10 @@
       "download": {
         "type": "deb",
         "package": "sp-scanner",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sp-scanner_0.2.2_arm64.deb",
-        "md5": "97104d3ad2fb27c3ac6c47e2ed29f0c4",
-        "sha256": "1844747a9ad42881b2b917d151793aa40ba35205de0e117a16456632ba439491",
-        "size": 409656
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sp-scanner_0.3.0_arm64.deb",
+        "md5": "3bc9147f2bcd4a13db6f3ea1b6a06ed6",
+        "sha256": "d720c8193784ebfd7ec8a13ad1b18467cc2f8c429d4e1ee0faea6933c17a5c96",
+        "size": 439192
       },
       "depends": "libc6 (>= 2.34), adb, clamav, fonts-noto-cjk",
       "permissions": {
