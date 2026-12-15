@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T05:55:13+08:00",
+  "generated_at": "2026-12-16T06:08:35+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -405,9 +405,9 @@
         "display_name": "Bomberman30",
         "github": "bomberman30"
       },
-      "version": "1.2.0",
+      "version": "1.4.0",
       "published_at": "2026-12-07T12:59:06+00:00",
-      "updated_at": "2026-12-09T20:37:00+00:00",
+      "updated_at": "2026-12-15T22:08:35+00:00",
       "review": {
         "status": "approved"
       },
@@ -416,10 +416,10 @@
       "download": {
         "type": "deb",
         "package": "advancepaintercz",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/advancepaintercz_1.2.0_arm64.deb",
-        "md5": "e2dad900706e148cae4f69711563f145",
-        "sha256": "30c5a3b2dc2f8e8c71ab83dfc26394c8ea7abc8ac1a290150d2fa430e3ed0e31",
-        "size": 417092
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/advancepaintercz_1.4.0_arm64.deb",
+        "md5": "85fcddfae88ab9191d2fb0ccf606669e",
+        "sha256": "2399f0100a7e4937005a9a5a261855e60655e8ac64b0dbf3a854316d074e08d6",
+        "size": 756680
       },
       "depends": "",
       "permissions": {
