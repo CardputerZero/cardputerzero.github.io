@@ -1604,9 +1604,9 @@
     },
     "radioswiss": {
       "published_at": "2026-12-07T12:45:58+00:00",
-      "sha256": "95bee78d954e209dd30b75bef555e38647ce948d8e509a9de8cdbb22a424a2df",
-      "updated_at": "2026-12-14T16:40:10+00:00",
-      "version": "0.2.0"
+      "sha256": "4ef1a642a91617d27c334c5988bb36e71ebbfb5aa32da5342b2131f6c11a1601",
+      "updated_at": "2026-12-15T14:52:49+00:00",
+      "version": "0.3.0"
     },
     "rakazo": {
       "published_at": "2026-12-01T05:40:24+00:00",
