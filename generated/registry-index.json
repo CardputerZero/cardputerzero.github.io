@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T16:18:18+08:00",
+  "generated_at": "2026-12-15T16:31:12+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5664,9 +5664,9 @@
         "github": "MrGJones",
         "display_name": "Glenn Jones"
       },
-      "version": "1.7.0",
+      "version": "1.7.1",
       "published_at": "2026-12-02T09:25:09+00:00",
-      "updated_at": "2026-12-15T07:33:31+00:00",
+      "updated_at": "2026-12-15T08:31:12+00:00",
       "review": {
         "status": "approved"
       },
@@ -5675,10 +5675,10 @@
       "download": {
         "type": "deb",
         "package": "crazero-golf",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/crazero-golf_1.7.0_arm64.deb",
-        "md5": "5c2877972e8b78405baf751d1e327a9c",
-        "sha256": "3e91eb9461e25f35beaac2a9ebdcd03362ca218152dc16ce3d7519013723fb89",
-        "size": 7493100
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/crazero-golf_1.7.1_arm64.deb",
+        "md5": "03a6840e6f8a7dd812f20af1a5d8f21a",
+        "sha256": "a68a0f2f047c0a0593117f0c8eff3396bdcacb84014d89370b9d7e6713e2da48",
+        "size": 7527662
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g",
       "permissions": {
