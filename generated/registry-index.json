@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T17:59:25+08:00",
+  "generated_at": "2026-12-16T18:25:13+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -12511,6 +12511,80 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/lemmyzero/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/lemmyzero/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/lemmyzero/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "9dc58870-5a25-5a3b-b696-492f3dd3a6f3",
+      "share_code": "LOCZ",
+      "title": "Location Zero",
+      "summary": "Test iPhone apps at saved locations over USB with Cardputer Zero.",
+      "description": "Connect one unlocked iPhone over USB to test location-aware apps. Create and edit coordinates, apply a preset and press 5 on Home to stop the simulation. The display shows the last simulated coordinates. Map picking is not available. Requires iOS 17.4 or later, a trusted USB connection and Developer Mode. First launch downloads pymobiledevice3 and its dependencies from PyPI in a temporary user service. Run locationzero mount in a terminal to prepare the developer image. Initial setup requires network access.",
+      "locales": {
+        "zh-CN": {
+          "title": "Location Zero",
+          "summary": "通过 USB 连接 iPhone，使用预设坐标测试应用的定位功能。",
+          "description": "可离线新建、编辑和排序地点。连接 iPhone 后可应用预设，首页按 5 停止模拟。首页显示本次模拟坐标，暂不支持地图选点。需要 iOS 17.4 或更高版本，在手机上确认信任并启用开发者模式。首次打开会联网从 PyPI 下载通信组件，开发者镜像需在终端运行 locationzero mount 准备。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Location Zero",
+          "summary": "通过 USB 连接 iPhone，使用预设坐标测试应用的定位功能。",
+          "description": "可离线新建、编辑和排序地点。连接 iPhone 后可应用预设，首页按 5 停止模拟。首页显示本次模拟坐标，暂不支持地图选点。需要 iOS 17.4 或更高版本，在手机上确认信任并启用开发者模式。首次打开会联网从 PyPI 下载通信组件，开发者镜像需在终端运行 locationzero mount 准备。"
+        }
+      },
+      "categories": [
+        "Development",
+        "System Tools"
+      ],
+      "author": {
+        "github": "radium-wang",
+        "display_name": "Radium Wang"
+      },
+      "version": "0.1.0-8",
+      "published_at": "2026-12-16T10:25:13+00:00",
+      "updated_at": "2026-12-16T10:25:13+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/radium-wang/CardputerZero-LocationZero",
+      "download": {
+        "type": "deb",
+        "package": "locationzero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/locationzero_0.1.0-8_arm64.deb",
+        "md5": "855fcc443dc0ccdcaec99a8db5df4a3e",
+        "sha256": "91eaacc573e6963a4b3661344c7579b3b116636b618ef9399263218970de6ca4",
+        "size": 115518
+      },
+      "depends": "python3 (>= 3.13), python3-venv, python3-pil, usbmuxd, ca-certificates, util-linux, systemd",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": true,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/locationzero/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/locationzero/screenshots/home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/locationzero/screenshots/places.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/locationzero/screenshots/editor.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/locationzero/screenshots/delete.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/locationzero/screenshots/settings.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/locationzero/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/locationzero/screenshots/home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/locationzero/screenshots/places.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/locationzero/screenshots/editor.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/locationzero/screenshots/delete.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/locationzero/screenshots/settings.png"
       ]
     },
     {
