@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T17:00:56+08:00",
+  "generated_at": "2026-12-16T17:05:39+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -11738,7 +11738,7 @@
       "share_code": "KYMA",
       "title": "KyoteiMania",
       "summary": "Boat race trifecta picks from the day-before program: 4 boats, 6 combos, stars",
-      "description": "KyoteiMania predicts every boat race trifecta in Japan using only information known the day before: the official race program, the racers' period statistics, the meeting grade, each racer's record at the venue, each racer's results in recent races and on earlier days of the meeting, how recently the venue renewed its motors, and each racer's flying starts in the last 180 days. Exhibition times on the race day, weather and odds are not used.\n\nFor each race it shows the four boats most likely to finish in the top three, a six-combination main line chosen from those four boats, and a confidence level from 1 to 5 stars with the hit rate observed for that level.\n\nEach device downloads the official files and a daily table of meeting grades and racers' earlier results (published with this app's GitHub releases), and computes the prediction locally. There is no betting function. On a year of races not used for training, the main line hit 37.2% of races with a 79.4% return; no way of betting returned more than 100%.\n\nA yellow star marks races where the four-boat box looked a little better in past data (about 6 points higher return on a year not used for training, still under 100%, and still being verified). Other stars are grey. A ↑ next to the date means that, for the yellow-star races' main line, the return of the last 7 days is above that of the last 28 days. It is being verified, and the return is expected to stay below 100%.\n\nThe probabilities shown (each combination, main line, box, top three) and the stars are calibrated: the raw probabilities are scaled by the ratio of actual to expected hits of each of the 120 trifectas (fitted on past races). The four boats, the main line and the yellow star are still chosen with the raw probabilities.\n\nThe bottom line of the venue list and the race lists shows the average main-line hit probability of the listed races (for example \"本日の的中の目安 34%\"). Compared with the last year of days, it is shown in green for a higher-than-usual day, orange for a lower one and blue for a usual one; lists of fewer than 5 races, a single venue and the upcoming races show only the average, and a macro is compared with its own record after 28 days. On a year not used for training, high days hit about 2 points more often than low days (about 12 points for yellow stars); the return did not differ. It is a guide to days that hit more often, not to days that pay more.\n\nCONTROLS\nF / X - Up / Down (select)\nEnter - Open\nEsc - Back (quit on the venue list)\nZ / C - Left / Right (previous / next race)\nTab - Venue list / upcoming races by time / all races by time / yellow-star races only / races matching your macro (the bottom line shows the hit estimate)\nB - Main line / 4-boat box\n1-6 - Mark a scratched boat and predict again\nG - Macros: build your own conditions (including the four-boat spread, the axis boat, the top three boats and the day's hit estimate), filter, alert and tally the races that match, save them to the SD card and share them as a file or a code\nS - Deadline alert (5 and 3 minutes before)\nT - Today / tomorrow / yesterday (results)\nM / V - Mute / volume\nH - Help\nQ - Quit",
+      "description": "KyoteiMania predicts every boat race trifecta in Japan using only information known the day before: the official race program, the racers' period statistics, the meeting grade, each racer's record at the venue, each racer's results in recent races and on earlier days of the meeting, how recently the venue renewed its motors, and each racer's flying starts in the last 180 days. The prediction does not use exhibition times, weather or odds.\n\nFor each race it shows the four boats most likely to finish in the top three, a six-combination main line chosen from those four boats, and a confidence level from 1 to 5 stars with the hit rate observed for that level.\n\nEach device downloads the official files and a daily table of meeting grades and racers' earlier results (published with this app's GitHub releases), and computes the prediction locally. There is no betting function. On a year of races not used for training, the main line hit 37.2% of races with a 79.4% return; no way of betting returned more than 100%.\n\nA yellow star marks races where the four-boat box looked a little better in past data (about 6 points higher return on a year not used for training, still under 100%, and still being verified). Other stars are grey. A ↑ next to the date means that, for the yellow-star races' main line, the return of the last 7 days is above that of the last 28 days. It is being verified, and the return is expected to stay below 100%.\n\nThe probabilities shown (each combination, main line, box, top three) and the stars are calibrated: the raw probabilities are scaled by the ratio of actual to expected hits of each of the 120 trifectas (fitted on past races). The four boats, the main line and the yellow star are still chosen with the raw probabilities.\n\nThe bottom line of the venue list and the race lists shows the average main-line hit probability of the listed races (for example \"本日の的中の目安 34%\"). Compared with the last year of days, it is shown in green for a higher-than-usual day, orange for a lower one and blue for a usual one; lists of fewer than 5 races, a single venue and the upcoming races show only the average, and a macro is compared with its own record after 28 days. On a year not used for training, high days hit about 2 points more often than low days (about 12 points for yellow stars); the return did not differ. It is a guide to days that hit more often, not to days that pay more.\n\nRACE BOARD. Press E on a race to open a race-development simulator that is independent of the prediction model: the start, the first turn, the second turn and the goal on a water board, with the most likely winning move (nige, sashi, makuri, makuri-sashi, nuki). You can move boats to other courses and type start timings; with nothing typed it draws each start from the racer's average start. The second turn is decided by the straight-line speed on the back straight (exhibition time, or the motor when there is none). Press I on today's race to fetch the official pre-race page once (exhibition time, tilt, wind, wave, exhibition entry; at most one page per press, rate-limited, kept in memory only) and the board uses it. A fifth view picks six combinations that both the model and the simulator rate highly and gives an overall star rating. On a year not used for training these six hit 37.4% with a 78.9% return, about the same as the model's main line (37.6% and 79.2%); the simulator's win calls are less accurate than the model's, and the first and second turn positions are estimates that could not be checked.\n\nCONTROLS\nF / X - Up / Down (select)\nEnter - Open\nEsc - Back (quit on the venue list)\nZ / C - Left / Right (previous / next race)\nTab - Venue list / upcoming races by time / all races by time / yellow-star races only / races matching your macro (the bottom line shows the hit estimate)\nB - Main line / 4-boat box\nE - Race board (from the race detail or the pre-race info)\nI - Pre-race info of today's race, then the race board\n1-6 - Mark a scratched boat and predict again\nG - Macros: build your own conditions (including the four-boat spread, the axis boat, the top three boats and the day's hit estimate), filter, alert and tally the races that match, save them to the SD card and share them as a file or a code\nS - Deadline alert (5 and 3 minutes before)\nT - Today / tomorrow / yesterday (results)\nM / V - Mute / volume\nH - Help\nQ - Quit",
       "locales": {
         "ja": {
           "title": "KyoteiMania(ボートレース3連単予想)",
@@ -11758,9 +11758,9 @@
         "github": "lafine1211",
         "display_name": "lafine1211"
       },
-      "version": "0.11.0",
+      "version": "1.0.0",
       "published_at": "2026-12-11T10:16:55+00:00",
-      "updated_at": "2026-12-16T05:56:06+00:00",
+      "updated_at": "2026-12-16T09:05:39+00:00",
       "review": {
         "status": "approved"
       },
@@ -11769,10 +11769,10 @@
       "download": {
         "type": "deb",
         "package": "kyoteimania",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/kyoteimania_0.11.0_arm64.deb",
-        "md5": "dfd943d2215cea20a743881dfd4eb780",
-        "sha256": "ecd488218d7f53c9048dee1a3b94d354315e28b6f551683a44546c062a940f07",
-        "size": 813480
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/kyoteimania_1.0.0_arm64.deb",
+        "md5": "c78f649e5284f45fbae32dc4a2314ed1",
+        "sha256": "229a58beb8897435212183c0d9629ad631434f9ce392e29cece5a90557942bd2",
+        "size": 858280
       },
       "depends": "libc6 (>= 2.34), curl, fonts-noto-cjk",
       "permissions": {
@@ -11791,8 +11791,9 @@
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kyoteimania/screenshots/01_venues.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kyoteimania/screenshots/02_races.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kyoteimania/screenshots/03_detail.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kyoteimania/screenshots/04_box.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kyoteimania/screenshots/05_help.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kyoteimania/screenshots/06_board_start.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kyoteimania/screenshots/07_board_1m.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kyoteimania/screenshots/08_board_final.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kyoteimania/kyoteimania_256.png",
@@ -11800,8 +11801,9 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kyoteimania/screenshots/01_venues.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kyoteimania/screenshots/02_races.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kyoteimania/screenshots/03_detail.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kyoteimania/screenshots/04_box.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kyoteimania/screenshots/05_help.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kyoteimania/screenshots/06_board_start.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kyoteimania/screenshots/07_board_1m.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kyoteimania/screenshots/08_board_final.png"
       ]
     },
     {
