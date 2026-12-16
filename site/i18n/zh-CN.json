@@ -10,7 +10,8 @@
     "tutorial": "教程",
     "documents": "文档",
     "portal": "开发者门户",
-    "support": "帮助与自查"
+    "support": "帮助与自查",
+    "featured": "精选"
   },
   "language": {
     "label": "语言"
@@ -229,5 +230,11 @@
     "additional_hardware": "需要外部硬件",
     "background_service": "可在后台持续运行",
     "external_display": "支持外接显示器"
+  },
+  "featured": {
+    "title": "精选应用",
+    "lead": "探索为 CardputerZero 精选的应用。",
+    "empty": "目前没有精选应用。",
+    "browse": "浏览所有应用"
   }
 }

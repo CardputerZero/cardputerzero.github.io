@@ -10,7 +10,8 @@
     "tutorial": "Tutorial",
     "documents": "Documents",
     "portal": "Developer Portal",
-    "support": "Support"
+    "support": "Support",
+    "featured": "Featured"
   },
   "language": {
     "label": "Language"
@@ -229,5 +230,11 @@
     "additional_hardware": "Requires external hardware",
     "background_service": "Can continue running in the background",
     "external_display": "Supports external displays"
+  },
+  "featured": {
+    "title": "Featured apps",
+    "lead": "Explore a selection of apps for your CardputerZero.",
+    "empty": "No featured apps are available right now.",
+    "browse": "Browse all apps"
   }
 }
