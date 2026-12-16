@@ -38,9 +38,9 @@
     },
     "advancefileappcz": {
       "published_at": "2026-12-16T11:27:36+00:00",
-      "sha256": "f849a63120d0cffa12ae9408254f15eaae4f18218c17dd3a11dd9e69626a15ce",
-      "updated_at": "2026-12-16T12:07:54+00:00",
-      "version": "1.4.0"
+      "sha256": "802e7ca41e67e0c5b3ed1744c99b5af202ca3cd098175c389cf93dc5c46de398",
+      "updated_at": "2026-12-16T21:35:23+00:00",
+      "version": "1.5.0"
     },
     "advancepaintercz": {
       "published_at": "2026-12-07T12:59:06+00:00",
