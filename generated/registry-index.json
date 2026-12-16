@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T17:20:42+08:00",
+  "generated_at": "2026-12-16T17:28:23+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -16316,6 +16316,87 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/4-player.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/5-audiobookshelf.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/2-search.png"
+      ]
+    },
+    {
+      "uuid": "d2e747a2-1a7b-59c7-8b8c-b8bfd698ae27",
+      "share_code": "PRXZ",
+      "title": "ProxZero",
+      "summary": "Manage Proxmox VE: VMs, containers, consoles, graphs, backups and snapshots.",
+      "description": "ProxZero puts your Proxmox VE servers and clusters on the 320x170 screen and keyboard of the Cardputer Zero.\n\nSign in with a user and password in any realm (two-factor TOTP and recovery keys work) or with an API token. Self-signed certificates are shown with their SHA-256 fingerprint and pinned once you accept them. Keep as many servers as you like.\n\nThe datacenter view shows cluster CPU, memory and storage, nodes, guests, storage and tasks. For each VM or container: start, shutdown, reboot, stop, reset, pause, resume, hibernate, migrate, clone, convert to template and destroy; live CPU, memory, disk and network; RRD graphs over an hour to a year; snapshots (create, roll back, delete); backups (back up now, restore, delete); task history and the configuration. Open a node shell, a container console or a VM serial console in the built-in terminal, or see a VM's screen over VNC. Nodes show status, services, available updates and the system log; every task you start is followed until it ends.\n\nNo server at hand? Press T on the server list for a demo cluster.\n\nProxZero is an unofficial app, not affiliated with or endorsed by Proxmox Server Solutions GmbH. Proxmox is a registered trademark of Proxmox Server Solutions GmbH.",
+      "locales": {
+        "zh-CN": {
+          "title": "ProxZero",
+          "summary": "管理 Proxmox VE：虚拟机、容器、控制台、图表、备份和快照"
+        },
+        "ar": {
+          "title": "ProxZero",
+          "summary": "أدِر Proxmox VE: الأجهزة الافتراضية والحاويات والطرفية والرسوم البيانية والنسخ الاحتياطية واللقطات"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "ProxZero",
+          "summary": "管理 Proxmox VE：虚拟机、容器、控制台、图表、备份和快照"
+        },
+        "ar": {
+          "title": "ProxZero",
+          "summary": "أدِر Proxmox VE: الأجهزة الافتراضية والحاويات والطرفية والرسوم البيانية والنسخ الاحتياطية واللقطات"
+        }
+      },
+      "categories": [
+        "System Tools"
+      ],
+      "author": {
+        "github": "Moo93egy",
+        "display_name": "Osama"
+      },
+      "version": "0.1.0",
+      "published_at": "2026-12-16T09:28:23+00:00",
+      "updated_at": "2026-12-16T09:28:23+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+      "download": {
+        "type": "deb",
+        "package": "proxzero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/proxzero_0.1.0_arm64.deb",
+        "md5": "67617dcc6dc5f251caad82bba6b8b72e",
+        "sha256": "58a5642f6ca110205c40bfc2399c57d8fa35a81a18fc1110572cc47af737210f",
+        "size": 2141198
+      },
+      "depends": "libc6 (>= 2.38), libstdc++6 (>= 13), libgcc-s1, libcurl4t64 | libcurl4, libfreetype6, zlib1g, libssl3t64 | libssl3",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/proxzero/proxzero-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/proxzero/screenshots/02-summary.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/proxzero/screenshots/03-guests.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/proxzero/screenshots/04-guest.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/proxzero/screenshots/05-graph.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/proxzero/screenshots/10-shell.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/proxzero/screenshots/07-backups.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/proxzero/proxzero-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/proxzero/screenshots/02-summary.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/proxzero/screenshots/03-guests.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/proxzero/screenshots/04-guest.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/proxzero/screenshots/05-graph.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/proxzero/screenshots/10-shell.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/proxzero/screenshots/07-backups.png"
       ]
     },
     {
