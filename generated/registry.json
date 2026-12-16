@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T17:28:23+08:00",
+  "generated_at": "2026-12-16T17:34:32+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -8619,6 +8619,87 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/filmbox/screenshots/04-settings.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/filmbox/screenshots/05-shortcuts.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/filmbox/screenshots/06-wifi-qr.png"
+      ]
+    },
+    {
+      "uuid": "c99f54d2-d36d-59d3-93bd-89afbe767c62",
+      "share_code": "FNCH",
+      "title": "Finch",
+      "summary": "Jellyfin movies, shows and music with poster art, on the screen or HDMI.",
+      "description": "Finch is an unofficial Jellyfin client made for the 320x170 screen and the keyboard of the Cardputer Zero, with a look inspired by the Jellyfin apps: poster art, rows for Continue Watching, Next Up and the latest additions, poster walls for each library, and detail pages with the backdrop, rating, runtime and when it ends.\n\nSign in with Quick Connect or a password, or let Finch find the server on your network. Browse movies, shows (seasons and episodes with stills), music (album covers and tracks), playlists and favorites, and search everything. Videos play on the built-in screen or, with a monitor on the HDMI port, full screen at up to 1080p at 30 fps, with sound on the monitor or the Cardputer. Choose the audio track and subtitles. Music keeps playing while you browse, with a mini player on the home page.\n\nFinch asks the server for a stream sized for the screen, so playback stays smooth and light on the battery and Wi-Fi. It is built for stability: bad server answers, lost Wi-Fi and huge libraries are handled without crashing, and if something ever goes wrong a report is saved for a fix.\n\nTry it without a server: start with FINCH_DEMO=1 for a demo library. Jellyfin is a trademark of its owners; Finch is not made or endorsed by the Jellyfin project.",
+      "locales": {
+        "zh-CN": {
+          "title": "Finch",
+          "summary": "Jellyfin 电影、剧集和音乐，带海报，可在屏幕或 HDMI 上播放"
+        },
+        "ar": {
+          "title": "Finch",
+          "summary": "أفلام ومسلسلات وموسيقى Jellyfin مع الملصقات، على الشاشة أو عبر HDMI"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Finch",
+          "summary": "Jellyfin 电影、剧集和音乐，带海报，可在屏幕或 HDMI 上播放"
+        },
+        "ar": {
+          "title": "Finch",
+          "summary": "أفلام ومسلسلات وموسيقى Jellyfin مع الملصقات، على الشاشة أو عبر HDMI"
+        }
+      },
+      "categories": [
+        "Media"
+      ],
+      "author": {
+        "github": "Moo93egy",
+        "display_name": "Osama"
+      },
+      "version": "0.3.1",
+      "published_at": "2026-12-16T09:34:32+00:00",
+      "updated_at": "2026-12-16T09:34:32+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+      "download": {
+        "type": "deb",
+        "package": "finch-jellyfin",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/finch-jellyfin_0.3.1_arm64.deb",
+        "md5": "4a88cc7bb15edc25bc6b0892e7a3e6fb",
+        "sha256": "cd5090b220a1c97236810b13d7029cf01e3b3fc5ccabeffd5760322a48928a45",
+        "size": 1776430
+      },
+      "depends": "libc6 (>= 2.36), libstdc++6 (>= 13), libgcc-s1, libmpv2, libcurl4t64 | libcurl4, libfreetype6",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/finch-jellyfin/finch-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/finch-jellyfin/screenshots/03-home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/finch-jellyfin/screenshots/05-movies.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/finch-jellyfin/screenshots/06-detail.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/finch-jellyfin/screenshots/08-series.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/finch-jellyfin/screenshots/14-now-playing.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/finch-jellyfin/screenshots/19-player-hdmi.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/finch-jellyfin/finch-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/finch-jellyfin/screenshots/03-home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/finch-jellyfin/screenshots/05-movies.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/finch-jellyfin/screenshots/06-detail.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/finch-jellyfin/screenshots/08-series.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/finch-jellyfin/screenshots/14-now-playing.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/finch-jellyfin/screenshots/19-player-hdmi.png"
       ]
     },
     {
