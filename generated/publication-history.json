@@ -1404,6 +1404,12 @@
       "updated_at": "2026-11-27T23:56:22+00:00",
       "version": "0.3.0"
     },
+    "oneapp": {
+      "published_at": "2026-12-16T06:06:18+00:00",
+      "sha256": "0baa4e72c433dd1f32fb792c1df51c4c5b1ccc7ae6229153800b9faf39524af4",
+      "updated_at": "2026-12-16T06:06:18+00:00",
+      "version": "1.1.0"
+    },
     "opencartazero": {
       "published_at": "2026-11-20T11:16:47+00:00",
       "sha256": "5add7e51813b9b958660f16ed2ff6d8ea7ff24f2479a3b0dcbb3f4cca390df59",

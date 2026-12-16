@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T13:56:06+08:00",
+  "generated_at": "2026-12-16T14:06:18+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -14222,6 +14222,67 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/okou/screenshots/recording.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/okou/screenshots/sending.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/okou/screenshots/chat.png"
+      ]
+    },
+    {
+      "uuid": "2b6748d5-b858-5447-9e6f-1505471320be",
+      "share_code": "ONEA",
+      "title": "Oneapp",
+      "summary": "为 M5Stack CardputerZero 打造的一体化工具箱: 游客模式无需注册, 可选免费账号开启云端同步, 与手机/平板/电脑上的 Oneapp",
+      "description": "· 主页: 大时钟+农历、IP 定位天气(中文城市)、每日一句、新闻跑马灯\r\n· 想法: 键盘速记 (拼音 IME) + 录音; 未登录存本地, 登录后云端同步\r\n· 电台: 204 个直连流 (国家/省级/地方/国际), 实时频谱 VU, 断流自愈, 输出到局域网 AirPlay 音箱\r\n· 行情: 自选股+8 大指数+贵金属实时报价 (红涨绿跌), 分时/分钟K/日周月K (腾讯行情)\r\n· 新闻: 中文 RSS 源, 显示/自定义均可云端同步\r\n· 工具: 汇率、单位换算、万年历(农历)、彩票(双色球/大乐透)、计时器\r\n· 音乐: 本地曲库 + QQ 音乐/网易云扫码绑定直连, 歌词同步 (LRCLIB+网易)\r\n· 电视: 90 个实测直播频道 (央视/卫视/地方/国际), 多源自动容灾, ★收藏, H.264 硬解\r\n· 日程: 提醒/行程云端展示, 与手机/电脑端协作\r\n\r\n· 云同步 (免费账号, 注册即用): 想法/自选股/电台收藏/电视收藏/新闻源 多端同步; 账号可设置密码保护; 不注册也不影响本地使用\r\n· 4 套主题色, Fn 组合键系统音量调节\r\n\r\n数据面全部公网直连, 无需自建服务: Open-Meteo / 腾讯行情 / 中彩官网 / 500彩票网 / 东方财富 / open.er-api.com / hitokoto / LRCLIB / QQ音乐与网易云公开接口 / 公共电视直播源. 需要联网 (家庭 WiFi 或热点均可).",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools"
+      ],
+      "author": {
+        "display_name": "Apisz",
+        "github": "dbrhspyjkf-code"
+      },
+      "version": "1.1.0",
+      "published_at": "2026-12-16T06:06:18+00:00",
+      "updated_at": "2026-12-16T06:06:18+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/dbrhspyjkf-code/oneapp",
+      "download": {
+        "type": "deb",
+        "package": "oneapp",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/oneapp_1.1.0_arm64.deb",
+        "md5": "622928624f1726b6de33ced9d6694ad9",
+        "sha256": "0baa4e72c433dd1f32fb792c1df51c4c5b1ccc7ae6229153800b9faf39524af4",
+        "size": 635296
+      },
+      "depends": "python3",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": true,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/oneapp/oneapp_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/oneapp/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/oneapp/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/oneapp/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/oneapp/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/oneapp/screenshots/screenshot-4.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/oneapp/oneapp_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/oneapp/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/oneapp/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/oneapp/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/oneapp/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/oneapp/screenshots/screenshot-4.png"
       ]
     },
     {
