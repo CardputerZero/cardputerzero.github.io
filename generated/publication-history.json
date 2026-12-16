@@ -864,6 +864,12 @@
       "updated_at": "2026-11-12T09:26:46+00:00",
       "version": "0.1.0"
     },
+    "fm-zero": {
+      "published_at": "2026-12-16T09:00:56+00:00",
+      "sha256": "df0a3d2a59faa36e946656750e50bf274fd9cbaca64245bf47c7bbec27215d1f",
+      "updated_at": "2026-12-16T09:00:56+00:00",
+      "version": "0.3.0"
+    },
     "fontpreview": {
       "published_at": "2026-08-05T13:26:09+00:00",
       "sha256": "8d2b2433dee57c29c3f069191031e785f00abc4c96256b1dd46a62c902f4ff73",
