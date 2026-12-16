@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T20:07:54+08:00",
+  "generated_at": "2026-12-16T23:26:48+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -24554,9 +24554,9 @@
         "github": "Irak4t0n",
         "display_name": "Irak4t0n"
       },
-      "version": "1.0.2",
+      "version": "1.0.3",
       "published_at": "2026-11-27T07:44:01+00:00",
-      "updated_at": "2026-12-09T22:20:48+00:00",
+      "updated_at": "2026-12-16T15:26:48+00:00",
       "review": {
         "status": "approved"
       },
@@ -24565,10 +24565,10 @@
       "download": {
         "type": "deb",
         "package": "zerohero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerohero_1.0.2_all.deb",
-        "md5": "dbe8a9f2fe080b2f5b76e39455c3df99",
-        "sha256": "25890df66dba60390a918a4a4384f2f5fd5ff43554be80f270067d4cc252c52b",
-        "size": 33302
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerohero_1.0.3_all.deb",
+        "md5": "faf1c74e2fab962fcfa61accbfed7cef",
+        "sha256": "a6c97575675e33984027347fccd33effcb1c7978c4632428e49550194281155f",
+        "size": 33840
       },
       "depends": "python3, python3-pil, fonts-dejavu-core, sudo, curl",
       "permissions": {
