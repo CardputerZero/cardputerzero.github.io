@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T15:51:14+08:00",
+  "generated_at": "2026-12-16T15:58:14+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -16024,6 +16024,91 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocketshelf/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocketshelf/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocketshelf/screenshots/screenshot-3.png"
+      ]
+    },
+    {
+      "uuid": "6bf203c0-a21e-50d7-8136-63eb4158b5dc",
+      "share_code": "PULS",
+      "title": "PULSE",
+      "summary": "Build a deck of devices and battle the CPU or a friend on one handheld.",
+      "description": "Power up a team of pocket computers, equip them with add-ons and break through your opponent’s defenses. The first player to bring the rival core from 30 HP to zero wins.\n\nStart with a guided match or jump into the skill lab. Browse 108 illustrated cards, build two decks, play against the CPU or pass one CardputerZero between turns. Solo matches save automatically. The game runs offline in English and Simplified Chinese.\n\nUse F/X and Z/C to navigate, OK to play a card or choose a target, 7 to end your turn and L to switch languages. Hold Esc to exit.\n\nOptional hardware modes are experimental. Cap CC1101 supports NFC game cards and Sub-GHz 2-FSK play. Press B in the card index to bind a blank NDEF Type 2 tag locally, then N at the table to scan. No data is written to tags. Cap LoRa-1262 offers a separate LoRa mode without NFC. Wireless matches require matching boards and an antenna on each device. Physical tags and over-the-air play have only been simulated.",
+      "locales": {
+        "zh-CN": {
+          "title": "PULSE 脉冲对决",
+          "summary": "把掌上电脑和配件组进牌组，挑战电脑，或和朋友轮流出牌。",
+          "description": "部署主控，装上配件，用技能突破护卫。谁先把对方核心的 30 点生命打到零，谁就赢得对局。\n\n可以从新手教学学起，也可以直接进入技能演练。图鉴收录 108 张卡牌，支持编辑两副牌组。一个人可以离线对战电脑，进度自动保存。两个人共用一台掌机，换手时会遮住手牌。\n\n用 F/X 和 Z/C 移动，按 OK 出牌或确认目标，按 7 结束回合。按 L 切换中英文，长按 Esc 退出。\n\n扩展板玩法仍在试验中。Cap CC1101 支持 NFC 刷卡和 Sub-GHz 2-FSK 对战。图鉴按 B 可在本机绑定空白的 NDEF Type 2 标签，牌桌按 N 开启读卡，不写入标签。Cap LoRa-1262 可用于 LoRa 对战，没有内置读卡器。无线对战需要两台掌机安装相同的扩展板并接好天线。刷卡和双机无线收发目前仅做过模拟测试。"
+        },
+        "ja": {
+          "title": "PULSE",
+          "summary": "小型コンピューターと拡張機器でデッキを組み、CPU や友達と対戦しよう。",
+          "description": "機器を配置し、パーツやスキルを組み合わせて、相手のコアの HP を 30 から 0 にすれば勝利です。図鑑には 108 枚のカードを収録。チュートリアル、スキル練習、デッキ編集、CPU 対戦のほか、1 台を交互に使う 2 人対戦も楽しめます。1 人用の対戦は自動保存されます。\n\nゲーム内の表示は英語と簡体字中国語です。F/X と Z/C で移動し、OK でカードや対象を選びます。7 でターン終了、L で表示言語の切り替え、Esc の長押しで終了します。\n\n拡張機能は試験段階です。Cap CC1101 は NFC カードの読み取りと 2-FSK 対戦、Cap LoRa-1262 は LoRa 対戦に対応します。無線対戦には同じ拡張ボードとアンテナを備えた端末が 2 台必要です。実際のタグの読み取りと無線通信は未検証です。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "PULSE 脉冲对决",
+          "summary": "把掌上电脑和配件组进牌组，挑战电脑，或和朋友轮流出牌。",
+          "description": "部署主控，装上配件，用技能突破护卫。谁先把对方核心的 30 点生命打到零，谁就赢得对局。\n\n可以从新手教学学起，也可以直接进入技能演练。图鉴收录 108 张卡牌，支持编辑两副牌组。一个人可以离线对战电脑，进度自动保存。两个人共用一台掌机，换手时会遮住手牌。\n\n用 F/X 和 Z/C 移动，按 OK 出牌或确认目标，按 7 结束回合。按 L 切换中英文，长按 Esc 退出。\n\n扩展板玩法仍在试验中。Cap CC1101 支持 NFC 刷卡和 Sub-GHz 2-FSK 对战。图鉴按 B 可在本机绑定空白的 NDEF Type 2 标签，牌桌按 N 开启读卡，不写入标签。Cap LoRa-1262 可用于 LoRa 对战，没有内置读卡器。无线对战需要两台掌机安装相同的扩展板并接好天线。刷卡和双机无线收发目前仅做过模拟测试。"
+        },
+        "ja": {
+          "title": "PULSE",
+          "summary": "小型コンピューターと拡張機器でデッキを組み、CPU や友達と対戦しよう。",
+          "description": "機器を配置し、パーツやスキルを組み合わせて、相手のコアの HP を 30 から 0 にすれば勝利です。図鑑には 108 枚のカードを収録。チュートリアル、スキル練習、デッキ編集、CPU 対戦のほか、1 台を交互に使う 2 人対戦も楽しめます。1 人用の対戦は自動保存されます。\n\nゲーム内の表示は英語と簡体字中国語です。F/X と Z/C で移動し、OK でカードや対象を選びます。7 でターン終了、L で表示言語の切り替え、Esc の長押しで終了します。\n\n拡張機能は試験段階です。Cap CC1101 は NFC カードの読み取りと 2-FSK 対戦、Cap LoRa-1262 は LoRa 対戦に対応します。無線対戦には同じ拡張ボードとアンテナを備えた端末が 2 台必要です。実際のタグの読み取りと無線通信は未検証です。"
+        }
+      },
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "display_name": "Zhu Zhe",
+        "github": "zhuzhe1983"
+      },
+      "version": "0.1.0-m5stack1",
+      "published_at": "2026-12-16T07:58:14+00:00",
+      "updated_at": "2026-12-16T07:58:14+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "LicenseRef-Proprietary",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "pulse-clash",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pulse-clash_0.1.0-m5stack1_arm64.deb",
+        "md5": "85b4869caa23efa7fd45be02fb7b825c",
+        "sha256": "94e64031e39b11181cb09f8f4332ea603ba90e593cb73951143530412fcf20e9",
+        "size": 8384500
+      },
+      "depends": "libc6 (>= 2.34), libstdc++6 (>= 12), libgcc-s1, libfreetype6, libpng16-16t64 | libpng16-16, libwebp7, fonts-dejavu-core, fonts-noto-cjk",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pulse-clash/pulse-clash.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pulse-clash/screenshots/02-battle.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pulse-clash/screenshots/03-aim.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pulse-clash/screenshots/04-cards.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pulse-clash/screenshots/05-deck.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pulse-clash/screenshots/01-home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pulse-clash/screenshots/06-wireless.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pulse-clash/pulse-clash.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pulse-clash/screenshots/02-battle.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pulse-clash/screenshots/03-aim.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pulse-clash/screenshots/04-cards.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pulse-clash/screenshots/05-deck.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pulse-clash/screenshots/01-home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pulse-clash/screenshots/06-wireless.png"
       ]
     },
     {
