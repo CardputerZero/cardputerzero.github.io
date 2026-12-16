@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T16:24:57+08:00",
+  "generated_at": "2026-12-16T16:44:19+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -15185,6 +15185,87 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/planes-overhead/screenshots/radar.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/planes-overhead/screenshots/list.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/planes-overhead/screenshots/details.png"
+      ]
+    },
+    {
+      "uuid": "1658d45e-07a7-5e87-b50f-f3502d7b400e",
+      "share_code": "PLTY",
+      "title": "Platy APRS",
+      "summary": "APRS messaging, station tracking, map and iGate for licensed hams",
+      "description": "Send and receive APRS messages, track nearby stations on a map, watch the packet monitor and beacon your position, all from the CardputerZero's keyboard. Works over the Cap LoRa-1262 (LoRa APRS), a Bluetooth or network KISS TNC, or APRS-IS over Wi-Fi, with an iGate and digipeater. Includes a desktop app for HDMI or VNC sessions and a web config page. Transmitting requires an amateur radio licence.",
+      "locales": {
+        "zh-CN": {
+          "title": "Platy APRS",
+          "summary": "业余无线电 APRS 消息、电台追踪、地图与 iGate"
+        },
+        "ja": {
+          "title": "Platy APRS",
+          "summary": "アマチュア無線の APRS メッセージ、局の追跡、地図、iGate"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Platy APRS",
+          "summary": "业余无线电 APRS 消息、电台追踪、地图与 iGate"
+        },
+        "ja": {
+          "title": "Platy APRS",
+          "summary": "アマチュア無線の APRS メッセージ、局の追跡、地図、iGate"
+        }
+      },
+      "categories": [
+        "Radio & Comms"
+      ],
+      "author": {
+        "github": "oumike",
+        "display_name": "oumike"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-16T08:44:19+00:00",
+      "updated_at": "2026-12-16T08:44:19+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-3.0-or-later",
+      "source_repo": "https://github.com/oumike/platy-aprs",
+      "download": {
+        "type": "deb",
+        "package": "platy-aprs",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/platy-aprs_1.0.0_arm64.deb",
+        "md5": "0517eabf175213acefb4090e057c93b5",
+        "sha256": "55e703c8e93410984db3d035b2a381392b5f89259bb12df4666a0aeaf22f1bcf",
+        "size": 2205388
+      },
+      "depends": "libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.32.0), libgtk-3-0t64 (>= 3.21.4), libstdc++6 (>= 12)",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/platy-aprs/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/platy-aprs/screenshots/home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/platy-aprs/screenshots/stations.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/platy-aprs/screenshots/station.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/platy-aprs/screenshots/map.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/platy-aprs/screenshots/monitor.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/platy-aprs/screenshots/settings.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/platy-aprs/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/platy-aprs/screenshots/home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/platy-aprs/screenshots/stations.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/platy-aprs/screenshots/station.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/platy-aprs/screenshots/map.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/platy-aprs/screenshots/monitor.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/platy-aprs/screenshots/settings.png"
       ]
     },
     {
