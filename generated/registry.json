@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T18:25:13+08:00",
+  "generated_at": "2026-12-16T18:27:42+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -13225,6 +13225,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/magscan/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/magscan/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/magscan/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "3cef6699-f779-58f1-b4dc-3a89e31d13cb",
+      "share_code": "MARA",
+      "title": "Marauder",
+      "summary": "Wi-Fi, Bluetooth, GPS, and wardriving tools for Cardputer Zero",
+      "description": "Marauder brings Wi-Fi and Bluetooth discovery, raw frame monitoring, GPS wardriving, and Remote ID detection to Cardputer Zero. Explore access points, stations, probe requests, and Bluetooth devices with information and signal views. Save Wi-Fi PCAP captures and geotagged wardrive logs. Wardrive with local adapters or as a C5 Wardriver cluster core, with channel controls, geofences, offline maps, and optional WiGLE and WDGWars uploads. Active radio tools require review and use bounded sessions. Some functions require a compatible monitor-mode Wi-Fi adapter, Bluetooth controller, GPS receiver, or network connection.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Security",
+        "Radio & Comms"
+      ],
+      "author": {
+        "github": "justcallmekoko",
+        "display_name": "JustCallMeKoko LLC"
+      },
+      "version": "0.6.122-rev1",
+      "published_at": "2026-12-16T10:27:42+00:00",
+      "updated_at": "2026-12-16T10:27:42+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "AGPL-3.0-only",
+      "source_repo": "https://github.com/justcallmekoko/Marauder-CardputerZero",
+      "download": {
+        "type": "deb",
+        "package": "marauder",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/marauder_0.6.122-rev1_arm64.deb",
+        "md5": "fb6963bc115325f9f13f6fd8261c03f4",
+        "sha256": "c173d6fbef5097ee4980748ef61610892e72f3df1bdb9be1bd1944765e558f3a",
+        "size": 3191240
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16t64, libjpeg62-turbo, zlib1g, libssl3t64, iw, iproute2, network-manager, hostapd, dnsmasq-base, python3 (>= 3.12), python3-dbus, python3-gi, python3-pexpect, bluez, gpsd, sudo, systemd, udisks2, curl, unzip",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": true,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/jcmk-marauder-icon-v2.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/screenshots/marauder-dashboard.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/screenshots/access-points.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/screenshots/ap-security.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/screenshots/channel-analyzer.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/screenshots/bluetooth-activity.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/screenshots/wardrive-channels.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/jcmk-marauder-icon-v2.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/screenshots/marauder-dashboard.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/screenshots/access-points.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/screenshots/ap-security.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/screenshots/channel-analyzer.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/screenshots/bluetooth-activity.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/screenshots/wardrive-channels.png"
       ]
     },
     {

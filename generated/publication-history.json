@@ -1266,6 +1266,12 @@
       "updated_at": "2026-11-25T13:27:23+00:00",
       "version": "1.0.2"
     },
+    "marauder": {
+      "published_at": "2026-12-16T10:27:42+00:00",
+      "sha256": "c173d6fbef5097ee4980748ef61610892e72f3df1bdb9be1bd1944765e558f3a",
+      "updated_at": "2026-12-16T10:27:42+00:00",
+      "version": "0.6.122-rev1"
+    },
     "matrixzero": {
       "published_at": "2026-11-23T11:20:30+00:00",
       "sha256": "fa7debfb406398a2efa47ff7f9193c1c9c97f2908efd2962be9aae540f848561",
