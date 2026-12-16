@@ -1074,6 +1074,12 @@
       "updated_at": "2026-11-29T18:43:33+00:00",
       "version": "0.3.1"
     },
+    "iptv-smartzeros": {
+      "published_at": "2026-12-16T09:39:53+00:00",
+      "sha256": "e92bae93b5cfecf23bd63ff47e274c5c4f9a08390b990f3eed3e59b065642efe",
+      "updated_at": "2026-12-16T09:39:53+00:00",
+      "version": "0.2.1"
+    },
     "jiggler": {
       "published_at": "2026-11-18T06:24:22+00:00",
       "sha256": "a84859c0cb9a18bb705b9d1dd2cb0c84f812f4c9aba014ef3f73bb4feaa0afc1",
