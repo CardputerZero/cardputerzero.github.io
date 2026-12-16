@@ -912,6 +912,12 @@
       "updated_at": "2026-12-01T06:11:45+00:00",
       "version": "1.0.0"
     },
+    "gnss-info": {
+      "published_at": "2026-12-16T04:17:13+00:00",
+      "sha256": "9f68fffc9a6dae05a3a61f23275b90e5a9ba3ef725183762f672250d40f7c633",
+      "updated_at": "2026-12-16T04:17:13+00:00",
+      "version": "1.0.0-rev1"
+    },
     "godbox": {
       "published_at": "2026-12-07T12:22:48+00:00",
       "sha256": "9aa8f0ad3b4a9144efb78058ea2a87893dd8ad29d0c872f1a4c1b31bfb1596e0",
@@ -2159,6 +2165,12 @@
       "sha256": "8eecf0986c70f810b99bd4b4cd844c29aeb0f1b012dd366e470ab43ed8d56a5f",
       "updated_at": "2026-12-15T13:48:37+00:00",
       "version": "2.0.3"
+    },
+    "zerobeat": {
+      "published_at": "2026-12-16T04:17:13+00:00",
+      "sha256": "82489ff736d468994a3ab5091d6459823b04d7e6d936b5f5fa96a4cc82bd1562",
+      "updated_at": "2026-12-16T04:17:13+00:00",
+      "version": "0.3.3"
     },
     "zerocart": {
       "published_at": "2026-11-27T09:39:47+00:00",
