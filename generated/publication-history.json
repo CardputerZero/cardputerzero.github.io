@@ -168,6 +168,12 @@
       "updated_at": "2026-12-11T11:36:14+00:00",
       "version": "0.7.1-1"
     },
+    "bleshark-refresh": {
+      "published_at": "2026-12-16T11:31:50+00:00",
+      "sha256": "76e35566bdf71b1c6ad6273a14c9ca706066f45262c069351624c1f81e822d78",
+      "updated_at": "2026-12-16T11:31:50+00:00",
+      "version": "0.1.2-rev1"
+    },
     "brucecardputerzero": {
       "published_at": "2026-11-10T08:46:40+00:00",
       "sha256": "62601acf7cdb49d0c53af0c7a00342e03bdea0ed8d74ff20ea10437723f170b5",

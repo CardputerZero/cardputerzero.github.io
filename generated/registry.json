@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T19:27:36+08:00",
+  "generated_at": "2026-12-16T19:31:50+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1832,6 +1832,64 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/blacklight/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/blacklight/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/blacklight/screenshots/screenshot-4.png"
+      ]
+    },
+    {
+      "uuid": "da1e3ed7-9e92-5e61-ac6a-4cd917551046",
+      "share_code": "BSHK",
+      "title": "BLEShark Refresh",
+      "summary": "Quickly reflash your BLEShark Nano on your Cardputer Zero!",
+      "description": "Flash the starter firmware onto a BLEShark Nano right from your CardputerZero.\r\nFollow the on-screen steps with a picture, and answer the flasher's prompts on screen.\r\nIt installs the infishark tool for you if it's missing.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Development",
+        "Hardware & IoT"
+      ],
+      "author": {
+        "display_name": "BeserkerBob",
+        "github": "TheBeserkerBob"
+      },
+      "version": "0.1.2-rev1",
+      "published_at": "2026-12-16T11:31:50+00:00",
+      "updated_at": "2026-12-16T11:31:50+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/TheBeserkerBob/bleshark-refresh",
+      "download": {
+        "type": "deb",
+        "package": "bleshark-refresh",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/bleshark-refresh_0.1.2-rev1_arm64.deb",
+        "md5": "b3aeb5b1aa0a0cb620720926fd504c2c",
+        "sha256": "76e35566bdf71b1c6ad6273a14c9ca706066f45262c069351624c1f81e822d78",
+        "size": 2070896
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bleshark-refresh/bleshark-refresh_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bleshark-refresh/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bleshark-refresh/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bleshark-refresh/screenshots/screenshot-2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bleshark-refresh/bleshark-refresh_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bleshark-refresh/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bleshark-refresh/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bleshark-refresh/screenshots/screenshot-2.png"
       ]
     },
     {
