@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T18:59:34+08:00",
+  "generated_at": "2026-12-16T19:11:49+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2642,6 +2642,68 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-mdx/screenshots/player.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-mdx/screenshots/filer.png"
+      ]
+    },
+    {
+      "uuid": "246a1c3e-acbd-5eba-81b0-a1de97305158",
+      "share_code": "DITS",
+      "title": "Morse",
+      "summary": "Learn Morse with Koch drills, key with a paddle, decode from mic or radio",
+      "description": "Open source Morse code trainer, keyer and decoder for the CardputerZero. Koch lessons with spoken answers, hear-and-press and hear-and-key drills, copy practice, head copy, focus lessons on the letters you miss, and audio-only practice for headphones. Farnsworth and Wordsworth spacing and full speed control. An iambic keyer for a paddle or straight key on the Grove port, or key with the keyboard. A decoder that copies Morse from the microphone or a radio on the headset jack, with logging. News bulletins and public-domain books played in Morse.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Radio & Comms",
+        "Education"
+      ],
+      "author": {
+        "github": "K9MKE",
+        "display_name": "K9MKE"
+      },
+      "version": "1.0.0-1",
+      "published_at": "2026-12-16T11:11:49+00:00",
+      "updated_at": "2026-12-16T11:11:49+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-3.0-or-later",
+      "source_repo": "https://github.com/K9MKE/cardputer-morse",
+      "download": {
+        "type": "deb",
+        "package": "cardputer-morse",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardputer-morse_1.0.0-1_arm64.deb",
+        "md5": "8aa910038d04b4fa96f85c82411e6b95",
+        "sha256": "dda5a2d84c97b7c83a48f88be1c4ef6badd22cfdd3bfcd432e5c04a19347c29a",
+        "size": 8937180
+      },
+      "depends": "libasound2, curl",
+      "permissions": {
+        "camera": false,
+        "microphone": true,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/learn.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/decode.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/freekey.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/settings.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/learn.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/decode.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/freekey.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/settings.png"
       ]
     },
     {
