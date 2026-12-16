@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T17:53:27+08:00",
+  "generated_at": "2026-12-16T17:59:25+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -8000,6 +8000,78 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dronage-zero/screenshots/2-lab.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dronage-zero/screenshots/3-lfo.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dronage-zero/screenshots/4-osc.png"
+      ]
+    },
+    {
+      "uuid": "57a2b308-aa5f-57e8-8512-48dcef2aeee9",
+      "share_code": "DSTZ",
+      "title": "DeepSeek TUI",
+      "summary": "Unofficial DeepSeek Harness (DSH) coding agent in your pocket",
+      "description": "A terminal AI agent for the 53x12 Cardputer Zero panel, a fork of MarsTechHAN/deepseek-harness-tui-cardputer. Bring your own DeepSeek (or OpenAI-compatible) API key. Shell, file editing, web and device tools with Claude-Code-style permissions and plan mode; task sub-agents; multiple-choice questions; hold-Tab voice input; camera, IR and IMU tools. Keeps running in the background when you go home and chimes when it needs you. Unofficial: not affiliated with DeepSeek or M5Stack. GPL-3.0.",
+      "locales": {
+        "zh-CN": {
+          "title": "DeepSeek TUI",
+          "summary": "DeepSeek Harness (DSH) 的 Cardputer Zero 终端版（非官方）"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "DeepSeek TUI",
+          "summary": "DeepSeek Harness (DSH) 的 Cardputer Zero 终端版（非官方）"
+        }
+      },
+      "categories": [
+        "AI",
+        "Development"
+      ],
+      "author": {
+        "github": "v0id-byte",
+        "display_name": "v0id-byte"
+      },
+      "version": "0.3.0",
+      "published_at": "2026-12-16T09:59:25+00:00",
+      "updated_at": "2026-12-16T09:59:25+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-3.0-only",
+      "source_repo": "https://github.com/v0id-byte/dst-cardputer",
+      "download": {
+        "type": "deb",
+        "package": "dst-cardputer",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/dst-cardputer_0.3.0_arm64.deb",
+        "md5": "20091042ede36a3708058d941a1881e1",
+        "sha256": "aa9540cea10bca8f58d94103970b039a3b91e87778dc73d97bf7a77752314338",
+        "size": 649756
+      },
+      "depends": "dtach, alsa-utils",
+      "permissions": {
+        "camera": true,
+        "microphone": true,
+        "imu": true,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": true,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dst-cardputer/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dst-cardputer/screenshots/1-tools.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dst-cardputer/screenshots/2-ask.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dst-cardputer/screenshots/3-subagent.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dst-cardputer/screenshots/4-voice.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dst-cardputer/screenshots/5-commands.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dst-cardputer/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dst-cardputer/screenshots/1-tools.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dst-cardputer/screenshots/2-ask.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dst-cardputer/screenshots/3-subagent.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dst-cardputer/screenshots/4-voice.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dst-cardputer/screenshots/5-commands.png"
       ]
     },
     {
