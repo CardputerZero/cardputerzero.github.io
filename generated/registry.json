@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T17:39:53+08:00",
+  "generated_at": "2026-12-16T17:53:27+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -11495,6 +11495,87 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kanstl/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kanstl/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kanstl/screenshots/screenshot-4.png"
+      ]
+    },
+    {
+      "uuid": "ac8c007f-0f1b-536b-9fba-87eaf301ab26",
+      "share_code": "KEEZ",
+      "title": "KeeZero",
+      "summary": "KeePass password manager: edit entries, 2FA codes, web console, USB copy",
+      "description": "KeeZero is a KeePass password manager for the Cardputer Zero. It opens and edits your KeePass database (.kdbx), so the same vault works on the device, your phone and your PC.\n\nOn the device: add, edit, move and delete entries and groups, generate strong passwords, add 2FA keys and see live TOTP codes, search everything, empty the recycle bin, change the master password, or create a new database.\n\nWeb console (off until you turn it on): open the vault in a browser on your phone or PC on the same Wi-Fi, over HTTPS with a one-time access code shown on the device screen. Browse, copy, add and edit entries with a full keyboard and download the .kdbx file. It stops when the vault locks, after 10 minutes without use, or after 5 wrong codes.\n\nCopy to phone or PC: copy the vault to a USB stick or SD card from the menu, download it from the web console, or keep it in sync with Syncthing. Open it with KeePassXC, KeePassDX or Strongbox.\n\nSafe saving: every change is saved at once, checked by decrypting it again before the old file is replaced, and the previous file is kept as a backup (last 10). If the file was changed elsewhere meanwhile (Syncthing, a PC), KeeZero writes a separate conflict copy instead of overwriting it.\n\nSupports KDBX 3.1 and KDBX 4 from KeePass, KeePassXC, KeePassDX and Strongbox: AES-256 and ChaCha20, Argon2d, Argon2id and AES-KDF, passwords, key files (.key/.keyx) or both. New databases use KDBX 4 with Argon2id. The vault locks itself after 2 minutes idle (or press L), and secrets are wiped from memory on lock.",
+      "locales": {
+        "zh-CN": {
+          "title": "KeeZero",
+          "summary": "KeePass 密码管理器：编辑条目、两步验证码、网页控制台、复制到 U 盘"
+        },
+        "ar": {
+          "title": "KeeZero",
+          "summary": "مدير كلمات مرور KeePass: تعديل الإدخالات ورموز التحقق وواجهة ويب ونسخ إلى USB"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "KeeZero",
+          "summary": "KeePass 密码管理器：编辑条目、两步验证码、网页控制台、复制到 U 盘"
+        },
+        "ar": {
+          "title": "KeeZero",
+          "summary": "مدير كلمات مرور KeePass: تعديل الإدخالات ورموز التحقق وواجهة ويب ونسخ إلى USB"
+        }
+      },
+      "categories": [
+        "Security"
+      ],
+      "author": {
+        "github": "Moo93egy",
+        "display_name": "Osama"
+      },
+      "version": "0.2.0-rev1",
+      "published_at": "2026-12-16T09:53:27+00:00",
+      "updated_at": "2026-12-16T09:53:27+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+      "download": {
+        "type": "deb",
+        "package": "keezero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/keezero_0.2.0-rev1_arm64.deb",
+        "md5": "572713d6315cfffacd8082dabb374b6b",
+        "sha256": "d55a572f23804497e91d3948bff6a97de7587bfd8e66861ef074310925a0a897",
+        "size": 1996370
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16t64 | libpng16-16, zlib1g, libssl3t64 | libssl3",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/keezero/keezero_256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/keezero/screenshots/groups.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/keezero/screenshots/entry.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/keezero/screenshots/editor.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/keezero/screenshots/generator.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/keezero/screenshots/web.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/keezero/screenshots/unlock.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/keezero/keezero_256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/keezero/screenshots/groups.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/keezero/screenshots/entry.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/keezero/screenshots/editor.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/keezero/screenshots/generator.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/keezero/screenshots/web.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/keezero/screenshots/unlock.png"
       ]
     },
     {

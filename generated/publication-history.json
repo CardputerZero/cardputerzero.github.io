@@ -1104,6 +1104,12 @@
       "updated_at": "2026-11-15T17:22:52+00:00",
       "version": "0.1.0"
     },
+    "keezero": {
+      "published_at": "2026-12-16T09:53:27+00:00",
+      "sha256": "d55a572f23804497e91d3948bff6a97de7587bfd8e66861ef074310925a0a897",
+      "updated_at": "2026-12-16T09:53:27+00:00",
+      "version": "0.2.0-rev1"
+    },
     "kesha-llm": {
       "published_at": "2026-11-18T06:24:22+00:00",
       "sha256": "fc43a69f04b8b71b10eb9ac3f23ef08e6dfed57f4d95d9e15117908e6c76e105",
