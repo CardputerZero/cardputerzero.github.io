@@ -1254,6 +1254,12 @@
       "updated_at": "2026-12-01T15:16:12+00:00",
       "version": "0.2.1"
     },
+    "lothesome-analyzer": {
+      "published_at": "2026-12-16T10:33:53+00:00",
+      "sha256": "2ac4143e3233370ec3381a7678146d79e02428a8a743477e6b683e7e98c90e59",
+      "updated_at": "2026-12-16T10:33:53+00:00",
+      "version": "0.4.0"
+    },
     "m-pocket": {
       "published_at": "2026-11-19T11:54:48+00:00",
       "sha256": "fa2cfd0cbba6fb97378685d59f8e1e1aa1dfc41e9a00ec7e598c48c5f7fb39b5",
