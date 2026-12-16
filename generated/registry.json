@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T14:33:14+08:00",
+  "generated_at": "2026-12-16T14:35:59+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -16078,7 +16078,7 @@
       "locales": {
         "zh-CN": {
           "title": "Quartermaster",
-          "summary": "Wi-Fi、蓝牙、飞机和 LoRa Mesh 战争驾驶：WiGLE 日志、自动上传"
+          "summary": "Wi-Fi、蓝牙、ADS-B 和 LoRa Mesh 信号采集：WiGLE 日志、自动上传"
         },
         "ja": {
           "title": "Quartermaster",
@@ -16088,7 +16088,7 @@
       "i18n": {
         "zh-CN": {
           "title": "Quartermaster",
-          "summary": "Wi-Fi、蓝牙、飞机和 LoRa Mesh 战争驾驶：WiGLE 日志、自动上传"
+          "summary": "Wi-Fi、蓝牙、ADS-B 和 LoRa Mesh 信号采集：WiGLE 日志、自动上传"
         },
         "ja": {
           "title": "Quartermaster",
@@ -16103,9 +16103,9 @@
         "github": "valleytechsolutions",
         "display_name": "Valleytech Solutions"
       },
-      "version": "1.5.5",
+      "version": "1.5.6",
       "published_at": "2026-11-23T11:15:13+00:00",
-      "updated_at": "2026-12-15T04:05:24+00:00",
+      "updated_at": "2026-12-16T06:35:59+00:00",
       "review": {
         "status": "approved"
       },
@@ -16114,10 +16114,10 @@
       "download": {
         "type": "deb",
         "package": "quartermaster",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/quartermaster_1.5.5_all.deb",
-        "md5": "4ec898e75c6d3f37ef216456570d087f",
-        "sha256": "2d7d5906bc445256c02fa5a958b809647bfe2c520fd359a8e624ee8848002ebf",
-        "size": 3490360
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/quartermaster_1.5.6_all.deb",
+        "md5": "ddd2f8f5720a5e9a4b90bd1acc19d029",
+        "sha256": "a149d683e8c151bc1884245115c739894fc20044bf43b33cfd10efea2b0bb4ca",
+        "size": 3745760
       },
       "depends": "python3 (>= 3.9), python3-pil, python3-numpy, python3-serial, python3-dbus, iw, iproute2, ca-certificates, network-manager, bluez, alsa-utils, rtl-sdr, python3-spidev, python3-smbus | python3-smbus2, python3-libgpiod, python3-cryptography, usb-modeswitch, firmware-realtek | gh0st-wifi, firmware-mediatek | gh0st-wifi, firmware-atheros | gh0st-wifi",
       "permissions": {
