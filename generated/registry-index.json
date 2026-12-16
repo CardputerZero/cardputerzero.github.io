@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T17:05:39+08:00",
+  "generated_at": "2026-12-16T17:20:42+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -16235,6 +16235,87 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocketshelf/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocketshelf/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pocketshelf/screenshots/screenshot-3.png"
+      ]
+    },
+    {
+      "uuid": "1e6751a9-e550-50b6-8c41-3554b4fd300e",
+      "share_code": "PDSH",
+      "title": "PodShelf",
+      "summary": "Podcasts and Audiobookshelf, with offline downloads, resume and sleep timer",
+      "description": "PodShelf is a podcast player and Audiobookshelf client made for the 320x170 screen and the keyboard.\n\nEASY TO FIND YOUR WAY\n- Four tabs (Listen, Podcasts, Books, Settings), switched with Z and C\n- Listen shows what you were playing and the newest episodes of your shows\n- Every screen shows its keys at the bottom; Tab opens a menu of what you can do with the selected row\n- Space opens the player from anywhere\n\nPODCASTS\n- Search the Apple Podcasts directory, or paste any RSS feed address\n- Subscribe, browse episodes with dates and lengths, read the show notes\n- Resumes every episode where you stopped; marks finished episodes as played\n- Episode lists are saved on the card, so they open at once and work offline\n- Find language-learning shows by language; paste an Apple Podcasts link or a feed address\n\nDOWNLOADS\n- Download one episode (D) or a whole show (A): all, unplayed or the newest five\n- See the progress, the space used and the space left; downloads carry on after a restart\n- Downloaded episodes play without Wi-Fi\n- Auto-download new episodes of the shows you choose, checked every hour\n- Delete one, a whole show, or everything you have played (or delete after playing)\n\nAUDIOBOOKSHELF\n- Sign in to your own Audiobookshelf server with a password or an API key\n- Continue listening, browse and search your libraries, audiobooks and podcasts\n- Books made of many files play as one, with chapters\n- Your position syncs back to the server, so you can carry on in the phone app\n\nPLAYER\n- Skip back and forward, speed 0.8x to 2x, sleep timer (minutes or end of chapter)\n- fn+Q play/pause, fn+W/fn+E skip and fn+S/fn+D volume work on every screen\n\nPlays through mpv, which installs with the app. Needs Wi-Fi to stream; downloaded episodes play offline. YouTube links are not supported. Audiobookshelf needs your own server; PodShelf only talks to the address you type. Not affiliated with Apple or with the Audiobookshelf project.",
+      "locales": {
+        "zh-CN": {
+          "title": "PodShelf",
+          "summary": "播客与 Audiobookshelf 播放器：离线下载、断点续听、睡眠定时"
+        },
+        "ar": {
+          "title": "PodShelf",
+          "summary": "مشغّل بودكاست وAudiobookshelf مع التنزيل دون اتصال والاستئناف ومؤقت النوم"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "PodShelf",
+          "summary": "播客与 Audiobookshelf 播放器：离线下载、断点续听、睡眠定时"
+        },
+        "ar": {
+          "title": "PodShelf",
+          "summary": "مشغّل بودكاست وAudiobookshelf مع التنزيل دون اتصال والاستئناف ومؤقت النوم"
+        }
+      },
+      "categories": [
+        "Media"
+      ],
+      "author": {
+        "github": "Moo93egy",
+        "display_name": "Osama"
+      },
+      "version": "0.4.0",
+      "published_at": "2026-12-16T09:20:42+00:00",
+      "updated_at": "2026-12-16T09:20:42+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+      "download": {
+        "type": "deb",
+        "package": "podshelf",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/podshelf_0.4.0_arm64.deb",
+        "md5": "60e74d2502a414ab160ab3180636c2f4",
+        "sha256": "e741741ffc2ca178e9227e7f5733dd7ec5b881a375f18b47f13db72334ab79cf",
+        "size": 1691042
+      },
+      "depends": "mpv, libc6 (>= 2.38), libcurl4t64 (>= 7.16.2) | libcurl4, libfreetype6 (>= 2.2.1), libgcc-s1 (>= 3.0), libstdc++6 (>= 12)",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/podshelf-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/1-home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/3-episodes.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/10-downloads.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/4-player.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/5-audiobookshelf.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/2-search.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/podshelf-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/1-home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/3-episodes.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/10-downloads.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/4-player.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/5-audiobookshelf.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/2-search.png"
       ]
     },
     {

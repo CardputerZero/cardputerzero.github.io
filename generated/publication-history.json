@@ -1596,6 +1596,12 @@
       "updated_at": "2026-12-08T11:55:01+00:00",
       "version": "1.0.1-rev1"
     },
+    "podshelf": {
+      "published_at": "2026-12-16T09:20:42+00:00",
+      "sha256": "e741741ffc2ca178e9227e7f5733dd7ec5b881a375f18b47f13db72334ab79cf",
+      "updated_at": "2026-12-16T09:20:42+00:00",
+      "version": "0.4.0"
+    },
     "pulse-clash": {
       "published_at": "2026-12-16T07:58:14+00:00",
       "sha256": "94e64031e39b11181cb09f8f4332ea603ba90e593cb73951143530412fcf20e9",
