@@ -132,6 +132,12 @@
       "updated_at": "2026-12-08T00:42:54+00:00",
       "version": "1.2.1-1"
     },
+    "beaker": {
+      "published_at": "2026-12-16T08:56:56+00:00",
+      "sha256": "33fa982c7df76043400ad1720bf557593d265fb999d697b1e8d6e3f36b4589d5",
+      "updated_at": "2026-12-16T08:56:56+00:00",
+      "version": "0.1.8"
+    },
     "beamhound": {
       "published_at": "2026-11-23T12:08:14+00:00",
       "sha256": "51a81765fc0d1f12fe9aa972a75dadc9b99de36f05be407bbebde6ecb54d4824",
