@@ -2388,6 +2388,12 @@
       "updated_at": "2026-12-14T11:12:06+00:00",
       "version": "1.1.0"
     },
+    "zeroshare": {
+      "published_at": "2026-12-16T07:51:14+00:00",
+      "sha256": "07b5cddb3c017a2d737ad2c103ed85d7ca4382e4391febb23d2cad4c5384e0fd",
+      "updated_at": "2026-12-16T07:51:14+00:00",
+      "version": "0.1.0-rev1"
+    },
     "zerosky": {
       "published_at": "2026-11-02T10:11:44+00:00",
       "sha256": "f129ab159f3a21081456f07f5a212f82ff0b45e1999b3a99be4be8017ac1a8f5",

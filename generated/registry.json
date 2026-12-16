@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T15:38:42+08:00",
+  "generated_at": "2026-12-16T15:51:14+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -24310,6 +24310,61 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosend/screenshots/incoming.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosend/screenshots/transfer.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosend/screenshots/browser.png"
+      ]
+    },
+    {
+      "uuid": "f9035e43-ad88-5c74-9c78-f01c556242e6",
+      "share_code": "FILE",
+      "title": "ZeroShare",
+      "summary": "Browse, download and upload the Zero's files from a browser, no login",
+      "description": "ZeroShare turns your M5Stack Cardputer Zero into a tiny local-network file server.\r\n\r\nOpen the app and it starts a web file browser over your Wi-Fi/LAN. The device screen shows the address and a QR code: scan it with your phone, or type the URL on any computer, and you get a clean web interface to browse, download and upload files, no account and no password needed.\r\n\r\nFeatures:\r\n- Download files off the Zero and upload files onto it, straight from a browser.\r\n- Full web file manager: folders, multi-select, drag-and-drop upload, rename, delete, search.\r\n- Shares your home directory by default (configurable in /etc/zeroshare.conf).\r\n- On-demand by design: the server runs only while the app is open on screen, and stops the moment you close it, so nothing is listening in the background.\r\n- On-screen QR code and URL so there is nothing to type.\r\n- Works with phones, tablets, laptops, any device with a browser on the same network.\r\n\r\nThere is no login, so use it on networks you trust. Press Esc to stop sharing and shut the server down",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools"
+      ],
+      "author": {
+        "display_name": "Julio Mauro",
+        "github": "juliomauro"
+      },
+      "version": "0.1.0-rev1",
+      "published_at": "2026-12-16T07:51:14+00:00",
+      "updated_at": "2026-12-16T07:51:14+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "zeroshare",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroshare_0.1.0-rev1_arm64.deb",
+        "md5": "8ff51045d71236ba7547a47c63c90cfa",
+        "sha256": "07b5cddb3c017a2d737ad2c103ed85d7ca4382e4391febb23d2cad4c5384e0fd",
+        "size": 14750102
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshare/zeroshare_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshare/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshare/screenshots/screenshot-1.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshare/zeroshare_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshare/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshare/screenshots/screenshot-1.png"
       ]
     },
     {
