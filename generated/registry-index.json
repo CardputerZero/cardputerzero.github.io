@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T11:38:58+08:00",
+  "generated_at": "2026-12-16T11:43:20+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -20363,6 +20363,62 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/xianjian1-zero/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/xianjian1-zero/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/xianjian1-zero/screenshots/screenshot-2.png"
+      ]
+    },
+    {
+      "uuid": "a1557cd3-5ebd-58b8-970e-7f79a26d9d8b",
+      "share_code": "XQZ1",
+      "title": "XQZ-IV01",
+      "summary": "Use a Sony XQZ-IV01 as your CardputerZero system display",
+      "description": "Control the Sony XQZ-IV01 external monitor from CardputerZero's built-in screen. Enable or disable the display, select an advertised HDMI mode, adjust desktop scaling, rotate or mirror the picture, and choose whether the USB heartbeat starts with the user session. Saved settings are restored when the Wayland desktop becomes available. Supports Sway and Labwc through wlr-randr. Requires a Sony XQZ-IV01, a working HDMI-to-USB-C video connection, separate USB data/power as required by the adapter, and a compatible running desktop. USB carries the heartbeat and FLIP button events; video uses the existing display connection. The control panel and background services run as the device user. Requires glibc 2.38 or newer. No camera, microphone, IMU or network access is needed.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools",
+        "Hardware & IoT"
+      ],
+      "author": {
+        "github": "whywilson",
+        "display_name": "Wilson"
+      },
+      "version": "0.1.0",
+      "published_at": "2026-12-16T03:43:20+00:00",
+      "updated_at": "2026-12-16T03:43:20+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/whywilson/CardputerZero-XQZ-IV01",
+      "download": {
+        "type": "deb",
+        "package": "xqz-iv01",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/xqz-iv01_0.1.0_arm64.deb",
+        "md5": "c849fd32d6d38b7b560358875a4ef72d",
+        "sha256": "c5fec0f6c02601ea43b9d0324aa2204b82fe881bc43e0d9f274e93e5f31debfc",
+        "size": 400930
+      },
+      "depends": "libc6 (>= 2.38), libstdc++6, libgcc-s1, libfreetype6, libpng16-16t64 | libpng16-16, zlib1g, python3 (>= 3.9), python3-usb, libusb-1.0-0, wlr-randr, systemd, udev",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": true,
+        "background_service": true,
+        "external_display": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/xqz-iv01/xqz-display.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/xqz-iv01/screenshots/control-panel.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/xqz-iv01/screenshots/desktop-controls.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/xqz-iv01/xqz-display.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/xqz-iv01/screenshots/control-panel.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/xqz-iv01/screenshots/desktop-controls.png"
       ]
     },
     {

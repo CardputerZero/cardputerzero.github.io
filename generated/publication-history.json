@@ -2010,6 +2010,12 @@
       "updated_at": "2026-11-19T12:40:05+00:00",
       "version": "1.0"
     },
+    "xqz-iv01": {
+      "published_at": "2026-12-16T03:43:20+00:00",
+      "sha256": "c5fec0f6c02601ea43b9d0324aa2204b82fe881bc43e0d9f274e93e5f31debfc",
+      "updated_at": "2026-12-16T03:43:20+00:00",
+      "version": "0.1.0"
+    },
     "yaoyiyao": {
       "published_at": "2026-08-06T08:13:26+00:00",
       "sha256": "dffe450595268cc49615ede1fc857e74d9b39a73f3aa4f62c8f03eb4372ae54c",
