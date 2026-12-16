@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T15:58:14+08:00",
+  "generated_at": "2026-12-16T16:24:57+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -19737,6 +19737,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/urc/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/urc/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/urc/screenshots/screenshot-2.png"
+      ]
+    },
+    {
+      "uuid": "e75b5d8b-5bb4-5504-b629-e6dc5a0c6852",
+      "share_code": "USBQ",
+      "title": "USB Quarantine",
+      "summary": "Plug in an unknown USB stick: see what it is, and what it tries to do",
+      "description": "Plug a USB stick, a cable or a gadget someone handed you into the Cardputer Zero and USB Quarantine reads what it says it is: a drive, a keyboard, a network adapter, or several at once. A flash drive that is also a keyboard is the classic keystroke-injection stick; a cable that answers at all is not only a cable.\n\nIf the thing can type, the app takes its keys the moment it is plugged in, before it can type anything into this Cardputer. What it types lands in a box on the screen and reaches nothing else. You see it live - how many keys, how fast, and the gaps between them drawn as a strip, because a hand is ragged and a machine is a comb - and when it stops, the app reads the payload back as the steps it took, in order, with the address it reached for and which system it was written for.\n\nThe camera can look at the thing in your hand and say what it appears to be. The model starts out knowing nothing and learns from your own gear: hold a drive up, press a key, and it has an example. Until you teach it, it says so and asks you instead.\n\nEvery reading gets a grade from A to F, the reasons in plain words, the parts inside the plug, and what the check cannot see. It notices a device that changes after it is plugged in, and takes its keys at that moment too. It runs without root, changes nothing on the system, keeps no picture and sends nothing anywhere, and has a demo with eight made-up devices so all of it can be tried with nothing plugged in.\n\nIt is a reading, not a clearance. A device writes its own description and can lie in it, so no screen in this app calls anything safe.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Security",
+        "Hardware & IoT"
+      ],
+      "author": {
+        "github": "at0m-b0mb",
+        "display_name": "at0m-b0mb"
+      },
+      "version": "0.2.1-1",
+      "published_at": "2026-12-16T08:24:57+00:00",
+      "updated_at": "2026-12-16T08:24:57+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/at0m-b0mb/USB-Quarantine-CardputerZero",
+      "download": {
+        "type": "deb",
+        "package": "usb-quarantine",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/usb-quarantine_0.2.1-1_arm64.deb",
+        "md5": "20625d8f9441d4e02a7dd54deeefa8ea",
+        "sha256": "49b0d2080cca38a5c7fb25374fefd851235711988120287f2e20bfb63aa53d8c",
+        "size": 1183482
+      },
+      "depends": "libc6 (>= 2.38), libfmt10 (>= 10.1.1+ds1), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 3.0), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 11)",
+      "permissions": {
+        "camera": true,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/usb-quarantine/store-icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/usb-quarantine/screenshots/watch-typing-light.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/usb-quarantine/screenshots/watch-read-light.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/usb-quarantine/screenshots/verdict-typed-light.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/usb-quarantine/screenshots/look-taught-dark.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/usb-quarantine/screenshots/verdict-changed-dark.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/usb-quarantine/screenshots/picker-dark.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/usb-quarantine/store-icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/usb-quarantine/screenshots/watch-typing-light.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/usb-quarantine/screenshots/watch-read-light.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/usb-quarantine/screenshots/verdict-typed-light.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/usb-quarantine/screenshots/look-taught-dark.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/usb-quarantine/screenshots/verdict-changed-dark.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/usb-quarantine/screenshots/picker-dark.png"
       ]
     },
     {
