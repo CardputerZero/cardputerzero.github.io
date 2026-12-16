@@ -2076,6 +2076,12 @@
       "updated_at": "2026-08-06T07:05:10+00:00",
       "version": "0.0.2-m5stack1"
     },
+    "zero-boards": {
+      "published_at": "2026-12-16T07:38:42+00:00",
+      "sha256": "b63839ffcc44fe271ef45882fa2a133970a6a3937ff388422e8036adc6eb3b29",
+      "updated_at": "2026-12-16T07:38:42+00:00",
+      "version": "0.1.0"
+    },
     "zero-browser": {
       "published_at": "2026-11-04T18:08:24+00:00",
       "sha256": "8d1f2e2b7ab801e8a1bd4781d7ad9c54227470129dd23e78f61b20770f6d59b5",

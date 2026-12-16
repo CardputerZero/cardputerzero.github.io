@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T15:07:52+08:00",
+  "generated_at": "2026-12-16T15:38:42+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -20933,6 +20933,69 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/z-pet/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/z-pet/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/z-pet/screenshots/screenshot-3.png"
+      ]
+    },
+    {
+      "uuid": "198f9154-f954-5e9c-9071-d0e0e02e9fd1",
+      "share_code": "ZBRD",
+      "title": "Zero Boards",
+      "summary": "22 board, tile and card games with a tunable AI: chess, mahjong, go and more.",
+      "description": "Zero Boards is a table of classic games for the CardputerZero, made for its screen and keyboard.\n\nGames: Chess, Checkers, Go, Backgammon, Mahjong, Xiangqi, Shogi, Dominoes, Mancala, Reversi, Gomoku, Four in a Row, Nine Men's Morris, Chinese Checkers, Property Tycoon, Word Grid, Hex Traders, Mansion Mystery, World Conquest, Crazy Eights+, Short Fuse, Hex Push.\n\n- Play the AI, friends on the same device (pass and play, with hidden hands kept hidden), or a mix.\n- One difficulty slider for every game, set as a percentile of human players and shown as an Elo or kyu/dan rating. The AI thinks about as long as you do.\n- Every game has a short How to play, shown the first time you open it.\n- The home screen shows each game playing itself, so you can see what it looks like before you start.\n- Real pieces where it matters: Chinese characters on xiangqi, kanji on shogi, proper mahjong tiles, pixel chess pieces.\n- Light and dark themes, sound effects, and your setup is remembered per game.\n\nNo network, no accounts, no ads. Arrows: F X Z C (no Fn needed).",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "github": "zedward856-spec",
+        "display_name": "sl01220"
+      },
+      "version": "0.1.0",
+      "published_at": "2026-12-16T07:38:42+00:00",
+      "updated_at": "2026-12-16T07:38:42+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/zedward856-spec/zero-boards",
+      "download": {
+        "type": "deb",
+        "package": "zero-boards",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zero-boards_0.1.0_arm64.deb",
+        "md5": "ad5ec18f2b5391c03049c746875bfe50",
+        "sha256": "b63839ffcc44fe271ef45882fa2a133970a6a3937ff388422e8036adc6eb3b29",
+        "size": 1137860
+      },
+      "depends": "libc6, libfreetype6, libjpeg62-turbo, libpng16-16t64, zlib1g",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-boards/icon-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-boards/screenshots/1-chess.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-boards/screenshots/2-mahjong.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-boards/screenshots/3-xiangqi.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-boards/screenshots/4-four-in-a-row.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-boards/screenshots/5-checkers.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-boards/screenshots/6-backgammon.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-boards/icon-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-boards/screenshots/1-chess.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-boards/screenshots/2-mahjong.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-boards/screenshots/3-xiangqi.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-boards/screenshots/4-four-in-a-row.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-boards/screenshots/5-checkers.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-boards/screenshots/6-backgammon.png"
       ]
     },
     {
