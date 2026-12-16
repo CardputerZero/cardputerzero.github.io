@@ -1514,9 +1514,9 @@
     },
     "otrzero": {
       "published_at": "2026-12-09T12:07:09+00:00",
-      "sha256": "02b6e1b4104489683a46a2ff13df59c1e8461e22560f4ee1e22204f11702d285",
-      "updated_at": "2026-12-09T12:07:09+00:00",
-      "version": "1.0.0"
+      "sha256": "c4a6492a14acb80908bff5dd7ce231f529302e5dfa1f9a07eed3a6728517d84e",
+      "updated_at": "2026-12-16T17:10:48+00:00",
+      "version": "1.1.0"
     },
     "p4wnp1-panel": {
       "published_at": "2026-12-09T10:28:00+00:00",
