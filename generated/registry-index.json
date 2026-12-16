@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T14:06:18+08:00",
+  "generated_at": "2026-12-16T14:11:23+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -17725,6 +17725,69 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sp-scanner/screenshots/4-result.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sp-scanner/screenshots/5-device-info.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sp-scanner/screenshots/6-signatures.png"
+      ]
+    },
+    {
+      "uuid": "78b9f624-e41c-548a-9589-e03947b8374b",
+      "share_code": "SETC",
+      "title": "Space, Etc.",
+      "summary": "Trade, fight and explore eight galaxies of stars, planets and pirates. Etc.",
+      "description": "A small ship, a big galaxy, and a lot of space and such.\r\n\r\nStart with a few credits and a battered ship, then make your own way. Buy low and sell high across thousands of star systems, take missions, hunt pirates for bounties, smuggle, mine asteroids and planetary rings, or turn pirate yourself and keep one eye on the police. Chart new worlds for first-discovery credit, scan exotic stars from black holes to Wolf-Rayet giants, and land at surface ports beside cities that light up the night side.\r\n\r\nEarn your way up the shipyard from light fighters to capital-class warships, fit better lasers, shields and utilities, hire wingmen, and rise through combat, trade and exploration ranks. Pirates learn as you do, so the fights get sharper the further you go.\r\n\r\nEight procedurally generated galaxies, all in software-rendered 3D, made for the CardputerZero screen and keyboard, with support for an external HDMI display.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "display_name": "m1sT",
+        "github": "slavicronenko"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-16T06:11:23+00:00",
+      "updated_at": "2026-12-16T06:11:23+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "space-etc",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/space-etc_1.0.0_arm64.deb",
+        "md5": "0d19d63153372339a18f092709d9e7a8",
+        "sha256": "7ff2789808fd0824d5646f28616e35cfcd42e15f19d8be5132db1baa2fda3035",
+        "size": 2685880
+      },
+      "depends": "",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": true,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/space-etc/space-etc_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/space-etc/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/space-etc/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/space-etc/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/space-etc/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/space-etc/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/space-etc/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/space-etc/space-etc_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/space-etc/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/space-etc/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/space-etc/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/space-etc/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/space-etc/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/space-etc/screenshots/screenshot-5.png"
       ]
     },
     {

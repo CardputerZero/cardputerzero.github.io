@@ -1740,6 +1740,12 @@
       "updated_at": "2026-12-15T17:42:43+00:00",
       "version": "0.3.2"
     },
+    "space-etc": {
+      "published_at": "2026-12-16T06:11:23+00:00",
+      "sha256": "7ff2789808fd0824d5646f28616e35cfcd42e15f19d8be5132db1baa2fda3035",
+      "updated_at": "2026-12-16T06:11:23+00:00",
+      "version": "1.0.0"
+    },
     "sparrow": {
       "published_at": "2026-11-18T07:36:23+00:00",
       "sha256": "c90d4716f9a3e359e945c945505783e35ddc9c0edd716c7cf40122c638546d06",
