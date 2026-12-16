@@ -60,6 +60,12 @@
       "updated_at": "2026-11-20T10:56:20+00:00",
       "version": "1.0.0-rev3"
     },
+    "airdriver-cz": {
+      "published_at": "2026-12-16T06:50:46+00:00",
+      "sha256": "af51abfecaeb01476ccbbbe00c8e2af9572eb2cd452620e3e0a1166cc728f451",
+      "updated_at": "2026-12-16T06:50:46+00:00",
+      "version": "0.1.0-1"
+    },
     "airfiles": {
       "published_at": "2026-11-18T08:04:34+00:00",
       "sha256": "285619a39541abb2d58d819e0e6fd3476cf2bc563e87a786eadaac0d891e3d44",

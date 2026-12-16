@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T14:44:54+08:00",
+  "generated_at": "2026-12-16T14:50:46+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -626,6 +626,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ai-wars/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ai-wars/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ai-wars/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "6539d0fb-8396-58e5-aa90-9dbd238b5b92",
+      "share_code": "AIRD",
+      "title": "AirDriver",
+      "summary": "Plug in a USB Wi-Fi adapter: see if it works, and make it work",
+      "description": "Plug a USB Wi-Fi adapter into the Cardputer Zero and AirDriver says what it is, whether the running kernel already has a driver for it, and what installing one involves. Every adapter gets a verdict and a six-stage readiness chain (seen, known, driver, interface, monitor, injection), with each stage marked proven on this board or only claimed by the database.\n\nInstall loads the kernel's own driver when there is one; building an out-of-tree driver is a separate choice, with the memory, disk and network risks shown first. A radio test proves monitor mode and tries injection, then always hands the adapter back. Lookup answers for any vid:pid or name before you plug it in. Every change shows its plan and asks for your sudo password on the keyboard.\n\nThe board's own Wi-Fi is never offered, unloaded or blacklisted. AirDriver cannot measure whether the board's sockets can power a given adapter; it warns for adapters known to draw a lot.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools",
+        "Hardware & IoT"
+      ],
+      "author": {
+        "github": "at0m-b0mb",
+        "display_name": "at0m-b0mb"
+      },
+      "version": "0.1.0-1",
+      "published_at": "2026-12-16T06:50:46+00:00",
+      "updated_at": "2026-12-16T06:50:46+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/at0m-b0mb/AirDriver-CardputerZero",
+      "download": {
+        "type": "deb",
+        "package": "airdriver-cz",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/airdriver-cz_0.1.0-1_arm64.deb",
+        "md5": "be3ae004f8f0756a8a8810a085cdd71f",
+        "sha256": "af51abfecaeb01476ccbbbe00c8e2af9572eb2cd452620e3e0a1166cc728f451",
+        "size": 1254958
+      },
+      "depends": "python3 (>= 3.9), sudo, libc6 (>= 2.38), libfmt10 (>= 10.1.1+ds1), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 3.0), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 11)",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airdriver-cz/store-icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airdriver-cz/screenshots/adapters-light.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airdriver-cz/screenshots/adapters-pair-dark.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airdriver-cz/screenshots/detail-light.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airdriver-cz/screenshots/review-build-dark.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airdriver-cz/screenshots/lookup-light.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airdriver-cz/screenshots/device-dark.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airdriver-cz/store-icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airdriver-cz/screenshots/adapters-light.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airdriver-cz/screenshots/adapters-pair-dark.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airdriver-cz/screenshots/detail-light.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airdriver-cz/screenshots/review-build-dark.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airdriver-cz/screenshots/lookup-light.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airdriver-cz/screenshots/device-dark.png"
       ]
     },
     {
