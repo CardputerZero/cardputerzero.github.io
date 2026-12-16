@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T11:43:20+08:00",
+  "generated_at": "2026-12-16T11:54:24+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9402,6 +9402,67 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "1c6a6d8e-5782-5330-bef5-95c8c14b9f15",
+      "share_code": "GBCA",
+      "title": "GameBot Camera",
+      "summary": "Game Boy Camera for CardputerZero: dithered photos in 7 retro palettes",
+      "description": "GameBot Camera turns the CardputerZero into a Game Boy Camera. The whole screen is a live viewfinder already rendered in the Game Boy look (ordered Bayer dithering), so what you see is what you get, and a crop guide marks the 8:7 region that becomes the photo. Press 5 and 7 to change palette (DMG green, Green, Pocket, Gray, Amber, Ice, and a posterized Color mode), 6 to take a photo, 4 to open the gallery (6 full screen, 8 deletes one) and 8 in the viewfinder to turn the print frame caption on or off. Photos are saved as JPEGs with the classic print frame in ~/Pictures/GBCam. No network, no account: everything stays on the device.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Media"
+      ],
+      "author": {
+        "display_name": "Julio Mauro",
+        "github": "juliomauro"
+      },
+      "version": "0.1.0-rev1",
+      "published_at": "2026-12-16T03:54:24+00:00",
+      "updated_at": "2026-12-16T03:54:24+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/juliomauro/camera-gamebot-zero",
+      "download": {
+        "type": "deb",
+        "package": "gbcam",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/gbcam_0.1.0-rev1_arm64.deb",
+        "md5": "5bcf8484b81ec1f3134c02f4a812c439",
+        "sha256": "05d389262b62698007c7a72d3c2c250c0c39d9983175b2db4db6341ad48b5fb6",
+        "size": 1327216
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, libcamera0.8, libcamera-ipa",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": true,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gbcam/gbcam_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gbcam/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gbcam/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gbcam/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gbcam/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gbcam/screenshots/screenshot-4.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gbcam/gbcam_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gbcam/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gbcam/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gbcam/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gbcam/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gbcam/screenshots/screenshot-4.png"
       ]
     },
     {
