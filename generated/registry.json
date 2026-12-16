@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T01:45:52+08:00",
+  "generated_at": "2026-12-17T04:40:26+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2759,8 +2759,8 @@
       "uuid": "246a1c3e-acbd-5eba-81b0-a1de97305158",
       "share_code": "DITS",
       "title": "Morse",
-      "summary": "Learn Morse with Koch drills, key with a paddle, decode from mic or radio",
-      "description": "Open source Morse code trainer, keyer and decoder for the CardputerZero. Koch lessons with spoken answers, hear-and-press and hear-and-key drills, copy practice, head copy, focus lessons on the letters you miss, and audio-only practice for headphones. Farnsworth and Wordsworth spacing and full speed control. An iambic keyer for a paddle or straight key on the Grove port, or key with the keyboard. A decoder that copies Morse from the microphone or a radio on the headset jack, with logging. News bulletins and public-domain books played in Morse.",
+      "summary": "Koch Morse trainer, QSO simulator, paddle keyer and CW decoder",
+      "description": "Open source Morse code trainer, keyer and decoder for the CardputerZero. Koch lessons with spoken answers, hear-and-press and hear-and-key drills, copy practice, head copy, callsign sprint, and focus lessons on the letters you miss. A QSO simulator: call CQ and work a station that copies your sending, matches your speed and answers AGN?, QRS, NAME? and more. POTA and contest exchange practice, and real POTA QSOs to read along with. Fist analysis of your timing. Farnsworth and Wordsworth spacing and full speed control. An iambic keyer for a paddle or straight key on the Grove port, or key with the keyboard. A decoder that copies Morse from the microphone or a radio on the headset jack, with logging. News bulletins and public-domain books in Morse, kept for offline use. Bluetooth headphones for silent practice.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -2771,9 +2771,9 @@
         "github": "K9MKE",
         "display_name": "K9MKE"
       },
-      "version": "1.0.0-1",
+      "version": "1.0.1-1",
       "published_at": "2026-12-16T11:11:49+00:00",
-      "updated_at": "2026-12-16T11:11:49+00:00",
+      "updated_at": "2026-12-16T20:40:26+00:00",
       "review": {
         "status": "approved"
       },
@@ -2782,10 +2782,10 @@
       "download": {
         "type": "deb",
         "package": "cardputer-morse",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardputer-morse_1.0.0-1_arm64.deb",
-        "md5": "8aa910038d04b4fa96f85c82411e6b95",
-        "sha256": "dda5a2d84c97b7c83a48f88be1c4ef6badd22cfdd3bfcd432e5c04a19347c29a",
-        "size": 8937180
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardputer-morse_1.0.1-1_arm64.deb",
+        "md5": "d0c536096ee835e51b7118600e64e29a",
+        "sha256": "943883c2802356ce0de52d913648030c3393af47b8cab9745468f6782915d6f2",
+        "size": 8978556
       },
       "depends": "libasound2, curl",
       "permissions": {
@@ -2803,6 +2803,7 @@
         "screenshots": [
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/home.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/learn.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/qso.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/decode.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/freekey.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/settings.png"
@@ -2812,6 +2813,7 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/home.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/learn.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/qso.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/decode.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/freekey.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/settings.png"
