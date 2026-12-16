@@ -2016,6 +2016,12 @@
       "updated_at": "2026-12-06T01:11:02+00:00",
       "version": "1.1.1-rev1"
     },
+    "wsjt-zero": {
+      "published_at": "2026-12-16T06:44:54+00:00",
+      "sha256": "da4e38d76c3129f2f6f3b8109e245efcb7ec8e56f0a1401a3bf304af57a356f0",
+      "updated_at": "2026-12-16T06:44:54+00:00",
+      "version": "0.3.0"
+    },
     "wx-radar": {
       "published_at": "2026-12-01T08:20:32+00:00",
       "sha256": "b02918ff07e7f66cae7b2e956ba855055c9b8c01c2db58592aa9df89aafa5f4e",
