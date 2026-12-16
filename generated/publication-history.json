@@ -1500,6 +1500,12 @@
       "updated_at": "2026-12-02T10:54:45+00:00",
       "version": "0.1.1"
     },
+    "pn532": {
+      "published_at": "2026-12-16T07:07:52+00:00",
+      "sha256": "f9be15fc97bce6815615fc25d7450e58c86e46d7529942cbddc1086e604bf513",
+      "updated_at": "2026-12-16T07:07:52+00:00",
+      "version": "0.1.0"
+    },
     "pocket-dice": {
       "published_at": "2026-12-02T12:10:54+00:00",
       "sha256": "8dab984a1fc9491cc6fdc6a842aeb01eaf7b37971497e40dd1a34238482e8f36",

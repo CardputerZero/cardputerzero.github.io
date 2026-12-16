@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T14:50:46+08:00",
+  "generated_at": "2026-12-16T15:07:52+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -15185,6 +15185,95 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/planes-overhead/screenshots/radar.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/planes-overhead/screenshots/list.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/planes-overhead/screenshots/details.png"
+      ]
+    },
+    {
+      "uuid": "d9e1ffbb-5372-562c-b5d2-ca875eba6df3",
+      "share_code": "PN53",
+      "title": "PN532",
+      "summary": "Read and write NFC tags with a PN532 on the header, plus a wiring guide.",
+      "description": "PN532 turns an Elechouse PN532 NFC module (V3, the red board) into an NFC reader and writer for the CardputerZero. It plugs straight into the expansion header: no wires, no soldering beyond the module's own 4-pin header.\n\n- Read: hold a card or tag to the board and it is read in full at once. NTAG and Ultralight stickers show their memory, decoded links and text, and every page in hex. MIFARE Classic cards show each sector that opens with the public default keys. Bank, transit and phone cards show their type and UID only.\n- Write: put a link or a note on an NTAG or Ultralight sticker as a standard NFC record that phones open, then it is read back and checked. Erase blanks a sticker. Write from history copies what a tag you read before held onto another sticker. Locked stickers and other card types are never changed.\n- History of the cards you read, with type and date.\n- Wiring guide: switch settings, where the module goes on the header (drawn like the label on the CardputerZero), and a live check of the 5 V switch, the I2C bus and the PN532 itself.\n- Switches the header's 5 V output for you, and off again when you leave.\n\nNo root, no network, nothing leaves the device. It never cracks keys and never reads card numbers from bank cards.",
+      "locales": {
+        "zh-CN": {
+          "title": "PN532",
+          "summary": "用接在扩展口上的 PN532 读写 NFC 标签，附接线指南。"
+        },
+        "zh-TW": {
+          "title": "PN532",
+          "summary": "用接在擴充埠上的 PN532 讀寫 NFC 標籤，附接線指南。"
+        },
+        "ja": {
+          "title": "PN532",
+          "summary": "拡張ヘッダーの PN532 で NFC タグを読み書き。配線ガイド付き。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "PN532",
+          "summary": "用接在扩展口上的 PN532 读写 NFC 标签，附接线指南。"
+        },
+        "zh-TW": {
+          "title": "PN532",
+          "summary": "用接在擴充埠上的 PN532 讀寫 NFC 標籤，附接線指南。"
+        },
+        "ja": {
+          "title": "PN532",
+          "summary": "拡張ヘッダーの PN532 で NFC タグを読み書き。配線ガイド付き。"
+        }
+      },
+      "categories": [
+        "System Tools"
+      ],
+      "author": {
+        "github": "zedward856-spec",
+        "display_name": "sl01220"
+      },
+      "version": "0.1.0",
+      "published_at": "2026-12-16T07:07:52+00:00",
+      "updated_at": "2026-12-16T07:07:52+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/zedward856-spec/pn532",
+      "download": {
+        "type": "deb",
+        "package": "pn532",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pn532_0.1.0_arm64.deb",
+        "md5": "0c5c4070150977fa61d63eaf0a795595",
+        "sha256": "f9be15fc97bce6815615fc25d7450e58c86e46d7529942cbddc1086e604bf513",
+        "size": 289212
+      },
+      "depends": "",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pn532/icon-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pn532/screenshots/1-home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pn532/screenshots/2-read.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pn532/screenshots/3-ntag.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pn532/screenshots/5-write-link.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pn532/screenshots/6-written.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pn532/screenshots/8-wiring.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pn532/icon-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pn532/screenshots/1-home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pn532/screenshots/2-read.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pn532/screenshots/3-ntag.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pn532/screenshots/5-write-link.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pn532/screenshots/6-written.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pn532/screenshots/8-wiring.png"
       ]
     },
     {
