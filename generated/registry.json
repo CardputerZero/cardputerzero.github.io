@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T19:22:44+08:00",
+  "generated_at": "2026-12-17T19:24:54+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2680,6 +2680,63 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/screenshots/7_history.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/screenshots/8l_settings_caller_name.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/screenshots/8g_account_typing.png"
+      ]
+    },
+    {
+      "uuid": "565bc60d-6443-5ff1-86af-2c726d9982d9",
+      "share_code": "CL0K",
+      "title": "Clock",
+      "summary": "A desk clock with repeating alarms, countdown timer, and stopwatch.",
+      "description": "Choose a classic clock face or Matrix display, set the clock color, and manage timers and alarms from the keyboard. Optional IP-based time zone detection uses the network. Keep the app open for alerts.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Lifestyle"
+      ],
+      "author": {
+        "display_name": "Brian Feliberty",
+        "github": "bfeliberty"
+      },
+      "version": "1.0.4-1",
+      "published_at": "2026-12-17T11:24:54+00:00",
+      "updated_at": "2026-12-17T11:24:54+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "cardputer-clock",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardputer-clock_1.0.4-1_all.deb",
+        "md5": "017889f98cfa3f075bdf4b6f8c3fed97",
+        "sha256": "c24d38a5aed46de46e5b1b6d6f26a6d30c2503771d492e5fcdaef269ef513b1a",
+        "size": 44704
+      },
+      "depends": "python3 (>= 3.9), python3-pil, tzdata, fonts-dejavu-core, alsa-utils",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-clock/cardputer-clock_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-clock/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-clock/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-clock/screenshots/screenshot-2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-clock/cardputer-clock_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-clock/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-clock/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-clock/screenshots/screenshot-2.png"
       ]
     },
     {
