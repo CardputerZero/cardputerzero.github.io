@@ -954,6 +954,12 @@
       "updated_at": "2026-11-23T10:20:57+00:00",
       "version": "2.1.0"
     },
+    "ghostwatch": {
+      "published_at": "2026-12-17T11:05:27+00:00",
+      "sha256": "8561e5e7e127b10546d0d80f889f311bf938a232caea42935e73882ecc5f0e1a",
+      "updated_at": "2026-12-17T11:05:27+00:00",
+      "version": "3.1.0"
+    },
     "glitchcam": {
       "published_at": "2026-12-01T06:11:45+00:00",
       "sha256": "2559b4ee3dbb62133c8ac9251592d4f15f4eaf8c500b8cc627c295145d454c86",
