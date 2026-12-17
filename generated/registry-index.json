@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T16:54:06+08:00",
+  "generated_at": "2026-12-17T17:01:46+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -13660,9 +13660,9 @@
         "display_name": "Aleksei Rads",
         "github": "narcolo"
       },
-      "version": "1.19.0.gui0.3.2",
+      "version": "1.19.0.gui0.3.2.1",
       "published_at": "2026-12-09T10:02:48+00:00",
-      "updated_at": "2026-12-16T17:45:52+00:00",
+      "updated_at": "2026-12-17T09:01:46+00:00",
       "review": {
         "status": "approved"
       },
@@ -13671,10 +13671,10 @@
       "download": {
         "type": "deb",
         "package": "meshcore-companion",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/meshcore-companion_1.19.0.gui0.3.2_arm64.deb",
-        "md5": "1c9edd24c4e5a12d2502223040a21dd0",
-        "sha256": "37ca67fb96966a6f550a812d31e68a38cc533798520bd9a9f09ba788af409bc5",
-        "size": 5897670
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/meshcore-companion_1.19.0.gui0.3.2.1_arm64.deb",
+        "md5": "df81bf52ce96e60c87ff70844559cd04",
+        "sha256": "cd99fa32a87eeda0ec99946f4f7d6ca62ef2b8e241d83e14f8a03c6a73f95c5f",
+        "size": 1332346
       },
       "depends": "systemd, sudo, bash, coreutils, tar, util-linux, procps",
       "permissions": {
