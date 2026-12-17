@@ -2340,6 +2340,12 @@
       "updated_at": "2026-11-27T09:42:18+00:00",
       "version": "1.2.19-1"
     },
+    "zeroday": {
+      "published_at": "2026-12-17T10:47:24+00:00",
+      "sha256": "7d7ab204661e38dd795c0ebf3ff32c61f9e22cdc4a4f8bae704174b143ec18bd",
+      "updated_at": "2026-12-17T10:47:24+00:00",
+      "version": "0.4.0-1"
+    },
     "zerodesk": {
       "published_at": "2026-11-18T11:52:53+00:00",
       "sha256": "ab24c18398b044f57a01392778c409b649f18ac3574b87f05c1e63f34fcdd7f7",

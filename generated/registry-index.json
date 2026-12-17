@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T18:19:34+08:00",
+  "generated_at": "2026-12-17T18:47:24+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -23900,6 +23900,88 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodaw/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodaw/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodaw/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "6fef8b4f-8341-5a40-82ec-a8c14cd512a4",
+      "share_code": "ZDAY",
+      "title": "ZeroDay",
+      "summary": "Nib reads nine security feeds. Scan a QR code to read the full story.",
+      "description": "Set your CardputerZero on your desk and let Nib type out the latest cybersecurity headlines. ZeroDay checks nine feeds every 15 minutes, groups related stories and puts the newest report first.\n\nPress Enter for a summary and again for a QR code. When several outlets cover a story, press X to switch publishers. Press A to catch up, M to save a story and L to read it later. Saved stories keep their summaries and links offline.\n\nPress I for the controls or B to pet Nib. Look for a tiny pink visitor when Bruce Schneier posts his Friday squid story.",
+      "locales": {
+        "zh-CN": {
+          "title": "ZeroDay",
+          "summary": "汇集九个网络安全新闻源，合并同一事件的报道，扫码阅读原文。"
+        },
+        "ja": {
+          "title": "ZeroDay",
+          "summary": "9つのセキュリティニュースフィードを話題ごとにまとめ、QRコードで元の記事を開けます。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "ZeroDay",
+          "summary": "汇集九个网络安全新闻源，合并同一事件的报道，扫码阅读原文。"
+        },
+        "ja": {
+          "title": "ZeroDay",
+          "summary": "9つのセキュリティニュースフィードを話題ごとにまとめ、QRコードで元の記事を開けます。"
+        }
+      },
+      "categories": [
+        "Security",
+        "Media"
+      ],
+      "author": {
+        "github": "jeffctl",
+        "display_name": "jeffctl"
+      },
+      "version": "0.4.0-1",
+      "published_at": "2026-12-17T10:47:24+00:00",
+      "updated_at": "2026-12-17T10:47:24+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/jeffctl/zeroday",
+      "download": {
+        "type": "deb",
+        "package": "zeroday",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroday_0.4.0-1_all.deb",
+        "md5": "a71d1f84ddc1a933f0bcd9e783e1fd38",
+        "sha256": "7d7ab204661e38dd795c0ebf3ff32c61f9e22cdc4a4f8bae704174b143ec18bd",
+        "size": 38104
+      },
+      "depends": "python3 (>= 3.11), python3-pil (>= 10.1), python3-qrcode (>= 7.4), fonts-dejavu-mono, ca-certificates",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroday/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroday/screenshots/headlines.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroday/screenshots/report.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroday/screenshots/qr.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroday/screenshots/pet.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroday/screenshots/clock.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroday/screenshots/terminal.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroday/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroday/screenshots/headlines.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroday/screenshots/report.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroday/screenshots/qr.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroday/screenshots/pet.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroday/screenshots/clock.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroday/screenshots/terminal.png"
       ]
     },
     {
