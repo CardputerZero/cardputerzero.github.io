@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T19:55:23+08:00",
+  "generated_at": "2026-12-17T19:58:40+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -21839,6 +21839,84 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibeoffice/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibeoffice/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibeoffice/screenshots/screenshot-3.png"
+      ]
+    },
+    {
+      "uuid": "72817940-1edf-5c37-acdf-1b5c9ee202b2",
+      "share_code": "VIGL",
+      "title": "VIGIL",
+      "summary": "On-call console for ARTEX: approvals, live activity, findings, radar.",
+      "description": "VIGIL turns Cardputer Zero into a pocket on-call console for an ARTEX agent backend running on a Linux host.\n\n• Approvals: review pending actions, allow with Enter, deny with Backspace, or double-press A for always-allow.\n• Tasks: browse tasks, open a task detail with live activity feed, pause or resume, toggle Turbo, extend the runtime.\n• Findings & Radar: inspect findings, request retests, and watch coverage radar and target posture.\n• Connect to your own ARTEX server over HTTP/HTTPS (self-signed certificates supported).\n• Built-in demo mode with sample data lets you explore every screen offline.\n\nKeys: 1-6 switch screens; F/X/Z/C act as arrow keys (Aa is Shift); the SYM layer types symbols; Esc goes back, long-press Esc exits to APPLaunch.",
+      "locales": {
+        "zh-CN": {
+          "title": "VIGIL 值守终端",
+          "summary": "ARTEX 口袋值守终端：审批、实时活动、发现与覆盖率雷达"
+        },
+        "ja": {
+          "title": "VIGIL オンコール端末",
+          "summary": "ARTEX の承認・ライブ活動・検出事項・カバレッジを確認できる端末アプリ"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "VIGIL 值守终端",
+          "summary": "ARTEX 口袋值守终端：审批、实时活动、发现与覆盖率雷达"
+        },
+        "ja": {
+          "title": "VIGIL オンコール端末",
+          "summary": "ARTEX の承認・ライブ活動・検出事項・カバレッジを確認できる端末アプリ"
+        }
+      },
+      "categories": [
+        "Development",
+        "AI"
+      ],
+      "author": {
+        "github": "sipjjeo",
+        "display_name": "Michael Wxh"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-17T11:58:40+00:00",
+      "updated_at": "2026-12-17T11:58:40+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/sipjjeo/vigil-cardputerzero",
+      "download": {
+        "type": "deb",
+        "package": "vigil",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/vigil_1.0.0_arm64.deb",
+        "md5": "132b030c57ee007b57c7b8e1ed7b4f34",
+        "sha256": "7fc7eaf1838b9deb92ccb4dc05ed9ace2f391ad3ecbcaa8e822d3948ed585ba4",
+        "size": 1047080
+      },
+      "depends": "",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vigil/vigil.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vigil/screenshots/01-home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vigil/screenshots/02-tasks.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vigil/screenshots/03-approvals.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vigil/screenshots/05-radar.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vigil/vigil.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vigil/screenshots/01-home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vigil/screenshots/02-tasks.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vigil/screenshots/03-approvals.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vigil/screenshots/05-radar.png"
       ]
     },
     {
