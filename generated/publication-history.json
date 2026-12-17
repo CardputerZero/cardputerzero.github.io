@@ -918,6 +918,12 @@
       "updated_at": "2026-11-12T09:26:46+00:00",
       "version": "0.1.0"
     },
+    "flipperlink": {
+      "published_at": "2026-12-17T12:00:32+00:00",
+      "sha256": "ececeee61cb34b0bc852732f56c603a8482cc5067597ab4b34c06d0654096755",
+      "updated_at": "2026-12-17T12:00:32+00:00",
+      "version": "1.2.1-1"
+    },
     "fm-zero": {
       "published_at": "2026-12-16T09:00:56+00:00",
       "sha256": "df0a3d2a59faa36e946656750e50bf274fd9cbaca64245bf47c7bbec27215d1f",

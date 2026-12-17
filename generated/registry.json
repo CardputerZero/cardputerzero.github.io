@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T19:58:40+08:00",
+  "generated_at": "2026-12-17T20:00:32+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9749,6 +9749,62 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flipper-one-remote/screenshots/connection-active.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flipper-one-remote/screenshots/key-guide.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flipper-one-remote/screenshots/remote-system-info.png"
+      ]
+    },
+    {
+      "uuid": "886a4dba-7830-54b9-8808-2672927b4913",
+      "share_code": "FZLK",
+      "title": "Flipper Link",
+      "summary": "Mirror a Flipper Zero, copy files and chat with an optional CC1101 cap.",
+      "description": "Connect a Flipper Zero over USB or Bluetooth. Mirror its screen and use the Cardputer arrows, Enter and Del as Flipper controls. Select whole files or folders for upload or download. Device Info shows battery, storage and saved Momentum settings.\r\n\r\nFor radio chat, fit an M5Stack Cap CC1101 and open Enhanced Sub-GHz Chat on the Flipper. If the Cardputer restricts access to its external 5 V rail, enable cap power before starting chat.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Hardware & IoT",
+        "Radio & Comms"
+      ],
+      "author": {
+        "display_name": "Brian Feliberty",
+        "github": "bfeliberty"
+      },
+      "version": "1.2.1-1",
+      "published_at": "2026-12-17T12:00:32+00:00",
+      "updated_at": "2026-12-17T12:00:32+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "flipperlink",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/flipperlink_1.2.1-1_all.deb",
+        "md5": "813d403d57ad63c0e2f2512ae652edd9",
+        "sha256": "ececeee61cb34b0bc852732f56c603a8482cc5067597ab4b34c06d0654096755",
+        "size": 43384
+      },
+      "depends": "python3 (>= 3.9), python3-pil (>= 9.2), python3-serial, python3-protobuf, python3-bleak (>= 0.19), python3-dbus-next, python3-cryptography, python3-spidev, bluez, fonts-dejavu-core, raspi-utils-core",
+      "permissions": {
+        "additional_hardware": true,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flipperlink/flipperlink_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flipperlink/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flipperlink/screenshots/screenshot-1.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flipperlink/flipperlink_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flipperlink/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flipperlink/screenshots/screenshot-1.png"
       ]
     },
     {
