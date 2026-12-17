@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T19:50:06+08:00",
+  "generated_at": "2026-12-17T19:55:23+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9813,6 +9813,84 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fm-zero/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fm-zero/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fm-zero/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "63c1054b-0882-5b37-af70-4a3f0c1a87f1",
+      "share_code": "FMR1",
+      "title": "FM Radio",
+      "summary": "TEA5767 FM 收音机：无闪烁界面、硬件搜台、SNC/HCC/软静音跟随降噪、预设与音质菜单",
+      "description": "FM Radio 把 TEA5767HN FM 立体声接收芯片搬到 CardputerZero 上，通过 I2C1（SDA=G2, SCL=G3）连接模块，在 320x170 面板上完成调谐与状态显示。\n\n· 信号跟随式降噪（AUTO，默认）：开启芯片自带的 SNC（立体声噪声消除，弱信号时由芯片在模拟域平滑混向单声道，不硬切）、HCC（高切控制，弱信号自动压低高频嘶声）和 SMUTE（软静音，过渡平滑无咔哒声）。这三项是 TEA5767 内部随信号电平自动调节的硬件功能，主机不写寄存器、不硬切。\n· 接收档位：HIFI（强台立体声）/ AUTO（跟随降噪）/ DX（远距离弱台，强制单声道）/ CUSTOM（手动）。\n· SOUND 菜单（按键 o）：RECEPTION、FORCED MONO、SOFT MUTE、HIGH CUT HCC、STEREO NR SNC、DE-EMPHASIS 50/75us、IMAGE SIDE（LOW/HIGH/AUTO，镜像频点自动回避）、STANDBY、SEEK LEVEL，设置保存到 fmradio.cfg。\n· 深度调谐（2.1.0）：每次调台稳定后先探测 ±450 kHz 镜像频点，自动选择干扰更小的低侧/高侧本振注入（AN10133 §4.5）；再用芯片 7 位 IF 计数器（写入→等待 27ms→读取，225 kHz 标称≈55）做数字 AFC 对中，吃掉偏调嘶声；硬件搜台按 AN10133 从当前频率前进一个 98.304 kHz 栅格起步；界面 STEREO/MONO 徽标加入去抖（连续 3 次立体声才点亮、4 次单声道才熄灭），不再在边缘信号上乱跳；扫描/搜台过程中屏幕实时重绘频率。\n· 电源生命周期：Grove 一直插着时，只有进入本应用才给 TEA5767 通电（5V→I2C 复用），退出 App（含 SIGINT/SIGTERM）自动关闭 grove_5v_out 与 grove_fun 断电。\n· 硬件搜台：用 TEA5767 的 SM 搜索模式芯片自己扫频找台，代替主机逐点试调，响应更快；全频段扫描仍保留并用于重建列表。\n· 界面与性能：双缓冲 + 差量刷新（只向 fb 写变化的行段），静态区域不重绘、无闪烁；调台后 900ms 内以 35ms 间隔快速回读状态，显示与声音同步；绘制路径不再访问 I2C。\n· 界面：大号频率、频段标尺 + 电台标记、16 格 S 表、IF/LEV、HCC/SNC/SM/去加重状态灯、STEREO/MONO/MUTE 徽标。\n\n操作：/ , 切换列表台，[ ] 硬件搜台，d 收藏，x 删除，c 切换 SAVED/SCANNED，m 静音，f 强制单声道，s 扫描，. ; 微调，0-9 直接输入频率，Enter 重调谐，o 打开 SOUND 菜单（方向键选择、左右/Enter 修改、ESC 返回）；ESC 短按返回，长按退出。\n\n硬件说明：TEA5767 是纯模拟接收芯片，无音量寄存器、无 RDS、无数字音频输出，FM 声音直接从模块自身耳机/喇叭口输出，不经过 Zero 的 ES8389。因此 Zero 软件无法对声音做 DSP 重低音或均衡（声音根本不在 Zero 里）；所谓“模拟 Sony 收音效果”在这里落地为芯片真实的接收档位（AUTO/HIFI/DX）与 SNC/HCC/软静音/去加重等模拟接收特性。若要从 Zero 耳机输出并加 DSP 音效，需要硬件飞线把模块音频引入 ES8389 ADC，属于另一项改装。",
+      "locales": {
+        "zh-CN": {
+          "title": "FM 收音机",
+          "summary": "TEA5767 FM 收音机：无闪烁界面、硬件搜台、SNC/HCC/软静音跟随降噪"
+        },
+        "en": {
+          "title": "FM Radio",
+          "summary": "TEA5767 FM receiver: flicker-free UI, HW seek, SNC/HCC/soft-mute NR"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "FM 收音机",
+          "summary": "TEA5767 FM 收音机：无闪烁界面、硬件搜台、SNC/HCC/软静音跟随降噪"
+        },
+        "en": {
+          "title": "FM Radio",
+          "summary": "TEA5767 FM receiver: flicker-free UI, HW seek, SNC/HCC/soft-mute NR"
+        }
+      },
+      "categories": [
+        "Media",
+        "Radio & Comms"
+      ],
+      "author": {
+        "github": "sipjjeo",
+        "display_name": "Michael He"
+      },
+      "version": "2.1.0",
+      "published_at": "2026-12-17T11:55:23+00:00",
+      "updated_at": "2026-12-17T11:55:23+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/sipjjeo/cardputerzero-fm-radio",
+      "download": {
+        "type": "deb",
+        "package": "fmradio",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/fmradio_2.1.0_arm64.deb",
+        "md5": "ddb14f01b45246f3f9776b2ec7e47988",
+        "sha256": "ac209b113c3372557d74975f1a822c9d4e5d0c26be0e00cfc64ba7451bc9070a",
+        "size": 27666
+      },
+      "depends": "libc6 (>= 2.34)",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fmradio/fmradio.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fmradio/screenshots/01-main.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fmradio/screenshots/02-scan.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fmradio/screenshots/03-entry.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fmradio/screenshots/04-sound.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fmradio/fmradio.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fmradio/screenshots/01-main.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fmradio/screenshots/02-scan.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fmradio/screenshots/03-entry.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fmradio/screenshots/04-sound.png"
       ]
     },
     {

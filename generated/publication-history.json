@@ -924,6 +924,12 @@
       "updated_at": "2026-12-16T09:00:56+00:00",
       "version": "0.3.0"
     },
+    "fmradio": {
+      "published_at": "2026-12-17T11:55:23+00:00",
+      "sha256": "ac209b113c3372557d74975f1a822c9d4e5d0c26be0e00cfc64ba7451bc9070a",
+      "updated_at": "2026-12-17T11:55:23+00:00",
+      "version": "2.1.0"
+    },
     "fontpreview": {
       "published_at": "2026-08-05T13:26:09+00:00",
       "sha256": "8d2b2433dee57c29c3f069191031e785f00abc4c96256b1dd46a62c902f4ff73",
