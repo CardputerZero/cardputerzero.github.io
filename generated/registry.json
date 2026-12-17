@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T19:46:31+08:00",
+  "generated_at": "2026-12-17T19:50:06+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9898,6 +9898,61 @@
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fontpreview/fontpreview.png",
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fontpreview/screenshots/fontpreview.png"
+      ]
+    },
+    {
+      "uuid": "278d49b6-4391-549c-85e5-df13b2871f4f",
+      "share_code": "FOOT",
+      "title": "Footage Offload",
+      "summary": "Back up camera SD cards to a USB drive, sorted by day, SHA-256 verified",
+      "description": "Plug a camera card (via a USB reader) and a USB backup drive into the CardputerZero, press Enter. Footage Offload copies DCIM into Footage/<day>/ on the drive, checks every file (size and SHA-256 re-read), never writes to the card, never overwrites, and picks up where it left off if a card is pulled.\n\nKeys: Enter copy, R rescan, E eject, ESC stop, hold ESC to quit.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools"
+      ],
+      "author": {
+        "github": "wearewatchingyouclosely",
+        "display_name": "WAWYC"
+      },
+      "version": "0.1.0-rev1",
+      "published_at": "2026-12-17T11:50:06+00:00",
+      "updated_at": "2026-12-17T11:50:06+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/wearewatchingyouclosely/footage-offload",
+      "download": {
+        "type": "deb",
+        "package": "footage-offload",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/footage-offload_0.1.0-rev1_arm64.deb",
+        "md5": "517bbc25e42ac8d6e864ca06ad9e5ccd",
+        "sha256": "e8d5d8dd5491e856788f661babff9d861371b26213000704f8e4a4e7db1bd935",
+        "size": 863142
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/footage-offload/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/footage-offload/screenshots/listing-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/footage-offload/screenshots/listing-2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/footage-offload/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/footage-offload/screenshots/listing-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/footage-offload/screenshots/listing-2.png"
       ]
     },
     {

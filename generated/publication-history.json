@@ -930,6 +930,12 @@
       "updated_at": "2026-11-12T11:29:52+00:00",
       "version": "0.4.7-1"
     },
+    "footage-offload": {
+      "published_at": "2026-12-17T11:50:06+00:00",
+      "sha256": "e8d5d8dd5491e856788f661babff9d861371b26213000704f8e4a4e7db1bd935",
+      "updated_at": "2026-12-17T11:50:06+00:00",
+      "version": "0.1.0-rev1"
+    },
     "fpv-checklist": {
       "published_at": "2026-11-25T13:27:23+00:00",
       "sha256": "c6bdf2cff812ba6658fdc7a9112278afab7a24826adbdb6d3d2737349ba8fd9d",
