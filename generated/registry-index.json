@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T17:46:01+08:00",
+  "generated_at": "2026-12-17T18:03:55+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -25904,9 +25904,9 @@
         "display_name": "Csaboka",
         "github": "csaboka21"
       },
-      "version": "0.18.27-rev1",
+      "version": "0.18.28-rev1",
       "published_at": "2026-11-18T10:26:42+00:00",
-      "updated_at": "2026-12-17T09:46:01+00:00",
+      "updated_at": "2026-12-17T10:03:55+00:00",
       "review": {
         "status": "approved"
       },
@@ -25915,10 +25915,10 @@
       "download": {
         "type": "deb",
         "package": "zerosub",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerosub_0.18.27-rev1_arm64.deb",
-        "md5": "470e9f5472af56607687e8002b3292ab",
-        "sha256": "227caf0c846d3272c3a42551b6c40ba8c38a52dc9105952ae7d7a43bcda6ef2c",
-        "size": 2750368
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerosub_0.18.28-rev1_arm64.deb",
+        "md5": "0677cb590b823591f267ed3e7b3bfb3c",
+        "sha256": "75b9a5e4df57b04b4f0f8e46617d8d89a981fb4eb58292b5bc24febf51ce93f7",
+        "size": 2760250
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, raspi-utils-core",
       "permissions": {
