@@ -1728,6 +1728,12 @@
       "updated_at": "2026-12-16T09:20:42+00:00",
       "version": "0.4.0"
     },
+    "prokuon-screen": {
+      "published_at": "2026-12-17T12:05:55+00:00",
+      "sha256": "a2049531b2981d25502693c6ea2f1ed572de58376a5f37d4e4306dfc68ff9142",
+      "updated_at": "2026-12-17T12:05:55+00:00",
+      "version": "0.1.0-m5stack1"
+    },
     "proxzero": {
       "published_at": "2026-12-16T09:28:23+00:00",
       "sha256": "58a5642f6ca110205c40bfc2399c57d8fa35a81a18fc1110572cc47af737210f",
