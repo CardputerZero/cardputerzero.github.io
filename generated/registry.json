@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T19:24:54+08:00",
+  "generated_at": "2026-12-17T19:30:18+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -19040,6 +19040,64 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/seesay/screenshots/seesay-main.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/seesay/screenshots/seesay-result.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/seesay/screenshots/seesay-keys.png"
+      ]
+    },
+    {
+      "uuid": "ac565b4f-a6f0-5c4f-bc20-d21660fce7b9",
+      "share_code": "SNTY",
+      "title": "Sentry",
+      "summary": "Arm a motion, camera and sound alarm with optional Discord alerts.",
+      "description": "Choose which sensors trigger an alarm and how long to wait before arming. Monitor from the app, show an on-screen alert, play a sound, or send an optional camera still or sound clip to your Discord webhook. Silent mode blanks the screen and powers down the backlight when the launcher has permission. Open Sentry PR in the device launcher.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Hardware & IoT",
+        "Security"
+      ],
+      "author": {
+        "display_name": "Brian Feliberty",
+        "github": "bfeliberty"
+      },
+      "version": "0.1.4-2",
+      "published_at": "2026-12-17T11:30:18+00:00",
+      "updated_at": "2026-12-17T11:30:18+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "sentry-pr",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sentry-pr_0.1.4-2_all.deb",
+        "md5": "693c180dd19ac7c9b33a8c03e7fb974a",
+        "sha256": "c3b39e0b84e00400df50dab150676272574489028b018a7a0013dc411a3378de",
+        "size": 394482
+      },
+      "depends": "python3 (>= 3.9), python3-numpy, python3-pil (>= 9.2), python3-picamera2, alsa-utils, fonts-dejavu-core, ca-certificates",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": true,
+        "external_display": false,
+        "imu": true,
+        "microphone": true,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentry-pr/sentry-pr_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentry-pr/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentry-pr/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentry-pr/screenshots/screenshot-2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentry-pr/sentry-pr_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentry-pr/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentry-pr/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentry-pr/screenshots/screenshot-2.png"
       ]
     },
     {
