@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T19:15:26+08:00",
+  "generated_at": "2026-12-17T19:17:48+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -13576,6 +13576,64 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/m-pocket/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/m-pocket/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/m-pocket/screenshots/screenshot-3.png"
+      ]
+    },
+    {
+      "uuid": "830baafc-274f-5fcc-be08-706932237cf8",
+      "share_code": "MLIT",
+      "title": "Magic Lights",
+      "summary": "Create light patterns, shows, and haptic cues for MagicBand+ wristbands.",
+      "description": "Design a two-color fade, build a five-LED pattern, or play an attraction-inspired sequence. Save favorites and shuffle them on a timer. Uses Bluetooth broadcasts that can reach multiple nearby bands. Requires a MagicBand+ wristband. Independent fan project.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Hardware & IoT",
+        "Lifestyle"
+      ],
+      "author": {
+        "display_name": "Brian Feliberty",
+        "github": "bfeliberty"
+      },
+      "version": "1.3.4-1",
+      "published_at": "2026-12-17T11:17:48+00:00",
+      "updated_at": "2026-12-17T11:17:48+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "magiclights",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/magiclights_1.3.4-1_all.deb",
+        "md5": "a07d4990e9cf057ca8ab4a658bfdca44",
+        "sha256": "909f009730cb01e253d97a180215e3686b23adfad5c6a35fbac9724ab0134c16",
+        "size": 205670
+      },
+      "depends": "python3 (>= 3.9), python3-pil (>= 9.2), fonts-dejavu-core, python3-dbus-next, bluez, alsa-utils",
+      "permissions": {
+        "additional_hardware": true,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/magiclights/magiclights_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/magiclights/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/magiclights/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/magiclights/screenshots/screenshot-2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/magiclights/magiclights_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/magiclights/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/magiclights/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/magiclights/screenshots/screenshot-2.png"
       ]
     },
     {
