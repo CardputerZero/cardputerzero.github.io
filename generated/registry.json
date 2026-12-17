@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T16:47:50+08:00",
+  "generated_at": "2026-12-17T16:54:06+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -17187,7 +17187,7 @@
         "status": "approved"
       },
       "license": "LicenseRef-Proprietary",
-      "source_repo": "",
+      "source_repo": "https://github.com/zhuzhe1983/cp0-pulse-clash",
       "download": {
         "type": "deb",
         "package": "pulse-clash",
