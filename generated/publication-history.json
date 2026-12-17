@@ -248,9 +248,9 @@
     },
     "cardmesh": {
       "published_at": "2026-08-13T22:50:11+00:00",
-      "sha256": "afdd680e1649fa1d0203b1e06dfddf4b8c13034fd20cfb09671b3b3e6104efcf",
-      "updated_at": "2026-12-16T16:19:44+00:00",
-      "version": "0.3.20"
+      "sha256": "3586a782e10195545702e041c250ab1678bebfa78440be666fff6f9664b8fa94",
+      "updated_at": "2026-12-17T16:52:03+00:00",
+      "version": "0.3.23"
     },
     "cardphone": {
       "published_at": "2026-12-09T12:20:43+00:00",

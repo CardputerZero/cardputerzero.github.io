@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T21:06:29+08:00",
+  "generated_at": "2026-12-18T00:52:03+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2563,9 +2563,9 @@
         "display_name": "Max Hayim",
         "github": "maxhayim"
       },
-      "version": "0.3.20",
+      "version": "0.3.23",
       "published_at": "2026-08-13T22:50:11+00:00",
-      "updated_at": "2026-12-16T16:19:44+00:00",
+      "updated_at": "2026-12-17T16:52:03+00:00",
       "review": {
         "status": "approved"
       },
@@ -2574,10 +2574,10 @@
       "download": {
         "type": "deb",
         "package": "cardmesh",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardmesh_0.3.20_arm64.deb",
-        "md5": "a66b29de38ee3a289315870b77b73b40",
-        "sha256": "afdd680e1649fa1d0203b1e06dfddf4b8c13034fd20cfb09671b3b3e6104efcf",
-        "size": 11582928
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardmesh_0.3.23_arm64.deb",
+        "md5": "4115a0dc42f19ebd08b8f010e3f647f0",
+        "sha256": "3586a782e10195545702e041c250ab1678bebfa78440be666fff6f9664b8fa94",
+        "size": 11663196
       },
       "depends": "libc6",
       "permissions": {
@@ -2597,7 +2597,8 @@
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-1.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-2.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-3.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-4.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-5.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/cardmesh_icon.png",
@@ -2606,7 +2607,8 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-3.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-4.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-5.png"
       ]
     },
     {
