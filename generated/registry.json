@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T02:28:19+08:00",
+  "generated_at": "2026-12-18T03:08:45+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2633,7 +2633,7 @@
       "share_code": "CL0K",
       "title": "Clock",
       "summary": "A desk clock with repeating alarms, countdown timer, and stopwatch.",
-      "description": "Choose a classic clock face or Matrix display, set the clock color, and manage timers and alarms from the keyboard. Optional IP-based time zone detection uses the network. Keep the app open for alerts.",
+      "description": "Desk clock, timers and repeating alarms\r\n\r\nLeave your CardputerZero on the desk as a clock, then switch to the countdown timer or stopwatch when you need to time something. The clock face shows the time, day and date in either 12- or 24-hour format. Choose your own digit color or switch to the animated Matrix face.\r\n\r\nTiming and alarms\r\nCount down a break, measure elapsed time, or give a repeating alarm a label so you know what it is for. Keep Clock open for alarm and timer alerts.\r\n\r\nKeyboard controls\r\nEdit an alarm label, search for a time zone, or enter a six-digit hex color directly on the keypad. Use Shift for capitals, Fn+Z and Fn+C to move the cursor, and Fn+Backspace to delete the character ahead of it.\r\n\r\nHardware requirements\r\nCardputerZero. Internet access is optional for IP-based time zone selection.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -2643,9 +2643,9 @@
         "display_name": "Brian Feliberty",
         "github": "bfeliberty"
       },
-      "version": "1.0.4-1",
+      "version": "1.0.5-1",
       "published_at": "2026-12-17T11:24:54+00:00",
-      "updated_at": "2026-12-17T11:24:54+00:00",
+      "updated_at": "2026-12-17T19:08:45+00:00",
       "review": {
         "status": "approved"
       },
@@ -2654,10 +2654,10 @@
       "download": {
         "type": "deb",
         "package": "cardputer-clock",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardputer-clock_1.0.4-1_all.deb",
-        "md5": "017889f98cfa3f075bdf4b6f8c3fed97",
-        "sha256": "c24d38a5aed46de46e5b1b6d6f26a6d30c2503771d492e5fcdaef269ef513b1a",
-        "size": 44704
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardputer-clock_1.0.5-1_all.deb",
+        "md5": "7573d517e0d7d25ffb02b7fa00d1f85a",
+        "sha256": "7dc64d8e293957c78f61547d2c32e4f08077328f1ecff1c411fdd51d3cc585d1",
+        "size": 47740
       },
       "depends": "python3 (>= 3.9), python3-pil, tzdata, fonts-dejavu-core, alsa-utils",
       "permissions": {
