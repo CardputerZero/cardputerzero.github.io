@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T18:47:24+08:00",
+  "generated_at": "2026-12-17T19:00:40+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -20995,6 +20995,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vegas-poker/screenshots/paytable.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vegas-poker/screenshots/backs.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vegas-poker/screenshots/menu.png"
+      ]
+    },
+    {
+      "uuid": "89af545e-0982-53bd-a461-fd5512e8f53a",
+      "share_code": "VRMT",
+      "title": "Vibe Remote",
+      "summary": "Pocket AI voice remote, air mouse & wireless keyboard for macOS/Windows",
+      "description": "Turn your M5Stack CardputerZero into a pocket AI Vibe Coding remote controller for macOS and Windows. Features offline 0.3s SenseVoice speech-to-text (0 API cost), visual 1-8 macro keymap web console, 8 exclusive pixel cats, Bongo Cat wireless keyboard passthrough, vertical BMI270 gyro air mouse, live wireless mic, and one-key multi-device switching over LAN or Tailscale.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools",
+        "AI"
+      ],
+      "author": {
+        "display_name": "penn",
+        "github": "KKKsama"
+      },
+      "version": "1.1.0",
+      "published_at": "2026-12-17T11:00:40+00:00",
+      "updated_at": "2026-12-17T11:00:40+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/KKKsama/cardputer-vibe-remote",
+      "download": {
+        "type": "deb",
+        "package": "vibe-remote",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/vibe-remote_1.1.0_all.deb",
+        "md5": "807126eef627530059b3b1ffb0886502",
+        "sha256": "f44b672f58f46618e1f60ab3f96c31890c4140bbec8639e913091aba00e793a8",
+        "size": 304224
+      },
+      "depends": "python3, python3-pil (>= 8.2.0), python3-evdev, iproute2, pipewire-bin, fonts-noto-cjk | fonts-wqy-microhei",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": true,
+        "microphone": true,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibe-remote/vibe-remote_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibe-remote/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibe-remote/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibe-remote/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibe-remote/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibe-remote/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibe-remote/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibe-remote/vibe-remote_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibe-remote/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibe-remote/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibe-remote/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibe-remote/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibe-remote/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibe-remote/screenshots/screenshot-5.png"
       ]
     },
     {

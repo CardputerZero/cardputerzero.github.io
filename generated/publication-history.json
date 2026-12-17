@@ -2034,6 +2034,12 @@
       "updated_at": "2026-12-02T12:10:54+00:00",
       "version": "0.1.1"
     },
+    "vibe-remote": {
+      "published_at": "2026-12-17T11:00:40+00:00",
+      "sha256": "f44b672f58f46618e1f60ab3f96c31890c4140bbec8639e913091aba00e793a8",
+      "updated_at": "2026-12-17T11:00:40+00:00",
+      "version": "1.1.0"
+    },
     "vibeoffice": {
       "published_at": "2026-11-10T09:28:25+00:00",
       "sha256": "a2af12e60cd84a8be4044119fc06973639a6601d435b6a4da3cb218ed03fb7f9",
