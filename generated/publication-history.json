@@ -768,6 +768,12 @@
       "updated_at": "2026-12-01T21:54:25+00:00",
       "version": "0.6.2-m5stack1"
     },
+    "defeatist-music-player": {
+      "published_at": "2026-12-17T11:38:38+00:00",
+      "sha256": "c3d2b255044c5f8303c9a6c2fcc1b1dd43a548425d0a3ea7dc201fa4c6eb6814",
+      "updated_at": "2026-12-17T11:38:38+00:00",
+      "version": "0.9.0~pre5"
+    },
     "displaymod": {
       "published_at": "2026-11-25T13:27:23+00:00",
       "sha256": "c4f167dd78e4b217e150d0ead614f1191c1c0a4dff9cc74e414cb0cdf2f7c9c5",
