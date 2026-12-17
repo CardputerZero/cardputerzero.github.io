@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T03:08:45+08:00",
+  "generated_at": "2026-12-18T03:11:04+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9702,7 +9702,7 @@
       "share_code": "FZLK",
       "title": "Flipper Link",
       "summary": "Mirror a Flipper Zero, copy files and chat with an optional CC1101 cap.",
-      "description": "Connect a Flipper Zero over USB or Bluetooth. Mirror its screen and use the Cardputer arrows, Enter and Del as Flipper controls. Select whole files or folders for upload or download. Device Info shows battery, storage and saved Momentum settings.\r\n\r\nFor radio chat, fit an M5Stack Cap CC1101 and open Enhanced Sub-GHz Chat on the Flipper. If the Cardputer restricts access to its external 5 V rail, enable cap power before starting chat.",
+      "description": "A keyboard and screen companion for Flipper Zero\r\n\r\nConnect your Flipper Zero over USB or Bluetooth to mirror its display, navigate menus and move files from your CardputerZero. Use the arrow keys as the Flipper directional pad, Enter for the center button and Delete to go back.\r\n\r\nFile transfers\r\nSelect a file or an entire folder on the Flipper and download it to the Cardputer. Send files back from the local upload folder. Device Info brings battery level, storage and saved Momentum settings into one view.\r\n\r\nRadio chat\r\nWith an M5Stack Cap CC1101 attached, open Enhanced Sub-GHz Chat on the Flipper and type messages on the Cardputer keyboard. If the device restricts the external 5 V supply, enable cap power before starting chat.\r\n\r\nKeyboard controls\r\nEdit your chat name and messages in place with the cursor. The keypad supports its printed symbols, password and hex-key fields stay masked, and the pairing field accepts a six-digit code.\r\n\r\nHardware requirements\r\nCardputerZero and Flipper Zero. A USB data connection or Bluetooth supports the companion functions. Radio chat also requires the CC1101 cap and the compatible Flipper chat app.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -9713,9 +9713,9 @@
         "display_name": "Brian Feliberty",
         "github": "bfeliberty"
       },
-      "version": "1.2.1-1",
+      "version": "1.2.2-1",
       "published_at": "2026-12-17T12:00:32+00:00",
-      "updated_at": "2026-12-17T12:00:32+00:00",
+      "updated_at": "2026-12-17T19:11:04+00:00",
       "review": {
         "status": "approved"
       },
@@ -9724,10 +9724,10 @@
       "download": {
         "type": "deb",
         "package": "flipperlink",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/flipperlink_1.2.1-1_all.deb",
-        "md5": "813d403d57ad63c0e2f2512ae652edd9",
-        "sha256": "ececeee61cb34b0bc852732f56c603a8482cc5067597ab4b34c06d0654096755",
-        "size": 43384
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/flipperlink_1.2.2-1_all.deb",
+        "md5": "9460ec956a8eb6c28695551c823e9be9",
+        "sha256": "9edc336f77347e1dd2bbdd12ba5ea047ab7a01a2571c5a0b360aa5a4f44796ff",
+        "size": 45972
       },
       "depends": "python3 (>= 3.9), python3-pil (>= 9.2), python3-serial, python3-protobuf, python3-bleak (>= 0.19), python3-dbus-next, python3-cryptography, python3-spidev, bluez, fonts-dejavu-core, raspi-utils-core",
       "permissions": {
@@ -10355,7 +10355,7 @@
       "share_code": "GBKN",
       "title": "Galaxy Beacon",
       "summary": "Send location beacons and pilot a compatible Droid Depot droid over Bluetooth.",
-      "description": "Choose a Galaxy’s Edge location, send a single beacon, or rotate a saved list at a chosen interval. Switch to Pilot to drive a compatible droid and play its sounds. Supports English and Aurebesh display text. Requires a compatible Droid Depot droid for physical responses. Independent fan project.",
+      "description": "Bluetooth beacons and handheld controls for Droid Depot droids\r\n\r\nBring a Galaxy’s Edge location to your workbench. Choose a location beacon, broadcast it from your CardputerZero, and watch how your compatible Droid Depot droid responds. Droids can react differently to the same beacon.\r\n\r\nBeacon playlists\r\nSend one beacon for a quick test, or build a list and rotate through it automatically. Adjust the rotation interval and the length of a one-shot broadcast in Settings. The status line shows which beacon is transmitting and how long it has left.\r\n\r\nPilot controls\r\nSwitch from Beacons to Control, select your nearby droid, and use the physical keyboard to drive it. Pilot has separate Drive and Voice pages so you can move the droid, stop it, or browse sound banks without leaving the controller. Choose English or Aurebesh lettering for the display.\r\n\r\nHardware requirements\r\nCardputerZero with Bluetooth and a compatible Droid Depot droid. This is an independent fan project.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -14001,7 +14001,7 @@
       "share_code": "MLIT",
       "title": "Magic Lights",
       "summary": "Create light patterns, shows, and haptic cues for MagicBand+ wristbands.",
-      "description": "Design a two-color fade, build a five-LED pattern, or play an attraction-inspired sequence. Save favorites and shuffle them on a timer. Uses Bluetooth broadcasts that can reach multiple nearby bands. Requires a MagicBand+ wristband. Independent fan project.",
+      "description": "A light and haptics controller for MagicBand+\r\n\r\nBuild a look on the CardputerZero display, preview its motion, and broadcast it to nearby MagicBand+ wristbands. Start with a single color, blend two colors in a crossfade, or arrange a pattern across the band’s five LEDs.\r\n\r\nEffects and shows\r\nTry a heartbeat pulse or a diagonal color swap. Preview the effect, choose a vibration setting and send it. Use Resend to repeat a look after the band wakes. Built-in shows play a sequence of cues, and the attraction presets recreate looks inspired by locations such as Haunted Mansion and Guardians of the Galaxy.\r\n\r\nFavorites and timed playback\r\nSave a combination you like, then use Random to cycle through favorites, effects, shows or attraction presets on a timer. Attraction sound and vibration preferences can be adjusted separately.\r\n\r\nHardware requirements\r\nCardputerZero with Bluetooth and a MagicBand+ wristband. Broadcasts may reach several nearby bands. The shows run locally on the Cardputer. This is an independent fan project.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -19437,7 +19437,7 @@
       "share_code": "SNTY",
       "title": "Sentry",
       "summary": "Arm a motion, camera and sound alarm with optional Discord alerts.",
-      "description": "Choose which sensors trigger an alarm and how long to wait before arming. Monitor from the app, show an on-screen alert, play a sound, or send an optional camera still or sound clip to your Discord webhook. Silent mode blanks the screen and powers down the backlight when the launcher has permission. Open Sentry PR in the device launcher.",
+      "description": "A motion, camera and sound alarm for CardputerZero\r\n\r\nChoose what should trigger an alarm: movement of the Cardputer itself, a change in the camera view, or sound near the microphone. Adjust sensor sensitivity and set an exit delay so you have time to put the device down after arming.\r\n\r\nAlerts and capture\r\nShow an alert on the display, sound a local alarm, or send a notification to your own Discord webhook. Optional camera stills and audio clips provide context for a trigger. Set a cooldown between alerts and adjust camera rotation to suit the way the device is mounted.\r\n\r\nQuiet monitoring\r\nWith local visuals and sound turned off, Sentry can blank the display while monitoring continues. It can also dim the physical backlight when the launcher already has permission. Open Sentry PR in the launcher and disarm to end monitoring.\r\n\r\nKeyboard setup\r\nMove the cursor within the masked webhook address or an audio device name to fix a single character. Shift and Sym support capitals and punctuation.\r\n\r\nHardware requirements\r\nCardputerZero with the sensors used by your selected modes. Discord delivery requires internet access and a webhook.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -19448,9 +19448,9 @@
         "display_name": "Brian Feliberty",
         "github": "bfeliberty"
       },
-      "version": "0.1.4-2",
+      "version": "0.1.5-1",
       "published_at": "2026-12-17T11:30:18+00:00",
-      "updated_at": "2026-12-17T11:30:18+00:00",
+      "updated_at": "2026-12-17T19:11:04+00:00",
       "review": {
         "status": "approved"
       },
@@ -19459,10 +19459,10 @@
       "download": {
         "type": "deb",
         "package": "sentry-pr",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sentry-pr_0.1.4-2_all.deb",
-        "md5": "693c180dd19ac7c9b33a8c03e7fb974a",
-        "sha256": "c3b39e0b84e00400df50dab150676272574489028b018a7a0013dc411a3378de",
-        "size": 394482
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sentry-pr_0.1.5-1_all.deb",
+        "md5": "1a22260534abb03c36093139b0724a8e",
+        "sha256": "732e6c4f4d62087ae41309995aa700f905cddc2c5fd11dd725bf22e26b740926",
+        "size": 397374
       },
       "depends": "python3 (>= 3.9), python3-numpy, python3-pil (>= 9.2), python3-picamera2, alsa-utils, fonts-dejavu-core, ca-certificates",
       "permissions": {

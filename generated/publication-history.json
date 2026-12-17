@@ -920,9 +920,9 @@
     },
     "flipperlink": {
       "published_at": "2026-12-17T12:00:32+00:00",
-      "sha256": "ececeee61cb34b0bc852732f56c603a8482cc5067597ab4b34c06d0654096755",
-      "updated_at": "2026-12-17T12:00:32+00:00",
-      "version": "1.2.1-1"
+      "sha256": "9edc336f77347e1dd2bbdd12ba5ea047ab7a01a2571c5a0b360aa5a4f44796ff",
+      "updated_at": "2026-12-17T19:11:04+00:00",
+      "version": "1.2.2-1"
     },
     "fm-zero": {
       "published_at": "2026-12-16T09:00:56+00:00",
@@ -1880,9 +1880,9 @@
     },
     "sentry-pr": {
       "published_at": "2026-12-17T11:30:18+00:00",
-      "sha256": "c3b39e0b84e00400df50dab150676272574489028b018a7a0013dc411a3378de",
-      "updated_at": "2026-12-17T11:30:18+00:00",
-      "version": "0.1.4-2"
+      "sha256": "732e6c4f4d62087ae41309995aa700f905cddc2c5fd11dd725bf22e26b740926",
+      "updated_at": "2026-12-17T19:11:04+00:00",
+      "version": "0.1.5-1"
     },
     "sentryzero": {
       "published_at": "2026-12-01T08:39:44+00:00",
