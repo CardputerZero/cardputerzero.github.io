@@ -1892,9 +1892,9 @@
     },
     "streamplayer": {
       "published_at": "2026-11-27T15:54:08+00:00",
-      "sha256": "8817f8bfc7b8ecaef28eb6adfcda507eac6b0df83d313a4872df0f64a8dcf2be",
-      "updated_at": "2026-11-28T02:34:22+00:00",
-      "version": "0.1.0-m5stack21"
+      "sha256": "bf4db944fe8350c1d911312dce52e34be8a005fce8df4cf1b8f61f069a537f6a",
+      "updated_at": "2026-12-17T08:04:15+00:00",
+      "version": "0.1.0-m5stack22"
     },
     "subghz": {
       "published_at": "2026-11-16T18:03:20+00:00",
