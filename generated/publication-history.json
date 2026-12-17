@@ -272,9 +272,9 @@
     },
     "cardputer-morse": {
       "published_at": "2026-12-16T11:11:49+00:00",
-      "sha256": "943883c2802356ce0de52d913648030c3393af47b8cab9745468f6782915d6f2",
-      "updated_at": "2026-12-16T20:40:26+00:00",
-      "version": "1.0.1-1"
+      "sha256": "439a2ebaf23c986755a930ad6ec19ad76b51ebbdc4361edb984efe620ace7c1d",
+      "updated_at": "2026-12-17T20:22:54+00:00",
+      "version": "1.1.0-1"
     },
     "cardputer-pinyin": {
       "published_at": "2026-11-26T09:02:17+00:00",
