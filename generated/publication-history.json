@@ -942,6 +942,12 @@
       "updated_at": "2026-12-09T12:34:58+00:00",
       "version": "0.2.2-1"
     },
+    "galaxy-beacon": {
+      "published_at": "2026-12-17T11:20:04+00:00",
+      "sha256": "75eb1ec1f47bbf1e638a437f6f93dfbf52a593de2c94c76a5169b23ca7983d32",
+      "updated_at": "2026-12-17T11:20:04+00:00",
+      "version": "1.0.4-1"
+    },
     "gbcam": {
       "published_at": "2026-12-16T03:54:24+00:00",
       "sha256": "05d389262b62698007c7a72d3c2c250c0c39d9983175b2db4db6341ad48b5fb6",

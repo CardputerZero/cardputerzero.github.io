@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T19:17:48+08:00",
+  "generated_at": "2026-12-17T19:20:04+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9986,6 +9986,62 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gainsec-gitm/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "33da63e1-7169-54b2-8d19-d3296b52af57",
+      "share_code": "GBKN",
+      "title": "Galaxy Beacon",
+      "summary": "Send location beacons and pilot a compatible Droid Depot droid over Bluetooth.",
+      "description": "Choose a Galaxy’s Edge location, send a single beacon, or rotate a saved list at a chosen interval. Switch to Pilot to drive a compatible droid and play its sounds. Supports English and Aurebesh display text. Requires a compatible Droid Depot droid for physical responses. Independent fan project.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Hardware & IoT",
+        "Radio & Comms"
+      ],
+      "author": {
+        "display_name": "Brian Feliberty",
+        "github": "bfeliberty"
+      },
+      "version": "1.0.4-1",
+      "published_at": "2026-12-17T11:20:04+00:00",
+      "updated_at": "2026-12-17T11:20:04+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "galaxy-beacon",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/galaxy-beacon_1.0.4-1_all.deb",
+        "md5": "912cd0fbaa61fef00ef0e3158a2fc27d",
+        "sha256": "75eb1ec1f47bbf1e638a437f6f93dfbf52a593de2c94c76a5169b23ca7983d32",
+        "size": 30900
+      },
+      "depends": "python3 (>= 3.9), python3-pil, python3-numpy, python3-bleak, python3-dbus-next, bluez, fonts-dejavu-core",
+      "permissions": {
+        "additional_hardware": true,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/galaxy-beacon/galaxy-beacon_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/galaxy-beacon/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/galaxy-beacon/screenshots/screenshot-1.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/galaxy-beacon/galaxy-beacon_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/galaxy-beacon/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/galaxy-beacon/screenshots/screenshot-1.png"
       ]
     },
     {
