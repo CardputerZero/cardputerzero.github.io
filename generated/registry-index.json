@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T19:20:04+08:00",
+  "generated_at": "2026-12-17T19:22:44+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -3047,6 +3047,63 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-uart/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-uart/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-uart/screenshots/screenshot-2.png"
+      ]
+    },
+    {
+      "uuid": "50557f18-0952-540a-ab90-55932be33928",
+      "share_code": "CWTH",
+      "title": "Cardputer Weather",
+      "summary": "Check conditions, forecasts, NOAA alerts and tide predictions on CardputerZero.",
+      "description": "Browse current weather, multiday forecasts, tide charts, sunrise and sunset times, and lunar information. Select a saved place, estimate your location by IP, or use a compatible GPS receiver. Online forecasts require network access. NOAA tide and alert coverage depends on location.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Lifestyle"
+      ],
+      "author": {
+        "display_name": "Brian Feliberty",
+        "github": "bfeliberty"
+      },
+      "version": "1.0.4-1",
+      "published_at": "2026-12-17T11:22:44+00:00",
+      "updated_at": "2026-12-17T11:22:44+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "cardputer-weather",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardputer-weather_1.0.4-1_all.deb",
+        "md5": "93c03a4dc568c4f5615c1bb122860689",
+        "sha256": "f8452e78c560b9dda81c8a70ca5fced0da934d39b05456918693425f65c47430",
+        "size": 59214
+      },
+      "depends": "python3 (>= 3.9), python3-pil, python3-ephem, tzdata, fonts-dejavu-core",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-weather/cardputer-weather_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-weather/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-weather/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-weather/screenshots/screenshot-2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-weather/cardputer-weather_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-weather/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-weather/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-weather/screenshots/screenshot-2.png"
       ]
     },
     {
