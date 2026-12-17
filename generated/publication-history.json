@@ -2040,6 +2040,12 @@
       "updated_at": "2026-11-10T09:28:25+00:00",
       "version": "2026.11.09+git718d37"
     },
+    "virtualt": {
+      "published_at": "2026-12-17T10:19:34+00:00",
+      "sha256": "de94119ae218bb2f64a8e003f2f7778522b0e3e225fda64317ccc1f14efa630e",
+      "updated_at": "2026-12-17T10:19:34+00:00",
+      "version": "1.0.6"
+    },
     "voice-input": {
       "published_at": "2026-11-23T11:32:46+00:00",
       "sha256": "0a94636dd234fe90be5bb9d95c2c5ba9138cfa9a317d589831af78c23a9c4023",

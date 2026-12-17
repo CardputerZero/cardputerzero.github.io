@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T18:03:55+08:00",
+  "generated_at": "2026-12-17T18:19:34+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -21055,6 +21055,83 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibeoffice/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibeoffice/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/vibeoffice/screenshots/screenshot-3.png"
+      ]
+    },
+    {
+      "uuid": "6c30804b-b8f9-51dd-aeb8-bb37f89ca69b",
+      "share_code": "VT80",
+      "title": "VirtualT",
+      "summary": "TRS-80 Model 100 系列模拟器：1:1 像素文字、七台机型、常温控菜单",
+      "description": "VirtualT 把 TRS-80 Model 100 系列掌上电脑完整搬到了 CardputerZero 上。\n\n· 1:1 像素：直接读 ROM 里的字符发生器，把 40×8 个 6×8 字形按整像素画在 320×170 面板上，不做任何缩放或插值，字形边缘永远是硬像素。\n· 七台机型：M100、M102、T200、M10、PC-8201、PC-8300、KC-85，ROM 全部随包提供，菜单里可切换。\n· 真实键位：按 CardputerZero 的 TCA8418 三层键盘（base / sym / fn）逐键映射，fn+1…fn+0 就是机器自己的 F1–F10。\n· 完整体验：BASIC、TEXT、TELCOM 都能用，带顶栏六个 ROM 菜单格子、底栏快捷键提示、可翻页的大字设置菜单。\n· 可调项：显示档（text / textall / 1x）、顶栏与底栏开关、CPU 速度（2.4 MHz / TURBO）、热复位、冷启动、关机。\n\n操作：fn+H 打开设置，ESC 短按发给机器、长按退出回 APPLaunch。",
+      "locales": {
+        "zh-CN": {
+          "title": "VirtualT",
+          "summary": "TRS-80 Model 100 系列模拟器：1:1 像素文字、七台机型、可翻页菜单"
+        },
+        "en": {
+          "title": "VirtualT",
+          "summary": "TRS-80 Model 100 family emulator: 1:1 pixel text, seven machines, paged menus"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "VirtualT",
+          "summary": "TRS-80 Model 100 系列模拟器：1:1 像素文字、七台机型、可翻页菜单"
+        },
+        "en": {
+          "title": "VirtualT",
+          "summary": "TRS-80 Model 100 family emulator: 1:1 pixel text, seven machines, paged menus"
+        }
+      },
+      "categories": [
+        "Emulators"
+      ],
+      "author": {
+        "display_name": "Michael He",
+        "github": "sipjjeo"
+      },
+      "version": "1.0.6",
+      "published_at": "2026-12-17T10:19:34+00:00",
+      "updated_at": "2026-12-17T10:19:34+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "BSD-3-Clause",
+      "source_repo": "https://github.com/sipjjeo/VirtualT-CZ",
+      "download": {
+        "type": "deb",
+        "package": "virtualt",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/virtualt_1.0.6_arm64.deb",
+        "md5": "74dec0b1337d6bb0eba165735ddf0ff4",
+        "sha256": "de94119ae218bb2f64a8e003f2f7778522b0e3e225fda64317ccc1f14efa630e",
+        "size": 270604
+      },
+      "depends": "libc6 (>= 2.34)",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/virtualt/virtualt.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/virtualt/screenshots/01-basic.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/virtualt/screenshots/02-settings.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/virtualt/screenshots/03-machine.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/virtualt/screenshots/04-basic-result.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/virtualt/virtualt.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/virtualt/screenshots/01-basic.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/virtualt/screenshots/02-settings.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/virtualt/screenshots/03-machine.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/virtualt/screenshots/04-basic-result.png"
       ]
     },
     {
