@@ -1640,9 +1640,9 @@
     },
     "pm3zero": {
       "published_at": "2026-12-17T11:46:31+00:00",
-      "sha256": "b51f137f670564ec05f70e98dab6aa34d4a30dbd69e48ea4427afb01046f7c24",
-      "updated_at": "2026-12-17T11:46:31+00:00",
-      "version": "0.9.3-1"
+      "sha256": "cfc9478ff4f1a10dcd81184ce9f52c838fbb802c9f00d38b446d85d0a908dead",
+      "updated_at": "2026-12-17T20:30:20+00:00",
+      "version": "0.9.4-1"
     },
     "pn532": {
       "published_at": "2026-12-16T07:07:52+00:00",

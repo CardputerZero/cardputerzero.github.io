@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T04:22:54+08:00",
+  "generated_at": "2026-12-18T04:30:20+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -16760,9 +16760,9 @@
         "display_name": "Brian Feliberty",
         "github": "bfeliberty"
       },
-      "version": "0.9.3-1",
+      "version": "0.9.4-1",
       "published_at": "2026-12-17T11:46:31+00:00",
-      "updated_at": "2026-12-17T11:46:31+00:00",
+      "updated_at": "2026-12-17T20:30:20+00:00",
       "review": {
         "status": "approved"
       },
@@ -16771,10 +16771,10 @@
       "download": {
         "type": "deb",
         "package": "pm3zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pm3zero_0.9.3-1_all.deb",
-        "md5": "3f3cf80c08071846f16cd4f521d705a6",
-        "sha256": "b51f137f670564ec05f70e98dab6aa34d4a30dbd69e48ea4427afb01046f7c24",
-        "size": 9595054
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pm3zero_0.9.4-1_all.deb",
+        "md5": "3150e1664875da6d0fc3e3c09fa9b701",
+        "sha256": "cfc9478ff4f1a10dcd81184ce9f52c838fbb802c9f00d38b446d85d0a908dead",
+        "size": 9598770
       },
       "depends": "python3 (>= 3.9), python3-pil (>= 9.2), fonts-dejavu-core, build-essential, pkg-config, libreadline-dev, libbz2-dev, liblz4-dev, libssl-dev, zlib1g-dev, udev, sudo, gawk",
       "permissions": {
