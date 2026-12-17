@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T01:24:23+08:00",
+  "generated_at": "2026-12-18T02:25:02+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -8049,7 +8049,7 @@
       "share_code": "DEFE",
       "title": "Defeatist",
       "summary": "Plays your files as they are, podcasts and internet radio. No converting first.",
-      "description": "Most players tell you to convert your files first. Not this one: MP3, FLAC, Ogg, Opus, AAC, ALAC, WAV, AIFF, APE, DSD and more, with cue sheets, covers and gapless playback.\n\nFolders on the card or on a USB drive. ReplayGain is measured on the device, ahead of playing, and the track's wave is its seek bar.\n\nPodcasts: by the address of a feed, with no account, or searched for on Podcast Index, which asks for a free key of your own. Episodes are downloaded, and go on from where you left them.\n\nInternet radio from radio-browser.info: MP3, AAC, Ogg and HLS stations, by name, kind or popularity.\n\nSound goes to a USB sound card if there is one (Host/Slave switch at Host), else to Bluetooth headphones or a car, else to the speaker or the jack.\n\nA sleep timer, and seven languages: English, Chinese, Japanese, Spanish, Portuguese, French and Italian.\n\nAlso available for the M5Stack Tab5.",
+      "description": "Most players tell you to convert your files first. Not this one: MP3, FLAC, Ogg, Opus, AAC, ALAC, WAV, AIFF, APE, DSD and more, with cue sheets, covers and gapless playback.\n\nFolders on the card or on a USB drive. ReplayGain is measured on the device, ahead of playing, and the track's wave is its seek bar.\n\nPodcasts: by the address of a feed, with no account, or searched for on Podcast Index, which asks for a free key of your own. Episodes are downloaded, and go on from where you left them.\n\nInternet radio from radio-browser.info: MP3, AAC, Ogg and HLS stations, by name, kind or popularity.\n\nSound goes to a USB sound card if there is one (Host/Slave switch at Host), else to Bluetooth headphones or a car, else to the speaker or the jack.\n\nFrom a phone or a computer on the same network: a page in the browser with the files, the queue, stations and podcasts. Off until you turn it on, and each browser is let in on the device. Or an MPD app, such as MALP.\n\nRecords a microphone or a USB line in, as FLAC.\n\nA turntable's speeds, and effects: bass, treble, echo, the dust of an old record.\n\nA sleep timer, and seven languages: English, Chinese, Japanese, Spanish, Portuguese, French and Italian.\n\nAlso available for the M5Stack Tab5.",
       "locales": {
         "zh-CN": {
           "title": "Defeatist",
@@ -8109,9 +8109,9 @@
         "github": "Sudrien",
         "display_name": "Sudrien"
       },
-      "version": "0.9.0~pre5",
+      "version": "0.9.0~pre8",
       "published_at": "2026-12-17T11:38:38+00:00",
-      "updated_at": "2026-12-17T11:38:38+00:00",
+      "updated_at": "2026-12-17T18:25:02+00:00",
       "review": {
         "status": "approved"
       },
@@ -8120,15 +8120,15 @@
       "download": {
         "type": "deb",
         "package": "defeatist-music-player",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/defeatist-music-player_0.9.0.pre5_arm64.deb",
-        "md5": "25a3c4c02eafb833364d5761dd63c4d0",
-        "sha256": "c3d2b255044c5f8303c9a6c2fcc1b1dd43a548425d0a3ea7dc201fa4c6eb6814",
-        "size": 1656910
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/defeatist-music-player_0.9.0.pre8_arm64.deb",
+        "md5": "025a03d2e8061d4ebec998eec6b20f10",
+        "sha256": "82378a50ff45896963aaba83b06a7d8d9807a6b5c32baa9af434a198f16e131b",
+        "size": 2045302
       },
-      "depends": "libc6, libstdc++6, libgcc-s1, libavcodec61 | libavcodec-extra61, libavutil59, libavformat61, libswscale8, libcurl4t64 | libcurl4, ca-certificates, libsystemd0, libasound2t64 | libasound2, libfreetype6, libpng16-16t64 | libpng16-16, zlib1g",
+      "depends": "libc6, libstdc++6, libgcc-s1, libavcodec61 | libavcodec-extra61, libavutil59, libavformat61, libswscale8, libcurl4t64 | libcurl4, ca-certificates, libssl3t64 | libssl3, libsystemd0, libasound2t64 | libasound2, libfreetype6, libpng16-16t64 | libpng16-16, zlib1g, fonts-dejavu-core",
       "permissions": {
         "camera": false,
-        "microphone": false,
+        "microphone": true,
         "imu": false,
         "network": true,
         "additional_hardware": true,
@@ -8144,7 +8144,7 @@
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/defeatist-music-player/screenshots/listening.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/defeatist-music-player/screenshots/stations.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/defeatist-music-player/screenshots/podcast.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/defeatist-music-player/screenshots/settings.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/defeatist-music-player/screenshots/record.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/defeatist-music-player/defeatist.png",
@@ -8154,7 +8154,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/defeatist-music-player/screenshots/listening.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/defeatist-music-player/screenshots/stations.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/defeatist-music-player/screenshots/podcast.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/defeatist-music-player/screenshots/settings.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/defeatist-music-player/screenshots/record.png"
       ]
     },
     {

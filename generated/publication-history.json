@@ -770,9 +770,9 @@
     },
     "defeatist-music-player": {
       "published_at": "2026-12-17T11:38:38+00:00",
-      "sha256": "c3d2b255044c5f8303c9a6c2fcc1b1dd43a548425d0a3ea7dc201fa4c6eb6814",
-      "updated_at": "2026-12-17T11:38:38+00:00",
-      "version": "0.9.0~pre5"
+      "sha256": "82378a50ff45896963aaba83b06a7d8d9807a6b5c32baa9af434a198f16e131b",
+      "updated_at": "2026-12-17T18:25:02+00:00",
+      "version": "0.9.0~pre8"
     },
     "displaymod": {
       "published_at": "2026-11-25T13:27:23+00:00",
