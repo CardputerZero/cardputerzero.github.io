@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T00:52:03+08:00",
+  "generated_at": "2026-12-18T01:24:23+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10919,7 +10919,7 @@
       "share_code": "GRKC",
       "title": "Grok Bots",
       "summary": "Chat with your Grok bots on CardputerZero",
-      "description": "Send a message from the CardputerZero to a Grok bot webhook. The bot replies over Tailscale to this device on port 47615. Only Tailscale addresses are accepted. The bot list, optional reply URL, and bearer keys live in ~/.config/grok-bots/ on the device. The packaged list is an example with an empty webhook. The header shows Wi-Fi signal and battery level. Ctrl+L clears the chat after a confirm. After 60 seconds with no keys the backlight dims, and after 120 seconds it turns off. A key or a bot reply wakes it. Set \"idle\": false in that config to leave the backlight on. Voice input: hold Tab, talk, and let go. Your words land in the chat box. It runs fully on the device and works offline. One-time setup over SSH: /usr/share/grok-bots/setup-voice.sh downloads a free 40 MB speech model. On 512 MB devices the first voice use is slow while the model loads.",
+      "description": "Send a message from the CardputerZero to a Grok bot webhook. The bot replies over Tailscale to this device on port 47615. Only Tailscale addresses are accepted. The bot list, optional reply URL, and bearer keys live in ~/.config/grok-bots/ on the device. The packaged list is an example with an empty webhook. The header shows Wi-Fi signal and battery level. Ctrl+L clears the chat after a confirm. After 60 seconds with no keys the backlight dims, and after 120 seconds it turns off. A key or a bot reply wakes it. Set \"idle\": false in that config to leave the backlight on. Voice input: hold Tab, talk, and let go. Your words land in the chat box. It runs fully on the device and works offline. One-time setup over SSH: /usr/share/grok-bots/setup-voice.sh downloads a free 40 MB speech model. On 512 MB devices the first voice use is slow while the model loads.\r\n\r\nNew in 0.3.4: offline queue, so messages you send without a signal wait and send automatically when you're back online, plus a local audit log of chats. Press Alt/Opt to hear the latest reply read out loud (any key stops it). Run /usr/share/grok-bots/setup-voice.sh once to install the speech engine.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -10929,9 +10929,9 @@
         "display_name": "pickcurious",
         "github": "Pickcurious"
       },
-      "version": "0.3.3-2",
+      "version": "0.3.4-1",
       "published_at": "2026-12-08T11:11:01+00:00",
-      "updated_at": "2026-12-15T15:20:48+00:00",
+      "updated_at": "2026-12-17T17:24:23+00:00",
       "review": {
         "status": "approved"
       },
@@ -10940,10 +10940,10 @@
       "download": {
         "type": "deb",
         "package": "grok-bots",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/grok-bots_0.3.3-2_arm64.deb",
-        "md5": "e063430099ee0a1f7fa6bab47bfa9a3a",
-        "sha256": "407a84bd5a720a9cc28c06ab612caf90a8f1dbea145b5f87e1c6a495448c96cc",
-        "size": 54536
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/grok-bots_0.3.4-1_arm64.deb",
+        "md5": "f6aa675627011e94fb34d54f8b4c497f",
+        "sha256": "139bae8ca92e9161b73d0d9f376ccd911228d6e0504ea1e79a24f28ceb138265",
+        "size": 56842
       },
       "depends": "python3",
       "permissions": {
