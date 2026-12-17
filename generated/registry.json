@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T19:38:38+08:00",
+  "generated_at": "2026-12-17T19:46:31+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -16607,6 +16607,68 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/platy-aprs/screenshots/map.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/platy-aprs/screenshots/monitor.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/platy-aprs/screenshots/settings.png"
+      ]
+    },
+    {
+      "uuid": "17072b48-86e3-5455-8da6-14310dd70f84",
+      "share_code": "PRMK",
+      "title": "PM3Zero",
+      "summary": "RFID & NFC Control for Proxmark3 Easy on Cardputer",
+      "description": "Handheld RFID & NFC Control for Proxmark3 Easy\r\nTurn your Cardputer Zero and Proxmark3 Easy into a pocket-sized, laptop-free RFID and NFC workstation. Inspired by the quick, intuitive workflow of the Flipper Zero, PM3Zero replaces raw command-line guesswork with a streamlined handheld interface—giving you instant scan-and-act controls alongside full low-level hardware diagnostics.\r\nKey Features\r\nDual-Band Auto-Scanning: Select Scan Both to automatically check low-frequency (LF) and high-frequency (HF) bands in one pass. Instantly identify tag types, view extracted details, and save scans with custom names for side-by-side comparison.\r\nSmart Batch Scan: Sort through entire drawers of unlabeled fobs and stickers without stopping. Batch Scan continuously reads new tags as you swap them and automatically deduplicates repeat reads so holding a tag too long never clutters your list.\r\nTag-Specific Actions: Go straight from identification to action based on what the tag supports. Read NDEF text and URLs, inspect raw memory blocks, write links to blank NFC stickers, or emulate compatible LF test tags to verify reader behavior.\r\nHardware & Signal Diagnostics: Dive below the surface with built-in tools including a live RF waveform scope, antenna tuning tests, firmware version reporting, and USB connection checks.\r\nFull Terminal Control: Need to run a specific Proxmark3 command from a guide or walkthrough? Drop directly into Terminal Control and type native commands using the Cardputer’s physical keyboard.\r\n\r\nHardware Requirements\r\nCardputer Zero\r\nProxmark3 Easy (connected via USB)",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Security",
+        "Radio & Comms"
+      ],
+      "author": {
+        "display_name": "Brian Feliberty",
+        "github": "bfeliberty"
+      },
+      "version": "0.9.3-1",
+      "published_at": "2026-12-17T11:46:31+00:00",
+      "updated_at": "2026-12-17T11:46:31+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "pm3zero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pm3zero_0.9.3-1_all.deb",
+        "md5": "3f3cf80c08071846f16cd4f521d705a6",
+        "sha256": "b51f137f670564ec05f70e98dab6aa34d4a30dbd69e48ea4427afb01046f7c24",
+        "size": 9595054
+      },
+      "depends": "python3 (>= 3.9), python3-pil (>= 9.2), fonts-dejavu-core, build-essential, pkg-config, libreadline-dev, libbz2-dev, liblz4-dev, libssl-dev, zlib1g-dev, udev, sudo, gawk",
+      "permissions": {
+        "additional_hardware": true,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pm3zero/pm3zero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pm3zero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pm3zero/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pm3zero/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pm3zero/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pm3zero/screenshots/screenshot-4.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pm3zero/pm3zero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pm3zero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pm3zero/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pm3zero/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pm3zero/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pm3zero/screenshots/screenshot-4.png"
       ]
     },
     {
