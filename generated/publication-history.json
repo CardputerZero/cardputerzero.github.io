@@ -302,9 +302,9 @@
     },
     "cardputer-weather": {
       "published_at": "2026-12-17T11:22:44+00:00",
-      "sha256": "f8452e78c560b9dda81c8a70ca5fced0da934d39b05456918693425f65c47430",
-      "updated_at": "2026-12-17T11:22:44+00:00",
-      "version": "1.0.4-1"
+      "sha256": "f42dda0a6162eeea5b5ac5eb3f05a2c9a53ac7db428c8a81a4a8d511c87b9f68",
+      "updated_at": "2026-12-18T08:31:06+00:00",
+      "version": "1.0.5-1"
     },
     "cardputer-zero-geiger": {
       "published_at": "2026-11-13T09:22:59+00:00",
