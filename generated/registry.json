@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T03:05:07+08:00",
+  "generated_at": "2026-12-19T03:12:34+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10873,7 +10873,7 @@
       "share_code": "GNSS",
       "title": "GNSS Info",
       "summary": "GNSS status and GPX tracks for the Cap LoRa-1262: sky plot, signals, fix, NMEA",
-      "description": "Everything the Cap LoRa-1262 GNSS receiver (AT6668) reports, on twelve pages: an overview, a dashboard with large numbers, a sky plot, C/N0 bars for every satellite, per-system statistics (GPS, GLONASS, Galileo, BeiDou, QZSS, SBAS), fix quality with DOP ratings and time to first fix, the position in eight formats (DEG, DMS, DDM, UTM, MGRS, locator, Plus Code, geohash), GNSS time with GPS week and the system clock offset, a trip meter, a 15-minute history graph and the raw NMEA sentences.\r\n\r\nIt says what is wrong when something is: no data, a port that cannot be opened, or a receiver that another app has switched to position-only output. In that case it asks the receiver to send satellite data again ($PCAS03, not saved in the receiver). Dark and light theme; settings for units, coordinate format and start page.\r\n\r\nKeys: 4/5 pages, 6/7 page actions, 8 theme, hold Esc to exit.",
+      "description": "Everything the Cap LoRa-1262 GNSS receiver (AT6668) reports, on twelve pages: an overview, a dashboard with large numbers, a sky plot, C/N0 bars for every satellite, per-system statistics (GPS, GLONASS, Galileo, BeiDou, QZSS, SBAS), fix quality with DOP ratings and time to first fix, the position in eight formats (DEG, DMS, DDM, UTM, MGRS, locator, Plus Code, geohash), GNSS time with GPS week and the system clock offset, a trip meter, a 15-minute history graph and the raw NMEA sentences.\r\n\r\nRecords GPX tracks: 7 on the Trip page starts and stops a recording (a point every second while moving, every 30 s while standing). The file is valid GPX after every write, so a flat battery costs at most the last 10 seconds. Optionally the raw NMEA is saved next to it. Files stay on the device in ~/.local/share/gnss-info/tracks/.\r\n\r\nIt says what is wrong when something is: no data, a port that cannot be opened, MeshZero's radio using the same port, or a receiver that another app has switched to position-only output. In that case it asks the receiver to send satellite data again ($PCAS03, not saved in the receiver). Dark and light theme; settings for units, coordinate format and start page.\r\n\r\nKeys: 4/5 pages, 6/7 page actions (7 on Trip records a track), 8 theme, hold Esc to exit.",
       "locales": {},
       "i18n": {},
       "categories": [
