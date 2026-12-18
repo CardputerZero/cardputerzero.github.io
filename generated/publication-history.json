@@ -1464,6 +1464,12 @@
       "updated_at": "2026-12-11T03:42:30+00:00",
       "version": "1.4.2"
     },
+    "netpulse": {
+      "published_at": "2026-12-18T09:17:17+00:00",
+      "sha256": "e6766208ec2b4eaa0ee88b4a3956a2673cc479065244c3c4ed8f69c53ec2e71f",
+      "updated_at": "2026-12-18T09:17:17+00:00",
+      "version": "1.0.0"
+    },
     "netshares": {
       "published_at": "2026-12-01T05:33:36+00:00",
       "sha256": "cc39ae4e3b5f7680fa48f5c569fea17acafbf46f85b8cadde38dff3f819d19d8",

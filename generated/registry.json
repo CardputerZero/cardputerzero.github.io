@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T16:43:41+08:00",
+  "generated_at": "2026-12-18T17:17:17+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -15263,6 +15263,88 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nethack-cz/screenshots/large.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nethack-cz/screenshots/xl.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nethack-cz/screenshots/inventory.png"
+      ]
+    },
+    {
+      "uuid": "07e4ae06-8063-5285-b677-ea81dc00741b",
+      "share_code": "NPLS",
+      "title": "NetPulse",
+      "summary": "Pocket network tester: health score, fixes, devices, Wi-Fi and speed",
+      "description": "NetPulse turns the CardputerZero into a pocket network tester. Plug in an Ethernet cable and run a 30-second Quick Check or a full audit: cable link and duplex, the switch port and VLAN you are on (LLDP/CDP, PoE), DHCP (including rogue servers), IP conflicts, router and internet latency, packet loss and jitter, DNS speed against Cloudflare/Google/Quad9 and DNS hijacking, traceroute with double-NAT and carrier-grade NAT detection, path MTU, IPv6, every device on the network (maker, name and type via ARP, mDNS, SSDP and NetBIOS) with risky open services, Wi-Fi channel congestion on 2.4 GHz (and 5 GHz with a dual-band USB adapter such as the ALFA AWUS036ACH), speed and bufferbloat. Results come as a health score with plain-English recommendations in Home mode, or dense technical tables in Pro mode. Includes a live drop-out monitor with CSV logging, 'new device' alerts between scans, and HTML/JSON reports you can open on your phone by scanning a QR code. Also runs over SSH: netpulse --cli quick. Only test networks you own or are authorised to test.",
+      "locales": {
+        "zh-CN": {
+          "title": "NetPulse 网络诊断",
+          "summary": "口袋网络测试仪：健康评分、修复建议、设备、Wi-Fi 与网速"
+        },
+        "ja": {
+          "title": "NetPulse ネットワーク診断",
+          "summary": "ポケットネットワークテスター：健康スコア、改善策、機器、Wi-Fi、速度"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "NetPulse 网络诊断",
+          "summary": "口袋网络测试仪：健康评分、修复建议、设备、Wi-Fi 与网速"
+        },
+        "ja": {
+          "title": "NetPulse ネットワーク診断",
+          "summary": "ポケットネットワークテスター：健康スコア、改善策、機器、Wi-Fi、速度"
+        }
+      },
+      "categories": [
+        "System Tools",
+        "Security"
+      ],
+      "author": {
+        "github": "ChiefFowks",
+        "display_name": "TheWebWard"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-18T09:17:17+00:00",
+      "updated_at": "2026-12-18T09:17:17+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/ChiefFowks/netpulse",
+      "download": {
+        "type": "deb",
+        "package": "netpulse",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/netpulse_1.0.0_arm64.deb",
+        "md5": "fc8422ac21b4a03aa37b99cf1728c84d",
+        "sha256": "e6766208ec2b4eaa0ee88b4a3956a2673cc479065244c3c4ed8f69c53ec2e71f",
+        "size": 714184
+      },
+      "depends": "libcap2-bin",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netpulse/store-icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netpulse/screenshots/01-home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netpulse/screenshots/02-results.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netpulse/screenshots/03-fixes.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netpulse/screenshots/04-devices.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netpulse/screenshots/05-pro-link.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netpulse/screenshots/06-wifi.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netpulse/store-icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netpulse/screenshots/01-home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netpulse/screenshots/02-results.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netpulse/screenshots/03-fixes.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netpulse/screenshots/04-devices.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netpulse/screenshots/05-pro-link.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/netpulse/screenshots/06-wifi.png"
       ]
     },
     {
