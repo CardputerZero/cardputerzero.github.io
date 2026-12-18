@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T17:34:36+08:00",
+  "generated_at": "2026-12-18T17:44:40+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -27263,8 +27263,8 @@
       "uuid": "86e194dd-4bd0-5cd7-a30a-ab675e2f4436",
       "share_code": "ZSUB",
       "title": "ZeroSub",
-      "summary": "Sub-GHz, infrared, NFC and IMU toolkit for the Cap CC1101, Flipper compatible",
-      "description": "ZeroSub turns the CardputerZero and the M5Stack Cap CC1101 into a pocket radio and sensor tool.\r\n\r\nSub-GHz (CC1101): frequency analyzer, signal meter, Read and Read RAW captures on the 17 Flipper Zero default channels with AM270/AM650/FM238/FM476 presets, a saved-signal library, manual key entry, and Send limited to the EU licence-free bands.\r\n\r\nInfrared: learn remotes, save them and send them again. Flipper zero compatible.\r\n\r\nNFC (ST25R3916): read NFC-A, NFC-B, FeliCa and NFC-V (ISO 15693) tags and show the URL or text they hold; write saved NTAG and MIFARE Ultralight tags to blank ones and emulate them to a reader. NFC support is new and still being tested on hardware. Flipper zero compatible.\r\n\r\nIMU: live motion readings from the BMI270 (acceleration, rotation, tilt, temperature), a compass with heading dial from the BMM150, and a bubble level.\r\n\r\nWeb Files: a small web file manager for your home folder, running while its page is open. Open the address shown on the device from a browser on the same network, log in with the PIN on screen, then browse, download, upload, rename and delete files, or install a .deb package.\r\n\r\nSignals, remotes and tags are stored as Flipper Zero .sub, .ir and .nfc files, so they can be copied between ZeroSub and a Flipper in either direction. Requires the M5Stack Cap CC1101.",
+      "summary": "Sub-GHz, infrared, NFC, IMU, Grove units for the Cap CC1101, Flipper compatible",
+      "description": "ZeroSub turns the CardputerZero and the M5Stack Cap CC1101 into a pocket radio, sensor and hardware test tool.\r\n\r\nSub-GHz (CC1101): a frequency analyzer across 17 channels from 300 to 925 MHz and a live signal meter. Read and Read RAW captures use the AM270/AM650/FM238/FM476 presets. There's a saved-signal library with folders, manual key entry, and Send limited to the EU licence-free bands. Read decodes fixed-code remotes and marks rolling codes. It shows tyre pressure sensors (TPMS) with pressure and temperature, and weather station sensors with temperature and humidity.\r\n\r\nInfrared: learn remotes, save them and send them again.\r\n\r\nNFC (ST25R3916): read NFC-A, NFC-B, FeliCa and NFC-V (ISO 15693) tags and show the URL or text they hold. Write saved NTAG and MIFARE Ultralight tags to blank ones, and emulate them to a reader. NFC support is new and still being tested on hardware.\r\n\r\nIMU: live motion readings from the BMI270 (acceleration, rotation, tilt, temperature), a compass with a heading dial from the BMM150, and a bubble level.\r\n\r\nUnits: test M5Stack units on the Grove port. There's an I2C scanner that names known units, an ENV sensor page (SHT3x/SHT4x, BMP280, QMP6988), a UART monitor that parses GPS (NMEA) data, and GPIO pin control.\r\n\r\nQR Scanner: read QR codes, Data Matrix, Aztec, PDF417 and barcodes with the camera, with a live preview. Wi-Fi, contact, event and link codes are shown field by field, and scans can be saved as text files.\r\n\r\nWeb Files: a small web file manager for your home folder that runs while its page is open. From a browser on the same network, open the address shown on the device and log in with the PIN on screen. You can then browse, download, upload, rename and delete files, or install a .deb package.\r\n\r\nSignals, remotes and tags are stored as Flipper Zero .sub, .ir and .nfc files, so they can be copied between ZeroSub and a Flipper in either direction. Requires the M5Stack Cap CC1101.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -27275,9 +27275,9 @@
         "display_name": "Csaboka",
         "github": "csaboka21"
       },
-      "version": "0.18.30-rev1",
+      "version": "0.18.33-rev1",
       "published_at": "2026-11-18T10:26:42+00:00",
-      "updated_at": "2026-12-18T01:02:16+00:00",
+      "updated_at": "2026-12-18T09:44:40+00:00",
       "review": {
         "status": "approved"
       },
@@ -27286,10 +27286,10 @@
       "download": {
         "type": "deb",
         "package": "zerosub",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerosub_0.18.30-rev1_arm64.deb",
-        "md5": "c029aa4abe886f1feccbb5d0762d4ebc",
-        "sha256": "6f90a70f9ba1adf98a4d780acde8ca9a4fd968082b028d5b377afda18afae8ca",
-        "size": 3287890
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerosub_0.18.33-rev1_arm64.deb",
+        "md5": "07093d9895e9b631c997dec4cc34e479",
+        "sha256": "b86bc32b86784c9ae63ed15c8c290320bc2404264de9565f9b8c10f2206bcc5c",
+        "size": 3311756
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, raspi-utils-core",
       "permissions": {
