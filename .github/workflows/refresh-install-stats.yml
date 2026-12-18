@@ -1,0 +1,149 @@
+name: Refresh Install Stats
+
+on:
+  schedule:
+    # 00:17 / 12:17 UTC = 08:17 / 20:17 Beijing time
+    - cron: '17 */12 * * *'
+  workflow_dispatch:
+
+concurrency:
+  # Same group as sync-registry.yml, so this never races with a package sync.
+  group: sync-store-registry
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Fetch /v1/stats and update generated registry
+        env:
+          STATS_READ_TOKEN: ${{ secrets.STATS_READ_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, re, sys, time, urllib.request
+          from datetime import datetime
+          from pathlib import Path
+
+          URL = "https://stats.cardputer.cc/v1/stats"
+          TOKEN = os.environ.get("STATS_READ_TOKEN", "").strip()
+          if not TOKEN:
+              raise SystemExit("STATS_READ_TOKEN secret is not set")
+
+          def fetch():
+              last = None
+              for attempt in range(1, 5):
+                  request = urllib.request.Request(
+                      f"{URL}?ts={time.time_ns()}",
+                      headers={
+                          "Authorization": f"Bearer {TOKEN}",
+                          "User-Agent": "cardputerzero-registry-sync/1.0",
+                          "Accept": "application/json",
+                          "Cache-Control": "no-cache",
+                      },
+                  )
+                  try:
+                      with urllib.request.urlopen(request, timeout=30) as response:
+                          body = response.read()
+                          if response.status != 200:
+                              raise ValueError(f"unexpected stats status {response.status}")
+                          return json.loads(body.decode("utf-8"))
+                  except Exception as exc:
+                      last = exc
+                      print(f"stats fetch attempt {attempt}/4 failed: {exc}", file=sys.stderr)
+                      if attempt == 4:
+                          raise
+                      time.sleep(5 * attempt)
+              raise RuntimeError(f"could not fetch install stats: {last}")
+
+          data = fetch()
+          counts = data.get("counts")
+          as_of = data.get("as_of")
+          if (data.get("schema_version") != 1
+                  or not isinstance(as_of, str)
+                  or not re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z", as_of)
+                  or not isinstance(counts, dict)):
+              raise SystemExit("unexpected /v1/stats response")
+          try:
+              datetime.strptime(as_of[:19], "%Y-%m-%dT%H:%M:%S")
+          except ValueError:
+              raise SystemExit("invalid /v1/stats as_of")
+          for package, count in counts.items():
+              if (not isinstance(package, str)
+                      or not re.fullmatch(r"[a-z0-9][a-z0-9+.-]+", package)
+                      or isinstance(count, bool)
+                      or not isinstance(count, int)
+                      or count < 0):
+                  raise SystemExit(f"invalid counts entry: {package!r}: {count!r}")
+
+          path = Path("generated/registry.json")
+          index_path = Path("generated/registry-index.json")
+          source_path = Path("generated/registry-source.json")
+          registry = json.loads(path.read_text(encoding="utf-8"))
+          if registry.get("schema_version") != 2 or registry.get("registry_id") != "cardputerzero-appstore":
+              raise SystemExit("unexpected registry")
+          apps = registry.get("apps")
+          if not isinstance(apps, list):
+              raise SystemExit("registry apps missing")
+          for app in apps:
+              download = app.get("download") if isinstance(app, dict) else None
+              package = download.get("package") if isinstance(download, dict) else None
+              if not isinstance(package, str) or not package:
+                  raise SystemExit("registry app missing download.package")
+              app["install_count"] = counts.get(package, 0)
+
+          install_stats = {
+              "schema_version": 1,
+              "as_of": as_of,
+              "scope": "since_rollout",
+          }
+          ordered = {}
+          for key, value in registry.items():
+              if key == "install_stats":
+                  continue
+              if key == "apps":
+                  ordered["install_stats"] = install_stats
+              ordered[key] = value
+          if "install_stats" not in ordered:
+              ordered["install_stats"] = install_stats
+
+          text = json.dumps(ordered, indent=2, ensure_ascii=False) + "\n"
+          data_bytes = text.encode("utf-8")
+          path.write_bytes(data_bytes)
+          index_path.write_bytes(data_bytes)
+          if source_path.is_file():
+              source = json.loads(source_path.read_text(encoding="utf-8"))
+              if source.get("schema_version") != 1:
+                  raise SystemExit("unexpected registry-source.json schema_version")
+              source["registry_sha256"] = hashlib.sha256(data_bytes).hexdigest()
+              source_path.write_bytes((json.dumps(source, indent=2, sort_keys=True) + "\n").encode("utf-8"))
+          else:
+              print("warning: generated/registry-source.json missing; marker not updated", file=sys.stderr)
+          print(f"install stats updated: as_of={as_of} packages={len(counts)}")
+          PY
+
+      - name: Check for changes
+        id: diff
+        run: |
+          if [[ -z "$(git status --porcelain -- generated/)" ]]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit refreshed stats to main
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add generated/
+          git commit -m "chore: refresh install stats"
+          git pull --rebase origin main
+          git push origin main
