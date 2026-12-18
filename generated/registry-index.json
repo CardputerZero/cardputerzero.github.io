@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T17:29:03+08:00",
+  "generated_at": "2026-12-18T17:31:54+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -21241,6 +21241,59 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tic80-c0/screenshots/04-fire.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tic80-c0/screenshots/05-p3d.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tic80-c0/screenshots/06-car.png"
+      ]
+    },
+    {
+      "uuid": "079865b7-3fb7-57c1-b559-a50932e2d308",
+      "share_code": "TICK",
+      "title": "Timegrapher",
+      "summary": "How fast or slow your mechanical watch runs, in seconds a day",
+      "description": "Hold a mechanical watch against the CardputerZero's microphone (or a contact mic on the headset jack). Timegrapher finds the beat rate on its own and shows the rate in seconds a day, the beat error in ms, and a scrolling trace of every tick and tock, as a bench timegrapher does. Calibrate the device's audio clock against network time for better accuracy. Audio is analysed on the device and never stored or sent anywhere.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Lifestyle"
+      ],
+      "author": {
+        "github": "robmac21",
+        "display_name": "robmac21"
+      },
+      "version": "0.1.8",
+      "published_at": "2026-12-18T09:31:54+00:00",
+      "updated_at": "2026-12-18T09:31:54+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/robmac21/timegrapher-zero",
+      "download": {
+        "type": "deb",
+        "package": "timegrapher-zero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/timegrapher-zero_0.1.8_arm64.deb",
+        "md5": "4b3ef67751539de5ac85e78099c33f91",
+        "sha256": "ecfd2ae1dc9c744d24bdca16ab8d169a5c040914058ff59d5b4105bd9a4b9fe2",
+        "size": 864726
+      },
+      "depends": "pulseaudio-utils",
+      "permissions": {
+        "camera": false,
+        "microphone": true,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timegrapher-zero/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timegrapher-zero/screenshots/main.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timegrapher-zero/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timegrapher-zero/screenshots/main.png"
       ]
     },
     {
