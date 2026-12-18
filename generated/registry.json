@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T09:43:58+08:00",
+  "generated_at": "2026-12-18T16:12:09+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -10226,6 +10226,67 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/frotz-zero/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/frotz-zero/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/frotz-zero/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "330cdfcc-24f6-5a7c-95f2-05315e46f9d3",
+      "share_code": "FUSE",
+      "title": "Fuse ZX Spectrum",
+      "summary": "Play ZX Spectrum software with Fuse on Cardputer Zero.",
+      "description": "Emulate the ZX Spectrum 48K, 128K, +2A and +3, load tapes and snapshots, and adjust the viewport for the Cardputer display. Fuse remembers the last machine used. APT installs the Spectrum ROMs. Includes keyboard matrix, joystick and ALSA audio support.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Emulators"
+      ],
+      "author": {
+        "github": "aledthom",
+        "display_name": "aledthom"
+      },
+      "version": "0.1.2",
+      "published_at": "2026-12-18T08:12:09+00:00",
+      "updated_at": "2026-12-18T08:12:09+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-2.0-or-later",
+      "source_repo": "https://github.com/aledthom/fuse-emulator-cardputer",
+      "download": {
+        "type": "deb",
+        "package": "fuse-emulator-cardputer",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/fuse-emulator-cardputer_0.1.2_arm64.deb",
+        "md5": "286766492ec0899c631008e8a6a4d611",
+        "sha256": "5e8cfd58d0ac4cc59a45a1bf1b3afb80558b29d1f4afe8451faeb293eb07d4a3",
+        "size": 784540
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16t64, libjpeg62-turbo, libfmt10, zlib1g, libglib2.0-0t64, libspectrum8, libasound2t64, fuse-emulator-common, spectrum-roms",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fuse-emulator-cardputer/fuse-emulator-cardputer.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fuse-emulator-cardputer/screenshots/manic-miner-game.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fuse-emulator-cardputer/screenshots/manic-miner-title.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fuse-emulator-cardputer/screenshots/spectrum-plus2a.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fuse-emulator-cardputer/screenshots/menu.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fuse-emulator-cardputer/screenshots/controls.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fuse-emulator-cardputer/fuse-emulator-cardputer.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fuse-emulator-cardputer/screenshots/manic-miner-game.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fuse-emulator-cardputer/screenshots/manic-miner-title.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fuse-emulator-cardputer/screenshots/spectrum-plus2a.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fuse-emulator-cardputer/screenshots/menu.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fuse-emulator-cardputer/screenshots/controls.png"
       ]
     },
     {
