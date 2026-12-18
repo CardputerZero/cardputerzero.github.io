@@ -2054,9 +2054,9 @@
     },
     "timegrapher-zero": {
       "published_at": "2026-12-18T09:31:54+00:00",
-      "sha256": "ecfd2ae1dc9c744d24bdca16ab8d169a5c040914058ff59d5b4105bd9a4b9fe2",
-      "updated_at": "2026-12-18T09:31:54+00:00",
-      "version": "0.1.8"
+      "sha256": "c71514d6f079a363268931773731f96ca25b8a065adf8f5a19be0e4c967ab5c6",
+      "updated_at": "2026-12-18T19:17:10+00:00",
+      "version": "0.1.9"
     },
     "timeline": {
       "published_at": "2026-12-09T11:41:08+00:00",

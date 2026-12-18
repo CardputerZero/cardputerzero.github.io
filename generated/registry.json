@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T03:12:34+08:00",
+  "generated_at": "2026-12-19T03:17:10+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -21258,9 +21258,9 @@
         "github": "robmac21",
         "display_name": "robmac21"
       },
-      "version": "0.1.8",
+      "version": "0.1.9",
       "published_at": "2026-12-18T09:31:54+00:00",
-      "updated_at": "2026-12-18T09:31:54+00:00",
+      "updated_at": "2026-12-18T19:17:10+00:00",
       "review": {
         "status": "approved"
       },
@@ -21269,10 +21269,10 @@
       "download": {
         "type": "deb",
         "package": "timegrapher-zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/timegrapher-zero_0.1.8_arm64.deb",
-        "md5": "4b3ef67751539de5ac85e78099c33f91",
-        "sha256": "ecfd2ae1dc9c744d24bdca16ab8d169a5c040914058ff59d5b4105bd9a4b9fe2",
-        "size": 864726
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/timegrapher-zero_0.1.9_arm64.deb",
+        "md5": "a174baa5f3649ea0a7a3bae5c13c0c86",
+        "sha256": "c71514d6f079a363268931773731f96ca25b8a065adf8f5a19be0e4c967ab5c6",
+        "size": 865890
       },
       "depends": "pulseaudio-utils",
       "permissions": {
@@ -21288,12 +21288,14 @@
       "assets": {
         "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timegrapher-zero/icon.png",
         "screenshots": [
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timegrapher-zero/screenshots/main.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timegrapher-zero/screenshots/main.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timegrapher-zero/screenshots/tag.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timegrapher-zero/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timegrapher-zero/screenshots/main.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timegrapher-zero/screenshots/main.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timegrapher-zero/screenshots/tag.png"
       ]
     },
     {
