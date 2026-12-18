@@ -2246,9 +2246,9 @@
     },
     "worldradioapp": {
       "published_at": "2026-12-01T02:35:39+00:00",
-      "sha256": "ff35976ab3c3dcecf8af0e62cdcc09f8913cda6079ea4811bf11e3fdefda8d24",
-      "updated_at": "2026-12-06T01:11:02+00:00",
-      "version": "1.1.1-rev1"
+      "sha256": "7c9bc42573f18033b157c9d89c4278c3917cb6432e21e1088f05dbf30e2facfa",
+      "updated_at": "2026-12-18T10:40:05+00:00",
+      "version": "1.2.0-rev1"
     },
     "wsjt-zero": {
       "published_at": "2026-12-16T06:44:54+00:00",
