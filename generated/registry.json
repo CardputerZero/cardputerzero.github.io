@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T21:39:28+08:00",
+  "generated_at": "2026-12-18T22:07:32+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -23086,7 +23086,7 @@
       "share_code": "WRDO",
       "title": "WorldRadio",
       "summary": "Discover and play internet radio stations around the world.",
-      "description": "Search Radio Browser by name or location, explore stations on a globe, and save favorites. Use the mini player to control playback from any screen.\r\nv1.1.1: Fixed an issue where searches sometimes failed.",
+      "description": "Search Radio Browser by name or location, explore stations on a globe, and save favorites. Use the mini player to control playback from any screen.\r\nv1.2.0: Redesigned the main screen's UI.",
       "locales": {},
       "i18n": {},
       "categories": [
