@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T16:31:06+08:00",
+  "generated_at": "2026-12-18T16:35:27+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -18236,7 +18236,7 @@
       "share_code": "WARD",
       "title": "Quartermaster",
       "summary": "Wi-Fi, Bluetooth, aircraft and LoRa mesh wardriver: WiGLE logs, auto uploads",
-      "description": "Quartermaster turns the CardputerZero into a wardriver for every supported radio you plug in. Every supported USB Wi-Fi adapter scans at once across 2.4, 5 and 6 GHz, next to the built-in radio and Bluetooth, and it still wardrives with no adapter at all. Add ESP32-C5, C3, C6 and S3 boards as Quartermaster Nodes, up to 20, plugged in or wireless through one hub node, and the channels are shared out between them. Wireless nodes relay for each other, and the hub also takes justcallmekoko's Dual Band Wardriver nodes and Piglet nodes. With a 6 GHz USB adapter, Quartermaster can also be the 6 GHz node of a Biscuit, Biscuit Pro or Biscuit Ultra, as the Pager node by GSHD and CodeHedge is, or of justcallmekoko's Dual Band Wardriver in Core mode, as his Pager node is, from the Node tile on the menu. Flash a node from the Cardputer itself. On a prepared CardputerZero, the experimental PINGEQUA Scout Cap GPIO image connects the C5 through the top connector while GPS keeps its separate UART. Flash the detached Scout over USB, then seat it for normal use. GPIO host setup is explicit; the repository Scout Cap guide documents supported images, setup and acceptance limits. With an RTL-SDR stick it logs the aircraft around you, and with the Cap LoRa-1262 it logs the Meshtastic and MeshCore nodes it hears. A wardrive only listens. Outside one you can read the public chat and, once you turn sending on, send a public message. GPS comes from a USB receiver, the Cap LoRa-1262, a Grove GPS unit or gpsd, found by itself. Each device is counted once, with only its closest and its furthest sighting. Logs are WigleWifi-1.6 CSV files, and finished logs go by themselves to WiGLE, WDGWars and Wardrift whenever the Cardputer is online. Aircraft and mesh nodes go to WDGWars and Wardrift only. Add your keys by scanning a QR code with your phone or by typing them, and test each one from the device. The Stats tile shows your own numbers and ranks on all three sites, with a full page for each. While you wardrive, Drive Alerts can warn you with a banner and one of 22 tones about Flock cameras, body cameras, camera glasses and the other kinds you pick, from what the scan already hears and without slowing it, and a Dragon Detector on USB adds its own detections. Recon is a separate mode that watches for ALPR and Flock cameras, body cameras, doorbell and security cameras, camera glasses, trackers such as AirTag and SmartTag, Remote ID drones and more, warns you, tells you if a device seems to follow you, and has a signal finder. USB monitor mode is optional and can be switched off. Its listener uses supported external USB adapters during a wardrive or Recon and adds observed networks and supported alert detections. The built-in Wi-Fi remains available for internet access. Large live counters, a log browser with the upload state of every site, a hardware screen for every radio, four themes, and Check for updates. GPL-3.0 open source.",
+      "description": "Quartermaster turns the CardputerZero into a wardriver for every supported radio you plug in. Every supported USB Wi-Fi adapter scans at once across 2.4, 5 and 6 GHz, next to the built-in radio and Bluetooth, and it still wardrives with no adapter at all. Add ESP32-C5, C3, C6 and S3 boards as Quartermaster Nodes, up to 20, plugged in or wireless through one hub node, and the channels are shared out between them. Wireless nodes relay for each other, and the hub also takes justcallmekoko's Dual Band Wardriver nodes and Piglet nodes. With a 6 GHz USB adapter, Quartermaster can also be the 6 GHz node of a Biscuit, Biscuit Pro or Biscuit Ultra, as the Pager node by GSHD and CodeHedge is, or of justcallmekoko's Dual Band Wardriver in Core mode, as his Pager node is, from the Node tile on the menu. Flash a node from the Cardputer itself. On a prepared CardputerZero, the experimental PINGEQUA Scout Cap GPIO image connects the C5 through the top connector while GPS keeps its separate UART. Flash the detached Scout over USB, then seat it for normal use. GPIO host setup is explicit; the repository Scout Cap guide documents supported images, setup and acceptance limits. With an RTL-SDR stick it logs the aircraft around you. An optional experimental HackRF / PortaPack HRF source uses compatible Linux host tools for ADS-B. With the Cap LoRa-1262, Quartermaster logs the Meshtastic and MeshCore nodes it hears. A wardrive only listens. Outside one you can read the public chat and, once you turn sending on, send a public message. GPS comes from a USB receiver, the Cap LoRa-1262, a Grove GPS unit or gpsd, found by itself. Each device is counted once, with only its closest and its furthest sighting. Logs are WigleWifi-1.6 CSV files, and finished logs go by themselves to WiGLE, WDGWars and Wardrift whenever the Cardputer is online. Aircraft and mesh nodes go to WDGWars and Wardrift only. Add your keys by scanning a QR code with your phone or by typing them, and test each one from the device. The Stats tile shows your own numbers and ranks on all three sites, with a full page for each. While you wardrive, Drive Alerts can warn you with a banner and one of 22 tones about Flock cameras, body cameras, camera glasses and the other kinds you pick, from what the scan already hears, and a Dragon Detector on USB adds its own detections. Recon is a separate mode that watches for ALPR and Flock cameras, body cameras, doorbell and security cameras, camera glasses, trackers such as AirTag and SmartTag, Remote ID drones and more, warns you, tells you if a device seems to follow you, and has a signal finder. USB monitor mode is optional and can be switched off. Its listener uses supported external USB adapters during a wardrive or Recon and adds observed networks and supported alert detections. The built-in Wi-Fi remains available for internet access. Large live counters, a log browser with the upload state of every site, a hardware screen for every radio, four themes, and Check for updates. Settings includes separate offline translation-preview packs for Simplified Chinese, Traditional Chinese (Taiwan), Traditional Chinese (Hong Kong), Arabic, French, Spanish, German, Polish, Hindi, Bengali, Persian and Italian. English stays the default; translations include Scout, Recon and radio screens and remain subject to fluent-speaker review. GPL-3.0 open source.",
       "locales": {
         "zh-CN": {
           "title": "Quartermaster",
@@ -18265,9 +18265,9 @@
         "github": "valleytechsolutions",
         "display_name": "Valleytech Solutions"
       },
-      "version": "1.5.8",
+      "version": "1.5.9",
       "published_at": "2026-11-23T11:15:13+00:00",
-      "updated_at": "2026-12-17T22:16:12+00:00",
+      "updated_at": "2026-12-18T08:35:27+00:00",
       "review": {
         "status": "approved"
       },
@@ -18276,10 +18276,10 @@
       "download": {
         "type": "deb",
         "package": "quartermaster",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/quartermaster_1.5.8_all.deb",
-        "md5": "d26773110d67b8acf93456e8fe6a0393",
-        "sha256": "1e27c25ee06cacb836546c00354ea4eeb3b8b040363aed6a2296dcf5e6049143",
-        "size": 4003464
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/quartermaster_1.5.9_all.deb",
+        "md5": "107e19a6a2f3050566ef26f186d0708f",
+        "sha256": "28163f9655303af3b9ea523649094f74d46f7baceb4cebf7feda411fde8a13fd",
+        "size": 5805464
       },
       "depends": "python3 (>= 3.9), python3-pil, python3-numpy, python3-serial, python3-dbus, iw, iproute2, ca-certificates, network-manager, bluez, alsa-utils, rtl-sdr, python3-spidev, python3-smbus | python3-smbus2, python3-libgpiod, python3-cryptography, usb-modeswitch, firmware-realtek | gh0st-wifi, firmware-mediatek | gh0st-wifi, firmware-atheros | gh0st-wifi",
       "permissions": {
