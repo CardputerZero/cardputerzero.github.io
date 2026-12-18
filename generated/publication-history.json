@@ -2318,9 +2318,9 @@
     },
     "zero-imx": {
       "published_at": "2026-11-27T09:29:41+00:00",
-      "sha256": "b5e52dae8298370a5e09f65d36bcb08d97a414421a0ea934acf3e4a0a66868c6",
-      "updated_at": "2026-12-12T23:31:55+00:00",
-      "version": "0.13.3"
+      "sha256": "8e0baff108d910325e97c5893e31cd24eec7266b403085093ff3675e76ee5c46",
+      "updated_at": "2026-12-18T09:34:36+00:00",
+      "version": "0.14.0"
     },
     "zero-music": {
       "published_at": "2026-11-08T08:19:24+00:00",
