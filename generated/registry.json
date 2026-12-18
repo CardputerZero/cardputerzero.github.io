@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T17:17:17+08:00",
+  "generated_at": "2026-12-18T17:26:25+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4464,6 +4464,76 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/06-chat.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/07-stats.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/civ-zero/screenshots/08-settings.png"
+      ]
+    },
+    {
+      "uuid": "5780e3b5-8b3c-50cd-a309-8ab7822acb9a",
+      "share_code": "CZCL",
+      "title": "ClaudeZero",
+      "summary": "Cardputer Zero 上的 AI 对话、供应商配置与工具审批终端",
+      "description": "ClaudeZero 把自定义 AI 供应商接入 Cardputer Zero：支持 Anthropic Messages 与 OpenAI Chat Completions 两种协议、流式输出、会话历史、测试连接，以及带风险分级和逐次确认的工具审批。可通过电脑端桥接服务在批准后访问工作区文件并执行命令，也可仅使用设备本地工具。密钥和桥接令牌保存在受限文件中，不写入日志。",
+      "locales": {
+        "zh-CN": {
+          "title": "Claude Zero",
+          "summary": "Cardputer Zero 上的 AI 对话、供应商配置与工具审批终端"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Claude Zero",
+          "summary": "Cardputer Zero 上的 AI 对话、供应商配置与工具审批终端"
+        }
+      },
+      "categories": [
+        "AI",
+        "Development"
+      ],
+      "author": {
+        "github": "LoSeitall",
+        "display_name": "loseitall"
+      },
+      "version": "0.1.1-rev1",
+      "published_at": "2026-12-18T09:26:25+00:00",
+      "updated_at": "2026-12-18T09:26:25+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/LoSeitall/claude-zero",
+      "download": {
+        "type": "deb",
+        "package": "claude-zero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/claude-zero_0.1.1-rev1_arm64.deb",
+        "md5": "2235979541abe37dd776e633f31d5b74",
+        "sha256": "bf05a148b4dfce535d4ca7ab7e5132e36026242ff106a1e1fb92a04582b41736",
+        "size": 2215114
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, libjson-c5, libcurl4t64",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/claude-zero/claude-zero.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/claude-zero/screenshots/store-01-sessions.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/claude-zero/screenshots/store-02-chat.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/claude-zero/screenshots/store-03-providers.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/claude-zero/screenshots/store-04-approval.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/claude-zero/claude-zero.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/claude-zero/screenshots/store-01-sessions.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/claude-zero/screenshots/store-02-chat.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/claude-zero/screenshots/store-03-providers.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/claude-zero/screenshots/store-04-approval.png"
       ]
     },
     {
