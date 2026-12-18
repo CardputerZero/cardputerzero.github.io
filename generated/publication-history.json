@@ -1232,9 +1232,9 @@
     },
     "kvxputerzero": {
       "published_at": "2026-11-19T13:24:54+00:00",
-      "sha256": "ccbfe976d36d3d27d90dd43e4887041445d498a34dd2437b8519e7c96502df05",
-      "updated_at": "2026-12-18T13:39:28+00:00",
-      "version": "0.1.0-rev17"
+      "sha256": "e28e7548a88b94b81133aab1a395a78eda5415f7adb5e6a7d98932dd06a37fe6",
+      "updated_at": "2026-12-18T21:08:01+00:00",
+      "version": "0.1.1-rev1"
     },
     "kyoteimania": {
       "published_at": "2026-12-11T10:16:55+00:00",
