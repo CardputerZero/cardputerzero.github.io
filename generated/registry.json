@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T05:19:41+08:00",
+  "generated_at": "2026-12-20T05:37:02+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -14384,7 +14384,7 @@
       "share_code": "MCZP",
       "title": "MeshCore Companion",
       "summary": "MeshCore messaging with a background Bluetooth LE Companion that starts at boot",
-      "description": "MeshCore Companion runs in the background and starts at boot by default. Connect from the official MeshCore mobile app over Bluetooth Low Energy (BLE), even while the on-device GUI is closed. Open MeshCore from AppLaunch to use the keyboard-driven GUI directly.\r\n\r\nA fresh install starts Companion immediately and enables it at boot. Upgrades preserve the existing service and autostart settings.\r\n\r\nThe Radio setup wizard guides you through the node name, radio profile, path hash length, and region settings. You can also edit these settings separately.\r\n\r\nOpen Setup → Radio setup → Region Scope to discover regions from nearby repeaters or add them by name. Discovered regions are saved automatically. You can remove saved regions and set or clear the default region for outgoing messages. Clearing the default keeps the saved regions available for identifying incoming messages.\r\n\r\nPress S inside a channel to open Channel settings. Choose a saved region for that channel’s outgoing messages, or select Default to follow Companion’s current setting.\r\n\r\nOpen a received channel message to see its timestamp and, when available, its hop count, path hash width, and detected region. Press V from the message list or an opened message to inspect the recorded route when route data is available.\r\n\r\nCheck GNSS status, share your position with a channel or contact, or include coordinates in a Flood or Zero-hop Advert after confirming.\r\n\r\nRequires an M5 Cardputer Zero, a CAP LoRa-1262, and a suitable antenna.\r\n\r\nWhat’s new in GUI 0.3.2\r\n- Choose an outgoing region per channel or follow Companion’s default.\r\n- Use View route to inspect the recorded hop sequence and path hash width of received messages.\r\n- Incoming region names display without #. Duplicate saved names for the same region no longer prevent detection.",
+      "description": "MeshCore Companion runs in the background and starts at boot by default. Connect from the official MeshCore mobile app over Bluetooth Low Energy (BLE), even while the on-device GUI is closed. Open MeshCore from AppLaunch to use the keyboard-driven GUI directly.\r\n\r\nA fresh install starts Companion immediately and enables it at boot. Upgrades preserve the existing service and autostart settings.\r\n\r\nThe Radio setup wizard guides you through the node name, radio profile, path hash length, and region settings. You can also edit these settings separately.\r\n\r\nOpen Setup → Radio setup → Region Scope to discover regions from nearby repeaters or add them by name. Discovered regions are saved automatically. You can remove saved regions and set or clear the default region for outgoing messages. Clearing the default keeps the saved regions available for identifying incoming messages.\r\n\r\nPress S inside a channel to open Channel settings. Choose a saved region for that channel’s outgoing messages, or select Default to follow Companion’s current setting.\r\n\r\nOpen a received channel message to see its timestamp and, when available, its hop count, path hash width, and detected region. Press V from the message list or an opened message to inspect the recorded route when route data is available.\r\n\r\nCheck GNSS status, share your position with a channel or contact, or include coordinates in a Flood or Zero-hop Advert after confirming.\r\n\r\nRequires an M5 Cardputer Zero, a CAP LoRa-1262, and a suitable antenna.\r\n\r\nWhat's new in GUI 0.3.3\r\nIncoming channel messages and DMs can show a full-screen notification with large text. If the display is asleep, a new message wakes it and shows the notification. Press Enter to open the message or Esc to dismiss it. The notification closes automatically after 10 seconds.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -14395,9 +14395,9 @@
         "display_name": "Aleksei Rads",
         "github": "narcolo"
       },
-      "version": "1.19.0.gui0.3.2.1",
+      "version": "1.19.0.gui0.3.3",
       "published_at": "2026-12-09T10:02:48+00:00",
-      "updated_at": "2026-12-17T09:01:46+00:00",
+      "updated_at": "2026-12-19T21:37:02+00:00",
       "review": {
         "status": "approved"
       },
@@ -14406,10 +14406,10 @@
       "download": {
         "type": "deb",
         "package": "meshcore-companion",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/meshcore-companion_1.19.0.gui0.3.2.1_arm64.deb",
-        "md5": "df81bf52ce96e60c87ff70844559cd04",
-        "sha256": "cd99fa32a87eeda0ec99946f4f7d6ca62ef2b8e241d83e14f8a03c6a73f95c5f",
-        "size": 1332346
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/meshcore-companion_1.19.0.gui0.3.3_arm64.deb",
+        "md5": "8f85a0b20d4a30e77f17cdc84309a5cd",
+        "sha256": "a7b16a84a5fe34d14158313ea3bcd2fbc37171eb5b560fcaeea96ff58b933cb4",
+        "size": 1351156
       },
       "depends": "systemd, sudo, bash, coreutils, tar, util-linux, procps",
       "permissions": {
