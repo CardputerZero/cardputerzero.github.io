@@ -254,9 +254,9 @@
     },
     "cardphone": {
       "published_at": "2026-12-09T12:20:43+00:00",
-      "sha256": "b77aef25bcf19c76c28714ba31e094b90b30d9c50a39bc30d991c638c0153574",
-      "updated_at": "2026-12-09T12:20:43+00:00",
-      "version": "0.4.1"
+      "sha256": "4f685ac759dae68800bb764c2ebcafe9cb3f8881fc86cf2d27e403ee0c2defbd",
+      "updated_at": "2026-12-20T20:30:36+00:00",
+      "version": "0.4.2"
     },
     "cardputer-clock": {
       "published_at": "2026-12-17T11:24:54+00:00",
