@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T17:19:50+08:00",
+  "generated_at": "2026-12-20T21:05:33+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5126,7 +5126,7 @@
       "share_code": "IRMS",
       "title": "IR Master",
       "summary": "Native IR universal remote with smart pairing, key-ID match & learn",
-      "description": "Control your TV, air conditioner, projector and other infrared appliances with the built-in IR hardware on CardputerZero. IR Master runs as a native 320×170 app.\n\nPair without the original remote by testing one command at a time. If several code sets match, switch candidates and confirm a working key before saving. With the original remote, you can identify a matching code set or learn the buttons directly.\n\nPress R on a standard online remote to record a replacement for one key, preview it or restore the original. On a learned remote, R resumes at the first missing key. You can also save a single button as a shortcut.\n\nIn 1.0.1, favorites keep a separate offline copy of the code set. More than 24 favorites are supported. AC commands go out in the order entered. The display reports transmission status. Check the appliance for its actual state.\n\nNetwork access is used for connectivity checks and third-party code lookups, including missing local data. Saved code sets and learned waveforms work offline. Code sets are fetched on demand and are not bundled. AC compatibility varies by model.\n\nBased on RealOuO/czirremote by @RealOuO (Apache-2.0).",
+      "description": "Control your TV, air conditioner, projector and other infrared appliances with the built-in IR hardware on CardputerZero. IR Master runs as a native 320×170 app.\r\n\r\nPair without the original remote by testing one command at a time. If several code sets match, switch candidates and confirm a working key before saving. With the original remote, you can identify a matching code set or learn the buttons directly.\r\n\r\nPress R on a standard online remote to record a replacement for one key, preview it or restore the original. On a learned remote, R resumes at the first missing key. You can also save a single button as a shortcut.\r\n\r\nIn 1.0.1, favorites keep a separate offline copy of the code set. More than 24 favorites are supported. AC commands go out in the order entered. The display reports transmission status. Check the appliance for its actual state.\r\n\r\nNetwork access is used for connectivity checks and third-party code lookups, including missing local data. Saved code sets and learned waveforms work offline. Code sets are fetched on demand and are not bundled. AC compatibility varies by model.\r\n\r\nBased on RealOuO/czirremote by @RealOuO (Apache-2.0).",
       "locales": {
         "zh-CN": {
           "title": "红外大师",
@@ -5142,16 +5142,16 @@
         }
       },
       "categories": [
-        "Radio & Comms",
-        "Hardware & IoT"
+        "Hardware & IoT",
+        "Radio & Comms"
       ],
       "author": {
         "github": "wl4s5n",
         "display_name": "wl4s5n"
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "published_at": "2026-12-08T11:42:43+00:00",
-      "updated_at": "2026-12-12T18:25:39+00:00",
+      "updated_at": "2026-12-20T13:05:33+00:00",
       "review": {
         "status": "approved"
       },
@@ -5160,41 +5160,41 @@
       "download": {
         "type": "deb",
         "package": "cp0-ir-master",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-ir-master_1.0.1_arm64.deb",
-        "md5": "62c607749e1a10b3b01627b2db618384",
-        "sha256": "e631eaf3a4635cb49efa840ba76535f68bda314822e77b3ee78a1e3b0ffa7c8a",
-        "size": 106580
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-ir-master_1.0.2_arm64.deb",
+        "md5": "4b33203cfe5ab6fda1cb48c1911c5590",
+        "sha256": "9e773bc687d00806593843d281414b86bb92b77c96d0ce35ea889cec1fc195e1",
+        "size": 155226
       },
       "depends": "python3 (>= 3.11), python3-pil, python3-numpy, fonts-noto-cjk, v4l-utils, openssl, luajit",
       "permissions": {
-        "camera": false,
-        "microphone": false,
-        "imu": false,
-        "network": true,
         "additional_hardware": false,
         "background_service": false,
-        "external_display": false
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
       },
       "risk_flags": [],
       "assets": {
-        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/icon.png",
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/cp0-ir-master_icon.png",
         "screenshots": [
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/01-home.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/02-my-remotes.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/03-pairing.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/04-remote.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/05-quick-learn.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/06-override.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-5.png"
         ]
       },
-      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/icon.png",
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/cp0-ir-master_icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/01-home.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/02-my-remotes.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/03-pairing.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/04-remote.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/05-quick-learn.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/06-override.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-5.png"
       ]
     },
     {
