@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T04:30:36+08:00",
+  "generated_at": "2026-12-21T04:56:15+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -404,9 +404,9 @@
         "display_name": "Bomberman30",
         "github": "bomberman30"
       },
-      "version": "1.6.0",
+      "version": "1.7.0",
       "published_at": "2026-12-16T11:27:36+00:00",
-      "updated_at": "2026-12-17T20:15:53+00:00",
+      "updated_at": "2026-12-20T20:56:15+00:00",
       "review": {
         "status": "approved"
       },
@@ -415,10 +415,10 @@
       "download": {
         "type": "deb",
         "package": "advancefileappcz",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/advancefileappcz_1.6.0_arm64.deb",
-        "md5": "7ae22bc71bcffa171ce99c3c4e99f549",
-        "sha256": "5e367157703bb2f56090f82c6f0f3c00945383a4c8424d69257d7fbaa38a43f5",
-        "size": 793068
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/advancefileappcz_1.7.0_arm64.deb",
+        "md5": "03bf58cfb5a8e1979b856f34552f5f7c",
+        "sha256": "6313c7e6bcbd4b748c58531a8e65e2e4437aec3b0f10dd850d1a0fd2eaec2b9a",
+        "size": 795656
       },
       "depends": "",
       "permissions": {
