@@ -1592,9 +1592,9 @@
     },
     "otrzero": {
       "published_at": "2026-12-09T12:07:09+00:00",
-      "sha256": "c4a6492a14acb80908bff5dd7ce231f529302e5dfa1f9a07eed3a6728517d84e",
-      "updated_at": "2026-12-16T17:10:48+00:00",
-      "version": "1.1.0"
+      "sha256": "3589374029a1ac3f29bc957acc27ea545f7dc81fc86bcd2086bb4a372c16b0d4",
+      "updated_at": "2026-12-20T04:27:12+00:00",
+      "version": "1.1.1"
     },
     "p4wnp1-panel": {
       "published_at": "2026-12-09T10:28:00+00:00",
