@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T21:05:33+08:00",
+  "generated_at": "2026-12-20T21:18:16+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5149,9 +5149,9 @@
         "github": "wl4s5n",
         "display_name": "wl4s5n"
       },
-      "version": "1.0.2",
+      "version": "1.0.3",
       "published_at": "2026-12-08T11:42:43+00:00",
-      "updated_at": "2026-12-20T13:05:33+00:00",
+      "updated_at": "2026-12-20T13:18:16+00:00",
       "review": {
         "status": "approved"
       },
@@ -5160,10 +5160,10 @@
       "download": {
         "type": "deb",
         "package": "cp0-ir-master",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-ir-master_1.0.2_arm64.deb",
-        "md5": "4b33203cfe5ab6fda1cb48c1911c5590",
-        "sha256": "9e773bc687d00806593843d281414b86bb92b77c96d0ce35ea889cec1fc195e1",
-        "size": 155226
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-ir-master_1.0.3_arm64.deb",
+        "md5": "46e2383f2baabb2c5e72ac52c8374f28",
+        "sha256": "f1ee394b35e4b744a21dab02daecf09e4c83aa832b5d95908bf70235221fa166",
+        "size": 156106
       },
       "depends": "python3 (>= 3.11), python3-pil, python3-numpy, fonts-noto-cjk, v4l-utils, openssl, luajit",
       "permissions": {
@@ -5180,21 +5180,13 @@
         "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/cp0-ir-master_icon.png",
         "screenshots": [
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-0.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-1.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-2.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-3.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-4.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-5.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-1.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/cp0-ir-master_icon.png",
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-0.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-1.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-2.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-3.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-4.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-5.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-1.png"
       ]
     },
     {

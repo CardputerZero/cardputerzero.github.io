@@ -494,9 +494,9 @@
     },
     "cp0-ir-master": {
       "published_at": "2026-12-08T11:42:43+00:00",
-      "sha256": "9e773bc687d00806593843d281414b86bb92b77c96d0ce35ea889cec1fc195e1",
-      "updated_at": "2026-12-20T13:05:33+00:00",
-      "version": "1.0.2"
+      "sha256": "f1ee394b35e4b744a21dab02daecf09e4c83aa832b5d95908bf70235221fa166",
+      "updated_at": "2026-12-20T13:18:16+00:00",
+      "version": "1.0.3"
     },
     "cp0-ir-remote": {
       "published_at": "2026-11-23T09:13:27+00:00",
