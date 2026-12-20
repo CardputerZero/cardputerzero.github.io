@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T15:28:52+08:00",
+  "generated_at": "2026-12-20T17:15:50+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -18417,9 +18417,9 @@
         "github": "valleytechsolutions",
         "display_name": "Valleytech Solutions"
       },
-      "version": "1.5.9",
+      "version": "1.5.11",
       "published_at": "2026-11-23T11:15:13+00:00",
-      "updated_at": "2026-12-18T08:35:27+00:00",
+      "updated_at": "2026-12-20T09:15:50+00:00",
       "review": {
         "status": "approved"
       },
@@ -18428,12 +18428,12 @@
       "download": {
         "type": "deb",
         "package": "quartermaster",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/quartermaster_1.5.9_all.deb",
-        "md5": "107e19a6a2f3050566ef26f186d0708f",
-        "sha256": "28163f9655303af3b9ea523649094f74d46f7baceb4cebf7feda411fde8a13fd",
-        "size": 5805464
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/quartermaster_1.5.11_all.deb",
+        "md5": "660cad06f24d584be38b60265775ae9d",
+        "sha256": "9fa9d67dc0f29c5578a1c54379c50aafd305ad3d2c2c9b7bfeb669dbf92470ab",
+        "size": 5963304
       },
-      "depends": "python3 (>= 3.9), python3-pil, python3-numpy, python3-serial, python3-dbus, iw, iproute2, ca-certificates, network-manager, bluez, alsa-utils, rtl-sdr, python3-spidev, python3-smbus | python3-smbus2, python3-libgpiod, python3-cryptography, usb-modeswitch, firmware-realtek | gh0st-wifi, firmware-mediatek | gh0st-wifi, firmware-atheros | gh0st-wifi",
+      "depends": "python3 (>= 3.11), python3-pil, python3-numpy, python3-serial, python3-dbus, iw, iproute2, ca-certificates, network-manager, adduser, bluez, alsa-utils, rtl-sdr, python3-spidev, python3-smbus | python3-smbus2, python3-libgpiod, python3-cryptography, usb-modeswitch, firmware-realtek | gh0st-wifi, firmware-mediatek | gh0st-wifi, firmware-atheros | gh0st-wifi",
       "permissions": {
         "camera": false,
         "microphone": false,
