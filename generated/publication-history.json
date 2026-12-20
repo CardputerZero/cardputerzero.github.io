@@ -1028,9 +1028,9 @@
     },
     "gnss-info": {
       "published_at": "2026-12-16T04:17:13+00:00",
-      "sha256": "a371273ac4bafaaa9de9f004933e5fb0345c17be449ac494af2a848821ced17e",
-      "updated_at": "2026-12-18T18:59:12+00:00",
-      "version": "1.1.0-rev1"
+      "sha256": "889133f498c5c7cb0f8fc7a22f22365651353cc51c477ee62d78f01ef43218e7",
+      "updated_at": "2026-12-20T21:00:48+00:00",
+      "version": "1.1.1-rev1"
     },
     "godbox": {
       "published_at": "2026-12-07T12:22:48+00:00",
