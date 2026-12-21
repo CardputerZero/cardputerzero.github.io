@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T20:10:30+08:00",
+  "generated_at": "2026-12-21T20:13:32+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -21415,6 +21415,78 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sudokuzero/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sudokuzero/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sudokuzero/screenshots/screenshot-2.png"
+      ]
+    },
+    {
+      "uuid": "b85bf2e6-f336-5df6-ab56-d9220122858d",
+      "share_code": "SYN0",
+      "title": "Syncthing Zero",
+      "summary": "Auto-sync CardputerZero photos and folders to NAS and Mac, Send Only by default",
+      "description": "Syncthing Zero automatically syncs photos and screenshots captured on CardputerZero to your NAS, Mac, or Linux desktop using Debian's official Syncthing daemon.\n\nCapabilities:\n- Safe Send Only Default: Syncs ~/Pictures (camera JPEGs in DCIM/Camera and Fn+J screenshots) in Send Only mode by default. Set the folder to Receive Only on your NAS or Mac so organizing or deleting photos there never touches the originals on CardputerZero. Switch any folder between Send Only and Send & Receive in Folders. Upgrading from a camera-only build expands that share to all of ~/Pictures, including screenshots.\n- More Home Folders: Tick other top-level folders of your home directory (such as ~/Documents or ~/Music) in Folders, up to 8 at once. Newly added folders start in Send Only, and turning a folder off stops syncing without deleting any files.\n- Memory use: Syncthing uses a soft Go memory limit (GOMEMLIMIT=40MiB). The systemd settings MemoryHigh=44M and MemoryMax=56M apply only when the memory controller is available. Actual usage can exceed 40 MiB.\n- One Background Sync Switch: Press Enter on the home screen to turn background sync on or off. On keeps Syncthing running and starts it at boot; Off stops it and frees its RAM.\n- Zero-Typing Peer Pairing: Scan the on-screen QR code (with full-screen zoom), or pick CardputerZero from the nearby devices list when adding a device in Syncthing on your NAS or Mac, then open Pair, exit QR zoom, check the peer ID and press 4 to approve. Approved peers receive every synced folder.\n- Bilingual UI: Switch between Simplified Chinese and English in Settings.\n\nSetup requirements:\n- Wi-Fi connection reachable by your NAS or Mac running Syncthing (on the same LAN or through Syncthing discovery and relays).\n\nBackground service, network, and storage disclosure:\n- Runs syncthing under a non-root systemd --user unit (~/.config/systemd/user/syncthing-zero-daemon.service) with optional boot linger autostart.\n- Transfers folder contents directly peer-to-peer to peers you approve on CardputerZero. When global discovery or relaying is enabled in Syncthing settings, Syncthing contacts Syncthing's standard public discovery and relay servers to locate peers.\n- Stores app preferences, Syncthing config/keys, and pairing state with owner-only permissions under ~/.local/state/syncthing-zero/. State persists across package upgrades or uninstall until you delete that directory.",
+      "locales": {
+        "zh-CN": {
+          "title": "Syncthing Zero",
+          "summary": "通过 Syncthing 将掌机照片和文件夹同步到 NAS 与 Mac，默认只发送且省内存",
+          "description": "Syncthing Zero 是专为 CardputerZero 打造的轻量级照片自动同步控制器，封装官方 Debian Syncthing 服务，让掌机拍摄的照片和截图自动同步到你的 NAS、Mac 或桌面主机。\n\n主要能力：\n- 默认只发送防误删：默认将 ~/Pictures（包含相机照片 DCIM/Camera 与 Fn+J 截图 Screenshots）设为仅发送（Send Only）；在 NAS 或 Mac 上把该文件夹设为仅接收，整理、删除照片就不会影响掌机原图。每个目录都可在“目录”中切换仅发送或双向同步。旧版若仅同步相机目录，升级后会向原设备共享整个 ~/Pictures，包括截图。\n- 多目录同步：在“目录”中勾选主目录下的其他顶层文件夹（如 ~/Documents、~/Music），最多同时 8 个；新开启的目录默认仅发送，关闭目录只停止同步、不删除任何文件。\n- 内存用量：Syncthing 的 Go 运行时采用软限制（GOMEMLIMIT=40MiB），实际用量可能超过 40 MiB。仅在系统支持并启用内存控制器时，systemd 的 MemoryHigh=44M 和 MemoryMax=56M 才会生效。\n- 一个后台同步开关：在首页按 Enter 开启或关闭后台同步。开启时 Syncthing 常驻并开机自启，关闭时停止服务、释放内存。\n- 免输入 56 位 ID 配对：扫描屏幕二维码（支持全屏放大），或在 NAS、Mac 的 Syncthing 中添加设备时直接从附近设备列表选择 CardputerZero，然后在掌机的配对页退出二维码放大模式，核对对方设备 ID 后按 4 同意，即向该设备共享所有已开启的同步目录。\n- 中英双语界面：在设置中切换简体中文与英文界面。\n\n使用前提：\n- 需要连接 Wi-Fi，并在 Mac、NAS 或电脑端安装 Syncthing。\n\n后台服务、网络与数据说明：\n- 以普通用户身份通过 systemd --user 单元（~/.config/systemd/user/syncthing-zero-daemon.service）管理后台同步，不安装 root 系统服务。\n- 照片数据在你批准的 Syncthing 设备间点对点加密传输；开启 Syncthing 全局发现或中继时，将按 Syncthing 默认机制连接其公共发现与中继服务器。\n- 本地配置、Syncthing 密钥与状态文件以仅属主权限保存在 ~/.local/state/syncthing-zero/，升级或卸载后默认保留，如需清理请手动删除该目录。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Syncthing Zero",
+          "summary": "通过 Syncthing 将掌机照片和文件夹同步到 NAS 与 Mac，默认只发送且省内存",
+          "description": "Syncthing Zero 是专为 CardputerZero 打造的轻量级照片自动同步控制器，封装官方 Debian Syncthing 服务，让掌机拍摄的照片和截图自动同步到你的 NAS、Mac 或桌面主机。\n\n主要能力：\n- 默认只发送防误删：默认将 ~/Pictures（包含相机照片 DCIM/Camera 与 Fn+J 截图 Screenshots）设为仅发送（Send Only）；在 NAS 或 Mac 上把该文件夹设为仅接收，整理、删除照片就不会影响掌机原图。每个目录都可在“目录”中切换仅发送或双向同步。旧版若仅同步相机目录，升级后会向原设备共享整个 ~/Pictures，包括截图。\n- 多目录同步：在“目录”中勾选主目录下的其他顶层文件夹（如 ~/Documents、~/Music），最多同时 8 个；新开启的目录默认仅发送，关闭目录只停止同步、不删除任何文件。\n- 内存用量：Syncthing 的 Go 运行时采用软限制（GOMEMLIMIT=40MiB），实际用量可能超过 40 MiB。仅在系统支持并启用内存控制器时，systemd 的 MemoryHigh=44M 和 MemoryMax=56M 才会生效。\n- 一个后台同步开关：在首页按 Enter 开启或关闭后台同步。开启时 Syncthing 常驻并开机自启，关闭时停止服务、释放内存。\n- 免输入 56 位 ID 配对：扫描屏幕二维码（支持全屏放大），或在 NAS、Mac 的 Syncthing 中添加设备时直接从附近设备列表选择 CardputerZero，然后在掌机的配对页退出二维码放大模式，核对对方设备 ID 后按 4 同意，即向该设备共享所有已开启的同步目录。\n- 中英双语界面：在设置中切换简体中文与英文界面。\n\n使用前提：\n- 需要连接 Wi-Fi，并在 Mac、NAS 或电脑端安装 Syncthing。\n\n后台服务、网络与数据说明：\n- 以普通用户身份通过 systemd --user 单元（~/.config/systemd/user/syncthing-zero-daemon.service）管理后台同步，不安装 root 系统服务。\n- 照片数据在你批准的 Syncthing 设备间点对点加密传输；开启 Syncthing 全局发现或中继时，将按 Syncthing 默认机制连接其公共发现与中继服务器。\n- 本地配置、Syncthing 密钥与状态文件以仅属主权限保存在 ~/.local/state/syncthing-zero/，升级或卸载后默认保留，如需清理请手动删除该目录。"
+        }
+      },
+      "categories": [
+        "System Tools",
+        "Media"
+      ],
+      "author": {
+        "github": "cdpath",
+        "display_name": "cdpath"
+      },
+      "version": "0.1.0-rev3",
+      "published_at": "2026-12-21T12:13:32+00:00",
+      "updated_at": "2026-12-21T12:13:32+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/cdpath/syncthing-zero",
+      "download": {
+        "type": "deb",
+        "package": "syncthing-zero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/syncthing-zero_0.1.0-rev3_arm64.deb",
+        "md5": "3a21f9c00b82709eb9daf89f441f7d79",
+        "sha256": "3fd77be4404da9aff34aada204b2453e5de015712f94813a76c7d43b01f74314",
+        "size": 1042112
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, syncthing, systemd (>= 240)",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": true,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/syncthing-zero/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/syncthing-zero/screenshots/01-status.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/syncthing-zero/screenshots/02-pair-qr.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/syncthing-zero/screenshots/03-pending-approve.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/syncthing-zero/screenshots/04-settings-zh.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/syncthing-zero/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/syncthing-zero/screenshots/01-status.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/syncthing-zero/screenshots/02-pair-qr.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/syncthing-zero/screenshots/03-pending-approve.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/syncthing-zero/screenshots/04-settings-zh.png"
       ]
     },
     {

@@ -2070,6 +2070,12 @@
       "updated_at": "2026-11-09T11:09:00+00:00",
       "version": "1.0.0"
     },
+    "syncthing-zero": {
+      "published_at": "2026-12-21T12:13:32+00:00",
+      "sha256": "3fd77be4404da9aff34aada204b2453e5de015712f94813a76c7d43b01f74314",
+      "updated_at": "2026-12-21T12:13:32+00:00",
+      "version": "0.1.0-rev3"
+    },
     "tablo-zero": {
       "published_at": "2026-12-01T07:09:41+00:00",
       "sha256": "2ee4a4db41b70a996f5a901b5c139485ad75ccd5d1ee3ef423347b6979a6fd43",
