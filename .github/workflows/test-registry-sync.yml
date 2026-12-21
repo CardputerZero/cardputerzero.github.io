@@ -2,9 +2,9 @@ name: Test Registry Synchronization
 
 on:
   pull_request:
-    paths: ['scripts/**', 'tests/**', '.github/workflows/sync-registry.yml', '.github/workflows/test-registry-sync.yml']
+    paths: ['scripts/**', 'tests/**', '.github/workflows/sync-registry.yml', '.github/workflows/refresh-install-stats.yml', '.github/workflows/test-registry-sync.yml']
   push:
-    paths: ['scripts/**', 'tests/**', '.github/workflows/sync-registry.yml', '.github/workflows/test-registry-sync.yml']
+    paths: ['scripts/**', 'tests/**', '.github/workflows/sync-registry.yml', '.github/workflows/refresh-install-stats.yml', '.github/workflows/test-registry-sync.yml']
 
 permissions:
   contents: read

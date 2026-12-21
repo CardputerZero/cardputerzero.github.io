@@ -149,3 +149,24 @@ jobs:
           git commit -m "chore: refresh install stats"
           git pull --rebase origin main
           git push origin main
+
+  dispatch-cn:
+    needs: refresh
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions: {}
+    timeout-minutes: 2
+    steps:
+      # Dispatch even on a no-op refresh so a missed delivery can self-heal.
+      # The receiver reads main and skips equal or older snapshots.
+      - name: Trigger Sync CN Install Stats on packages main
+        env:
+          GH_TOKEN: ${{ secrets.PACKAGES_ACTIONS_TOKEN }}
+        run: |
+          if [[ -z "$GH_TOKEN" ]]; then
+            echo "::error::Set PACKAGES_ACTIONS_TOKEN with Actions write access to CardputerZero/packages."
+            exit 1
+          fi
+          gh api --method POST \
+            repos/CardputerZero/packages/actions/workflows/sync-cn-install-stats.yml/dispatches \
+            -f ref=main
