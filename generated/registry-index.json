@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T20:38:03+08:00",
+  "generated_at": "2026-12-21T20:53:40+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9878,6 +9878,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/famidash-zero/screenshots/menu.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/famidash-zero/screenshots/level.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/famidash-zero/screenshots/select.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "acdd874c-b1c7-55d2-8988-35c9741d6905",
+      "share_code": "FMSH",
+      "title": "FieldMesh",
+      "summary": "MeshCore chat via openHop. Needs a LoRa radio. Tested on Gh0st OS.",
+      "description": "A screen and keyboard for MeshCore chat. NEEDS OPENHOP, installed separately on the same CardputerZero (github.com/openhop-dev/openhop_repeater), with a LoRa radio and a companion set up. The first start looks for openHop and says what is missing.\n\nTested on one CardputerZero running Gh0st OS, with 2-byte path hashes. Not yet tested on M5Stack's own system, so it may or may not work there.\n\n- Channels with saved history. Add #hashtag or private channels, and share a key as a QR code.\n- Shows how many repeaters were heard passing your message on.\n- Node list, quick replies and themes.\n- Add a channel or contact by meshcore:// link from a computer's browser.\n- Switch openHop between Repeater and Companion, or hand it to your phone and take it back.\n- Room servers are EXPERIMENTAL: not yet tested with a real room.\n\nEnter in a chat transmits your message, and logging in to a room transmits too. openHop also transmits by itself. No direct messages yet. The guide is on the device: /usr/share/APPLaunch/apps/fieldmesh/GUIDE.md\n\nNot affiliated with MeshCore, openHop or M5Stack.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Radio & Comms"
+      ],
+      "author": {
+        "display_name": "TheBeardedHamm",
+        "github": "hammwl55-creator"
+      },
+      "version": "0.2.2",
+      "published_at": "2026-12-21T12:53:40+00:00",
+      "updated_at": "2026-12-21T12:53:40+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "fieldmesh",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/fieldmesh_0.2.2_all.deb",
+        "md5": "79b3bc87011ba37385f2123c6aed6293",
+        "sha256": "16c2253932ea2d3e487b55ff8003679b32027f2ffbc6dfe69b3ef9ccc090f407",
+        "size": 157412
+      },
+      "depends": "python3 (>= 3.11), python3-pil, python3-evdev, python3-qrcode, python3-pycryptodome, python3-bleak, python3-dbus-fast, python3-serial",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fieldmesh/icon_256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fieldmesh/screenshots/chat.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fieldmesh/screenshots/channels.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fieldmesh/screenshots/share-key.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fieldmesh/screenshots/nodes.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fieldmesh/screenshots/menu.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fieldmesh/screenshots/first-start.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fieldmesh/icon_256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fieldmesh/screenshots/chat.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fieldmesh/screenshots/channels.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fieldmesh/screenshots/share-key.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fieldmesh/screenshots/nodes.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fieldmesh/screenshots/menu.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fieldmesh/screenshots/first-start.png"
       ],
       "install_count": 0
     },
