@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T20:13:32+08:00",
+  "generated_at": "2026-12-21T20:16:36+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2147,6 +2147,96 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bunny-hop/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bunny-hop/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bunny-hop/screenshots/screenshot-3.png"
+      ]
+    },
+    {
+      "uuid": "bfec2a03-f09f-5e8d-ae90-9d6f27794bed",
+      "share_code": "BS42",
+      "title": "Bus Studio",
+      "summary": "I2C/SPI/UART/Logic, ESP32-S3 Companion Lab, Power Scope & 6-Model INT8 ML",
+      "description": "Bus Studio is a non-root hardware bus, logic analyzer, power profiler & ESP32-S3 Companion Lab for CardputerZero: 16x8 I2C Bus Radar (140+ WHO_AM_I chips) & live register plotter, Read-Only SPI NOR Flash JEDEC 0x9F + entropy scanner, Auto-Baud Smart UART Console, 4-CH kernel-timestamped Logic Analyzer with IEEE .vcd export, bq27220 Battery & 5-CH m5ioe1 ADC Oscillograph, 4-CH Hardware PWM & Safe Rails, interactive CardputerZero visual wire maps (press W), Pure-Go ESP32-S3 SLIP ROM / eFuse / NVS / CrashDoctor / HeapTracker lab, 6 embedded INT8 neural models (33.3 KiB, 0 allocs), and opt-in 38-tool MCP.",
+      "locales": {
+        "en": {
+          "title": "Bus Studio",
+          "summary": "I2C/SPI/UART/Logic, ESP32-S3 Companion Lab, Power Scope & 6-Model INT8 ML"
+        },
+        "ru": {
+          "title": "Bus Studio",
+          "summary": "I2C/SPI/UART/логический анализатор, ESP32-S3 лаб, осциллограф питания и 6 ML"
+        },
+        "zh-CN": {
+          "title": "Bus Studio",
+          "summary": "I2C/SPI/UART/四通道逻辑分析仪、ESP32-S3 伴侣实验室、电源示波与 6 模型 ML"
+        }
+      },
+      "i18n": {
+        "en": {
+          "title": "Bus Studio",
+          "summary": "I2C/SPI/UART/Logic, ESP32-S3 Companion Lab, Power Scope & 6-Model INT8 ML"
+        },
+        "ru": {
+          "title": "Bus Studio",
+          "summary": "I2C/SPI/UART/логический анализатор, ESP32-S3 лаб, осциллограф питания и 6 ML"
+        },
+        "zh-CN": {
+          "title": "Bus Studio",
+          "summary": "I2C/SPI/UART/四通道逻辑分析仪、ESP32-S3 伴侣实验室、电源示波与 6 模型 ML"
+        }
+      },
+      "categories": [
+        "Hardware & IoT",
+        "Development"
+      ],
+      "author": {
+        "display_name": "Zhenya",
+        "github": "igenexxx"
+      },
+      "version": "0.2.1-1",
+      "published_at": "2026-12-21T12:16:36+00:00",
+      "updated_at": "2026-12-21T12:16:36+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/igenexxx/bus-studio",
+      "download": {
+        "type": "deb",
+        "package": "bus-studio",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/bus-studio_0.2.1-1_arm64.deb",
+        "md5": "ef663fe902bc9aea0a0027619d665dca",
+        "sha256": "a70ac3bf796e12e0d8a5679d84b2cafa509e3332a8fcd47f23b9d1daf9a87808",
+        "size": 1527246
+      },
+      "depends": "",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/bus-studio-icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/screenshots/wiring_ref.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/screenshots/i2c_radar.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/screenshots/logic_waves.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/screenshots/power_scope.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/screenshots/esp_chip_audit.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/screenshots/esp_crash_heap.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/bus-studio-icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/screenshots/wiring_ref.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/screenshots/i2c_radar.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/screenshots/logic_waves.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/screenshots/power_scope.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/screenshots/esp_chip_audit.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/screenshots/esp_crash_heap.png"
       ]
     },
     {
@@ -17508,6 +17598,83 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pn532/screenshots/5-write-link.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pn532/screenshots/6-written.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pn532/screenshots/8-wiring.png"
+      ]
+    },
+    {
+      "uuid": "31b56286-6d8e-5024-a5cf-5461606f5d7c",
+      "share_code": "PEMZ",
+      "title": "PockEmul Zero",
+      "summary": "Pocket computer emulator: PC-G850V, PC-1500, PC-1600, PC-E500, X-07, PC-1211",
+      "description": "PockEmul Zero brings PockEmul's pocket-computer machine cores to M5Stack Cardputer Zero as a native aarch64 app: no Qt, no desktop, no network. It runs full-screen from APPLaunch on the 320x170 display and uses the built-in keyboard.\n\nMACHINES\n- SHARP PC-G850V (original port, with virtual CE-126P printer and CE-152 cassette)\n- SHARP PC-1500\n- CANON X-07\n- SHARP PC-1600\n- SHARP PC-E500 / E500S\n- SHARP PC-1211 (Tiny Basic interpreter; needs only the character ROM)\n- CASIO PB-1000: experimental preview only, its power-on screen is not yet usable\n\nROM FILES\nROM images are not bundled. Copy your own legally obtained ROM dumps into ~/.local/share/pockemul-zero/; the project README lists the exact file names for each machine. The MACHINE page in the app shows brand/CPU/status for every model, a detail page, a switch dialog, and a ROM guide when a needed file is missing.\n\nWHAT'S NEW IN V0.8.0\n- Pixel-exact 1:1 LCD rendering: every emulated LCD dot is drawn as a uniform integer block (nearest-neighbour replication only - no fractional stretch, no filtering, no stripes by default). Three viewport modes: FIT INT (default, largest integer scale inside the LCD bezel), WIDE INT (largest integer scale across the 320 px width) and 1:1 PX (one emulated dot = one physical pixel, centred).\n- Old configs are migrated once (cfgver=2) to the pixel-exact defaults.\n- New pixel-LCD 'PZ' app icon.\n\nCONTROLS\nCtrl+Enter opens the ROOT menu (MACHINE, THEME, DISPLAY, KEYMAP, SPEED, AUDIO, DEVICES, SYSTEM, ABOUT). Arrow keys move, Enter selects, Esc closes a menu page. In the emulator, Esc tap sends BREAK and holding Esc (~0.7 s) exits cleanly to APPLaunch. Ctrl+L opens the machine list, R resets, S takes a screenshot. Machine keys follow the original layout, e.g. PC-E500: Alt+Q BASIC, Alt+W PF1 (INITIALIZE), Alt+U PF2 (DO NOT INITIALIZE), Esc BREAK; full per-machine key maps are in the README.\n\nPERIPHERALS (PC-G850V)\nA virtual CE-126P printer (LPRINT, PAPER VIEW) and CE-152 cassette (16 kHz mono 8-bit WAV record/play) sit on the emulated 11-pin connector and are managed from the DEVICES menu page.\n\nPRIVACY\nNo network access, no telemetry; every store permission is off.",
+      "locales": {
+        "zh-CN": {
+          "title": "PockEmul Zero",
+          "summary": "多机型掌上电脑模拟器：PC-G850V / PC-1500 / PC-1600 / PC-E500 / PC-1211 / X-07，整数倍点对点 LCD 显示"
+        },
+        "ja": {
+          "title": "PockEmul Zero",
+          "summary": "ポケットコンピュータ・エミュレータ：PC-G850V / PC-1500 / PC-1600 / PC-E500 / PC-1211 / X-07、整数倍表示"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "PockEmul Zero",
+          "summary": "多机型掌上电脑模拟器：PC-G850V / PC-1500 / PC-1600 / PC-E500 / PC-1211 / X-07，整数倍点对点 LCD 显示"
+        },
+        "ja": {
+          "title": "PockEmul Zero",
+          "summary": "ポケットコンピュータ・エミュレータ：PC-G850V / PC-1500 / PC-1600 / PC-E500 / PC-1211 / X-07、整数倍表示"
+        }
+      },
+      "categories": [
+        "Emulators"
+      ],
+      "author": {
+        "github": "sipjjeo",
+        "display_name": "sipjjeo"
+      },
+      "version": "0.8.0",
+      "published_at": "2026-12-21T12:16:36+00:00",
+      "updated_at": "2026-12-21T12:16:36+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-2.0-or-later",
+      "source_repo": "https://github.com/sipjjeo/cardputer-g850",
+      "download": {
+        "type": "deb",
+        "package": "pockemul-zero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pockemul-zero_0.8.0_arm64.deb",
+        "md5": "a9ec2d4e2cc2d4f16f727e82700d6271",
+        "sha256": "20a43751f7a4434708616fe4583030c6312bdca2db6d6e1af863906d06584ea6",
+        "size": 1195220
+      },
+      "depends": "",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pockemul-zero/pockemul-zero.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pockemul-zero/screenshots/01_machine_list.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pockemul-zero/screenshots/02_pc_g850v_fit_int_2x.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pockemul-zero/screenshots/03_pce500_fit_int_1x.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pockemul-zero/screenshots/04_pc1600_wide_int_2x.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pockemul-zero/pockemul-zero.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pockemul-zero/screenshots/01_machine_list.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pockemul-zero/screenshots/02_pc_g850v_fit_int_2x.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pockemul-zero/screenshots/03_pce500_fit_int_1x.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/pockemul-zero/screenshots/04_pc1600_wide_int_2x.png"
       ]
     },
     {

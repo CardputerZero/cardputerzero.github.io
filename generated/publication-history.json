@@ -204,6 +204,12 @@
       "updated_at": "2026-12-01T02:59:45+00:00",
       "version": "1.0.0-1"
     },
+    "bus-studio": {
+      "published_at": "2026-12-21T12:16:36+00:00",
+      "sha256": "a70ac3bf796e12e0d8a5679d84b2cafa509e3332a8fcd47f23b9d1daf9a87808",
+      "updated_at": "2026-12-21T12:16:36+00:00",
+      "version": "0.2.1-1"
+    },
     "calendar": {
       "published_at": "2026-05-14T16:19:41+00:00",
       "sha256": "f41f053a16903408d234f7cb8508a73b1d1feb7acf8a068de050e5431d46998a",
@@ -1703,6 +1709,12 @@
       "sha256": "f9be15fc97bce6815615fc25d7450e58c86e46d7529942cbddc1086e604bf513",
       "updated_at": "2026-12-16T07:07:52+00:00",
       "version": "0.1.0"
+    },
+    "pockemul-zero": {
+      "published_at": "2026-12-21T12:16:36+00:00",
+      "sha256": "20a43751f7a4434708616fe4583030c6312bdca2db6d6e1af863906d06584ea6",
+      "updated_at": "2026-12-21T12:16:36+00:00",
+      "version": "0.8.0"
     },
     "pocket-dice": {
       "published_at": "2026-12-02T12:10:54+00:00",
