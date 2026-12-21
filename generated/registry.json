@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T06:25:08+08:00",
+  "generated_at": "2026-12-21T10:05:41+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -16907,9 +16907,9 @@
         "github": "oumike",
         "display_name": "oumike"
       },
-      "version": "1.2.0",
+      "version": "1.2.1",
       "published_at": "2026-12-16T08:44:19+00:00",
-      "updated_at": "2026-12-18T18:28:17+00:00",
+      "updated_at": "2026-12-21T02:05:41+00:00",
       "review": {
         "status": "approved"
       },
@@ -16918,10 +16918,10 @@
       "download": {
         "type": "deb",
         "package": "platy-aprs",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/platy-aprs_1.2.0_arm64.deb",
-        "md5": "08408fa88eb81c94003987e45410a50b",
-        "sha256": "613d2a3bff8eb2f4bcedbc536addc697fe26deb7b18603bcc0f779804a447bb9",
-        "size": 2407690
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/platy-aprs_1.2.1_arm64.deb",
+        "md5": "6fcd78500d856f27b5cf64c0d7f2443f",
+        "sha256": "b922e7213765af152a313021b747febedff67e45aa601d71d14fb39040e4cfcc",
+        "size": 2409644
       },
       "depends": "libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.32.0), libgtk-3-0t64 (>= 3.21.4), libstdc++6 (>= 12)",
       "permissions": {
