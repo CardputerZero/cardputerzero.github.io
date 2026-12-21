@@ -90,6 +90,55 @@ class RegistrySyncTests(unittest.TestCase):
         self.meta.mkdir()
         self.assertEqual(generator.build_registry(self.index, self.meta, self.overrides, {})["apps"], [])
 
+    def generate(self, *records):
+        self.index.write_bytes(b"".join(self.package(record) for record in records))
+        self.meta.mkdir(exist_ok=True)
+        for record in records:
+            pkg = record["package"]
+            (self.meta / f"{pkg}.json").write_text(json.dumps({"title": pkg, "install_count": 999}))
+        out = self.root / "generated"
+        if not out.exists():
+            out.mkdir()
+            (out / publication.HISTORY_FILENAME).write_text('{"schema_version":1,"packages":{}}')
+        with patch.object(sys, "argv", ["generate_registry.py", "--packages", str(self.index),
+                                       "--meta-dir", str(self.meta), "--overrides", str(self.overrides),
+                                       "--out", str(out)]):
+            self.assertEqual(generator.main(), 0)
+        data = (out / "registry.json").read_bytes()
+        self.assertEqual(data, (out / "registry-index.json").read_bytes())
+        return json.loads(data)
+
+    def test_package_sync_preserves_refreshed_stats_by_package(self):
+        old = self.generate(self.manifest("sample", "1.0"), self.manifest("withdrawn", "1.0"))
+        self.assertNotIn("install_stats", old)
+        self.assertNotIn("install_count", old["apps"][0])
+        stats = {"schema_version": 1, "as_of": "2026-12-21T05:47:21Z", "scope": "since_rollout"}
+        old["install_stats"] = stats
+        old["apps"][0]["install_count"] = 42
+        old["apps"][1]["install_count"] = 7
+        (self.root / "generated/registry.json").write_text(json.dumps(old))
+
+        updated = self.manifest("sample", "2.0", b"updated")
+        added = self.manifest("another", "1.0")
+        for _ in range(2):
+            registry = self.generate(updated, added)
+            self.assertEqual(registry["install_stats"], stats)
+            self.assertEqual([(a["download"]["package"], a["version"], a["install_count"])
+                              for a in registry["apps"]], [("another", "1.0", 0), ("sample", "2.0", 42)])
+
+    def test_invalid_stats_cannot_replace_previous_registry(self):
+        record = self.manifest("sample", "1.0")
+        old = self.generate(record)
+        old["install_stats"] = {"schema_version": 1, "as_of": "2026-12-21T05:47:21Z", "scope": "since_rollout"}
+        path = self.root / "generated/registry.json"
+        for count in (True, -1, "42", None):
+            with self.subTest(count=count):
+                old["apps"][0]["install_count"] = count
+                path.write_text(json.dumps(old))
+                with self.assertRaisesRegex(ValueError, "install count"):
+                    self.generate(record)
+                self.assertEqual(json.loads(path.read_text()), old)
+
     def test_publication_metadata_stays_stable_and_tracks_real_binary_updates(self):
         record = self.manifest("sample", "1.0")
         self.index.write_bytes(self.package(record))
