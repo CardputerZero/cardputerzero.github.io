@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T17:24:17+08:00",
+  "generated_at": "2026-12-21T18:30:20+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -26461,9 +26461,9 @@
         "github": "baltamir1978",
         "display_name": "baltamir1978"
       },
-      "version": "0.2.2-rev1",
+      "version": "0.2.3-rev1",
       "published_at": "2026-11-23T11:56:08+00:00",
-      "updated_at": "2026-12-09T16:02:51+00:00",
+      "updated_at": "2026-12-21T10:30:20+00:00",
       "review": {
         "status": "approved"
       },
@@ -26472,10 +26472,10 @@
       "download": {
         "type": "deb",
         "package": "zeropower",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeropower_0.2.2-rev1_arm64.deb",
-        "md5": "d92c2307d910e48d5f6338f86506429a",
-        "sha256": "3022af45de727e0320c082e5f7a25145ca4d2a81e845f82d9aa3191d8dc48fd9",
-        "size": 1177702
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeropower_0.2.3-rev1_arm64.deb",
+        "md5": "1789ada5b6ac89890c7e3a715dc3f2df",
+        "sha256": "5223a1f8496e9dbe05c3cf381548ba0771069211ea54e2a2ca16affedb3b83dd",
+        "size": 1185594
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, sudo, pulseaudio-utils",
       "permissions": {
