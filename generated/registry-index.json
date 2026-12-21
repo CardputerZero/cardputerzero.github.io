@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T19:56:35+08:00",
+  "generated_at": "2026-12-21T19:59:32+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -18939,6 +18939,60 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/r86/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/r86/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/r86/screenshots/screenshot-3.png"
+      ]
+    },
+    {
+      "uuid": "308619e4-d365-58a7-84a3-48878b9f58c0",
+      "share_code": "RHZ0",
+      "title": "Rabbit Hole Zero",
+      "summary": "Explore radio, electronics and technology, one rabbit hole at a time.",
+      "description": "Welcome to Rabbit Hole Zero!\r\n\r\nBuilt for the curious. Powered by discovery.\r\n\r\nRabbit Hole Zero is designed to make technology approachable, educational and fun for everyone, regardless of experience.\r\n\r\nThis initial developer preview introduces:\r\n\r\n• Beginner friendly technology guides\r\n• Interactive Morse code learning\r\n• Antenna and frequency guides\r\n• Hardware expansion information\r\n• Simple keyboard navigation\r\n\r\nFuture updates aim to introduce live radio exploration, NFC and RFID, LoRa communication, GPS, wireless discovery and guided experiments.\r\n\r\nFollow the development journey on YouTube at Bears Down a Rabbit Hole.\r\n\r\nNo engineering degree required. Just curiosity.\r\n\r\nExplore everything. Understand more. Stay curious.\r\n\r\nVersion 0.1.0 is an early development preview. Hardware integrations are still under development.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Hardware & IoT",
+        "Education"
+      ],
+      "author": {
+        "display_name": "Bear Down A Rabbit Hole",
+        "github": "bearsretro"
+      },
+      "version": "0.1.0",
+      "published_at": "2026-12-21T11:59:32+00:00",
+      "updated_at": "2026-12-21T11:59:32+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "rabbit-hole-zero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/rabbit-hole-zero_0.1.0_all.deb",
+        "md5": "dfcf46dfae07b2c2ba25280182b23218",
+        "sha256": "ad6648f80b94f52e01b43e2f5683951e9e1c72e117bde154adc0fd563efdcd6b",
+        "size": 3588
+      },
+      "depends": "python3, python3-pil",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rabbit-hole-zero/rabbit-hole-zero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rabbit-hole-zero/screenshots/screenshot-0.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rabbit-hole-zero/rabbit-hole-zero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rabbit-hole-zero/screenshots/screenshot-0.png"
       ]
     },
     {
