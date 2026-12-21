@@ -1908,6 +1908,12 @@
       "updated_at": "2026-12-07T00:43:07+00:00",
       "version": "5.0.0"
     },
+    "screenexpansion": {
+      "published_at": "2026-12-21T11:37:12+00:00",
+      "sha256": "dac396ae86e0bffb9cf4a7116291974e57299f2c7492778f2f5fbf540cc40335",
+      "updated_at": "2026-12-21T11:37:12+00:00",
+      "version": "0.1.1-rev1"
+    },
     "seesay": {
       "published_at": "2026-11-23T08:24:01+00:00",
       "sha256": "4029b9ae158a51765affbd6f5719182bd30c367a0824fa696f03dfb5b6f26bfc",

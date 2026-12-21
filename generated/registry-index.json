@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T19:34:29+08:00",
+  "generated_at": "2026-12-21T19:37:12+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -19794,6 +19794,77 @@
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/scheff-zello/icon.png",
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/scheff-zello/screenshots/main.png"
+      ]
+    },
+    {
+      "uuid": "d51cca04-3cd7-55a2-93e3-faf173d8846e",
+      "share_code": "SEXK",
+      "title": "Screen Expansion",
+      "summary": "Mirror your screen on the external display of the flip-up kit",
+      "description": "Screen Expansion drives the external 320x240 SPI screen of the flip-up display kit plugged on the EXT port. A small user service mirrors the built-in screen onto it (about 10 to 20 updates a second, depending on the load of the shared SPI bus). The app switches the mirror on and off, starts it at boot, and frees the EXT port, cutting its 5 V, so that another module such as LoRa can be plugged in its place.\n\nThe service runs outside the app sandbox, as a systemd user service. The EXT 5 V rail is switched on when the mirror starts and off when it stops. The help is a small demo with its own music, built around a 3D model of the kit.\n\nInterface in French and English. Statically linked Rust build.",
+      "locales": {
+        "fr": {
+          "title": "Écran Expansion",
+          "summary": "Reflétez votre écran sur l'écran externe du kit à rabat"
+        }
+      },
+      "i18n": {
+        "fr": {
+          "title": "Écran Expansion",
+          "summary": "Reflétez votre écran sur l'écran externe du kit à rabat"
+        }
+      },
+      "categories": [
+        "System Tools"
+      ],
+      "author": {
+        "github": "sukoshi1507",
+        "display_name": "sukoshi1507"
+      },
+      "version": "0.1.1-rev1",
+      "published_at": "2026-12-21T11:37:12+00:00",
+      "updated_at": "2026-12-21T11:37:12+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/sukoshi1507/ScreenExpansionKit",
+      "download": {
+        "type": "deb",
+        "package": "screenexpansion",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/screenexpansion_0.1.1-rev1_arm64.deb",
+        "md5": "241316d2d38ebdb2ef10da2aaca9d02d",
+        "sha256": "dac396ae86e0bffb9cf4a7116291974e57299f2c7492778f2f5fbf540cc40335",
+        "size": 641504
+      },
+      "depends": "fonts-noto-cjk",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": true,
+        "background_service": true,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/screenexpansion/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/screenexpansion/screenshots/home-fr.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/screenexpansion/screenshots/help-fr-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/screenexpansion/screenshots/help-fr-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/screenexpansion/screenshots/help-fr-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/screenexpansion/screenshots/help-fr-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/screenexpansion/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/screenexpansion/screenshots/home-fr.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/screenexpansion/screenshots/help-fr-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/screenexpansion/screenshots/help-fr-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/screenexpansion/screenshots/help-fr-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/screenexpansion/screenshots/help-fr-5.png"
       ]
     },
     {
