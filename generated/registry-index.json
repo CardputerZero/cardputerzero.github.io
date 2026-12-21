@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T20:56:18+08:00",
+  "generated_at": "2026-12-21T23:46:55+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -25574,7 +25574,7 @@
       "share_code": "ZJST",
       "title": "Zero Joystick",
       "summary": "Zero Joystick 可将 Cardputer Zero 变为蓝牙 HID 飞行摇杆和 32 键按钮盒。",
-      "description": "Zero Joystick 可将 Cardputer Zero 变为蓝牙 HID 飞行摇杆和 32 键按钮盒。关闭 IMU 时顶部显示蓝色 BUTTON ONLY；开启后显示绿色 BUTTON+STICK，X/Y 轴由 IMU 控制，支持 3% 死区、相对零位 ±25° 满偏和消抖滤波。Rz 由 V/C/X/Z 控制左偏 28%/40%/60%/100%，B/N/M/空格控制右偏同样比例；同向多键取最大值，反向同时按下取最早按下值，松开回中。按钮按实体键盘顺序连续编号 1～32：TAB；1～0；BACKSPACE/DELETE（同一键，Fn+退格为 DELETE）；QWERTYUIOP；ASDFGHJKL；ENTER。ESC、SYM、SHIFT、FN、CTRL、ALT 不输出为按钮。\r\n\r\n主页按 I 切换 IMU，按 Enter 进入 HID。IMU 开启时短按任意键后显示 WAIT CALIBRATING，1 秒后以当前姿态归零；HID 中按 Fn+C 可重新校准。短按 ESC 冻结/解冻轴输出（需 IMU 开启且电脑已连接）；长按 ESC 0.7 秒在 HID 页停止输出，在主页退出。Fn+S 打开设置，F/X 选择、Enter 确认，可开关蓝牙、反转 X/Y/Rz、设置 OFF/AUTO/MANUAL 省电模式及 1/3/5/10/20 秒关屏；MANUAL 模式在 HID 页用 Fn+L 开关屏。BT LINK 绿色表示已连接，BT WAIT 橙色表示等待连接，BT OFF 灰色表示蓝牙关闭。注意：仅支持蓝牙 HID，不支持 USB HID；校准等待期间保持设备静止；需先在电脑端完成蓝牙配对。\r\n\r\nEnglish:\r\n\r\nZero Joystick turns Cardputer Zero into a Bluetooth HID flight stick and 32-button box. With IMU off, the top bar shows blue BUTTON ONLY; with IMU on, it shows green BUTTON+STICK. X/Y use the IMU with a 3% deadzone, ±25° full scale relative to the zero point, and filtering. Rz uses V/C/X/Z for left 28/40/60/100% and B/N/M/Space for right at the same levels; same-direction keys use the maximum, opposite-direction keys use the earliest press, and release centers the axis. Buttons 1–32 follow physical keyboard order: TAB; 1–0; BACKSPACE/DELETE (one physical key; Fn+Backspace sends Delete); QWERTYUIOP; ASDFGHJKL; ENTER. ESC, SYM, SHIFT, FN, CTRL and ALT are not HID buttons.\r\n\r\nOn Home, press I to toggle IMU and Enter to enter HID. With IMU enabled, press any short key, hold still, and WAIT CALIBRATING completes after 1 second using the current pose as zero; Fn+C re-zeros during HID. Short ESC freezes/unfreezes axes when IMU is on and the PC is connected; hold ESC for 0.7 seconds to stop HID or exit from Home. Fn+S opens Settings; F/X select and Enter confirms: Bluetooth, X/Y/Rz inversion, power save OFF/AUTO/MANUAL, and 1/3/5/10/20-second screen-off. In MANUAL mode, Fn+L toggles the screen on the HID page. BT LINK is green when connected, BT WAIT orange, and BT OFF gray. Notes: Bluetooth HID only, no USB HID; keep the device still during calibration; pair from the PC first.",
+      "description": "Zero Joystick 可将 Cardputer Zero 变为蓝牙 HID 飞行摇杆和 32 键按钮盒。关闭 IMU 时顶部显示蓝色 BUTTON ONLY；开启后显示绿色 BUTTON+STICK，X/Y 轴由 IMU 控制，支持 3% 死区、相对零位 ±25° 满偏和消抖滤波。Rz 由 V/C/X/Z 控制左偏 28%/40%/60%/100%，B/N/M/空格控制右偏同样比例；同向多键取最大值，反向同时按下取最早按下值，松开回中。按钮按实体键盘顺序连续编号 1～32：TAB；1～0；BACKSPACE/DELETE（同一键，Fn+退格为 DELETE）；QWERTYUIOP；ASDFGHJKL；ENTER。ESC、SYM、SHIFT、FN、CTRL、ALT 不输出为按钮。\r\n\r\n主页按 I 切换 IMU，按 Enter 进入 HID。IMU 开启时短按任意键后显示 WAIT CALIBRATING，1 秒后以当前姿态归零；HID 中按 Fn+C 可重新校准。短按 ESC 冻结/解冻轴输出（需 IMU 开启且电脑已连接）；长按 ESC 0.7 秒在 HID 页停止输出，在主页退出。Fn+S 打开设置，F/X 选择、Enter 确认，可开关蓝牙、反转 X/Y/Rz、设置 OFF/AUTO/MANUAL 省电模式及 1/3/5/10/20 秒关屏；MANUAL 模式在 HID 页用 Fn+L 开关屏。BT LINK 绿色表示已连接，BT WAIT 橙色表示等待连接，BT OFF 灰色表示蓝牙关闭。注意：仅支持蓝牙 HID，不支持 USB HID；校准等待期间保持设备静止；需先在电脑端完成蓝牙配对。\r\n\r\nV1.0.0版更新：增加轴设置：灵敏度、平滑度、死区设置功能，可根据需要选择适合的参数以调整手感和操控品质，优化蓝牙连接，增加清除配对功能和断开自动重连以增强win系统连接稳定性。\r\n\r\nEnglish:\r\n\r\nZero Joystick turns Cardputer Zero into a Bluetooth HID flight stick and 32-button box. With IMU off, the top bar shows blue BUTTON ONLY; with IMU on, it shows green BUTTON+STICK. X/Y use the IMU with a 3% deadzone, ±25° full scale relative to the zero point, and filtering. Rz uses V/C/X/Z for left 28/40/60/100% and B/N/M/Space for right at the same levels; same-direction keys use the maximum, opposite-direction keys use the earliest press, and release centers the axis. Buttons 1–32 follow physical keyboard order: TAB; 1–0; BACKSPACE/DELETE (one physical key; Fn+Backspace sends Delete); QWERTYUIOP; ASDFGHJKL; ENTER. ESC, SYM, SHIFT, FN, CTRL and ALT are not HID buttons.\r\n\r\nOn Home, press I to toggle IMU and Enter to enter HID. With IMU enabled, press any short key, hold still, and WAIT CALIBRATING completes after 1 second using the current pose as zero; Fn+C re-zeros during HID. Short ESC freezes/unfreezes axes when IMU is on and the PC is connected; hold ESC for 0.7 seconds to stop HID or exit from Home. Fn+S opens Settings; F/X select and Enter confirms: Bluetooth, X/Y/Rz inversion, power save OFF/AUTO/MANUAL, and 1/3/5/10/20-second screen-off. In MANUAL mode, Fn+L toggles the screen on the HID page. BT LINK is green when connected, BT WAIT orange, and BT OFF gray. Notes: Bluetooth HID only, no USB HID; keep the device still during calibration; pair from the PC first.\r\n\r\nVersion 1.0.0 update: Added axis settings for sensitivity, smoothness, and deadzone so users can tune the response and control quality to suit their needs. Improved Bluetooth connectivity, added a pairing reset function, and introduced automatic reconnection after disconnection for greater connection stability on Windows.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -25585,9 +25585,9 @@
         "display_name": "Cardputers",
         "github": "cardputers"
       },
-      "version": "0.23.0",
+      "version": "1.0.0",
       "published_at": "2026-12-21T12:02:51+00:00",
-      "updated_at": "2026-12-21T12:02:51+00:00",
+      "updated_at": "2026-12-21T15:46:55+00:00",
       "review": {
         "status": "approved"
       },
@@ -25596,10 +25596,10 @@
       "download": {
         "type": "deb",
         "package": "zero-joystick",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zero-joystick_0.23.0_arm64.deb",
-        "md5": "7a609543a3fbaa63023842f09ee7f7d9",
-        "sha256": "ec3bf046c49207b55a51841a7f4ceaaaf008539dc4ac51cc6a08ae85f84359af",
-        "size": 41308
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zero-joystick_1.0.0_arm64.deb",
+        "md5": "9b9dab7c06ed839578de2d45ec56eaf0",
+        "sha256": "d9e2df55d2ea11ad04138f8ce81feb7d52d2323df618722996fe53649afbbe7b",
+        "size": 46816
       },
       "depends": "python3 (>= 3.11), python3-dbus, python3-gi, bluez, libcap2-bin",
       "permissions": {
