@@ -2126,9 +2126,9 @@
     },
     "usb-quarantine": {
       "published_at": "2026-12-16T08:24:57+00:00",
-      "sha256": "49b0d2080cca38a5c7fb25374fefd851235711988120287f2e20bfb63aa53d8c",
-      "updated_at": "2026-12-16T08:24:57+00:00",
-      "version": "0.2.1-1"
+      "sha256": "59b359f7827e62dc7df2759d8134fdf18ff99537f24867e36841f9c0d82407a9",
+      "updated_at": "2026-12-21T02:53:34+00:00",
+      "version": "0.3.0-1"
     },
     "vegas-poker": {
       "published_at": "2026-12-02T12:10:54+00:00",
