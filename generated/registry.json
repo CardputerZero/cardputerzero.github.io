@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T17:20:34+08:00",
+  "generated_at": "2026-12-21T17:24:17+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -25876,9 +25876,9 @@
         "github": "baltamir1978",
         "display_name": "baltamir1978"
       },
-      "version": "0.6.0-rev1",
+      "version": "0.6.1-rev1",
       "published_at": "2026-11-23T06:29:43+00:00",
-      "updated_at": "2026-12-09T15:37:22+00:00",
+      "updated_at": "2026-12-21T09:24:17+00:00",
       "review": {
         "status": "approved"
       },
@@ -25887,10 +25887,10 @@
       "download": {
         "type": "deb",
         "package": "zerogps",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerogps_0.6.0-rev1_arm64.deb",
-        "md5": "d39506a3db0199e1072c4e779ebc56fc",
-        "sha256": "61bf2846eaf008e0faf05ccf370fc1b4be6d9c18cc01c2c25d5cdf685738e515",
-        "size": 9382716
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerogps_0.6.1-rev1_arm64.deb",
+        "md5": "656b6632e618863314e9ef321189633e",
+        "sha256": "c1b28f74b44e4f052d20b55b561214b8e623b25e14bf3f31491de015c556ca18",
+        "size": 9383168
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, curl",
       "permissions": {
