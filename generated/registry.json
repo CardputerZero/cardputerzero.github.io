@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T19:42:06+08:00",
+  "generated_at": "2026-12-21T19:45:10+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2477,6 +2477,68 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardbmx/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardbmx/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardbmx/screenshots/screenshot-3.png"
+      ]
+    },
+    {
+      "uuid": "4c78d71d-f39a-525f-8fe1-ca34a440aa11",
+      "share_code": "KDEC",
+      "title": "cardConnect",
+      "summary": "KDE Connect for CardputerZero: phone notifications, SMS, media and files",
+      "description": "cardConnect pairs your CardputerZero with the KDE Connect apps on Android, iOS, Linux, Windows and macOS over Wi-Fi. Phone notifications pop up on screen over whatever you are doing, and the full app (from the launcher or ctrl+alt+k) lets you read, reply to and dismiss them, read and send SMS, control music, type on the phone with the CardputerZero's keyboard, sync the clipboard and send files and links both ways. Your phone and computer see the CardputerZero's battery, and \"Find my device\" makes it beep loudly and flash until you press a key. Other CardputerZero apps can post notifications through it too (docs/notify-api.md). It runs as a small background service (one static Rust binary, a few MB of RAM). cardConnect is an independent implementation of the KDE Connect protocol, not made or endorsed by KDE.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools",
+        "Radio & Comms"
+      ],
+      "author": {
+        "display_name": "Ice Cube Labs",
+        "github": "ice1man"
+      },
+      "version": "0.1.6-1",
+      "published_at": "2026-12-21T11:45:10+00:00",
+      "updated_at": "2026-12-21T11:45:10+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "Apache-2.0",
+      "source_repo": "https://github.com/ice1man/cardconnect",
+      "download": {
+        "type": "deb",
+        "package": "cardconnect",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardconnect_0.1.6-1_arm64.deb",
+        "md5": "580f319da19e94e52b14c2265f648874",
+        "sha256": "83307ac1d42494108f9295d2e99cbf70a408c382ddc2f11887846105f3d26b95",
+        "size": 1275244
+      },
+      "depends": "",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": true,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardconnect/cardconnect_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardconnect/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardconnect/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardconnect/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardconnect/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardconnect/screenshots/screenshot-4.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardconnect/cardconnect_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardconnect/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardconnect/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardconnect/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardconnect/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardconnect/screenshots/screenshot-4.png"
       ]
     },
     {
