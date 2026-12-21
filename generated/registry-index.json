@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T20:02:51+08:00",
+  "generated_at": "2026-12-21T20:07:51+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -15869,6 +15869,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nettoolkit/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nettoolkit/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nettoolkit/screenshots/screenshot-5.png"
+      ]
+    },
+    {
+      "uuid": "0cb20ecc-ba0f-569d-a726-5367cbef0010",
+      "share_code": "NFCS",
+      "title": "NFC Studio",
+      "summary": "ST25R3916 NFC scanner, auto-detect card writer, Crypto1, ML & .nfc studio",
+      "description": "NFC Studio unlocks the ST25R3916 13.56 MHz transceiver on CardputerZero Cap CC1101 & NFC. Scan ISO14443-A/B/F/V tags with fast default-key MIFARE Classic auto-dumps, write saved .nfc files in smart AUTO blank-detection mode onto NTAG213/215/216, Magic Gen1A, Gen2/CUID & standard MIFARE Classic (Pure-Go Crypto1), and NFC-V cards with cross-card compatibility checks, 2-step arming, and read-back verification, compose quick NDEF tags, classify tags and materials with Pure-Go INT8 ML, emulate 4B/7B UIDs, program Waveshare NFC e-Paper badges, and expose 31 tools via opt-in stdio MCP.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Radio & Comms",
+        "Hardware & IoT"
+      ],
+      "author": {
+        "display_name": "Zhenya",
+        "github": "igenexxx"
+      },
+      "version": "0.4.2-1",
+      "published_at": "2026-12-21T12:07:51+00:00",
+      "updated_at": "2026-12-21T12:07:51+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/igenexxx/nfc-studio",
+      "download": {
+        "type": "deb",
+        "package": "nfc-studio",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/nfc-studio_0.4.2-1_arm64.deb",
+        "md5": "7d85a986b218ac3fe3feb4729ab6e6ac",
+        "sha256": "df356f1952e555499eb2368fdf98276f3d1394549a58fc6938cb0213ea950dfe",
+        "size": 2532774
+      },
+      "depends": "",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nfc-studio/nfc-studio-icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nfc-studio/screenshots/home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nfc-studio/screenshots/read.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nfc-studio/screenshots/write.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nfc-studio/screenshots/saved.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nfc-studio/screenshots/emu.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nfc-studio/screenshots/scan.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nfc-studio/nfc-studio-icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nfc-studio/screenshots/home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nfc-studio/screenshots/read.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nfc-studio/screenshots/write.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nfc-studio/screenshots/saved.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nfc-studio/screenshots/emu.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nfc-studio/screenshots/scan.png"
       ]
     },
     {

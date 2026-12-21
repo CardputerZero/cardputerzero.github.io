@@ -1530,6 +1530,12 @@
       "updated_at": "2026-11-14T14:13:27+00:00",
       "version": "0.4.70"
     },
+    "nfc-studio": {
+      "published_at": "2026-12-21T12:07:51+00:00",
+      "sha256": "df356f1952e555499eb2368fdf98276f3d1394549a58fc6938cb0213ea950dfe",
+      "updated_at": "2026-12-21T12:07:51+00:00",
+      "version": "0.4.2-1"
+    },
     "nfcqsl": {
       "published_at": "2026-11-16T12:36:35+00:00",
       "sha256": "e46b348afa231f08af8ad78c2f9832465daaff0124545b5585e0e86e35ab2e84",
