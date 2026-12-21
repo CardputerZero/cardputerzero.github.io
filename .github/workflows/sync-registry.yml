@@ -20,6 +20,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
+          # Read the latest registry after acquiring the shared concurrency lock.
+          ref: main
           # Bootstrap first publication dates from the committed registry history.
           fetch-depth: 0
 
