@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T03:29:12+08:00",
+  "generated_at": "2026-12-22T04:15:05+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -19971,9 +19971,9 @@
         "display_name": "Bear Down A Rabbit Hole",
         "github": "bearsretro"
       },
-      "version": "0.1.0",
+      "version": "0.4.4",
       "published_at": "2026-12-21T11:59:32+00:00",
-      "updated_at": "2026-12-21T11:59:32+00:00",
+      "updated_at": "2026-12-21T20:15:05+00:00",
       "review": {
         "status": "approved"
       },
@@ -19982,20 +19982,20 @@
       "download": {
         "type": "deb",
         "package": "rabbit-hole-zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/rabbit-hole-zero_0.1.0_all.deb",
-        "md5": "dfcf46dfae07b2c2ba25280182b23218",
-        "sha256": "ad6648f80b94f52e01b43e2f5683951e9e1c72e117bde154adc0fd563efdcd6b",
-        "size": 3588
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/rabbit-hole-zero_0.4.4_all.deb",
+        "md5": "cd1bfb9f6f109b12e00b99c736721d02",
+        "sha256": "1b078a3ee1e4046fabc55a3744fa3b3809d2be64acde3222ee9ccce69f932012",
+        "size": 17600
       },
       "depends": "python3, python3-pil",
       "permissions": {
         "additional_hardware": false,
-        "background_service": false,
+        "background_service": true,
         "camera": false,
-        "external_display": false,
+        "external_display": true,
         "imu": false,
         "microphone": false,
-        "network": false
+        "network": true
       },
       "risk_flags": [],
       "assets": {
