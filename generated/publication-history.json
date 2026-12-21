@@ -2468,9 +2468,9 @@
     },
     "zerobeat": {
       "published_at": "2026-12-16T04:17:13+00:00",
-      "sha256": "82489ff736d468994a3ab5091d6459823b04d7e6d936b5f5fa96a4cc82bd1562",
-      "updated_at": "2026-12-16T04:17:13+00:00",
-      "version": "0.3.3"
+      "sha256": "6a0d4c81741e6a8d48d929ad722ac8969d3ff8a44ec3b5b262a9141c479ced48",
+      "updated_at": "2026-12-21T11:53:54+00:00",
+      "version": "0.4.0"
     },
     "zerocart": {
       "published_at": "2026-11-27T09:39:47+00:00",

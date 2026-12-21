@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T19:45:10+08:00",
+  "generated_at": "2026-12-21T19:53:54+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -25258,7 +25258,7 @@
       "share_code": "ZERB",
       "title": "ZeroBeat",
       "summary": "ZeroBeat - encoding and decoding of Morse, ritty, psk31, ft8 and APRS - digirig",
-      "description": "ZeroBeat by Oemspace encoding and decoding of Morse, ritty, psk31, ft8 and APRS Works with or without the digirig adapter from https://digirig.net Debian distribution for the Cardputer Zero from https://m5stack.com #More work to do…\r\n\r\nTagline Morse, RTTY, PSK31, FT8/FT4 and APRS in your pocket.\r\n\r\nShort description ZeroBeat turns the M5Stack Cardputer Zero into a ham radio digital-modes station. It decodes and sends five modes, with a live waterfall on its small screen. It works through a Digirig radio interface or the built-in microphone and speaker.\r\n\r\nFull description ZeroBeat gives each mode its own screen, and Tab flips between them: MORSE, RTTY, PSK31, FT8/FT4 and APRS. Every screen can receive and transmit. You see a live waterfall with markers for the tone or tones in use, the decoded text, and a line for what you're sending. Each screen can also go full-screen, as waterfall or as big text.\r\n\r\nThe Morse screen is a full CW terminal. It decodes at the sender's speed while you type and send. It has an iambic keyer for paddles, type-ahead with pause and tune, adjustable dash/dot ratio, letter spacing and weighting, and a repeating CQ beacon. It also has macros that fill in your callsign, a capture file, and extra character sets including Russian.\r\n\r\nZeroBeat is built to be safe on air. It has a transmit time limit, a watchdog that cuts a stuck transmission, and it always releases the radio's PTT line on exit or Ctrl-C. Your settings, macros and callsign are saved, and you can keep separate profiles, for example one for the Digirig and one for the built-in audio.\r\n\r\nFeatures\r\n\r\n• Morse: decoder, keyboard and paddle sending, 12 macros, beacon • RTTY: 45.45 baud, 170 Hz shift • PSK31 and BPSK63: carrier tracking and auto-find • FT8 and FT4: 15-second and 7.5-second slots, queued messages and macros (needs ft8_lib) • APRS: 1200 baud packets decoded and listed, with position and message macros • Interface: window version with a waterfall, plus a text version that also works over SSH • Launcher: appears in the CardputerZero launcher, and upgrades in place\r\n\r\nWhat you need\r\n\r\n• A CardputerZero, or another Debian-based Linux device with a sound card. • A Digirig to key a radio, or use the built-in microphone and speaker for listening and practice. Without the Digirig it can't key a radio. • An amateur radio licence to transmit, and only on bands and modes your licence allows. • ft8_lib's tools installed separately for FT8 and FT4.\r\n\r\nStatus This is an early release. It's tested with synthetic audio and on your device's sound hardware, but not yet with a real radio.",
+      "description": "ZeroBeat by Oemspace encoding and decoding of Morse, ritty, psk31, ft8 and APRS Works with or without the digirig adapter from https://digirig.net Debian distribution for the Cardputer Zero from https://m5stack.com #More work to do…\r\n\r\nTagline Morse, RTTY, PSK31, FT8/FT4 and APRS in your pocket.\r\n\r\nShort description ZeroBeat turns the M5Stack Cardputer Zero into a ham radio digital-modes station. It decodes and sends five modes, with a live waterfall on its small screen. It works through a Digirig radio interface or the built-in microphone and speaker.\r\n\r\nFull description ZeroBeat gives each mode its own screen, and Tab flips between them: MORSE, RTTY, PSK31, FT8/FT4 and APRS. Every screen can receive and transmit. You see a live waterfall with markers for the tone or tones in use, the decoded text, and a line for what you're sending. Each screen can also go full-screen, as waterfall or as big text.\r\n\r\nThe Morse screen is a full CW terminal. It decodes at the sender's speed while you type and send. It has an iambic keyer for paddles, type-ahead with pause and tune, adjustable dash/dot ratio, letter spacing and weighting, and a repeating CQ beacon. It also has macros that fill in your callsign, a capture file, and extra character sets including Russian.\r\n\r\nZeroBeat is built to be safe on air. It has a transmit time limit, a watchdog that cuts a stuck transmission, and it always releases the radio's PTT line on exit or Ctrl-C. Your settings, macros and callsign are saved, and you can keep separate profiles, for example one for the Digirig and one for the built-in audio.\r\n\r\nFeatures\r\n\r\n• Morse: decoder, keyboard and paddle sending, 12 macros, beacon • RTTY: 45.45 baud, 170 Hz shift • PSK31 and BPSK63: carrier tracking and auto-find • FT8 and FT4: 15-second and 7.5-second slots, queued messages and macros (needs ft8_lib) • APRS: 1200 baud packets decoded and listed, with position and message macros • Interface: window version with a waterfall, plus a text version that also works over SSH • Launcher: appears in the CardputerZero launcher, and upgrades in place\r\n\r\nHow to use the memories\r\n\r\n• Open the list: press Ctrl-R. It's numbered, and memory 1 is your example, \"CQ DX + standby\" (CQ DX CQ DX DE {call} {call} CQ AND STANDBY K). The others include CQ, CQ TEST, CQ POTA, QRZ?, Answer, Report, Again?, QSL and TU 73.\r\n• Use one: use Up/Down or a digit 1–9 to pick, then Enter. It goes into the input line with your callsign filled in, ready to send.\r\n• Program your own: type the message, press Ctrl-W, and give it a name. You can also type NAME = message straight away. Inside the list, n starts a new one, e edits the selected one, and Del pressed twice deletes it.\r\n• Your own fields: you can use {call}, {his}, {name}, {rst}, {other} and the rest in a message. The app warns you if you type a field it doesn't know.\r\n• Separate lists: Morse, RTTY and PSK31 share one list, and FT8 and APRS each have their own. Your lists are saved in your settings and kept across upgrades.\r\n\r\nWhat you need\r\n\r\n• A CardputerZero, or another Debian-based Linux device with a sound card. • A Digirig to key a radio, or use the built-in microphone and speaker for listening and practice. Without the Digirig it can't key a radio. • An amateur radio licence to transmit, and only on bands and modes your licence allows. • ft8_lib's tools installed separately for FT8 and FT4.\r\n\r\nStatus This is an early release. It's tested with synthetic audio and on your device's sound hardware, but not yet with a real radio.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -25269,9 +25269,9 @@
         "display_name": "Oemspace",
         "github": "oemspace"
       },
-      "version": "0.3.3",
+      "version": "0.4.0",
       "published_at": "2026-12-16T04:17:13+00:00",
-      "updated_at": "2026-12-16T04:17:13+00:00",
+      "updated_at": "2026-12-21T11:53:54+00:00",
       "review": {
         "status": "approved"
       },
@@ -25280,10 +25280,10 @@
       "download": {
         "type": "deb",
         "package": "zerobeat",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerobeat_0.3.3_all.deb",
-        "md5": "9ea03a7993ae774aa6585b44731f6059",
-        "sha256": "82489ff736d468994a3ab5091d6459823b04d7e6d936b5f5fa96a4cc82bd1562",
-        "size": 277230
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerobeat_0.4.0_all.deb",
+        "md5": "cfdc35933928da511136aa27708c9371",
+        "sha256": "6a0d4c81741e6a8d48d929ad722ac8969d3ff8a44ec3b5b262a9141c479ced48",
+        "size": 279756
       },
       "depends": "python3 (>= 3.8), python3-numpy, python3-cffi, libportaudio2",
       "permissions": {
