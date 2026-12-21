@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T20:16:36+08:00",
+  "generated_at": "2026-12-21T20:23:31+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1292,6 +1292,97 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/asciicam/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/asciicam/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/asciicam/screenshots/screenshot-2.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "cd373fd9-d644-5a2b-959f-8cb8e20b2ae1",
+      "share_code": "AUST",
+      "title": "Audio Studio",
+      "summary": "96 kHz acoustic spectrum, 3D belt tuner, anomaly watch & SoundNet-2D ML",
+      "description": "Audio Studio turns CardputerZero's ES8389 Hi-Fi audio codec into a pocket 96 kHz spectrum analyzer, ultrasonic detector (18-48 kHz), oscilloscope & YIN chromatic tuner, pre-trigger anomaly recorder, and on-device INT8 ML acoustics lab. Includes SoundNet-2D (28 sound classes + 32D Few-Shot custom sound enrollment), AnomalyAE-2D (DCASE convolutional autoencoder with 32-band fault heatmap), DTMF/mains-hum/T3 alarm decoders, speaker signal generator, WAV library, and opt-in stdio MCP server.",
+      "locales": {
+        "en": {
+          "title": "Audio Studio",
+          "summary": "96 kHz acoustic spectrum, anomaly watch, SoundNet-2D ML & ultrasonic lab"
+        },
+        "ru": {
+          "title": "Audio Studio",
+          "summary": "Анализатор звука 96 кГц, спектрограмма, ультразвук, ML и детектор аномалий"
+        },
+        "zh-CN": {
+          "title": "Audio Studio",
+          "summary": "96 kHz 声学频谱、超声波、异常监测与端侧 ML 音频实验室"
+        }
+      },
+      "i18n": {
+        "en": {
+          "title": "Audio Studio",
+          "summary": "96 kHz acoustic spectrum, anomaly watch, SoundNet-2D ML & ultrasonic lab"
+        },
+        "ru": {
+          "title": "Audio Studio",
+          "summary": "Анализатор звука 96 кГц, спектрограмма, ультразвук, ML и детектор аномалий"
+        },
+        "zh-CN": {
+          "title": "Audio Studio",
+          "summary": "96 kHz 声学频谱、超声波、异常监测与端侧 ML 音频实验室"
+        }
+      },
+      "categories": [
+        "Media",
+        "Hardware & IoT"
+      ],
+      "author": {
+        "display_name": "Zhenya",
+        "github": "igenexxx"
+      },
+      "version": "0.2.1-1",
+      "published_at": "2026-12-21T12:23:31+00:00",
+      "updated_at": "2026-12-21T12:23:31+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/igenexxx/audio-studio",
+      "download": {
+        "type": "deb",
+        "package": "audio-studio",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/audio-studio_0.2.1-1_arm64.deb",
+        "md5": "42b17c343fcd106a54e0ccab908c545e",
+        "sha256": "084fe8e29ca1e419b3978e4503606fee8c8898e37ae3cf90d0010f061d4b4ac9",
+        "size": 1494816
+      },
+      "depends": "",
+      "permissions": {
+        "camera": false,
+        "microphone": true,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/audio-studio/audio-studio-icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/audio-studio/screenshots/home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/audio-studio/screenshots/listen.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/audio-studio/screenshots/spectrum.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/audio-studio/screenshots/belt.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/audio-studio/screenshots/anomaly.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/audio-studio/screenshots/ultra.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/audio-studio/audio-studio-icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/audio-studio/screenshots/home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/audio-studio/screenshots/listen.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/audio-studio/screenshots/spectrum.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/audio-studio/screenshots/belt.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/audio-studio/screenshots/anomaly.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/audio-studio/screenshots/ultra.png"
       ],
       "install_count": 0
     },
@@ -20460,9 +20551,9 @@
         "display_name": "Sanchit Minda",
         "github": "sanchitminda"
       },
-      "version": "0.1.0-1",
+      "version": "1.0.0-1",
       "published_at": "2026-12-21T11:56:35+00:00",
-      "updated_at": "2026-12-21T11:56:35+00:00",
+      "updated_at": "2026-12-21T12:23:31+00:00",
       "review": {
         "status": "approved"
       },
@@ -20471,10 +20562,10 @@
       "download": {
         "type": "deb",
         "package": "sam-music",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sam-music_0.1.0-1_arm64.deb",
-        "md5": "1e52a30d5458e76625b09ee5a1e1f058",
-        "sha256": "9a90bfe967a13041e811239d30b8e97c6e5190b72699e1ecd5c724543085b1b7",
-        "size": 4290220
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sam-music_1.0.0-1_arm64.deb",
+        "md5": "41276241f81a53e0f839257d84c4bd10",
+        "sha256": "290fae5cb17c53ad845a08fe8e136b5cc7992db48258c0fbbb57d39b83d35e45",
+        "size": 417088
       },
       "depends": "libc6, libstdc++6, libfreetype6, libavformat60 | libavformat61, libavcodec60 | libavcodec61, libavutil58 | libavutil59, libswresample4 | libswresample5",
       "permissions": {
@@ -24266,6 +24357,97 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-manager/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-manager/screenshots/screenshot-1.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "32051260-ca48-5b2e-921e-73001d1e7515",
+      "share_code": "WF24",
+      "title": "WiFi Studio",
+      "summary": "2.4 GHz Wi-Fi Bell-Curve planner, IE Grade A-F, Evil-Twin WIDS & 3-Model ML",
+      "description": "WiFi Studio is a non-root 2.4 GHz Wi-Fi engineering, WIDS & EDC sensing lab for CardputerZero: 6 Guided Quick Missions, parabolic 22 MHz Bell-Curve channel planner, 802.11 Beacon IE Forensics & Security Grade A-F, SHA-256 Evil-Twin WIDS, Through-Wall Wi-Fi Motion Tripwire, Crowd Pulse, Hidden Camera Sweep, Room Heatmap, Wake-on-LAN, 3 embedded Pure-Go INT8 neural models (WiFiAPNet-1D, WiFiMotionNet-1D, WiFiThreatAE), RadioTap PCAP export, and opt-in 24-tool MCP.",
+      "locales": {
+        "en": {
+          "title": "WiFi Studio",
+          "summary": "2.4 GHz Wi-Fi Bell-Curve planner, IE Grade A-F, Evil-Twin WIDS & 3-Model ML"
+        },
+        "ru": {
+          "title": "WiFi Studio",
+          "summary": "Анализатор Wi-Fi 2.4 ГГц, каналы, аудит IE A-F, Evil-Twin WIDS и 3 ML-модели"
+        },
+        "zh-CN": {
+          "title": "WiFi Studio",
+          "summary": "2.4 GHz Wi-Fi 信道规划、IE 安全评级 A-F、伪热点 WIDS 与 3 模型端侧 ML"
+        }
+      },
+      "i18n": {
+        "en": {
+          "title": "WiFi Studio",
+          "summary": "2.4 GHz Wi-Fi Bell-Curve planner, IE Grade A-F, Evil-Twin WIDS & 3-Model ML"
+        },
+        "ru": {
+          "title": "WiFi Studio",
+          "summary": "Анализатор Wi-Fi 2.4 ГГц, каналы, аудит IE A-F, Evil-Twin WIDS и 3 ML-модели"
+        },
+        "zh-CN": {
+          "title": "WiFi Studio",
+          "summary": "2.4 GHz Wi-Fi 信道规划、IE 安全评级 A-F、伪热点 WIDS 与 3 模型端侧 ML"
+        }
+      },
+      "categories": [
+        "Radio & Comms",
+        "Security"
+      ],
+      "author": {
+        "display_name": "Zhenya",
+        "github": "igenexxx"
+      },
+      "version": "0.1.1-1",
+      "published_at": "2026-12-21T12:23:31+00:00",
+      "updated_at": "2026-12-21T12:23:31+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/igenexxx/wifi-studio",
+      "download": {
+        "type": "deb",
+        "package": "wifi-studio",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/wifi-studio_0.1.1-1_arm64.deb",
+        "md5": "0d1b0199f478c03d4cbcc8417c672377",
+        "sha256": "5123d74739da435b79bcc85034555dbd86345df0c64aaafa75b4e240ba6ed294",
+        "size": 2681734
+      },
+      "depends": "",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-studio/wifi-studio-icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-studio/screenshots/home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-studio/screenshots/spectrum.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-studio/screenshots/ie_forensics.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-studio/screenshots/wids.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-studio/screenshots/motion.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-studio/screenshots/heatmap.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-studio/wifi-studio-icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-studio/screenshots/home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-studio/screenshots/spectrum.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-studio/screenshots/ie_forensics.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-studio/screenshots/wids.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-studio/screenshots/motion.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-studio/screenshots/heatmap.png"
       ],
       "install_count": 0
     },

@@ -126,6 +126,12 @@
       "updated_at": "2026-11-27T10:03:12+00:00",
       "version": "0.4.0"
     },
+    "audio-studio": {
+      "published_at": "2026-12-21T12:23:31+00:00",
+      "sha256": "084fe8e29ca1e419b3978e4503606fee8c8898e37ae3cf90d0010f061d4b4ac9",
+      "updated_at": "2026-12-21T12:23:31+00:00",
+      "version": "0.2.1-1"
+    },
     "auracam": {
       "published_at": "2026-11-16T15:08:25+00:00",
       "sha256": "99a7db7d6c82257302966fba090547a21f3a6df83e9fb4a41f2d92f154e3ccc2",
@@ -1940,9 +1946,9 @@
     },
     "sam-music": {
       "published_at": "2026-12-21T11:56:35+00:00",
-      "sha256": "9a90bfe967a13041e811239d30b8e97c6e5190b72699e1ecd5c724543085b1b7",
-      "updated_at": "2026-12-21T11:56:35+00:00",
-      "version": "0.1.0-1"
+      "sha256": "290fae5cb17c53ad845a08fe8e136b5cc7992db48258c0fbbb57d39b83d35e45",
+      "updated_at": "2026-12-21T12:23:31+00:00",
+      "version": "1.0.0-1"
     },
     "scheff-echolink": {
       "published_at": "2026-11-23T06:58:16+00:00",
@@ -2315,6 +2321,12 @@
       "sha256": "d016ee6edd81f510a592835824eb1b8fc15cf9cb40f4349dd8681d2f05821440",
       "updated_at": "2026-11-23T11:01:08+00:00",
       "version": "0.1.1-m5stack1"
+    },
+    "wifi-studio": {
+      "published_at": "2026-12-21T12:23:31+00:00",
+      "sha256": "5123d74739da435b79bcc85034555dbd86345df0c64aaafa75b4e240ba6ed294",
+      "updated_at": "2026-12-21T12:23:31+00:00",
+      "version": "0.1.1-1"
     },
     "wifi-tools": {
       "published_at": "2026-11-30T18:38:41+00:00",
