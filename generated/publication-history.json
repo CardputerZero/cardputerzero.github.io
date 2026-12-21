@@ -1194,6 +1194,12 @@
       "updated_at": "2026-12-16T09:39:53+00:00",
       "version": "0.2.1"
     },
+    "ir-studio": {
+      "published_at": "2026-12-21T12:10:30+00:00",
+      "sha256": "7ad3a2c0038047c59dfd9532dd64acb24fe9700a6f3ba5bf38f258283d52bfa7",
+      "updated_at": "2026-12-21T12:10:30+00:00",
+      "version": "0.3.10-1"
+    },
     "jiggler": {
       "published_at": "2026-11-18T06:24:22+00:00",
       "sha256": "a84859c0cb9a18bb705b9d1dd2cb0c84f812f4c9aba014ef3f73bb4feaa0afc1",

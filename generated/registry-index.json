@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T20:07:51+08:00",
+  "generated_at": "2026-12-21T20:10:30+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -12405,6 +12405,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/iptv-smartzeros/screenshots/07-guide.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/iptv-smartzeros/screenshots/12-movies.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/iptv-smartzeros/screenshots/16-show.png"
+      ]
+    },
+    {
+      "uuid": "fdc705a5-a554-5d0c-b7e0-9b073a2a3c4a",
+      "share_code": "IRST",
+      "title": "IR Studio",
+      "summary": "38 kHz IR studio with PulseNet-IR ML, Smart AC, universal probe & .ir lab",
+      "description": "IR Studio is a pure-Go 38 kHz Infrared lab for CardputerZero (/dev/lirc*). Capture and decode NEC, Samsung32, RC5, RC6, SIRC, Kaseikyo and RAW frames; classify 24 real IR protocols and match remotes via 32D SupCon k-NN with embedded INT8 PulseNet-IR; rescue noisy/AGC-stretched signals with 1D K-Means and neural 1D-UNet denoising; control 6 AC brands with checksummed state frames; run TV-B-Gone/TV-Service probes, macros, Pronto Hex import/export, PWM flicker/RPM optical lab tools, and an opt-in stdio MCP server.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Radio & Comms",
+        "Hardware & IoT"
+      ],
+      "author": {
+        "display_name": "Zhenya",
+        "github": "igenexxx"
+      },
+      "version": "0.3.10-1",
+      "published_at": "2026-12-21T12:10:30+00:00",
+      "updated_at": "2026-12-21T12:10:30+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/igenexxx/ir-studio",
+      "download": {
+        "type": "deb",
+        "package": "ir-studio",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/ir-studio_0.3.10-1_arm64.deb",
+        "md5": "83b9de9b736d4a7cdf2798e55634de3c",
+        "sha256": "7ad3a2c0038047c59dfd9532dd64acb24fe9700a6f3ba5bf38f258283d52bfa7",
+        "size": 2576354
+      },
+      "depends": "",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ir-studio/ir-studio-icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ir-studio/screenshots/home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ir-studio/screenshots/read.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ir-studio/screenshots/remote.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ir-studio/screenshots/ac.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ir-studio/screenshots/probe.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ir-studio/screenshots/rx.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ir-studio/ir-studio-icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ir-studio/screenshots/home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ir-studio/screenshots/read.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ir-studio/screenshots/remote.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ir-studio/screenshots/ac.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ir-studio/screenshots/probe.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ir-studio/screenshots/rx.png"
       ]
     },
     {
