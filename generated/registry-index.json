@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T04:31:20+08:00",
+  "generated_at": "2026-12-22T04:41:38+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9885,8 +9885,8 @@
       "uuid": "acdd874c-b1c7-55d2-8988-35c9741d6905",
       "share_code": "FMSH",
       "title": "FieldMesh",
-      "summary": "MeshCore chat via openHop. Needs a LoRa radio. Tested on Gh0st OS.",
-      "description": "A screen and keyboard for MeshCore chat. NEEDS OPENHOP, installed separately on the same CardputerZero (github.com/openhop-dev/openhop_repeater), with a LoRa radio and a companion set up. The first start looks for openHop and says what is missing.\n\nTested on one CardputerZero running Gh0st OS, with 2-byte path hashes. Not yet tested on M5Stack's own system, so it may or may not work there.\n\n- Channels with saved history. Add #hashtag or private channels, and share a key as a QR code.\n- Shows how many repeaters were heard passing your message on.\n- Node list, quick replies and themes.\n- Add a channel or contact by meshcore:// link from a computer's browser.\n- Switch openHop between Repeater and Companion, or hand it to your phone and take it back.\n- Room servers are EXPERIMENTAL: not yet tested with a real room.\n\nEnter in a chat transmits your message, and logging in to a room transmits too. openHop also transmits by itself. No direct messages yet. The guide is on the device: /usr/share/APPLaunch/apps/fieldmesh/GUIDE.md\n\nNot affiliated with MeshCore, openHop or M5Stack.",
+      "summary": "Chat on MeshCore and flip openHop between Repeater and Companion. Needs LoRa.",
+      "description": "Chat on MeshCore from the CardputerZero's own keyboard, and switch openHop between Repeater and Companion without a phone or a laptop.\n\nNEEDS OPENHOP, installed separately on the same CardputerZero (github.com/openhop-dev/openhop_repeater), with a LoRa radio and a companion set up. The first start checks for openHop and says what is missing.\n\nopenHop has no CardputerZero preset, so you enter the radio settings yourself. The Cap LoRa-1262 may also need a small power script, included but not installed for you: see LORA-CAP.md in the app's folder.\n\n- Repeater or Companion, from the device: pass on other people's traffic as a repeater, or stop repeating as a companion while your own messages still go out. Or hand openHop to your phone's MeshCore app and take it back.\n- Keyboard-first: arrow keys, quick replies, and a highlight that follows you through the chat.\n- See your repeats: each message you send on a channel shows how many repeaters this CardputerZero heard passing it on.\n- Channels with saved history: add #hashtag or private channels, share a key as a QR code, or add a channel or contact by meshcore:// link from a computer's browser (experimental).\n- Node list, themes, and a startup animation you can turn off.\n- Room servers are EXPERIMENTAL: not yet tested with a real room.\n\nTested on one CardputerZero running Gh0st OS, with the openHop companion set to 2-byte path hashes. Not yet tested on M5Stack's own system, so it may or may not work there.\n\nEnter in a chat transmits your message, and logging in to a room transmits too. openHop also transmits by itself. No direct messages yet. The guide is on the device: /usr/share/APPLaunch/apps/fieldmesh/GUIDE.md\n\nNot affiliated with MeshCore, openHop or M5Stack.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -9896,9 +9896,9 @@
         "display_name": "TheBeardedHamm",
         "github": "hammwl55-creator"
       },
-      "version": "0.2.2",
+      "version": "0.2.3",
       "published_at": "2026-12-21T12:53:40+00:00",
-      "updated_at": "2026-12-21T12:53:40+00:00",
+      "updated_at": "2026-12-21T20:41:38+00:00",
       "review": {
         "status": "approved"
       },
@@ -9907,10 +9907,10 @@
       "download": {
         "type": "deb",
         "package": "fieldmesh",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/fieldmesh_0.2.2_all.deb",
-        "md5": "79b3bc87011ba37385f2123c6aed6293",
-        "sha256": "16c2253932ea2d3e487b55ff8003679b32027f2ffbc6dfe69b3ef9ccc090f407",
-        "size": 157412
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/fieldmesh_0.2.3_all.deb",
+        "md5": "33080f234c01de0634627a33bf81a5c1",
+        "sha256": "00ba0ec142e461fb8450a7980a63228e6085c328274760e0cd7aed66a80a15de",
+        "size": 159768
       },
       "depends": "python3 (>= 3.11), python3-pil, python3-evdev, python3-qrcode, python3-pycryptodome, python3-bleak, python3-dbus-fast, python3-serial",
       "permissions": {
