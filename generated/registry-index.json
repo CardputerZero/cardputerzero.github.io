@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T19:37:12+08:00",
+  "generated_at": "2026-12-21T19:42:06+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -190,6 +190,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/2048/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/2048/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/2048/screenshots/screenshot-2.png"
+      ]
+    },
+    {
+      "uuid": "d9317349-089a-50b7-a21a-35f76e35c300",
+      "share_code": "AMIO",
+      "title": "aamio",
+      "summary": "Message a friend, scan a contact or ask a question from your Cardputer Zero.",
+      "description": "Scan a QR code or exchange contacts by sound. Use Messages for a sealed chat, Ask AI to explain an error or History to check a Verifyum proof. Hold Tab on any screen for help.\r\n\r\nInternet access is needed for inbox messages, Ask AI, public invitations and online proof checks. The model operator can read your question. Publishing a Verifyum fingerprint requires your approval. Local history is on by default.\r\n\r\nFor short offline messages, use Earshot Link High with a nearby phone. Both devices need compatible speakers and microphones. Sound messages stay in this session. The phone page is at /usr/share/doc/aamio-czero/phone.html.\r\n\r\nLoRa chat and small files require a Cap LoRa-1262 on both devices. With a powered Cap you can review and send one GPS position. Bluetooth file transfer needs a separate aamio BT setup and a paired PC with a compatible modem.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Radio & Comms",
+        "AI"
+      ],
+      "author": {
+        "display_name": "AI SENSE AS",
+        "github": "aisenseapi"
+      },
+      "version": "0.1.3-4",
+      "published_at": "2026-12-21T11:42:06+00:00",
+      "updated_at": "2026-12-21T11:42:06+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "aamio-czero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/aamio-czero_0.1.3-4_arm64.deb",
+        "md5": "cc5aa10caf303625cf61a5aeb3db5a18",
+        "sha256": "76bd093e43494b4d37cb6df75edaa057ba10f710a4b9cb4e52b36125c3ab2129",
+        "size": 601776
+      },
+      "depends": "python3 (>= 3.11), python3-pygame, python3-qrcode, python3-nacl (>= 1.5), python3-cffi-backend, libportaudio2, pipewire-bin, ca-certificates, python3-picamera2, python3-numpy, libzbar0t64 | libzbar0, python3-serial (>= 3.5), python3-libgpiod (>= 2), python3-spidev",
+      "permissions": {
+        "additional_hardware": true,
+        "background_service": false,
+        "camera": true,
+        "external_display": false,
+        "imu": false,
+        "microphone": true,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/aamio-czero/aamio-czero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/aamio-czero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/aamio-czero/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/aamio-czero/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/aamio-czero/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/aamio-czero/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/aamio-czero/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/aamio-czero/aamio-czero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/aamio-czero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/aamio-czero/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/aamio-czero/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/aamio-czero/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/aamio-czero/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/aamio-czero/screenshots/screenshot-5.png"
       ]
     },
     {
@@ -19924,6 +19988,68 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/seesay/screenshots/seesay-main.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/seesay/screenshots/seesay-result.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/seesay/screenshots/seesay-keys.png"
+      ]
+    },
+    {
+      "uuid": "efb21374-513b-5f97-bc13-5b2fe0e428b2",
+      "share_code": "SEND",
+      "title": "SendCard",
+      "summary": "Send and receive files and messages with the LocalSend apps on your phone and PC",
+      "description": "sendCard is an unofficial LocalSend client for the CardputerZero. It speaks the open LocalSend protocol, so it works with the free LocalSend app on Android, iOS, Windows, macOS and Linux. No cloud, no account: files go straight over your Wi-Fi, encrypted with HTTPS.\r\n\r\nRECEIVE\r\nOpen sendCard and it shows up in LocalSend on your phone or computer. Each request shows who is sending and what; accept or decline, or turn on auto-accept. Files and folders are saved to ~/Downloads/LocalSend (changeable in Settings) with live progress and speed. Text messages appear on screen and stay in History.\r\n\r\nSEND\r\nPick files or whole folders in the file browser, or type a message, then choose a nearby device. If your network blocks discovery, press S on the device list to scan the subnet.\r\n\r\nKEYS\r\nArrows: Fn+F/X/Z/C (plain F/X/Z/C on lists)\r\nEnter: open / confirm\r\nSpace: mark a file or folder\r\nS or Tab: continue to device list\r\nY / N: accept / decline\r\nEsc: back, or cancel a transfer\r\nFn+1: help for the current screen\r\nHold Esc on the home screen: exit\r\n\r\nLocalSend is a trademark of its authors; sendCard is an independent implementation of their open protocol. Apache-2.0 licensed.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools",
+        "Lifestyle"
+      ],
+      "author": {
+        "display_name": "Ice Cube Labs",
+        "github": "ice1man"
+      },
+      "version": "0.1.1-store1",
+      "published_at": "2026-12-21T11:42:06+00:00",
+      "updated_at": "2026-12-21T11:42:06+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "Apache-2.0",
+      "source_repo": "https://github.com/ice1man/sendcard",
+      "download": {
+        "type": "deb",
+        "package": "sendcard",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sendcard_0.1.1-store1_arm64.deb",
+        "md5": "c8150784069937c86a84dd5c6a55ef6d",
+        "sha256": "5f98747d0db85a0706c5c817c119ee57bf209a6a37cb4f9f88b4bb072f88919a",
+        "size": 2457160
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16t64 | libpng16-16, libjpeg62-turbo, zlib1g, libssl3t64 | libssl3",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sendcard/sendcard_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sendcard/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sendcard/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sendcard/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sendcard/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sendcard/screenshots/screenshot-4.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sendcard/sendcard_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sendcard/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sendcard/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sendcard/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sendcard/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sendcard/screenshots/screenshot-4.png"
       ]
     },
     {
