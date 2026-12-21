@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T19:04:22+08:00",
+  "generated_at": "2026-12-21T19:18:34+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -18021,6 +18021,68 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/4-player.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/5-audiobookshelf.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/2-search.png"
+      ]
+    },
+    {
+      "uuid": "896f0893-26eb-53e5-83a6-cf19db88556c",
+      "share_code": "PJCT",
+      "title": "Projector Control",
+      "summary": "Control projectors, TVs and displays over RS232 with a USB serial adapter",
+      "description": "A keyboard remote for projectors, TVs and displays with an RS232 port. Plug a\r\nUSB-to-RS232 adapter into the USB-A port (set the side switch to Host), connect\r\nit to the projector's RS232 port, and control it from the CardputerZero.\r\n\r\nPower on and off, switch inputs, adjust volume, brightness, contrast and other\r\npicture settings, change picture mode and aspect, use the projector's menu with\r\nthe arrow keys, and read status such as the current input, model and lamp hours.\r\n\r\nBuilt-in device types:\r\n- BenQ projectors\r\n- NEC projectors\r\n- InFocus projectors (business/education and large-venue models)\r\n- Sony VPL projectors and Sony BRAVIA TVs\r\n- Samsung displays (MDC), Samsung TVs (Ex-Link) and Samsung SP projectors\r\n\r\nPick your device and serial port under Settings; Auto-detect finds the baud\r\nrate. Sony VPL and most InFocus projectors need a null-modem (crossed) cable;\r\ncheck your projector's manual. Device types are JSON templates, so other models\r\ncan be added by editing or copying one in ~/.config/projector-control/templates.\r\n\r\nAlso available with apt from the ICLX repository: https://apt.icecubelabs.xyz/",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Hardware & IoT",
+        "Lifestyle"
+      ],
+      "author": {
+        "display_name": "Ice Cube Labs",
+        "github": "ice1man"
+      },
+      "version": "1.1.0",
+      "published_at": "2026-12-21T11:18:34+00:00",
+      "updated_at": "2026-12-21T11:18:34+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "Apache-2.0",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "projector-control-cardputer",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/projector-control-cardputer_1.1.0_all.deb",
+        "md5": "12737f6d29ec1e78cb9893cbf7da313a",
+        "sha256": "57c020c3922d14a0fcfd16644474acf28bdccdee45e8fe777e3e3bd1f56c0d80",
+        "size": 42568
+      },
+      "depends": "python3, python3-serial, python3-pil",
+      "permissions": {
+        "additional_hardware": true,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/projector-control-cardputer/projector-control-cardputer_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/projector-control-cardputer/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/projector-control-cardputer/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/projector-control-cardputer/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/projector-control-cardputer/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/projector-control-cardputer/screenshots/screenshot-4.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/projector-control-cardputer/projector-control-cardputer_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/projector-control-cardputer/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/projector-control-cardputer/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/projector-control-cardputer/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/projector-control-cardputer/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/projector-control-cardputer/screenshots/screenshot-4.png"
       ]
     },
     {

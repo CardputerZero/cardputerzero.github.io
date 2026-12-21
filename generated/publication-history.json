@@ -1752,6 +1752,12 @@
       "updated_at": "2026-12-16T09:20:42+00:00",
       "version": "0.4.0"
     },
+    "projector-control-cardputer": {
+      "published_at": "2026-12-21T11:18:34+00:00",
+      "sha256": "57c020c3922d14a0fcfd16644474acf28bdccdee45e8fe777e3e3bd1f56c0d80",
+      "updated_at": "2026-12-21T11:18:34+00:00",
+      "version": "1.1.0"
+    },
     "prokuon-screen": {
       "published_at": "2026-12-17T12:05:55+00:00",
       "sha256": "a2049531b2981d25502693c6ea2f1ed572de58376a5f37d4e4306dfc68ff9142",
