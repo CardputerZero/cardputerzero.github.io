@@ -986,9 +986,9 @@
     },
     "fm-zero": {
       "published_at": "2026-12-16T09:00:56+00:00",
-      "sha256": "4420a11790b771eeecf28c95d9deaf1166f50f60bdcae10d317e0ab2ae3e6e6e",
-      "updated_at": "2026-12-21T06:23:59+00:00",
-      "version": "0.4.1"
+      "sha256": "128972e540156e91c941ccf3cf84639e526226fea2189fa43d467955b2642d22",
+      "updated_at": "2026-12-21T21:29:07+00:00",
+      "version": "0.5.0"
     },
     "fmradio": {
       "published_at": "2026-12-17T11:55:23+00:00",
