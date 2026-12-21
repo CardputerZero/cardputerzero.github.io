@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T05:06:02+08:00",
+  "generated_at": "2026-12-22T05:24:50+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -20878,7 +20878,7 @@
       "share_code": "SAMM",
       "title": "SaM Music Player",
       "summary": "Another Cooler music player for Cardputer Zero",
-      "description": "It gives better UI and background music playback. you can use 3.5mm jack headphones to play pause and nect prev music. more things upcoming.",
+      "description": "SaM Music turns your M5Stack CardputerZero into a pocket music player. Play the songs stored on the device, stream your own collection from a Navidrome, Subsonic or Jellyfin server, or listen to internet radio, all from the Cardputer's keyboard.\r\n\r\nYour music, wherever it lives\r\n\r\nPlay local files, and browse them by album, artist, folder or playlist.\r\nConnect to your Navidrome/Subsonic or Jellyfin server right on the device. Your library, cover art and playlists sync in seconds.\r\nListen to internet radio, with the song now playing shown on screen.\r\nSwitch sources from the menu. Your choice is remembered for next time.\r\nBuilt for quick listening\r\n\r\nSearch songs by title, artist or album, and add them to Up next with one key.\r\nPicks up where you left off: last song, position, shuffle, repeat and volume.\r\nfn + Q plays or pauses from any screen.\r\nSmooth streaming with a buffer, so a weak Wi-Fi signal doesn't freeze the player.\r\nMake it yours\r\n\r\nThemes, album art, a live visualizer, and five button styles.\r\nDetailed settings for playback, streaming quality, buffer size, sleep timer and more.\r\nWeb player for your phone\r\n\r\nOpen the address shown on the Cardputer in any browser for a frosted-glass player in light or dark mode.\r\nListen to your local songs on your phone, upload new music, or control the Cardputer remotely.\r\nPrivate by design. Server passwords are never stored on the device.\r\n\r\nFree and open source (MIT). Help is built in: press fn + H.",
       "locales": {},
       "i18n": {},
       "categories": [
