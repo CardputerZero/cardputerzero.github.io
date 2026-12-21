@@ -2808,6 +2808,12 @@
       "updated_at": "2026-11-18T06:57:07+00:00",
       "version": "0.1.0-rev1"
     },
+    "zeroutrun": {
+      "published_at": "2026-12-21T12:38:03+00:00",
+      "sha256": "27511b4e9c68aeb58ab63af3c9e774861374292ebc6b4af3e98a2dfb54b59148",
+      "updated_at": "2026-12-21T12:38:03+00:00",
+      "version": "0.1.0-rev10"
+    },
     "zerowave": {
       "published_at": "2026-11-23T06:51:44+00:00",
       "sha256": "e4b4ba38525dbc997f4dfd43f24670c6244a5f3cddc418ca1c1b9def64a4a91d",
