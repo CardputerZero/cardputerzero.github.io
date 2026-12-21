@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T19:53:54+08:00",
+  "generated_at": "2026-12-21T19:56:35+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -19790,6 +19790,63 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rush-hour/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rush-hour/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rush-hour/screenshots/screenshot-3.png"
+      ]
+    },
+    {
+      "uuid": "737a014b-b928-56f1-b45c-9447ef2f674d",
+      "share_code": "SAMM",
+      "title": "SaM Music Player",
+      "summary": "Another Cooler music player for Cardputer Zero",
+      "description": "It gives better UI and background music playback. you can use 3.5mm jack headphones to play pause and nect prev music. more things upcoming.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Media"
+      ],
+      "author": {
+        "display_name": "Sanchit Minda",
+        "github": "sanchitminda"
+      },
+      "version": "0.1.0-1",
+      "published_at": "2026-12-21T11:56:35+00:00",
+      "updated_at": "2026-12-21T11:56:35+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "Apache-2.0",
+      "source_repo": "https://github.com/sanchitminda/sam-music-cardputerzero",
+      "download": {
+        "type": "deb",
+        "package": "sam-music",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sam-music_0.1.0-1_arm64.deb",
+        "md5": "1e52a30d5458e76625b09ee5a1e1f058",
+        "sha256": "9a90bfe967a13041e811239d30b8e97c6e5190b72699e1ecd5c724543085b1b7",
+        "size": 4290220
+      },
+      "depends": "libc6, libstdc++6, libfreetype6, libavformat60 | libavformat61, libavcodec60 | libavcodec61, libavutil58 | libavutil59, libswresample4 | libswresample5",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/sam-music_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/sam-music_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-2.png"
       ]
     },
     {
