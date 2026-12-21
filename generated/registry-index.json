@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T04:15:05+08:00",
+  "generated_at": "2026-12-22T04:31:20+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -20888,9 +20888,9 @@
         "display_name": "Sanchit Minda",
         "github": "sanchitminda"
       },
-      "version": "1.0.0-1",
+      "version": "2.0.1-1",
       "published_at": "2026-12-21T11:56:35+00:00",
-      "updated_at": "2026-12-21T12:23:31+00:00",
+      "updated_at": "2026-12-21T20:31:20+00:00",
       "review": {
         "status": "approved"
       },
@@ -20899,12 +20899,12 @@
       "download": {
         "type": "deb",
         "package": "sam-music",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sam-music_1.0.0-1_arm64.deb",
-        "md5": "41276241f81a53e0f839257d84c4bd10",
-        "sha256": "290fae5cb17c53ad845a08fe8e136b5cc7992db48258c0fbbb57d39b83d35e45",
-        "size": 417088
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sam-music_2.0.1-1_arm64.deb",
+        "md5": "43fb58f78a6c263cda64cf10ab12e28a",
+        "sha256": "1905b77ee925371064fb33a75638bfac3b8574e49234b4ab140980e5e7286ea6",
+        "size": 509924
       },
-      "depends": "libc6, libstdc++6, libfreetype6, libavformat60 | libavformat61, libavcodec60 | libavcodec61, libavutil58 | libavutil59, libswresample4 | libswresample5",
+      "depends": "libc6, libstdc++6, libfreetype6, libcjson1, libcurl4t64 | libcurl4, libavformat60 | libavformat61, libavcodec60 | libavcodec61, libavutil58 | libavutil59, libswresample4 | libswresample5",
       "permissions": {
         "additional_hardware": false,
         "background_service": true,
@@ -20920,14 +20920,18 @@
         "screenshots": [
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-0.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-1.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-2.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-4.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/sam-music_icon.png",
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-1.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-2.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-4.png"
       ],
       "install_count": 0
     },

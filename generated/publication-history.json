@@ -1970,9 +1970,9 @@
     },
     "sam-music": {
       "published_at": "2026-12-21T11:56:35+00:00",
-      "sha256": "290fae5cb17c53ad845a08fe8e136b5cc7992db48258c0fbbb57d39b83d35e45",
-      "updated_at": "2026-12-21T12:23:31+00:00",
-      "version": "1.0.0-1"
+      "sha256": "1905b77ee925371064fb33a75638bfac3b8574e49234b4ab140980e5e7286ea6",
+      "updated_at": "2026-12-21T20:31:20+00:00",
+      "version": "2.0.1-1"
     },
     "scheff-echolink": {
       "published_at": "2026-11-23T06:58:16+00:00",
