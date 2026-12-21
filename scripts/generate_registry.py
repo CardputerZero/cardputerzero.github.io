@@ -223,7 +223,32 @@ def build_app(pkg_name: str, pkg_info: dict[str, str], meta: dict[str, Any]) -> 
     return app
 
 
-def build_registry(packages_path: Path, meta_dir: Path, overrides_path: Path, publication_history: dict[str, Any]) -> dict[str, Any]:
+def preserve_install_stats(registry: dict[str, Any], apps: list[dict[str, Any]], previous: dict[str, Any]) -> None:
+    """Reuse only the stats written by refresh-install-stats, keyed by package across releases."""
+    if (previous.get("registry_id") != registry["registry_id"]
+            or previous.get("schema_version") != registry["schema_version"]
+            or "install_stats" not in previous):
+        return  # No statistics snapshot yet.
+
+    stats = previous["install_stats"]
+    if (not isinstance(stats, dict) or stats.get("schema_version") != 1
+            or not isinstance(stats.get("as_of"), str) or not stats["as_of"]):
+        raise ValueError("invalid install_stats in previous registry")
+    counts = {}
+    for app in previous["apps"]:
+        package = app["download"]["package"]
+        count = app.get("install_count")
+        if type(count) is not int or count < 0 or package in counts:
+            raise ValueError(f"invalid or duplicate install count for {package}")
+        counts[package] = count
+
+    registry["install_stats"] = stats
+    for app in apps:
+        app["install_count"] = counts.get(app["download"]["package"], 0)
+
+
+def build_registry(packages_path: Path, meta_dir: Path, overrides_path: Path, publication_history: dict[str, Any],
+                   *, previous: dict[str, Any] | None = None) -> dict[str, Any]:
     packages = parse_packages(packages_path)
     overrides = read_json(overrides_path, {})
     generated_at = now_iso()
@@ -271,8 +296,10 @@ def build_registry(packages_path: Path, meta_dir: Path, overrides_path: Path, pu
             "fallback_locale": "en",
             "supported_locales": SUPPORTED_LOCALES,
         },
-        "apps": apps,
     }
+    if previous is not None:
+        preserve_install_stats(registry, apps, previous)
+    registry["apps"] = apps
     record_publications(registry, publication_history, generated_at)
     return registry
 
@@ -287,7 +314,8 @@ def main() -> int:
 
     history_path = args.out / HISTORY_FILENAME
     history = load_history(history_path, Path(__file__).resolve().parents[1])
-    registry = build_registry(args.packages, args.meta_dir, args.overrides, history)
+    previous = read_json(args.out / "registry.json", None)
+    registry = build_registry(args.packages, args.meta_dir, args.overrides, history, previous=previous)
     args.out.mkdir(parents=True, exist_ok=True)
     for name in ("registry.json", "registry-index.json"):
         (args.out / name).write_text(json.dumps(registry, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
