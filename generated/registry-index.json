@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T18:30:20+08:00",
+  "generated_at": "2026-12-21T19:04:22+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5523,6 +5523,80 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-services/screenshots/list.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-services/screenshots/detail.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-services/screenshots/transitions.png"
+      ]
+    },
+    {
+      "uuid": "c904b9cd-87bf-5c4d-94b9-44cbd94f7157",
+      "share_code": "SN0W",
+      "title": "Snow",
+      "summary": "Snowfall, scrolling depth and a pixel-art sleigh for your home screen.",
+      "description": "Tune flakes, wind, colors and frame rate with a live preview. A pixel-art Santa flies over the carousel at random intervals. Requires APPLaunch 0.6.111 with the standard 320 x 170 layout. Loads a library into the APPLaunch user service via LD_PRELOAD. After installing, open Snow and press Enter to enable it for your account. This creates a per-user APPLaunch drop-in and restarts the launcher. Press M to disable effects or uninstall. In-app removal uses sudo without a password if already permitted. USB removal is also available.",
+      "locales": {
+        "uk": {
+          "title": "Сніг",
+          "summary": "Снігопад і піксельні сани Санти на головному екрані."
+        }
+      },
+      "i18n": {
+        "uk": {
+          "title": "Сніг",
+          "summary": "Снігопад і піксельні сани Санти на головному екрані."
+        }
+      },
+      "categories": [
+        "Lifestyle",
+        "System Tools"
+      ],
+      "author": {
+        "display_name": "AdvaScript",
+        "github": "AdvaScript"
+      },
+      "version": "1.2.1",
+      "published_at": "2026-12-21T11:04:22+00:00",
+      "updated_at": "2026-12-21T11:04:22+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/AdvaScript/cp0-snow",
+      "download": {
+        "type": "deb",
+        "package": "cp0-snow",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-snow_1.2.1_arm64.deb",
+        "md5": "54aaccf035a45201c99ece821088207c",
+        "sha256": "585dc38d7535a03e3266c90b840ab85852078c991e8cd36c08a9bff81c7c6238",
+        "size": 46888
+      },
+      "depends": "libc6 (>= 2.34), applaunch (= 0.6.111)",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": true,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-snow/store-icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-snow/screenshots/santa.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-snow/screenshots/normal.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-snow/screenshots/settings.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-snow/screenshots/presets.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-snow/screenshots/manage.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-snow/screenshots/enable.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-snow/store-icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-snow/screenshots/santa.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-snow/screenshots/normal.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-snow/screenshots/settings.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-snow/screenshots/presets.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-snow/screenshots/manage.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-snow/screenshots/enable.png"
       ]
     },
     {

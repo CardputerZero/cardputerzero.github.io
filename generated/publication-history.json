@@ -528,6 +528,12 @@
       "updated_at": "2026-12-03T10:35:46+00:00",
       "version": "0.2.3"
     },
+    "cp0-snow": {
+      "published_at": "2026-12-21T11:04:22+00:00",
+      "sha256": "585dc38d7535a03e3266c90b840ab85852078c991e8cd36c08a9bff81c7c6238",
+      "updated_at": "2026-12-21T11:04:22+00:00",
+      "version": "1.2.1"
+    },
     "cp0-voicefx": {
       "published_at": "2026-12-03T10:28:35+00:00",
       "sha256": "bae1e0268765097e4314226a75bb81634c337cc54dd7b7bcbb8016f422c3fbdb",
