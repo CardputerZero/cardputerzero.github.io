@@ -2600,9 +2600,9 @@
     },
     "zeroremote": {
       "published_at": "2026-11-26T09:25:28+00:00",
-      "sha256": "babfac173c32a094c6a6bfcb1ff41131692edbe7c8253f6aa6de150daded882f",
-      "updated_at": "2026-12-09T14:40:11+00:00",
-      "version": "0.5.1-rev1"
+      "sha256": "7a0fc31763fc90625b1ce521d90dc90cf7f1eb2c7ab0fab0212506a425942b2d",
+      "updated_at": "2026-12-21T09:20:34+00:00",
+      "version": "0.5.2-rev1"
     },
     "zerosdr": {
       "published_at": "2026-07-15T08:20:17+00:00",
