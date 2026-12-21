@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T20:23:31+08:00",
+  "generated_at": "2026-12-21T20:30:41+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2219,6 +2219,97 @@
       "install_count": 0
     },
     {
+      "uuid": "4dda3c52-e31a-58c3-ab20-4e96ed06a72b",
+      "share_code": "BT52",
+      "title": "BT Studio",
+      "summary": "BLE 5.2 & Classic radar, GATT Grade A-F, Honeypot, BTSnoop & 4-Model ML",
+      "description": "BT Studio is a non-root Bluetooth 5.2 BLE & Classic engineering lab for CardputerZero: live radar with Tap-to-Select, Learn My Room (NEW ONLY) baseline, anti-stalking RPA Tracker Guard, Kalman Foxhunt, passive IoT sensors (BTHome/Xiaomi/Ruuvi/Govee), GATT Explorer & Security Grade (A-F), live Notify Byte-Diff, GATT Honeypot clone, BLE NUS & Classic SPP terminal, Wireshark BTSnoop export, 4 embedded Pure-Go INT8 neural models (BTDeviceNet v2, BLEPayloadNet-1D, BTSeqNet-1D, BTAnomalyAE), and opt-in 31-tool MCP.",
+      "locales": {
+        "en": {
+          "title": "BT Studio",
+          "summary": "BLE 5.2 & Classic radar, GATT Grade A-F, Honeypot, BTSnoop & 4-Model ML"
+        },
+        "ru": {
+          "title": "BT Studio",
+          "summary": "Радар BLE 5.2/Classic, аудит GATT A-F, детектор трекеров, BTSnoop и 4 ML-модели"
+        },
+        "zh-CN": {
+          "title": "BT Studio",
+          "summary": "蓝牙 5.2/经典雷达、GATT 安全评级 A-F、蜜罐、BTSnoop 与 4 模型端侧 ML"
+        }
+      },
+      "i18n": {
+        "en": {
+          "title": "BT Studio",
+          "summary": "BLE 5.2 & Classic radar, GATT Grade A-F, Honeypot, BTSnoop & 4-Model ML"
+        },
+        "ru": {
+          "title": "BT Studio",
+          "summary": "Радар BLE 5.2/Classic, аудит GATT A-F, детектор трекеров, BTSnoop и 4 ML-модели"
+        },
+        "zh-CN": {
+          "title": "BT Studio",
+          "summary": "蓝牙 5.2/经典雷达、GATT 安全评级 A-F、蜜罐、BTSnoop 与 4 模型端侧 ML"
+        }
+      },
+      "categories": [
+        "Radio & Comms",
+        "Security"
+      ],
+      "author": {
+        "display_name": "Zhenya",
+        "github": "igenexxx"
+      },
+      "version": "0.4.1-1",
+      "published_at": "2026-12-21T12:30:41+00:00",
+      "updated_at": "2026-12-21T12:30:41+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/igenexxx/bt-studio",
+      "download": {
+        "type": "deb",
+        "package": "bt-studio",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/bt-studio_0.4.1-1_arm64.deb",
+        "md5": "1fa3f5f2afb0e3a67898fc41ef03b1d8",
+        "sha256": "d4e1e7a190f6fe60656293947d1fdcdaf64a956dc949ee4f39eb3c0a93f50ee3",
+        "size": 1932104
+      },
+      "depends": "",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-studio/bt-studio-icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-studio/screenshots/home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-studio/screenshots/radar.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-studio/screenshots/tracker.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-studio/screenshots/gatt_audit.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-studio/screenshots/honeypot.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-studio/screenshots/classic_sdp.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-studio/bt-studio-icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-studio/screenshots/home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-studio/screenshots/radar.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-studio/screenshots/tracker.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-studio/screenshots/gatt_audit.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-studio/screenshots/honeypot.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-studio/screenshots/classic_sdp.png"
+      ],
+      "install_count": 0
+    },
+    {
       "uuid": "6037d42a-fd90-54cb-8f7a-ae0dfae93246",
       "share_code": "BHOP",
       "title": "Bunny Hop",
@@ -2366,6 +2457,97 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/screenshots/power_scope.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/screenshots/esp_chip_audit.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/screenshots/esp_crash_heap.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "222eac7a-0085-5384-b0ea-eb7cccfc4250",
+      "share_code": "CS42",
+      "title": "Cam Studio",
+      "summary": "Flicker FFT, Optical Tachometer, IR Vision, Color/CCT & QR X-Ray Lab",
+      "description": "Cam Studio is a non-root optical engineering, photometry, and vision lab for CardputerZero: high-speed rolling-shutter LED/PWM flicker FFT and IEEE 1789 eye-strain grading (A-F), non-contact blade-calibrated optical RPM Tachometer, near-IR hidden-emitter Vision with thermal/magenta/mono LUTs, white-tared Correlated Color Temperature (CCT/Hex/Lux) meter, PCB/SMD digital Macro Loupe (1x-8x with Sobel edge filter), privacy-first secret-redacted QR/Barcode Code X-Ray, persistent light/swatch/white-tare baselines, 3 embedded Pure-Go INT8 neural models (Domains 36-38, 0 allocs), sandboxed .camjson/PNG/CSV exports, and an opt-in stdio MCP server.",
+      "locales": {
+        "en": {
+          "title": "Cam Studio",
+          "summary": "Flicker FFT, Optical Tachometer, IR Vision, Color/CCT & QR X-Ray Lab"
+        },
+        "ru": {
+          "title": "Cam Studio",
+          "summary": "FFT мерцания LED, тахометр, ИК-зрение, цвет/CCT, макро-лупа и QR-рентген"
+        },
+        "zh-CN": {
+          "title": "Cam Studio",
+          "summary": "卷帘快门频闪 FFT、光学转速计、红外视觉、色温计、微距放大镜与隐私二维码透视"
+        }
+      },
+      "i18n": {
+        "en": {
+          "title": "Cam Studio",
+          "summary": "Flicker FFT, Optical Tachometer, IR Vision, Color/CCT & QR X-Ray Lab"
+        },
+        "ru": {
+          "title": "Cam Studio",
+          "summary": "FFT мерцания LED, тахометр, ИК-зрение, цвет/CCT, макро-лупа и QR-рентген"
+        },
+        "zh-CN": {
+          "title": "Cam Studio",
+          "summary": "卷帘快门频闪 FFT、光学转速计、红外视觉、色温计、微距放大镜与隐私二维码透视"
+        }
+      },
+      "categories": [
+        "Media",
+        "Hardware & IoT"
+      ],
+      "author": {
+        "display_name": "Zhenya",
+        "github": "igenexxx"
+      },
+      "version": "0.1.0-1",
+      "published_at": "2026-12-21T12:30:41+00:00",
+      "updated_at": "2026-12-21T12:30:41+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/igenexxx/cam-studio",
+      "download": {
+        "type": "deb",
+        "package": "cam-studio",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cam-studio_0.1.0-1_arm64.deb",
+        "md5": "1713b6f46616da92779b53af220fed74",
+        "sha256": "9b788230b1a4307032f1c0a3af02c60299b75f3691af3761ec2824cc5a117516",
+        "size": 1538932
+      },
+      "depends": "",
+      "permissions": {
+        "camera": true,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cam-studio/cam-studio-icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cam-studio/screenshots/home_flicker.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cam-studio/screenshots/flicker_fft.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cam-studio/screenshots/tachometer.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cam-studio/screenshots/ir_vision.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cam-studio/screenshots/color_cct.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cam-studio/screenshots/qr_xray.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cam-studio/cam-studio-icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cam-studio/screenshots/home_flicker.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cam-studio/screenshots/flicker_fft.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cam-studio/screenshots/tachometer.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cam-studio/screenshots/ir_vision.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cam-studio/screenshots/color_cct.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cam-studio/screenshots/qr_xray.png"
       ],
       "install_count": 0
     },
@@ -12609,6 +12791,97 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/igateaprs/screenshots/radar.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/igateaprs/screenshots/packet-detail.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/igateaprs/screenshots/settings.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "28206ec9-c021-5741-bcef-96296353dc55",
+      "share_code": "IM9D",
+      "title": "IMU Studio",
+      "summary": "9-DoF 3D Cube, Tap X-Ray, BCG/Tremor, Magic Wand, Shaper, FFT & 6-Model ML",
+      "description": "IMU Studio turns CardputerZero's BMI270 + BMM150 9-DoF sensors into an engineering & EDC lab: Smart Auto-Baseline, 8 Guided Missions, Madgwick Quaternion 3D Horizon/Cube, 3D Tilt-Compensated Compass, Magnetic Metal/Stud Finder, 100 Hz Vibration FFT & ISO 10816 Grade A-F, Klipper/K1C Dual-Axis X+Y Input Shaper, STA/LTA Tamper Guard, Black-Box Replay, Wall/Tank Tap X-Ray (IMUTapNet-1D), Non-Medical BCG Pulse/Tremor (IMUBioNet-1D), 3D Air Magic Wand (IMUGestureNet-1D), 6 embedded INT8 models (32.6 KiB, 0 allocs), and opt-in 30-tool MCP.",
+      "locales": {
+        "en": {
+          "title": "IMU Studio",
+          "summary": "9-DoF 3D Cube, Tap X-Ray, BCG/Tremor, Magic Wand, Shaper, FFT & 6-Model ML"
+        },
+        "ru": {
+          "title": "IMU Studio",
+          "summary": "9-DoF куб, Tap X-Ray, БКГ/тремор, 3D-жесты, Klipper Shaper, FFT и 6 ML-моделей"
+        },
+        "zh-CN": {
+          "title": "IMU Studio",
+          "summary": "九轴姿态立方、敲击探测、非接触脉搏/手抖、3D 魔杖手势、共振整形与 6 模型 ML"
+        }
+      },
+      "i18n": {
+        "en": {
+          "title": "IMU Studio",
+          "summary": "9-DoF 3D Cube, Tap X-Ray, BCG/Tremor, Magic Wand, Shaper, FFT & 6-Model ML"
+        },
+        "ru": {
+          "title": "IMU Studio",
+          "summary": "9-DoF куб, Tap X-Ray, БКГ/тремор, 3D-жесты, Klipper Shaper, FFT и 6 ML-моделей"
+        },
+        "zh-CN": {
+          "title": "IMU Studio",
+          "summary": "九轴姿态立方、敲击探测、非接触脉搏/手抖、3D 魔杖手势、共振整形与 6 模型 ML"
+        }
+      },
+      "categories": [
+        "Hardware & IoT",
+        "System Tools"
+      ],
+      "author": {
+        "display_name": "Zhenya",
+        "github": "igenexxx"
+      },
+      "version": "0.3.1-1",
+      "published_at": "2026-12-21T12:30:41+00:00",
+      "updated_at": "2026-12-21T12:30:41+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/igenexxx/imu-studio",
+      "download": {
+        "type": "deb",
+        "package": "imu-studio",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/imu-studio_0.3.1-1_arm64.deb",
+        "md5": "a804972f3a6e69956d8fd71a2d0a6286",
+        "sha256": "cae65becc73ade33ef42c3a10ce6858f52991980c3ad879687c7870fc4c3f518",
+        "size": 2585942
+      },
+      "depends": "",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": true,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/imu-studio/imu-studio-icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/imu-studio/screenshots/home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/imu-studio/screenshots/horizon_cube.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/imu-studio/screenshots/shaper_dual.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/imu-studio/screenshots/tap_inspect.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/imu-studio/screenshots/bio_sense.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/imu-studio/screenshots/gesture_wand.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/imu-studio/imu-studio-icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/imu-studio/screenshots/home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/imu-studio/screenshots/horizon_cube.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/imu-studio/screenshots/shaper_dual.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/imu-studio/screenshots/tap_inspect.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/imu-studio/screenshots/bio_sense.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/imu-studio/screenshots/gesture_wand.png"
       ],
       "install_count": 0
     },

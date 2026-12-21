@@ -204,6 +204,12 @@
       "updated_at": "2026-12-14T07:22:53+00:00",
       "version": "1.0.0"
     },
+    "bt-studio": {
+      "published_at": "2026-12-21T12:30:41+00:00",
+      "sha256": "d4e1e7a190f6fe60656293947d1fdcdaf64a956dc949ee4f39eb3c0a93f50ee3",
+      "updated_at": "2026-12-21T12:30:41+00:00",
+      "version": "0.4.1-1"
+    },
     "bunny-hop": {
       "published_at": "2026-12-01T02:59:45+00:00",
       "sha256": "10bd0eba8e3a820f2c2a2ee227dc1fabc4054d8304be52ca407715eb74b2fa22",
@@ -221,6 +227,12 @@
       "sha256": "f41f053a16903408d234f7cb8508a73b1d1feb7acf8a068de050e5431d46998a",
       "updated_at": "2026-11-27T15:34:16+00:00",
       "version": "0.1.5-m5stack1"
+    },
+    "cam-studio": {
+      "published_at": "2026-12-21T12:30:41+00:00",
+      "sha256": "9b788230b1a4307032f1c0a3af02c60299b75f3691af3761ec2824cc5a117516",
+      "updated_at": "2026-12-21T12:30:41+00:00",
+      "version": "0.1.0-1"
     },
     "camillia": {
       "published_at": "2026-11-19T09:58:01+00:00",
@@ -1193,6 +1205,12 @@
       "sha256": "8b6220422f3ca1171df681f080e8f76fa90d9c768ff9b50bddc87ce581d0f75f",
       "updated_at": "2026-12-03T09:45:30+00:00",
       "version": "0.1.0"
+    },
+    "imu-studio": {
+      "published_at": "2026-12-21T12:30:41+00:00",
+      "sha256": "cae65becc73ade33ef42c3a10ce6858f52991980c3ad879687c7870fc4c3f518",
+      "updated_at": "2026-12-21T12:30:41+00:00",
+      "version": "0.3.1-1"
     },
     "ipdoit-for-cardputer-zero": {
       "published_at": "2026-11-23T07:16:10+00:00",
