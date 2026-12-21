@@ -150,6 +150,12 @@
       "updated_at": "2026-11-27T04:02:17+00:00",
       "version": "0.2.2"
     },
+    "bench-zero": {
+      "published_at": "2026-12-21T11:27:04+00:00",
+      "sha256": "7db16e7063c68d0ed0daf98958c3ace5fe42ccdd3f4aa56a3b0e19f309d4385e",
+      "updated_at": "2026-12-21T11:27:04+00:00",
+      "version": "0.5.0"
+    },
     "bitaxezero": {
       "published_at": "2026-11-26T07:58:39+00:00",
       "sha256": "d3ea0c486a21131cfbade52d52763aac7c9f6f2cf9fe9c7d7d4b5453da606f1a",

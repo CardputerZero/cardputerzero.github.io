@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T19:18:34+08:00",
+  "generated_at": "2026-12-21T19:27:04+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1592,6 +1592,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beamhound/screenshots/3-found.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beamhound/screenshots/4-remote.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beamhound/screenshots/5-code-search.png"
+      ]
+    },
+    {
+      "uuid": "44a9b7dc-8ae8-511e-8aec-eb0b321bc4be",
+      "share_code": "BNZR",
+      "title": "Bench Zero",
+      "summary": "Offline board guide, firmware catalog, serial, GPS and optional USB flashing",
+      "description": "Bench Zero turns the Linux-based M5Stack CardputerZero into a pocket electronics workbench. Search an offline board guide for pin tables, connector notes, power information and source links. Save favorite boards and field notes for use at the bench.\r\n\r\nBrowse the ESP Terminator firmware catalog by project, board, chip or version. Inspect release details and cache supported images. With the optional USB helper, you can probe and flash a matching external ESP board with post-write verification. A full flash erases that board, so back it up first.\r\n\r\nBench Zero also includes a USB serial console, GPS status and USB diagnostics, plus calculators for Ohm’s law, LED resistors, voltage dividers and resistor color bands. The guide, notes and calculators work offline; catalog updates and firmware downloads require internet access.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Development",
+        "Hardware & IoT"
+      ],
+      "author": {
+        "display_name": "dag nazty",
+        "github": "dagnazty"
+      },
+      "version": "0.5.0",
+      "published_at": "2026-12-21T11:27:04+00:00",
+      "updated_at": "2026-12-21T11:27:04+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "bench-zero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/bench-zero_0.5.0_all.deb",
+        "md5": "e73559e68bd49fa39afdb6c599516c01",
+        "sha256": "7db16e7063c68d0ed0daf98958c3ace5fe42ccdd3f4aa56a3b0e19f309d4385e",
+        "size": 741540
+      },
+      "depends": "python3 (>= 3.10), python3-pil (>= 9.2), python3-qrcode, python3-venv, fonts-dejavu-core, ca-certificates",
+      "permissions": {
+        "additional_hardware": true,
+        "background_service": true,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bench-zero/bench-zero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bench-zero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bench-zero/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bench-zero/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bench-zero/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bench-zero/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bench-zero/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bench-zero/bench-zero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bench-zero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bench-zero/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bench-zero/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bench-zero/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bench-zero/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bench-zero/screenshots/screenshot-5.png"
       ]
     },
     {
