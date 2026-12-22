@@ -1220,9 +1220,9 @@
     },
     "ipdoit-for-cardputer-zero": {
       "published_at": "2026-11-23T07:16:10+00:00",
-      "sha256": "11adb9eb63b8d7ed44e0a900fcdddc1cb891b281194630da3b585d380dcb1828",
-      "updated_at": "2026-11-29T18:43:33+00:00",
-      "version": "0.3.1"
+      "sha256": "627602c82d60e06165ef836eee9fbfe002a8c965fb91e8a9d87068b4cd0724a8",
+      "updated_at": "2026-12-22T05:36:37+00:00",
+      "version": "0.4.0"
     },
     "iptv-smartzeros": {
       "published_at": "2026-12-16T09:39:53+00:00",
