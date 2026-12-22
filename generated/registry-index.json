@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T13:39:40+08:00",
+  "generated_at": "2026-12-22T22:55:24+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4619,7 +4619,7 @@
       "share_code": "CSTR",
       "title": "CardStar",
       "summary": "Unofficial AllStar (IAX2) client: push-to-talk and DTMF for your node",
-      "description": "Connect to your own AllStar node over IAX2. Needs an IAX2 login on a server you are allowed to use, or a private node on an Ampersand hub (logs in by node number, no secret; off by default). Optional 16 kHz audio (slin16, off by default) with ulaw as fallback; the main screen shows your link's codec. Existing setups keep working unchanged. The secret is stored as plain text in a private file. Stop transmitting and quit with q: holding Esc/Home force-quits and can leave the node transmitting until the server times out. A valid amateur radio license is required to transmit. Not affiliated with AllStarLink.",
+      "description": "Connect to your own AllStar node over IAX2. Needs an IAX2 login on a server you are allowed to use, or a private node on an Ampersand hub (logs in by node number, no secret; off by default). Optional 16 kHz audio (slin16, off by default) with ulaw as fallback; the main screen shows your link's codec. Neon or minimal theme, sized to fit the screen. On Gh0st OS the call keeps going with the screen off when Runs in background is on for CardStar in Settings. Existing settings keep working. The secret is stored as plain text in a private file. Stop transmitting and quit with q: holding Esc/Home force-quits and can leave the node transmitting until the server times out. A valid amateur radio license is required to transmit. Not affiliated with AllStarLink.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -4629,9 +4629,9 @@
         "display_name": "TheBeardedHamm",
         "github": "hammwl55-creator"
       },
-      "version": "0.2.1",
+      "version": "0.3.0",
       "published_at": "2026-11-27T08:22:18+00:00",
-      "updated_at": "2026-12-07T16:21:07+00:00",
+      "updated_at": "2026-12-22T14:55:24+00:00",
       "review": {
         "status": "approved"
       },
@@ -4640,10 +4640,10 @@
       "download": {
         "type": "deb",
         "package": "cardstar",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardstar_0.2.1_all.deb",
-        "md5": "60629acfc917371bf3ecec3cb5662ba9",
-        "sha256": "829e0ea6497e68fbd196a0265e927312c834891e7feca00143c3e5aea0efee53",
-        "size": 96776
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardstar_0.3.0_all.deb",
+        "md5": "04925116fdecdf758d5400514ad92087",
+        "sha256": "841da453f92b19927050b18e3010417ba8672a5e861b025c54c9ecfa59ce3d14",
+        "size": 104028
       },
       "depends": "python3 (>= 3.11), pulseaudio-utils, alsa-utils",
       "permissions": {
@@ -4652,7 +4652,7 @@
         "imu": false,
         "network": true,
         "additional_hardware": false,
-        "background_service": false,
+        "background_service": true,
         "external_display": false
       },
       "risk_flags": [],
@@ -4660,6 +4660,9 @@
         "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardstar/icon_256.png",
         "screenshots": [
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardstar/screenshots/launcher.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardstar/screenshots/linked.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardstar/screenshots/receiving.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardstar/screenshots/transmitting.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardstar/screenshots/setup.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardstar/screenshots/connection-failed.png"
         ]
@@ -4667,6 +4670,9 @@
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardstar/icon_256.png",
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardstar/screenshots/launcher.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardstar/screenshots/linked.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardstar/screenshots/receiving.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardstar/screenshots/transmitting.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardstar/screenshots/setup.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardstar/screenshots/connection-failed.png"
       ],
