@@ -2088,6 +2088,12 @@
       "updated_at": "2026-12-01T09:04:11+00:00",
       "version": "0.1.0-1"
     },
+    "sol-ascent": {
+      "published_at": "2026-12-23T11:51:01+00:00",
+      "sha256": "4ea81c6dee1123258ba2d99615831fbf287e2dba86a46cb99b56d3a4dd33654b",
+      "updated_at": "2026-12-23T11:51:01+00:00",
+      "version": "1.0.1-1"
+    },
     "sondechase": {
       "published_at": "2026-11-19T12:04:28+00:00",
       "sha256": "c4a57eb8500435970567f49199da00498b715787eaf4a0203bf289df186ca461",
