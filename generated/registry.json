@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T22:25:47+08:00",
+  "generated_at": "2026-12-24T00:09:57+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1931,9 +1931,9 @@
         "display_name": "dag nazty",
         "github": "dagnazty"
       },
-      "version": "0.5.0",
+      "version": "0.5.2",
       "published_at": "2026-12-21T11:27:04+00:00",
-      "updated_at": "2026-12-21T11:27:04+00:00",
+      "updated_at": "2026-12-23T16:09:57+00:00",
       "review": {
         "status": "approved"
       },
@@ -1942,10 +1942,10 @@
       "download": {
         "type": "deb",
         "package": "bench-zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/bench-zero_0.5.0_all.deb",
-        "md5": "e73559e68bd49fa39afdb6c599516c01",
-        "sha256": "7db16e7063c68d0ed0daf98958c3ace5fe42ccdd3f4aa56a3b0e19f309d4385e",
-        "size": 741540
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/bench-zero_0.5.2_all.deb",
+        "md5": "ef40dd56f4a3be61181e0a8e266c64f3",
+        "sha256": "479f5e2b99700336cc5b4dec3ca9012fabb428f1f7d8de681b9dcca7221d223f",
+        "size": 843820
       },
       "depends": "python3 (>= 3.10), python3-pil (>= 9.2), python3-qrcode, python3-venv, fonts-dejavu-core, ca-certificates",
       "permissions": {

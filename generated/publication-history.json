@@ -176,9 +176,9 @@
     },
     "bench-zero": {
       "published_at": "2026-12-21T11:27:04+00:00",
-      "sha256": "7db16e7063c68d0ed0daf98958c3ace5fe42ccdd3f4aa56a3b0e19f309d4385e",
-      "updated_at": "2026-12-21T11:27:04+00:00",
-      "version": "0.5.0"
+      "sha256": "479f5e2b99700336cc5b4dec3ca9012fabb428f1f7d8de681b9dcca7221d223f",
+      "updated_at": "2026-12-23T16:09:57+00:00",
+      "version": "0.5.2"
     },
     "beyond-earth": {
       "published_at": "2026-12-23T12:33:59+00:00",
