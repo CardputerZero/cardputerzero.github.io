@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T17:23:15+08:00",
+  "generated_at": "2026-12-23T17:51:24+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -27774,6 +27774,88 @@
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroduino/zeroduino_icon.png",
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroduino/screenshots/screenshot-0.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "bdaab49e-8f8d-56c9-a039-b28c9d57abee",
+      "share_code": "ZRDX",
+      "title": "ZeroDX",
+      "summary": "Receive-only digital modes, listening and scanners: KiwiSDR, Airspy, RTL-SDR",
+      "description": "ZeroDX turns the Cardputer Zero into a receive-only radio for the whole world. It connects to public KiwiSDR and Airspy receivers (filtered by country if you like), or (experimental, not yet tried with a dongle on the Cardputer) an RTL-SDR on USB or your own rtl_tcp server. ZeroDX never transmits.\n\n· Weak-signal modes: FT8, FT4, JS8 (Normal/Slow/Fast/Turbo), CW and WSPR. Press Enter and ZeroDX picks a receiver and the band most likely to be active at this time of day (best effort; a quiet band is possible). Station journal, DX Hunter, reception map and a 20 m Multi view.\n· Data modes from the Home mode list: RTTY, PSK31/63/125, NAVTEX, SITOR-B, DSC, NCDXF beacons, SSTV and WeatherFax pictures (saved as PNG), APRS, VHF ACARS and HFDL (dumphfdl bundled).\n· Listen: AM, synchronous AM (SAM, and SAM-U/SAM-L to cut interference on one side), USB, LSB, NFM and broadcast FM with RDS. Banks for broadcast, airband, marine, PMR446, 2 m/70 cm, NOAA weather, CB, LW/NDB; airport lookup and an NDB beacon identifier.\n· Scanners: AM carriers on HF, FM broadcast stations with their RDS names, and channel activity (marine, PMR446, airband) that stops on a transmission and skips noise.\n· Radio Lab: replay recordings through every decoder, including AIS, RS41 radiosondes and digital voice.\n\nOnly messages that pass each decoder's checks are shown. Keyboard driven; softkeys 4-8 show what you can do, H shows help. Needs a network connection for remote receivers; an RTL-SDR on USB works without one.",
+      "locales": {
+        "en": {
+          "title": "ZeroDX",
+          "summary": "Receive-only digital modes, listening and scanners: KiwiSDR, Airspy, RTL-SDR"
+        },
+        "zh-CN": {
+          "title": "ZeroDX",
+          "summary": "纯接收数字模式解码、收听与扫描：KiwiSDR、Airspy 或 RTL-SDR"
+        }
+      },
+      "i18n": {
+        "en": {
+          "title": "ZeroDX",
+          "summary": "Receive-only digital modes, listening and scanners: KiwiSDR, Airspy, RTL-SDR"
+        },
+        "zh-CN": {
+          "title": "ZeroDX",
+          "summary": "纯接收数字模式解码、收听与扫描：KiwiSDR、Airspy 或 RTL-SDR"
+        }
+      },
+      "categories": [
+        "Radio & Comms"
+      ],
+      "author": {
+        "github": "bizkut",
+        "display_name": "bizkut"
+      },
+      "version": "0.20.19-rev1",
+      "published_at": "2026-12-23T09:51:24+00:00",
+      "updated_at": "2026-12-23T09:51:24+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-3.0-or-later",
+      "source_repo": "https://github.com/bizkut/ZeroDX",
+      "download": {
+        "type": "deb",
+        "package": "zerodx",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerodx_0.20.19-rev1_arm64.deb",
+        "md5": "3759c9b99bfec80c02f34b5ffaac0b68",
+        "sha256": "155972e6064051b0691f33322502bf4c2923b8fbe637aebddfd055f3f5a50061",
+        "size": 12123460
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libusb-1.0-0, libpng16-16t64, libcurl4t64, libsqlite3-0, libjson-c5, libsndfile1, libasound2t64, libfftw3-single3, libglib2.0-0t64, libconfig++11, libxml2, libjansson4, zlib1g",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodx/zerodx.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodx/screenshots/01-home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodx/screenshots/02-ft8.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodx/screenshots/03-modes.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodx/screenshots/04-fm-stations.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodx/screenshots/05-activity.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodx/screenshots/06-country.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodx/zerodx.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodx/screenshots/01-home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodx/screenshots/02-ft8.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodx/screenshots/03-modes.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodx/screenshots/04-fm-stations.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodx/screenshots/05-activity.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodx/screenshots/06-country.png"
       ],
       "install_count": 0
     },
