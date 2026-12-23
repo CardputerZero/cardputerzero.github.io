@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T18:15:39+08:00",
+  "generated_at": "2026-12-23T18:18:32+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -6617,6 +6617,73 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/02-menu.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/03-change-disk.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/04-basic.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "e924e280-f9e5-5cad-b789-d33c46286513",
+      "share_code": "HDMC",
+      "title": "HDMI Cast",
+      "summary": "Mirror the built-in 320x170 LCD fullscreen to an external HDMI display",
+      "description": "Mirrors the M5Stack CardputerZero built-in 320x170 LCD (/dev/fb_lcd) fullscreen to an external HDMI display or projector over Wayland (SDL2 OpenGL ES 2.0) while preserving the normal HDMI desktop environment. Toggle mirroring ON/OFF directly from APPLaunch using the built-in minimal TUI (Z/C or Arrow keys, Enter, Esc) without SSH or an external keyboard. Runs in an isolated transient systemd user service with frame-diff skipping (~1% idle CPU, up to 30 fps) and nearest-neighbor aspect-preserved scaling.",
+      "locales": {
+        "ja": {
+          "title": "HDMI Cast",
+          "summary": "内蔵 320x170 LCD を外部 HDMI ディスプレイへ全画面ミラーリング",
+          "description": "M5Stack CardputerZero の内蔵 LCD（320×170）の表示内容を、通常の Wayland デスクトップ環境を維持したまま外部 HDMI ディスプレイまたはプロジェクターへ全画面ミラーリング出力します。APPLaunch から HDMI Cast を開いて最小構成の TUI（Z/C または矢印キー、Enter、Esc）で ON/OFF を切り替えられ、SSH や外部キーボードは不要です。SDL2 OpenGL ES 2.0 によるハードウェア描画とフレーム差分スキップ（静止時 CPU 約 1%、上限 30 fps）、ニアレストネイバー拡大に対応しています。"
+        }
+      },
+      "i18n": {
+        "ja": {
+          "title": "HDMI Cast",
+          "summary": "内蔵 320x170 LCD を外部 HDMI ディスプレイへ全画面ミラーリング",
+          "description": "M5Stack CardputerZero の内蔵 LCD（320×170）の表示内容を、通常の Wayland デスクトップ環境を維持したまま外部 HDMI ディスプレイまたはプロジェクターへ全画面ミラーリング出力します。APPLaunch から HDMI Cast を開いて最小構成の TUI（Z/C または矢印キー、Enter、Esc）で ON/OFF を切り替えられ、SSH や外部キーボードは不要です。SDL2 OpenGL ES 2.0 によるハードウェア描画とフレーム差分スキップ（静止時 CPU 約 1%、上限 30 fps）、ニアレストネイバー拡大に対応しています。"
+        }
+      },
+      "categories": [
+        "System Tools",
+        "Media"
+      ],
+      "author": {
+        "github": "kanitawa",
+        "display_name": "kanitawa"
+      },
+      "version": "0.1.1",
+      "published_at": "2026-12-23T10:18:32+00:00",
+      "updated_at": "2026-12-23T10:18:32+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/kanitawa/CpZ_HDMI_Cast",
+      "download": {
+        "type": "deb",
+        "package": "cpz-hdmi-cast",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cpz-hdmi-cast_0.1.1_arm64.deb",
+        "md5": "8467b8644a73f267c3f0681af27f7ecc",
+        "sha256": "a040c618af0dae4f3b7e18dc491250e049ee4d4535ce6c598b9518d902ba1e5f",
+        "size": 14820
+      },
+      "depends": "libc6, libsdl2-2.0-0, iproute2, systemd",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": true,
+        "external_display": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-hdmi-cast/cpz_hdmi_cast_256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-hdmi-cast/screenshots/main.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-hdmi-cast/cpz_hdmi_cast_256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-hdmi-cast/screenshots/main.png"
       ],
       "install_count": 0
     },
