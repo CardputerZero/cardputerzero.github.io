@@ -1514,9 +1514,9 @@
     },
     "matrixzero": {
       "published_at": "2026-11-23T11:20:30+00:00",
-      "sha256": "fa7debfb406398a2efa47ff7f9193c1c9c97f2908efd2962be9aae540f848561",
-      "updated_at": "2026-11-23T11:20:30+00:00",
-      "version": "1.0"
+      "sha256": "c93eb0d25784360551e7841da67a0176d1cba29fa2885ed5c61e7f9236a8b151",
+      "updated_at": "2026-12-23T19:26:54+00:00",
+      "version": "1.0.1"
     },
     "meshcore-companion": {
       "published_at": "2026-12-09T10:02:48+00:00",
