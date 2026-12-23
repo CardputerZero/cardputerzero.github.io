@@ -1628,9 +1628,9 @@
     },
     "nova-patrol": {
       "published_at": "2026-12-23T07:45:00+00:00",
-      "sha256": "bf5b777cc886cc210664d1bd8ddd3744e9350847ef504d7757a05b44e0fc7472",
-      "updated_at": "2026-12-23T07:45:00+00:00",
-      "version": "0.1.2-1"
+      "sha256": "f0da1d078136ff66759eaa5ea49aff987aab030e8cb367bb53555380a59635a8",
+      "updated_at": "2026-12-23T09:20:05+00:00",
+      "version": "0.1.3-1"
     },
     "ns-con": {
       "published_at": "2026-11-20T12:16:16+00:00",
