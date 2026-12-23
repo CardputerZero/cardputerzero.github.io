@@ -2118,6 +2118,12 @@
       "updated_at": "2026-12-19T07:35:00+00:00",
       "version": "0.2.2"
     },
+    "stm32-flasher": {
+      "published_at": "2026-12-23T09:15:14+00:00",
+      "sha256": "c64f0f8805ed247ddebd3a85ef67266fe1bad8d816443d56ff2ba62605f60eb9",
+      "updated_at": "2026-12-23T09:15:14+00:00",
+      "version": "0.1.5-rev1"
+    },
     "strawberry-video-player": {
       "published_at": "2026-11-23T07:57:27+00:00",
       "sha256": "384b0f40107a8613fc8d07d9b86c47c7dc7092ae744f67c149d3aa4e9d4d6056",
