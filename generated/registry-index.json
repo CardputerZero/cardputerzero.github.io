@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T17:00:12+08:00",
+  "generated_at": "2026-12-23T17:11:03+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -11954,6 +11954,82 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/godbox/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/godbox/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/godbox/screenshots/screenshot-3.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "003d1289-0365-506f-9bd5-2abf0fc56de2",
+      "share_code": "ACHE",
+      "title": "goHeadache",
+      "summary": "Headache risk from falling air pressure, with hourly weather",
+      "description": "See when falling air pressure may bring a headache.\n\ngoHeadache shows hourly weather, temperature and air pressure from yesterday to the day after tomorrow, with a level for each hour: Normal, Slight, Caution or Warning. The level is how much more the pressure fell in 6 hours than it usually does at that place and time of day.\n\nJapan: type a municipality code (13101) or name. Elsewhere: type a city, such as New York or \"San Jose, Costa Rica\". The last place is remembered on the device.\n\nKeys: arrows, hjkl or WASD to scroll and switch days, p to change the place, q to quit.\n\nThe level is a rough estimate, not medical advice, and its thresholds are not a medical standard. The place you type is sent to GSI (Japan) or Open-Meteo to look it up, and its coordinates to Open-Meteo for the weather. There is no account or tracking.\n\nWeather data by Open-Meteo.com (CC BY 4.0). Place names from GSI and GeoNames.",
+      "locales": {
+        "zh-CN": {
+          "title": "goHeadache",
+          "summary": "根据气压下降估算头痛风险，附每小时天气"
+        },
+        "ja": {
+          "title": "goHeadache",
+          "summary": "気圧の低下から頭痛リスクの目安を表示、1時間ごとの天気つき"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "goHeadache",
+          "summary": "根据气压下降估算头痛风险，附每小时天气"
+        },
+        "ja": {
+          "title": "goHeadache",
+          "summary": "気圧の低下から頭痛リスクの目安を表示、1時間ごとの天気つき"
+        }
+      },
+      "categories": [
+        "Lifestyle"
+      ],
+      "author": {
+        "github": "arsk-dev",
+        "display_name": "arsk-dev"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-23T09:11:03+00:00",
+      "updated_at": "2026-12-23T09:11:03+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/arsk-dev/goHeadache",
+      "download": {
+        "type": "deb",
+        "package": "goheadache",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/goheadache_1.0.0_arm64.deb",
+        "md5": "103b8fe66d37eb2f7d7d658befa11e13",
+        "sha256": "5bde112962aed3f000641a5a142ecdfb13387eebd3bad10a202e28c251bf88cf",
+        "size": 2296584
+      },
+      "depends": "ca-certificates",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/goheadache/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/goheadache/screenshots/today.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/goheadache/screenshots/levels.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/goheadache/screenshots/place.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/goheadache/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/goheadache/screenshots/today.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/goheadache/screenshots/levels.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/goheadache/screenshots/place.png"
       ],
       "install_count": 0
     },

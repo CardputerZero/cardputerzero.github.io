@@ -1098,6 +1098,12 @@
       "updated_at": "2026-12-07T15:31:20+00:00",
       "version": "0.3.3"
     },
+    "goheadache": {
+      "published_at": "2026-12-23T09:11:03+00:00",
+      "sha256": "5bde112962aed3f000641a5a142ecdfb13387eebd3bad10a202e28c251bf88cf",
+      "updated_at": "2026-12-23T09:11:03+00:00",
+      "version": "1.0.0"
+    },
     "gomokuzero": {
       "published_at": "2026-09-16T10:22:27+00:00",
       "sha256": "3372d680185a1a30c5567eabd9d4adba04bdbcea11b4366a6d0003a5066502c3",
