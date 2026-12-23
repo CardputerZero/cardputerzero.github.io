@@ -16,7 +16,7 @@
   },
   "install_stats": {
     "schema_version": 1,
-    "as_of": "2026-12-23T06:07:54Z",
+    "as_of": "2026-12-23T19:03:21Z",
     "scope": "since_rollout"
   },
   "apps": [
@@ -198,7 +198,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/2048/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/2048/screenshots/screenshot-2.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "d9317349-089a-50b7-a21a-35f76e35c300",
@@ -2672,7 +2672,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bunny-hop/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bunny-hop/screenshots/screenshot-3.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "bfec2a03-f09f-5e8d-ae90-9d6f27794bed",
@@ -7369,7 +7369,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzcat/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpzcat/screenshots/screenshot-5.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "d9ce4716-09f9-5e0b-8f02-1496202226ae",
