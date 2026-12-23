@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T15:05:53+08:00",
+  "generated_at": "2026-12-23T15:45:00+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -16970,6 +16970,84 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nook-cardputerzero/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nook-cardputerzero/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nook-cardputerzero/screenshots/screenshot-4.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "0c55b9bd-978f-578f-8f05-ef502c9ee37f",
+      "share_code": "NPTL",
+      "title": "Nova Patrol",
+      "summary": "Plan a route, then fight raiders in 3D by typing commands. No reflexes needed.",
+      "description": "Clear a 6x6 galaxy of raiders before the deadline (30 days on Normal). Pick a sector on the map, spend energy to warp, and fight turn by turn in a 3D view by typing commands: PHA (phasers), TOR (torpedoes), SHD (shields), EVA (evade), DC (damage control), RET (retreat). Number keys 4-8 are shortcuts. Starbases have limited supplies and can be besieged, so choose where to fight. Random events, ambushes, and a warbird flagship that warns before a heavy attack keep every run different. Available in English and Japanese. Includes three difficulty levels with ranks, medals and saved best scores, a tutorial and an autoplay demo.",
+      "locales": {
+        "ja": {
+          "summary": "銀河を進路計画で巡り、3Dの戦闘はコマンドを打って戦う。素早い操作は不要。"
+        },
+        "zh-CN": {
+          "summary": "在银河中规划航线,用输入指令的方式进行3D战斗。无需快速操作。"
+        }
+      },
+      "i18n": {
+        "ja": {
+          "summary": "銀河を進路計画で巡り、3Dの戦闘はコマンドを打って戦う。素早い操作は不要。"
+        },
+        "zh-CN": {
+          "summary": "在银河中规划航线,用输入指令的方式进行3D战斗。无需快速操作。"
+        }
+      },
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "github": "lafine1211",
+        "display_name": "lafine1211"
+      },
+      "version": "0.1.2-1",
+      "published_at": "2026-12-23T07:45:00+00:00",
+      "updated_at": "2026-12-23T07:45:00+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/lafine1211/nova-patrol",
+      "download": {
+        "type": "deb",
+        "package": "nova-patrol",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/nova-patrol_0.1.2-1_arm64.deb",
+        "md5": "865beced1ff5f549f61666ba8426f392",
+        "sha256": "bf5b777cc886cc210664d1bd8ddd3744e9350847ef504d7757a05b44e0fc7472",
+        "size": 2315916
+      },
+      "depends": "libc6, pipewire-bin | alsa-utils, fonts-noto-cjk",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nova-patrol/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nova-patrol/screenshots/title.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nova-patrol/screenshots/brief.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nova-patrol/screenshots/map.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nova-patrol/screenshots/battle1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nova-patrol/screenshots/battle2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nova-patrol/screenshots/result.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nova-patrol/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nova-patrol/screenshots/title.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nova-patrol/screenshots/brief.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nova-patrol/screenshots/map.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nova-patrol/screenshots/battle1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nova-patrol/screenshots/battle2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nova-patrol/screenshots/result.png"
       ],
       "install_count": 0
     },

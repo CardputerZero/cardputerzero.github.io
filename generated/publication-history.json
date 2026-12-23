@@ -1614,6 +1614,12 @@
       "updated_at": "2026-11-23T11:08:44+00:00",
       "version": "0.1.10"
     },
+    "nova-patrol": {
+      "published_at": "2026-12-23T07:45:00+00:00",
+      "sha256": "bf5b777cc886cc210664d1bd8ddd3744e9350847ef504d7757a05b44e0fc7472",
+      "updated_at": "2026-12-23T07:45:00+00:00",
+      "version": "0.1.2-1"
+    },
     "ns-con": {
       "published_at": "2026-11-20T12:16:16+00:00",
       "sha256": "60c425f7a6921ebf8a6b76af263888d9d0c1e48877167ceeec95e3ee5b4d9d4b",
