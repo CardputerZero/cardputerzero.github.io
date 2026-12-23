@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T18:00:43+08:00",
+  "generated_at": "2026-12-23T18:15:39+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -29583,6 +29583,89 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshare/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshare/screenshots/screenshot-1.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "5074ef02-b878-5702-a561-85350b8f91c1",
+      "share_code": "ZSHK",
+      "title": "ZeroShark",
+      "summary": "Capture and inspect network packets live; save .pcap files to SD or USB.",
+      "description": "ZeroShark turns the Cardputer Zero into a pocket network analyzer, in the style of Wireshark.\n\nPlug a network cable into the Ethernet port (or a USB Ethernet adapter), pick the interface and start capturing. Packets appear live in a colour-coded packet list that uses Wireshark's default colouring rules: TCP, UDP, HTTP, ARP, ICMP, TCP resets and errors are easy to tell apart. Open a packet to see its protocol layers as a foldable tree, with the bytes of the selected field highlighted in a hex and ASCII view.\n\nDecoded protocols: Ethernet, 802.1Q VLAN, ARP, IPv4, IPv6, ICMP, ICMPv6, IGMP, TCP (flags, options), UDP, DNS, mDNS, LLMNR, DHCP, DHCPv6, NTP, HTTP, SSDP, TLS (with the server name of a Client Hello), QUIC, SSH, NetBIOS, SNMP, Syslog, LLDP, STP, EAPOL, GRE, Linux cooked captures and 802.11 radiotap.\n\nCapture filters and display filters use the pcap (BPF) language, with shortcuts such as dns, http, tls, dhcp, ip.addr==10.0.0.2 and tcp.port==443. Press A to follow one conversation.\n\nCaptures are saved while you capture as standard .pcap files, on the SD card (~/Captures) or on a USB stick, SSD or card reader (in its ZeroShark folder), ready to open in Wireshark on a computer. Long captures can be split every 10 MB to 1 GB, and a capture can stop by itself after a time or a number of packets. Unmounted drives are mounted from the app and can be ejected safely. Saved captures can be opened again on the device.\n\nStatistics show a capture summary, the protocol hierarchy, endpoints, conversations and a packets-per-second graph.\n\nNo cable at hand? Pick the demo interface to see sample traffic.\n\nThe installer allows the app to capture without root (cap_net_raw and cap_net_admin on its own binary). Capture only on networks you are allowed to monitor.\n\nZeroShark is an unofficial app, not affiliated with or endorsed by the Wireshark Foundation. Wireshark is a registered trademark of the Wireshark Foundation.",
+      "locales": {
+        "zh-CN": {
+          "title": "ZeroShark",
+          "summary": "实时抓取并分析网络数据包，将 .pcap 保存到 SD 卡或 U 盘"
+        },
+        "ar": {
+          "title": "ZeroShark",
+          "summary": "التقط حزم الشبكة وحلّلها مباشرة، واحفظ ملفات pcap على بطاقة SD أو قرص USB"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "ZeroShark",
+          "summary": "实时抓取并分析网络数据包，将 .pcap 保存到 SD 卡或 U 盘"
+        },
+        "ar": {
+          "title": "ZeroShark",
+          "summary": "التقط حزم الشبكة وحلّلها مباشرة، واحفظ ملفات pcap على بطاقة SD أو قرص USB"
+        }
+      },
+      "categories": [
+        "System Tools",
+        "Security"
+      ],
+      "author": {
+        "github": "Moo93egy",
+        "display_name": "Osama"
+      },
+      "version": "0.1.0",
+      "published_at": "2026-12-23T10:15:39+00:00",
+      "updated_at": "2026-12-23T10:15:39+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+      "download": {
+        "type": "deb",
+        "package": "zeroshark",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroshark_0.1.0_arm64.deb",
+        "md5": "aa9c7becefbd870acb57bf7225a939ba",
+        "sha256": "53924163f158491ed4a9de9a14eaa8af8e081aace1bb2ad1e007c7314bd1d887",
+        "size": 1883636
+      },
+      "depends": "libc6 (>= 2.38), libstdc++6 (>= 13), libgcc-s1, libfreetype6, libpcap0.8t64 | libpcap0.8, libcap2-bin",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/zeroshark-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/02-packets.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/03-details.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/07-filtered.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/08-protocols.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/01-start.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/09-conversations.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/zeroshark-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/02-packets.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/03-details.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/07-filtered.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/08-protocols.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/01-start.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/09-conversations.png"
       ],
       "install_count": 0
     },

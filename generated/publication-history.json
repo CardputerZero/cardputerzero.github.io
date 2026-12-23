@@ -2796,6 +2796,12 @@
       "updated_at": "2026-12-16T07:51:14+00:00",
       "version": "0.1.0-rev1"
     },
+    "zeroshark": {
+      "published_at": "2026-12-23T10:15:39+00:00",
+      "sha256": "53924163f158491ed4a9de9a14eaa8af8e081aace1bb2ad1e007c7314bd1d887",
+      "updated_at": "2026-12-23T10:15:39+00:00",
+      "version": "0.1.0"
+    },
     "zerosky": {
       "published_at": "2026-11-02T10:11:44+00:00",
       "sha256": "f129ab159f3a21081456f07f5a212f82ff0b45e1999b3a99be4be8017ac1a8f5",
