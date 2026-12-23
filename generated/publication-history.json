@@ -1422,6 +1422,12 @@
       "updated_at": "2026-12-23T02:01:49+00:00",
       "version": "0.4.0~beta1"
     },
+    "m8c-cardputerzero": {
+      "published_at": "2026-12-23T09:00:12+00:00",
+      "sha256": "5c9f4e98801a9b8c83f2760851da1a4e6ba90d05e3ffb9910d21c447dd028aea",
+      "updated_at": "2026-12-23T09:00:12+00:00",
+      "version": "0.3.28"
+    },
     "magiclights": {
       "published_at": "2026-12-17T11:17:48+00:00",
       "sha256": "909f009730cb01e253d97a180215e3686b23adfad5c6a35fbac9724ab0134c16",

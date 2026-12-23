@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T16:46:45+08:00",
+  "generated_at": "2026-12-23T17:00:12+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -15292,6 +15292,79 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/m-pocket/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/m-pocket/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/m-pocket/screenshots/screenshot-3.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "f1b4ce3a-2075-543d-b1b3-7dac98774031",
+      "share_code": "M8CZ",
+      "title": "M8CZ",
+      "summary": "M8C for CardputerZero - M8 Headless tracker display and controller",
+      "description": "M8CZ runs the Dirtywave M8 Headless client on CardputerZero with TermZero. A Teensy 4.1 running M8 Headless firmware and the TermZero base display plus Teensy Expansion modules are required. M8CZ mirrors the tracker on the external 320x240 ILI9341 display while the built-in 320x170 screen shows connection status, key mapping, display and audio controls, link diagnostics, and system settings. It automatically waits for and reconnects the Teensy, routes M8 audio through the ES8389, and restores the previous external-display owner on exit. M8CZ is not affiliated with or endorsed by Dirtywave.",
+      "locales": {
+        "zh-CN": {
+          "title": "M8CZ",
+          "summary": "面向 CardputerZero 的 M8 Headless 追踪器显示与控制客户端",
+          "description": "M8CZ 是运行在 TermZero 上的 CardputerZero 版 Dirtywave M8 Headless 客户端. 需要 Teensy 4.1 (已刷入 M8 Headless 固件), TermZero 基础显示模块和 Teensy Expansion 扩展模块.\n\nM8CZ 通过 320x240 的 ILI9341 外接屏幕镜像 M8 界面, 内置 320x170 屏幕用于显示连接状态, 键位映射, 显示和音频控制, 连接诊断及系统设置. 程序支持自动等待和重连 Teensy, 将 M8 音频路由至 ES8389, 并在退出时恢复此前占用外接屏幕的应用.\n\nM8CZ 与 Dirtywave 没有关联, 也未获得 Dirtywave 的认可."
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "M8CZ",
+          "summary": "面向 CardputerZero 的 M8 Headless 追踪器显示与控制客户端",
+          "description": "M8CZ 是运行在 TermZero 上的 CardputerZero 版 Dirtywave M8 Headless 客户端. 需要 Teensy 4.1 (已刷入 M8 Headless 固件), TermZero 基础显示模块和 Teensy Expansion 扩展模块.\n\nM8CZ 通过 320x240 的 ILI9341 外接屏幕镜像 M8 界面, 内置 320x170 屏幕用于显示连接状态, 键位映射, 显示和音频控制, 连接诊断及系统设置. 程序支持自动等待和重连 Teensy, 将 M8 音频路由至 ES8389, 并在退出时恢复此前占用外接屏幕的应用.\n\nM8CZ 与 Dirtywave 没有关联, 也未获得 Dirtywave 的认可."
+        }
+      },
+      "categories": [
+        "Media",
+        "Hardware & IoT"
+      ],
+      "author": {
+        "github": "Prokuon",
+        "display_name": "Prokuon"
+      },
+      "version": "0.3.28",
+      "published_at": "2026-12-23T09:00:12+00:00",
+      "updated_at": "2026-12-23T09:00:12+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Prokuon/m8c-cardputerzero",
+      "download": {
+        "type": "deb",
+        "package": "m8c-cardputerzero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/m8c-cardputerzero_0.3.28_arm64.deb",
+        "md5": "c466e1fc2f401ea4b02483c329c84832",
+        "sha256": "5c9f4e98801a9b8c83f2760851da1a4e6ba90d05e3ffb9910d21c447dd028aea",
+        "size": 63142
+      },
+      "depends": "",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/m8c-cardputerzero/m8cz.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/m8c-cardputerzero/screenshots/01-main-hud.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/m8c-cardputerzero/screenshots/02-keymap-settings.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/m8c-cardputerzero/screenshots/03-display-settings.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/m8c-cardputerzero/screenshots/04-audio-settings.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/m8c-cardputerzero/m8cz.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/m8c-cardputerzero/screenshots/01-main-hud.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/m8c-cardputerzero/screenshots/02-keymap-settings.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/m8c-cardputerzero/screenshots/03-display-settings.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/m8c-cardputerzero/screenshots/04-audio-settings.png"
       ],
       "install_count": 0
     },
