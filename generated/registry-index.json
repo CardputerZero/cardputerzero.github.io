@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T20:22:53+08:00",
+  "generated_at": "2026-12-23T20:26:27+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -3450,6 +3450,88 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/screenshots/7_history.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/screenshots/8l_settings_caller_name.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardphone/screenshots/8g_account_typing.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "4b91cf4e-c1ba-5bf5-930c-37ec5f6988bb",
+      "share_code": "PING",
+      "title": "CardPing",
+      "summary": "Ping pong over Wi-Fi against a Zero, Cardputer or ADV, or solo.",
+      "description": "CardPing is a ping pong game for two players on the same Wi-Fi network, each with their own device. One hosts, the other joins, and the devices find each other by themselves: no addresses to type.\n\nPlay Cardputer Zero against Cardputer Zero, or against a Cardputer or Cardputer ADV that runs CardPing_Multi. Both games speak the same protocol.\n\nNobody around? Play solo against the computer on three levels: easy, normal or hard. Solo needs no network.\n\nA glowing ball with a trail, sparks on every hit and a table in your colours, at 60 frames per second.\n\nFirst to 7 points wins. The ball gets faster with every hit, and where it meets your paddle changes its angle.\n\nControls: F or the up arrow moves up, X or the down arrow moves down. Space serves and starts a rematch, Esc pauses (host), Q leaves.\n\nFor two players, both devices must be on the same network, and guest networks that isolate their clients do not work.",
+      "locales": {
+        "zh-CN": {
+          "title": "CardPing",
+          "summary": "Wi-Fi 双人乒乓球，可与 Zero、Cardputer 或 ADV 对战，也可单人对战电脑"
+        },
+        "ar": {
+          "title": "CardPing",
+          "summary": "كرة طاولة عبر Wi-Fi ضد Zero أو Cardputer أو ADV، أو فرديًا ضد الكمبيوتر"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "CardPing",
+          "summary": "Wi-Fi 双人乒乓球，可与 Zero、Cardputer 或 ADV 对战，也可单人对战电脑"
+        },
+        "ar": {
+          "title": "CardPing",
+          "summary": "كرة طاولة عبر Wi-Fi ضد Zero أو Cardputer أو ADV، أو فرديًا ضد الكمبيوتر"
+        }
+      },
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "github": "Moo93egy",
+        "display_name": "Osama"
+      },
+      "version": "0.3.0",
+      "published_at": "2026-12-23T12:26:27+00:00",
+      "updated_at": "2026-12-23T12:26:27+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+      "download": {
+        "type": "deb",
+        "package": "cardping",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardping_0.3.0_arm64.deb",
+        "md5": "8985f01b4eb18d318b9bf800e9f237d0",
+        "sha256": "a6aa83c0a86d08068b7487b29255238b7c34c38caea618c793d7a502ca9ff026",
+        "size": 458420
+      },
+      "depends": "libc6 (>= 2.38)",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/cardping-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/01-play.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/02-menu.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/03-goal.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/06-solo.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/04-lobby.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/05-result.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/cardping-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/01-play.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/02-menu.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/03-goal.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/06-solo.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/04-lobby.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/05-result.png"
       ],
       "install_count": 0
     },
