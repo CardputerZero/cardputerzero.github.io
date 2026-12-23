@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T20:19:12+08:00",
+  "generated_at": "2026-12-23T20:22:53+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1601,6 +1601,79 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/avalanche-forecast/screenshots/avalanche-forecast-details.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/avalanche-forecast/screenshots/avalanche-forecast-dark.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/avalanche-forecast/screenshots/avalanche-forecast-location.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "ff1cf772-eb9d-5d28-979e-22d9a35568d6",
+      "share_code": "BBLU",
+      "title": "BabyBlue",
+      "summary": "Lightweight 45x10 Bluetooth TUI for BLE keyboards, devices, and HCI recovery.",
+      "description": "BabyBlue is a lightweight 45x10 terminal UI for M5Stack CardputerZero (APPLaunch) designed to scan, pair, connect, manage, and recover Bluetooth devices directly from the built-in LCD and keyboard.\n\nKey features:\n- Automatic BLE keyboard pairing fallback: tries Standard Pair (SC:ON) first via bluetoothctl --agent NoInputNoOutput (Just Works). If the kernel rejects SMP 0x0e, automatically falls back to temporary SC:OFF pairing, restores SC:ON unconditionally in a finally block, and resyncs bluetooth.service. Handles variable-MAC BLE devices.\n- Device management & multi-adapter support: Connect, Disconnect, Trust, and Remove paired devices. Automatically detects external USB Bluetooth dongles (e.g., hci1) alongside built-in UART (hci0) and offers [Switch Adapter].\n- Low-level diagnostics & controller reset: detects SMP 0x0e / HCI timeout errors from dmesg and hciconfig, and provides a confirmed [! Reset BT (hciX)] action that reloads the matching driver (hci_uart or btusb) and restarts bluetooth.service.\n- Zero external Python dependencies (Python 3 standard library + BlueZ CLI only; no background daemon).\n\nPrivilege note: Passwordless sudo is used strictly for temporary btmgmt SC toggling during fallback pairing and user-confirmed HCI driver reset. When sudo -n is unavailable, BabyBlue safely aborts privileged actions with an on-screen notice.",
+      "locales": {
+        "ja": {
+          "title": "BabyBlue",
+          "summary": "BLEキーボード自動フォールバック・複数アダプタ・復帰対応の軽量Bluetooth管理TUI。",
+          "description": "M5Stack CardputerZero（APPLaunch 45桁×10行）の内蔵液晶とキーボードで、BLEキーボードや汎用Bluetooth機器の検索・登録・接続・管理・コントローラ復帰を行う軽量TUIアプリケーションです。\n\n主な機能：\n- BLEキーボード対応の自動フォールバック登録：既定のStandard Pair（SC:ON）を先に試行し、カーネルのSMP 0x0e拒否等で失敗した場合は一時的にSC:OFFで再試行後、必ずSC:ONへ復帰してbluetooth.serviceを再同期します（可変MAC個体にも対応）。\n- 登録済み機器の管理と複数コントローラ対応：Connect / Disconnect / Set Trusted / Remove Deviceを提供。外付けUSB Bluetoothドングル（hci1等）を検出した場合は[Switch Adapter]を表示して内蔵UART（hci0）と切り替え可能です。\n- 低層エラー検知とコントローラリセット：dmesg・hciconfigから異常を検知し、確認付きの[! Reset BT (hciX)]でバス種別に応じたドライバ（hci_uart / btusb）再ロードとbluetooth.service再起動を行います。\n- Python 3標準ライブラリとBlueZ CLIのみで動作し、外部pipパッケージや常駐デーモンを持ちません。"
+        }
+      },
+      "i18n": {
+        "ja": {
+          "title": "BabyBlue",
+          "summary": "BLEキーボード自動フォールバック・複数アダプタ・復帰対応の軽量Bluetooth管理TUI。",
+          "description": "M5Stack CardputerZero（APPLaunch 45桁×10行）の内蔵液晶とキーボードで、BLEキーボードや汎用Bluetooth機器の検索・登録・接続・管理・コントローラ復帰を行う軽量TUIアプリケーションです。\n\n主な機能：\n- BLEキーボード対応の自動フォールバック登録：既定のStandard Pair（SC:ON）を先に試行し、カーネルのSMP 0x0e拒否等で失敗した場合は一時的にSC:OFFで再試行後、必ずSC:ONへ復帰してbluetooth.serviceを再同期します（可変MAC個体にも対応）。\n- 登録済み機器の管理と複数コントローラ対応：Connect / Disconnect / Set Trusted / Remove Deviceを提供。外付けUSB Bluetoothドングル（hci1等）を検出した場合は[Switch Adapter]を表示して内蔵UART（hci0）と切り替え可能です。\n- 低層エラー検知とコントローラリセット：dmesg・hciconfigから異常を検知し、確認付きの[! Reset BT (hciX)]でバス種別に応じたドライバ（hci_uart / btusb）再ロードとbluetooth.service再起動を行います。\n- Python 3標準ライブラリとBlueZ CLIのみで動作し、外部pipパッケージや常駐デーモンを持ちません。"
+        }
+      },
+      "categories": [
+        "System Tools",
+        "Radio & Comms"
+      ],
+      "author": {
+        "github": "kanitawa",
+        "display_name": "kanitawa"
+      },
+      "version": "0.1.1",
+      "published_at": "2026-12-23T12:22:53+00:00",
+      "updated_at": "2026-12-23T12:22:53+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/kanitawa/BabyBlue",
+      "download": {
+        "type": "deb",
+        "package": "babyblue",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/babyblue_0.1.1_all.deb",
+        "md5": "7955e61ee35d23ce01eed12f3c67d9f0",
+        "sha256": "976c78dd236fb56872103243843f43470e2067c6244f9f9e624b8ce0b24a6233",
+        "size": 35488
+      },
+      "depends": "python3, bluez",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/babyblue/babyblue_256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/babyblue/screenshots/01_main.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/babyblue/screenshots/02_scan.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/babyblue/screenshots/03_action.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/babyblue/screenshots/04_multi_adapter.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/babyblue/babyblue_256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/babyblue/screenshots/01_main.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/babyblue/screenshots/02_scan.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/babyblue/screenshots/03_action.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/babyblue/screenshots/04_multi_adapter.png"
       ],
       "install_count": 0
     },
