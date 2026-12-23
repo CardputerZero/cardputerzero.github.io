@@ -2126,9 +2126,9 @@
     },
     "sol-ascent": {
       "published_at": "2026-12-23T11:51:01+00:00",
-      "sha256": "4ea81c6dee1123258ba2d99615831fbf287e2dba86a46cb99b56d3a4dd33654b",
-      "updated_at": "2026-12-23T11:51:01+00:00",
-      "version": "1.0.1-1"
+      "sha256": "eba41852908fdff3f6544699fe5d278ad83f5032ecace9eb7bbeaf551f1ee088",
+      "updated_at": "2026-12-23T20:58:33+00:00",
+      "version": "1.0.2-1"
     },
     "sondechase": {
       "published_at": "2026-11-19T12:04:28+00:00",
