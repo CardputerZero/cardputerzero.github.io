@@ -1412,9 +1412,9 @@
     },
     "m-pocket": {
       "published_at": "2026-11-19T11:54:48+00:00",
-      "sha256": "fa2cfd0cbba6fb97378685d59f8e1e1aa1dfc41e9a00ec7e598c48c5f7fb39b5",
-      "updated_at": "2026-11-28T15:31:47+00:00",
-      "version": "0.3.0~beta1"
+      "sha256": "25f83e2723b51902ce2f11105921f145617dfb03f22677705a7ecdf14bda7204",
+      "updated_at": "2026-12-23T02:01:49+00:00",
+      "version": "0.4.0~beta1"
     },
     "magiclights": {
       "published_at": "2026-12-17T11:17:48+00:00",
