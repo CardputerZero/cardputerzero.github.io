@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T20:26:27+08:00",
+  "generated_at": "2026-12-23T20:33:59+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1977,6 +1977,88 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bench-zero/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bench-zero/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bench-zero/screenshots/screenshot-5.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "352da980-3900-5077-b229-2fdc0bd3a489",
+      "share_code": "BYND",
+      "title": "Beyond Earth",
+      "summary": "Lead a living pixel-art civilization from its first towns to Mars.",
+      "description": "Beyond Earth is a civilization game about a living world you can zoom into, down to one person.\n\nThe pixel-art map shows four nations with their borders, roads, boats and cities. Day turns to night across the map, and the cities light up. Open a city to watch the town: weather, seasons, traffic, and people who walk between home and work. Meet them one by one, help them, follow their families, send them to the academy or to space, or make them governor.\n\nCities run themselves. You choose what each one works on, build what you want sooner, pick the science to aim for, pass laws, race your rivals to eight great works, answer the events that need a ruler, deal with three rivals (gifts, trade pacts, war and peace) and take one goal at a time: discover Rocketry, launch a satellite, build a Moon base, land a crew on Mars, and found a Mars base that lives on its own.\n\nFour eras play and look differently: Space Age, Age of Dragons, Age of Sail and After the Fall, each with its own words, raids and four-chapter story. Choose the map (continents, islands, one land, ice age) and the kind of rivals. 28 achievements.\n\nMade for the keyboard: arrows (or F X Z C) move, Enter opens, Esc goes back, Space pauses, 1 2 3 set the speed, R opens your realm, H shows help. The game saves itself every minute and when you leave.\n\nNo network, no accounts. In English.",
+      "locales": {
+        "zh-CN": {
+          "title": "Beyond Earth",
+          "summary": "带领一个鲜活的像素文明，从最初的城镇走向火星"
+        },
+        "ar": {
+          "title": "Beyond Earth",
+          "summary": "قُد حضارة حيّة برسوم البكسل من مدنها الأولى إلى المريخ"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Beyond Earth",
+          "summary": "带领一个鲜活的像素文明，从最初的城镇走向火星"
+        },
+        "ar": {
+          "title": "Beyond Earth",
+          "summary": "قُد حضارة حيّة برسوم البكسل من مدنها الأولى إلى المريخ"
+        }
+      },
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "github": "Moo93egy",
+        "display_name": "Osama"
+      },
+      "version": "0.6.0",
+      "published_at": "2026-12-23T12:33:59+00:00",
+      "updated_at": "2026-12-23T12:33:59+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+      "download": {
+        "type": "deb",
+        "package": "beyond-earth",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/beyond-earth_0.6.0_arm64.deb",
+        "md5": "01f0b354895d38f72dadaffe55d04665",
+        "sha256": "cf63f0c16cd7a7057ccd05674749cc1c6aaf51ef9b53766adc861758e1c13e42",
+        "size": 786794
+      },
+      "depends": "libc6 (>= 2.38), libstdc++6 (>= 13), libgcc-s1",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/beyond-earth-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/04-map.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/05-town.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/08-person-menu.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/18-mars.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/22-dragons.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/31-works.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/beyond-earth-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/04-map.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/05-town.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/08-person-menu.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/18-mars.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/22-dragons.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/31-works.png"
       ],
       "install_count": 0
     },
@@ -20447,9 +20529,9 @@
         "github": "MrGJones",
         "display_name": "Glenn Jones"
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "published_at": "2026-12-23T08:46:45+00:00",
-      "updated_at": "2026-12-23T08:46:45+00:00",
+      "updated_at": "2026-12-23T12:33:59+00:00",
       "review": {
         "status": "approved"
       },
@@ -20458,10 +20540,10 @@
       "download": {
         "type": "deb",
         "package": "pub-quiz",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pub-quiz_1.0.0_arm64.deb",
-        "md5": "8b55cacaf6e16879d7e3f315b3b146bc",
-        "sha256": "2c0654d1d2b21bdee6ae207d73a49981c4c61b6b9262707976a72af3d97d898c",
-        "size": 4251330
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pub-quiz_1.0.1_arm64.deb",
+        "md5": "7dfdcd3d0e281518ff8b91c32166a31c",
+        "sha256": "fc198982647170d014e3f46f2e29fccacbab5c0c87c09f2a668007d5186a9985",
+        "size": 4251500
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g",
       "permissions": {

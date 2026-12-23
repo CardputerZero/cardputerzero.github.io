@@ -180,6 +180,12 @@
       "updated_at": "2026-12-21T11:27:04+00:00",
       "version": "0.5.0"
     },
+    "beyond-earth": {
+      "published_at": "2026-12-23T12:33:59+00:00",
+      "sha256": "cf63f0c16cd7a7057ccd05674749cc1c6aaf51ef9b53766adc861758e1c13e42",
+      "updated_at": "2026-12-23T12:33:59+00:00",
+      "version": "0.6.0"
+    },
     "bitaxezero": {
       "published_at": "2026-11-26T07:58:39+00:00",
       "sha256": "d3ea0c486a21131cfbade52d52763aac7c9f6f2cf9fe9c7d7d4b5453da606f1a",
@@ -1922,9 +1928,9 @@
     },
     "pub-quiz": {
       "published_at": "2026-12-23T08:46:45+00:00",
-      "sha256": "2c0654d1d2b21bdee6ae207d73a49981c4c61b6b9262707976a72af3d97d898c",
-      "updated_at": "2026-12-23T08:46:45+00:00",
-      "version": "1.0.0"
+      "sha256": "fc198982647170d014e3f46f2e29fccacbab5c0c87c09f2a668007d5186a9985",
+      "updated_at": "2026-12-23T12:33:59+00:00",
+      "version": "1.0.1"
     },
     "pulse-clash": {
       "published_at": "2026-12-16T07:58:14+00:00",
