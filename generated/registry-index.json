@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T19:54:43+08:00",
+  "generated_at": "2026-12-23T20:11:55+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -3435,6 +3435,71 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-clock/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-clock/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-clock/screenshots/screenshot-2.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "46ffddfa-4624-5808-85fb-d8e1aebfe8db",
+      "share_code": "CKBD",
+      "title": "Pocket Keyboard",
+      "summary": "USB & Bluetooth keyboard with voice input and Hold-TAB lock",
+      "description": "Turn M5Stack CardputerZero into a plug-and-play USB HID + Bluetooth LE (HOGP) keyboard and voice input terminal for car head units, smart TVs, game consoles, headless Linux servers, Mac, iPad, iPhone, Windows, and Android — with zero client-side companion software required.\\n\\nHighlights:\\n- Dual-mode USB HID (Boot Keyboard + Consumer Media Keys) & BLE HOGP (multi-device bonding, fast auto-reconnect, FN+J cycling)\\n- Pure-HID Voice Input (single-tap CTRL Mod-Tap, configurable): onboard mic -> cloud ASR -> offline 20,992-char Chinese-to-Pinyin + auto-Space commit. Built-in QR Web Setup (FN+H -> Voice Setup) lets you configure a free SiliconFlow (FunAudioLLM/SenseVoiceSmall), Groq, or OpenAI-compatible API key right from your phone without SSH.\\n- Complete 3-layer CardputerZero mapping (Normal / 32 SYM symbols / FN F-keys, arrows & media), automatic Apple/PC Alt-key mapping, and Hold-TAB 3s screen lock keeping USB/BLE alive.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools",
+        "Hardware & IoT"
+      ],
+      "author": {
+        "display_name": "Charlex",
+        "github": "CharlexH"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-23T12:11:55+00:00",
+      "updated_at": "2026-12-23T12:11:55+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "Apache-2.0",
+      "source_repo": "https://github.com/CharlexH/cardputer-kbd",
+      "download": {
+        "type": "deb",
+        "package": "cardputer-kbd",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardputer-kbd_1.0.0_arm64.deb",
+        "md5": "69130bf37f06b21e7ee22c6bb61e15ec",
+        "sha256": "89a3390376be3c2ffd009c6ab78ffdeaa44e2fb72dbea379d6b4bb266eadafd2",
+        "size": 100892
+      },
+      "depends": "python3, python3-pil, python3-numpy, python3-dbus, python3-gi, pipewire-bin, bluez",
+      "permissions": {
+        "additional_hardware": true,
+        "background_service": true,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": true,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-kbd/cardputer-kbd_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-kbd/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-kbd/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-kbd/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-kbd/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-kbd/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-kbd/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-kbd/cardputer-kbd_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-kbd/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-kbd/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-kbd/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-kbd/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-kbd/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-kbd/screenshots/screenshot-5.png"
       ],
       "install_count": 0
     },
