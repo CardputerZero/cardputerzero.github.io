@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T20:33:59+08:00",
+  "generated_at": "2026-12-23T22:25:47+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -3540,7 +3540,7 @@
       "share_code": "PING",
       "title": "CardPing",
       "summary": "Ping pong over Wi-Fi against a Zero, Cardputer or ADV, or solo.",
-      "description": "CardPing is a ping pong game for two players on the same Wi-Fi network, each with their own device. One hosts, the other joins, and the devices find each other by themselves: no addresses to type.\n\nPlay Cardputer Zero against Cardputer Zero, or against a Cardputer or Cardputer ADV that runs CardPing_Multi. Both games speak the same protocol.\n\nNobody around? Play solo against the computer on three levels: easy, normal or hard. Solo needs no network.\n\nA glowing ball with a trail, sparks on every hit and a table in your colours, at 60 frames per second.\n\nFirst to 7 points wins. The ball gets faster with every hit, and where it meets your paddle changes its angle.\n\nControls: F or the up arrow moves up, X or the down arrow moves down. Space serves and starts a rematch, Esc pauses (host), Q leaves.\n\nFor two players, both devices must be on the same network, and guest networks that isolate their clients do not work.",
+      "description": "CardPing is a ping pong game for two players on the same Wi-Fi network, each with their own device. One hosts, the other joins, and the devices find each other by themselves: no addresses to type.\n\nPlay Cardputer Zero against Cardputer Zero, or against a Cardputer or Cardputer ADV that runs CardPing_Multi. Both games speak the same protocol.\n\nNobody around? Play solo against the computer on three levels: easy, normal or hard. Solo needs no network.\n\nSet the ball speed from 50% to 200% in the settings. With two players the host's speed counts, for a Cardputer or ADV opponent too.\n\nA glowing ball with a trail, sparks on every hit and a table in your colours, at 60 frames per second.\n\nFirst to 7 points wins. The ball gets faster with every hit, and where it meets your paddle changes its angle.\n\nControls: F or the up arrow moves up, X or the down arrow moves down. Space serves and starts a rematch, Esc pauses (host), Q leaves.\n\nFor two players, both devices must be on the same network, and guest networks that isolate their clients do not work.",
       "locales": {
         "zh-CN": {
           "title": "CardPing",
@@ -3568,9 +3568,9 @@
         "github": "Moo93egy",
         "display_name": "Osama"
       },
-      "version": "0.3.0",
+      "version": "0.4.0",
       "published_at": "2026-12-23T12:26:27+00:00",
-      "updated_at": "2026-12-23T12:26:27+00:00",
+      "updated_at": "2026-12-23T14:25:47+00:00",
       "review": {
         "status": "approved"
       },
@@ -3579,10 +3579,10 @@
       "download": {
         "type": "deb",
         "package": "cardping",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardping_0.3.0_arm64.deb",
-        "md5": "8985f01b4eb18d318b9bf800e9f237d0",
-        "sha256": "a6aa83c0a86d08068b7487b29255238b7c34c38caea618c793d7a502ca9ff026",
-        "size": 458420
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardping_0.4.0_arm64.deb",
+        "md5": "bf18094a693940193080f4d884e84e4e",
+        "sha256": "8b07ce6440af9a9266fca3ebd2f9e8adcb24ae998844cc5ffdb9c7b98a994e44",
+        "size": 461962
       },
       "depends": "libc6 (>= 2.38)",
       "permissions": {
@@ -3602,7 +3602,7 @@
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/02-menu.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/03-goal.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/06-solo.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/04-lobby.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/07-settings.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/05-result.png"
         ]
       },
@@ -3612,7 +3612,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/02-menu.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/03-goal.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/06-solo.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/04-lobby.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/07-settings.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardping/screenshots/05-result.png"
       ],
       "install_count": 0
