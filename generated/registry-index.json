@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T07:37:36+08:00",
+  "generated_at": "2026-12-24T07:50:36+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5071,7 +5071,7 @@
       "share_code": "CSPT",
       "title": "CardSpot",
       "summary": "A DMR, P25 and DAPNET paging hotspot for your Cardputer Zero.",
-      "description": "CardSpot turns your Cardputer Zero into a pocket digital voice hotspot. \r\n\r\nYou'll need an MMDVM_HS hat (simplex or duplex) on an ESP32-S3-BRIDGE board, plugged into the USB port, as the Cardputer can't transmit or receive on its own. \r\n\r\nDMR logs straight in to BrandMeister, TGIF or any Homebrew master. P25 links to P25 reflectors. POCSAG sends DAPNET pages as a registered transmitter. \r\n\r\nSee who is talking now, with their talkgroup, country and flag, and the last stations and pages heard. Set your callsign, DMR ID, frequencies, network and password, P25 NAC and talkgroup, and DAPNET key from the keyboard. \r\n\r\nThe hotspot runs while the app is open and stops when you exit. \r\n\r\nPress H any time for a key guide.\r\n\r\nTested on a BI7JTA duplex MMDVM_HS hat (Ver 2.0) run simplex, on an ESP32-S3 SuperMini bridge.\r\n\r\nYou need a valid amateur radio licence to transmit!",
+      "description": "CardSpot turns your Cardputer Zero into a pocket digital voice hotspot. \r\n\r\nYou'll need an MMDVM_HS hat (simplex or duplex) on an ESP32-S3-BRIDGE board, plugged into the USB port, as the Cardputer can't transmit or receive on its own. \r\n\r\nDMR logs straight in to BrandMeister, TGIF or any Homebrew master. P25 links to P25 reflectors. POCSAG sends DAPNET pages as a registered transmitter. \r\n\r\nSee who is talking now, with their talkgroup, country and flag, and the last stations and pages heard. Set your callsign, DMR ID, frequencies, network and password, P25 NAC and talkgroup, and DAPNET key from the keyboard. \r\n\r\nThe hotspot runs while the app is open and stops when you exit. \r\n\r\nPress H any time for a key guide.\r\n\r\nTested on a BI7JTA duplex MMDVM_HS hat (Ver 2.0) run simplex, on an ESP32-S3 SuperMini bridge on an mmdvm_hs_hat_bluetooth carrier board.\r\n\r\nHardware links:\r\n- ESP32-S3-BRIDGE firmware: https://github.com/marrold/ESP32-S3-BRIDGE\r\n- mmdvm_hs_hat_bluetooth carrier board: https://github.com/marrold/mmdvm_hs_hat_bluetooth\r\n- BI7JTA duplex MMDVM_HS hat: https://www.bi7jta.org/shop/duplex-mini-hotspot-board-with-ceramic-antenna-84\r\n- 3D-printable case: https://github.com/MrJoshMurray/CardSpot-Case\r\n\r\nYou need a valid amateur radio licence to transmit!",
       "locales": {
         "ja": {
           "summary": "Cardputer Zero 用の DMR・P25・DAPNET ページング ホットスポット。",
@@ -31128,9 +31128,9 @@
         "github": "shrimpapplepro",
         "display_name": "shrimpapplepro"
       },
-      "version": "0.1.8-m5stack1",
+      "version": "0.1.9-m5stack1",
       "published_at": "2026-11-27T08:44:47+00:00",
-      "updated_at": "2026-12-04T03:15:40+00:00",
+      "updated_at": "2026-12-23T23:50:36+00:00",
       "review": {
         "status": "approved"
       },
@@ -31139,10 +31139,10 @@
       "download": {
         "type": "deb",
         "package": "zerotube",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerotube_0.1.8-m5stack1_arm64.deb",
-        "md5": "b714f007571c835118c5e2dd7ec4d86b",
-        "sha256": "8eeee598384c1faf62b7d12200584dfb12423a39751a585a0cd2971f95babd46",
-        "size": 2784034
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerotube_0.1.9-m5stack1_arm64.deb",
+        "md5": "660d4b15afbe7f320b617759510b23c0",
+        "sha256": "427b8c1613d5232ef3be4223c26fab422c725db08b91c79971e02276c7c08798",
+        "size": 2807588
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, python3, python3-venv, python3-pip, ca-certificates, ffmpeg, libavformat61, libavcodec61, libavutil59, libswscale8, libswresample5, libpulse0",
       "permissions": {
