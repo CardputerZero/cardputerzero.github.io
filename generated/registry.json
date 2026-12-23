@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T17:51:24+08:00",
+  "generated_at": "2026-12-23T18:00:43+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -4698,6 +4698,96 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardshot/screenshots/02-gallery.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardshot/screenshots/03-preview.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardshot/screenshots/04-settings.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "11c9d66f-bb68-507a-b1d4-e43ade04ec14",
+      "share_code": "CSPT",
+      "title": "CardSpot",
+      "summary": "A DMR, P25 and DAPNET paging hotspot for your Cardputer Zero.",
+      "description": "CardSpot turns your Cardputer Zero into a pocket digital voice hotspot. \r\n\r\nYou'll need an MMDVM_HS hat (simplex or duplex) on an ESP32-S3-BRIDGE board, plugged into the USB port, as the Cardputer can't transmit or receive on its own. \r\n\r\nDMR logs straight in to BrandMeister, TGIF or any Homebrew master. P25 links to P25 reflectors. POCSAG sends DAPNET pages as a registered transmitter. \r\n\r\nSee who is talking now, with their talkgroup, country and flag, and the last stations and pages heard. Set your callsign, DMR ID, frequencies, network and password, P25 NAC and talkgroup, and DAPNET key from the keyboard. \r\n\r\nThe hotspot runs while the app is open and stops when you exit. \r\n\r\nPress H any time for a key guide.\r\n\r\nTested on a BI7JTA duplex MMDVM_HS hat (Ver 2.0) run simplex, on an ESP32-S3 SuperMini bridge.\r\n\r\nYou need a valid amateur radio licence to transmit!",
+      "locales": {
+        "ja": {
+          "summary": "Cardputer Zero 用の DMR・P25・DAPNET ページング ホットスポット。",
+          "description": "Cardputer Zero をポケットサイズのデジタル音声ホットスポットにします。USB ポートに接続した ESP32-S3-BRIDGE ボード上の MMDVM_HS ハット（シンプレックスまたはデュプレックス）が必要です。DMR は BrandMeister、TGIF などの Homebrew マスターに直接ログインし、P25 は P25 リフレクターに接続、POCSAG は登録済み送信機として DAPNET のページを送信します。H キーで操作一覧を表示します。送信にはアマチュア無線の免許が必要です。"
+        },
+        "zh-CN": {
+          "summary": "适用于 Cardputer Zero 的 DMR、P25 和 DAPNET 寻呼热点。",
+          "description": "将 Cardputer Zero 变成口袋数字语音热点。需要插在 USB 口上的 ESP32-S3-BRIDGE 板和 MMDVM_HS 热点板（单工或双工）。DMR 直接登录 BrandMeister、TGIF 或其他 Homebrew 主服务器，P25 连接 P25 反射器，POCSAG 作为已注册的发射机发送 DAPNET 寻呼。按 H 查看按键说明。发射需要业余无线电执照。"
+        },
+        "es": {
+          "summary": "Un hotspot DMR, P25 y de buscas DAPNET para tu Cardputer Zero.",
+          "description": "Convierte tu Cardputer Zero en un hotspot de voz digital de bolsillo. Necesitas un hat MMDVM_HS (símplex o dúplex) en una placa ESP32-S3-BRIDGE, conectada al puerto USB. DMR se conecta directamente a BrandMeister, TGIF o cualquier máster Homebrew; P25 enlaza con reflectores P25; POCSAG envía mensajes de DAPNET como transmisor registrado. Pulsa H para ver las teclas. Necesitas licencia de radioaficionado para transmitir."
+        }
+      },
+      "i18n": {
+        "ja": {
+          "summary": "Cardputer Zero 用の DMR・P25・DAPNET ページング ホットスポット。",
+          "description": "Cardputer Zero をポケットサイズのデジタル音声ホットスポットにします。USB ポートに接続した ESP32-S3-BRIDGE ボード上の MMDVM_HS ハット（シンプレックスまたはデュプレックス）が必要です。DMR は BrandMeister、TGIF などの Homebrew マスターに直接ログインし、P25 は P25 リフレクターに接続、POCSAG は登録済み送信機として DAPNET のページを送信します。H キーで操作一覧を表示します。送信にはアマチュア無線の免許が必要です。"
+        },
+        "zh-CN": {
+          "summary": "适用于 Cardputer Zero 的 DMR、P25 和 DAPNET 寻呼热点。",
+          "description": "将 Cardputer Zero 变成口袋数字语音热点。需要插在 USB 口上的 ESP32-S3-BRIDGE 板和 MMDVM_HS 热点板（单工或双工）。DMR 直接登录 BrandMeister、TGIF 或其他 Homebrew 主服务器，P25 连接 P25 反射器，POCSAG 作为已注册的发射机发送 DAPNET 寻呼。按 H 查看按键说明。发射需要业余无线电执照。"
+        },
+        "es": {
+          "summary": "Un hotspot DMR, P25 y de buscas DAPNET para tu Cardputer Zero.",
+          "description": "Convierte tu Cardputer Zero en un hotspot de voz digital de bolsillo. Necesitas un hat MMDVM_HS (símplex o dúplex) en una placa ESP32-S3-BRIDGE, conectada al puerto USB. DMR se conecta directamente a BrandMeister, TGIF o cualquier máster Homebrew; P25 enlaza con reflectores P25; POCSAG envía mensajes de DAPNET como transmisor registrado. Pulsa H para ver las teclas. Necesitas licencia de radioaficionado para transmitir."
+        }
+      },
+      "categories": [
+        "Radio & Comms"
+      ],
+      "author": {
+        "github": "MrJoshMurray",
+        "display_name": "MrJoshua"
+      },
+      "version": "0.1.0-1",
+      "published_at": "2026-12-23T10:00:43+00:00",
+      "updated_at": "2026-12-23T10:00:43+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-2.0-or-later",
+      "source_repo": "https://github.com/MrJoshMurray/CardSpot",
+      "download": {
+        "type": "deb",
+        "package": "cardspot",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardspot_0.1.0-1_arm64.deb",
+        "md5": "a07f2035e22eafa60aa91d937c1dd837",
+        "sha256": "8d9330875bf7daa7b33069082a8fd97c25cb47cffd3303aa2efa7f6a8325de49",
+        "size": 4125590
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, curl, alsa-utils",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardspot/cardspot.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardspot/screenshots/cardspot-status.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardspot/screenshots/cardspot-log.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardspot/screenshots/cardspot-info.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardspot/screenshots/cardspot-settings.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardspot/screenshots/cardspot-status-light.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardspot/screenshots/cardspot-settings-light.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardspot/cardspot.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardspot/screenshots/cardspot-status.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardspot/screenshots/cardspot-log.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardspot/screenshots/cardspot-info.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardspot/screenshots/cardspot-settings.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardspot/screenshots/cardspot-status-light.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardspot/screenshots/cardspot-settings-light.png"
       ],
       "install_count": 0
     },

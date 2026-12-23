@@ -438,6 +438,12 @@
       "updated_at": "2026-11-26T10:08:52+00:00",
       "version": "0.1.0"
     },
+    "cardspot": {
+      "published_at": "2026-12-23T10:00:43+00:00",
+      "sha256": "8d9330875bf7daa7b33069082a8fd97c25cb47cffd3303aa2efa7f6a8325de49",
+      "updated_at": "2026-12-23T10:00:43+00:00",
+      "version": "0.1.0-1"
+    },
     "cardstar": {
       "published_at": "2026-11-27T08:22:18+00:00",
       "sha256": "841da453f92b19927050b18e3010417ba8672a5e861b025c54c9ecfa59ce3d14",
