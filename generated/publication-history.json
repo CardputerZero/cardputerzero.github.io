@@ -618,6 +618,12 @@
       "updated_at": "2026-12-01T06:16:44+00:00",
       "version": "1.0.0-1"
     },
+    "cpz-extkb": {
+      "published_at": "2026-12-23T12:19:12+00:00",
+      "sha256": "32f8f0552e64bdec701eafdb36fabe6c7e1aab7cda44f1a1efcb5d3d11e946bb",
+      "updated_at": "2026-12-23T12:19:12+00:00",
+      "version": "0.3.0"
+    },
     "cpz-hdmi-cast": {
       "published_at": "2026-12-23T10:18:32+00:00",
       "sha256": "a040c618af0dae4f3b7e18dc491250e049ee4d4535ce6c598b9518d902ba1e5f",

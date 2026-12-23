@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T20:11:55+08:00",
+  "generated_at": "2026-12-23T20:19:12+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -6745,6 +6745,77 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/02-menu.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/03-change-disk.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/04-basic.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "f293281e-e100-5139-ae69-bb11e6c89487",
+      "share_code": "EXKB",
+      "title": "ExtKB",
+      "summary": "Use external USB/Bluetooth keyboards seamlessly in APPLaunch and built-in CLI",
+      "description": "ExtKB merges the built-in CardputerZero keyboard and external USB or Bluetooth keyboards into a single virtual input device for APPLaunch and its built-in CLI. Includes JP (JIS 109) / US (ANSI 104) symbol remapping matching the built-in keymap, numpad and NumLock LED synchronization, custom per-key remapping/suppression with live key capture, HDMI pass-through toggle, and Safe Mode recovery. After installation, open ExtKB and switch Ext KB Mode to APPLaunch (Excl) to enable the per-user APPLaunch drop-in.",
+      "locales": {
+        "ja": {
+          "title": "ExtKB",
+          "summary": "有線USB・Bluetooth外付けキーボードをAPPLaunchと内蔵CLIで利用可能にする入力統合ツール",
+          "description": "本体内蔵キーボードの操作性を維持したまま、有線USBキーボードおよびBluetoothキーボードをAPPLaunchや内蔵CLIで利用可能にする入力統合ブリッジと管理TUIアプリです。内蔵キーマップに合わせたJP（JIS 109）／US（ANSI 104）記号変換、テンキーおよびNumLock LED同期、実押下キャプチャ対応のカスタムキーマッピング、HDMIデスクトップ側への入力返還（OFF）、Safe Modeによる内蔵直結復帰を備えています。インストール後にExtKBを起動し、Ext KB ModeをAPPLaunch (Excl)へ切り替えることでユーザー単位の設定が有効化されます。"
+        }
+      },
+      "i18n": {
+        "ja": {
+          "title": "ExtKB",
+          "summary": "有線USB・Bluetooth外付けキーボードをAPPLaunchと内蔵CLIで利用可能にする入力統合ツール",
+          "description": "本体内蔵キーボードの操作性を維持したまま、有線USBキーボードおよびBluetoothキーボードをAPPLaunchや内蔵CLIで利用可能にする入力統合ブリッジと管理TUIアプリです。内蔵キーマップに合わせたJP（JIS 109）／US（ANSI 104）記号変換、テンキーおよびNumLock LED同期、実押下キャプチャ対応のカスタムキーマッピング、HDMIデスクトップ側への入力返還（OFF）、Safe Modeによる内蔵直結復帰を備えています。インストール後にExtKBを起動し、Ext KB ModeをAPPLaunch (Excl)へ切り替えることでユーザー単位の設定が有効化されます。"
+        }
+      },
+      "categories": [
+        "System Tools",
+        "Hardware & IoT"
+      ],
+      "author": {
+        "github": "kanitawa",
+        "display_name": "kanitawa"
+      },
+      "version": "0.3.0",
+      "published_at": "2026-12-23T12:19:12+00:00",
+      "updated_at": "2026-12-23T12:19:12+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/kanitawa/CpZ_ExtKB",
+      "download": {
+        "type": "deb",
+        "package": "cpz-extkb",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cpz-extkb_0.3.0_all.deb",
+        "md5": "9dd0e5d80218f14717b5870df428a576",
+        "sha256": "32f8f0552e64bdec701eafdb36fabe6c7e1aab7cda44f1a1efcb5d3d11e946bb",
+        "size": 22116
+      },
+      "depends": "python3, udev, systemd",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": true,
+        "background_service": true,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-extkb/cpz_extkb_256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-extkb/screenshots/main.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-extkb/screenshots/custom_map.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-extkb/screenshots/devices_test.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-extkb/cpz_extkb_256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-extkb/screenshots/main.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-extkb/screenshots/custom_map.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-extkb/screenshots/devices_test.png"
       ],
       "install_count": 0
     },
