@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T07:50:36+08:00",
+  "generated_at": "2026-12-24T07:53:37+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -18806,7 +18806,7 @@
       "share_code": "PTHO",
       "title": "Phim Tho",
       "summary": "A film-look camera: 24 live looks, Night mode and a strength dial",
-      "description": "Pick a look, see it live in the viewfinder, press Space, and get a finished JPEG.\n\n24 looks, from balanced and warm to cool and black & white. MIX sets how strong a look is, and each look remembers its own.\n\nNight mode (N) takes 8 frames, aligns and averages them, and brightens dark scenes. Hold still for half a second.\n\nAlso: light and dark info frames, exposure compensation, automatic portrait shots, and a photo view. Photos are 8 MP (Night: 2 MP), saved in Pictures/DCIM/PhimTho.\n\nKeys: Up/Down or F/X pick a setting, Left/Right or Z/C change it, Space shoots, Tab opens photos, fn+H shows all keys, hold Esc to exit.\n\nUses the CardputerZero's built-in camera. No account, no network. Open source (MIT).",
+      "description": "Pick a look, see it live in the viewfinder, press Space, and get a finished JPEG.\n\n24 looks, from balanced and warm to cool and black & white. MIX sets how strong a look is, and each look remembers its own.\n\nNight mode (N) takes 8 frames, aligns and averages them, and brightens dark scenes. Hold still for half a second.\n\nAlso: light and dark info frames, exposure compensation, automatic portrait shots, and a photo view. Photos are 8 MP (Night: 2 MP), saved in Pictures/DCIM/PhimTho.\n\nKeys: Up/Down or F/X pick a setting, Left/Right or Z/C change it, Space shoots, Tab opens photos, fn+H shows all keys, hold Esc to exit.\n\nUses the CardputerZero's built-in camera. No account. It goes online only to see if the Store has a newer version, once a day at most. Open source (MIT).",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -18816,9 +18816,9 @@
         "github": "shrimpapplepro",
         "display_name": "shrimpapplepro"
       },
-      "version": "0.1.7-rev1",
+      "version": "0.1.8-rev1",
       "published_at": "2026-12-03T10:02:05+00:00",
-      "updated_at": "2026-12-03T10:02:05+00:00",
+      "updated_at": "2026-12-23T23:53:37+00:00",
       "review": {
         "status": "approved"
       },
@@ -18827,17 +18827,17 @@
       "download": {
         "type": "deb",
         "package": "phimtho",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/phimtho_0.1.7-rev1_arm64.deb",
-        "md5": "c1c8c0a8d102ad34e557ded4ce2fa422",
-        "sha256": "8088bb89ce0db5c5faa95291d70f6a8f376e61118b6a67d985e3c55531269933",
-        "size": 1771382
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/phimtho_0.1.8-rev1_arm64.deb",
+        "md5": "cdedece4795a64a46b48e9725228ff52",
+        "sha256": "eb47204e94f71d66f85abe7787b752170ebfd6436aafec67178e5e3760cb8a01",
+        "size": 1788578
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, libcamera0.8 (>= 0.8.0), libcamera-ipa, libv4l-0, fonts-noto-cjk, libfmt10",
       "permissions": {
         "camera": true,
         "microphone": false,
         "imu": true,
-        "network": false,
+        "network": true,
         "additional_hardware": false,
         "background_service": false,
         "external_display": false
