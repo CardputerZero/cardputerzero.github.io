@@ -1122,6 +1122,12 @@
       "updated_at": "2026-09-16T10:22:27+00:00",
       "version": "0.1.0"
     },
+    "gps-client": {
+      "published_at": "2026-12-23T10:45:00+00:00",
+      "sha256": "b046a2076da3a760259f72bca493cba22818ba39e0d1d7d1fae3c53e621a34b1",
+      "updated_at": "2026-12-23T10:45:00+00:00",
+      "version": "0.3"
+    },
     "grok-bots": {
       "published_at": "2026-12-08T11:11:01+00:00",
       "sha256": "139bae8ca92e9161b73d0d9f376ccd911228d6e0504ea1e79a24f28ceb138265",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T18:18:32+08:00",
+  "generated_at": "2026-12-23T18:45:00+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -12187,6 +12187,71 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/goheadache/screenshots/today.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/goheadache/screenshots/levels.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/goheadache/screenshots/place.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "dabd9a1c-e78f-5d78-90f1-4017152359a4",
+      "share_code": "GPSC",
+      "title": "GPS Client",
+      "summary": "GPS and GNSS monitor: fix, sky view, signals, map with trail, GPX recording.",
+      "description": "GPS Client shows everything your GPS receiver knows. It works with the LoRa-1262/GPS Cap and switches the Cap's 5 V on while it runs and back off when you quit. It also finds USB GPS dongles by itself, or reads from gpsd.\n\nFIX: position in decimal and degrees-minutes-seconds, altitude, speed, course, satellites, DOP, accuracy, UTC, clock offset, Maidenhead locator, antenna state and track distance.\nSKY: where every satellite is, coloured by system (GPS, GLONASS, Galileo, BeiDou, QZSS, NavIC, SBAS).\nSIGNAL: signal level of each satellite.\nMAP: OpenStreetMap tiles with your trail. Tiles are kept for offline use.\nLOG: the raw NMEA as it comes in.\n\nPress R to record a GPX track and the raw NMEA to ~/gps-tracks.\n\nKeys: 1-5 or Tab for screens, F/X/Z/C as arrows to scroll and move the map, + and - to zoom, Enter to re-centre, Space to pause the log, C or Backspace to clear, A for About, Q or Esc to quit.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Hardware & IoT",
+        "Radio & Comms"
+      ],
+      "author": {
+        "github": "ak-rex",
+        "display_name": "AK-Rex"
+      },
+      "version": "0.3",
+      "published_at": "2026-12-23T10:45:00+00:00",
+      "updated_at": "2026-12-23T10:45:00+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-2.0",
+      "source_repo": "https://github.com/ak-rex/gps-client",
+      "download": {
+        "type": "deb",
+        "package": "gps-client",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/gps-client_0.3_arm64.deb",
+        "md5": "19732cb1733bc714bd9904fefaa22d34",
+        "sha256": "b046a2076da3a760259f72bca493cba22818ba39e0d1d7d1fae3c53e621a34b1",
+        "size": 750764
+      },
+      "depends": "libc6 (>= 2.38), libsdl2-2.0-0, libcurl4t64",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gps-client/gps-client.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gps-client/screenshots/1-map.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gps-client/screenshots/2-fix.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gps-client/screenshots/3-fix-more.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gps-client/screenshots/4-sky.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gps-client/screenshots/5-signal.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gps-client/screenshots/6-log.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gps-client/gps-client.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gps-client/screenshots/1-map.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gps-client/screenshots/2-fix.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gps-client/screenshots/3-fix-more.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gps-client/screenshots/4-sky.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gps-client/screenshots/5-signal.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gps-client/screenshots/6-log.png"
       ],
       "install_count": 0
     },
