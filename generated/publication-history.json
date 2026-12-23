@@ -36,6 +36,12 @@
       "updated_at": "2026-11-23T03:57:18+00:00",
       "version": "0.2.0"
     },
+    "adsb-radar": {
+      "published_at": "2026-12-23T11:02:40+00:00",
+      "sha256": "9cd8b0c97318567e38c1e421b4de97fa71b4822eca9f6d343fdbbeb83be06b15",
+      "updated_at": "2026-12-23T11:02:40+00:00",
+      "version": "0.9"
+    },
     "advance3d": {
       "published_at": "2026-12-10T11:12:57+00:00",
       "sha256": "8d9086427c7ac9b87e3db8c030135e2416e16a16813415f45153eae89072c920",
