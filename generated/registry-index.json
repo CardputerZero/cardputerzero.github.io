@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T14:47:07+08:00",
+  "generated_at": "2026-12-23T15:05:53+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2087,6 +2087,93 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bleshark-refresh/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bleshark-refresh/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bleshark-refresh/screenshots/screenshot-2.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "350bfc23-6d49-550d-a0b9-f21e26e3855e",
+      "share_code": "BGTD",
+      "title": "Bonsai GTD",
+      "summary": "Bonsai 式大纲 GTD：五笔/拼音/英文输入，AI 助手，Markdown 知识库",
+      "description": "Palm OS Bonsai 风格的大纲式 GTD 应用，适配 M5Stack CardputerZero 320x170；支持项目/任务/下一步行动、视图与等待清单、收件箱分诊（邮件/笔记桥接）、内置五笔 86 与拼音输入、Markdown 知识库，以及 OpenAI/Anthropic/Gemini 兼容接口（含本地 Ollama/LM Studio/vLLM）的 AI 对话与 GTD 汇总。0.2.0 新增 CardputerZero 内置键盘键位适配（Fn 方向键、符号、CapsLock、连发）与 5 套主题（北欧/国风/现代/科技/Citypop）及昼夜自动明暗切换。0.3.0 新增黑体/文楷/宋体 3 种字体族与小/标准/大 3 档字号即时切换（4bpp 抗锯齿）、AI 对话后台线程 + SSE 流式输出与 Esc 取消、界面渲染优化（主题背景缓存）。",
+      "locales": {
+        "en": {
+          "title": "Bonsai GTD",
+          "summary": "Bonsai-style outline GTD with Wubi/Pinyin IME, AI assistant and Markdown notes"
+        },
+        "zh-CN": {
+          "title": "Bonsai GTD",
+          "summary": "Bonsai 式大纲 GTD：五笔/拼音/英文输入，AI 助手，Markdown 知识库"
+        },
+        "ja": {
+          "title": "Bonsai GTD",
+          "summary": "Bonsai風アウトラインGTD：五筆/ピンイン入力、AIアシスタント、Markdownノート"
+        }
+      },
+      "i18n": {
+        "en": {
+          "title": "Bonsai GTD",
+          "summary": "Bonsai-style outline GTD with Wubi/Pinyin IME, AI assistant and Markdown notes"
+        },
+        "zh-CN": {
+          "title": "Bonsai GTD",
+          "summary": "Bonsai 式大纲 GTD：五笔/拼音/英文输入，AI 助手，Markdown 知识库"
+        },
+        "ja": {
+          "title": "Bonsai GTD",
+          "summary": "Bonsai風アウトラインGTD：五筆/ピンイン入力、AIアシスタント、Markdownノート"
+        }
+      },
+      "categories": [
+        "Creative & Office",
+        "AI"
+      ],
+      "author": {
+        "github": "sipjjeo",
+        "display_name": "Bonsai GTD"
+      },
+      "version": "0.3.0+m5stack1",
+      "published_at": "2026-12-23T07:05:53+00:00",
+      "updated_at": "2026-12-23T07:05:53+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "bonsaigt",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/bonsaigt_0.3.0+m5stack1_arm64.deb",
+        "md5": "f97444215f8b04553299cf7f3d2677f7",
+        "sha256": "24a45fd1cf86986afa62c16f45ff14990f38b7c8dbdfb618bc75f9424c32b3c3",
+        "size": 7217084
+      },
+      "depends": "",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bonsaigt/bonsaigt.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bonsaigt/screenshots/01-outline.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bonsaigt/screenshots/02-detail.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bonsaigt/screenshots/03-ime-wubi.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bonsaigt/screenshots/04-ai-chat.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bonsaigt/bonsaigt.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bonsaigt/screenshots/01-outline.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bonsaigt/screenshots/02-detail.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bonsaigt/screenshots/03-ime-wubi.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bonsaigt/screenshots/04-ai-chat.png"
       ],
       "install_count": 0
     },
