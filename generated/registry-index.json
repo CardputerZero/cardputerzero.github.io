@@ -16,7 +16,7 @@
   },
   "install_stats": {
     "schema_version": 1,
-    "as_of": "2026-12-23T19:03:21Z",
+    "as_of": "2026-12-24T06:14:45Z",
     "scope": "since_rollout"
   },
   "apps": [
@@ -4225,7 +4225,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-zero-geiger/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-zero-geiger/screenshots/screenshot-1.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "7fd7a685-3e5f-57d3-a8ec-a3c9dc16c1b9",
