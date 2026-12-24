@@ -2708,9 +2708,9 @@
     },
     "zerodx": {
       "published_at": "2026-12-23T09:51:24+00:00",
-      "sha256": "155972e6064051b0691f33322502bf4c2923b8fbe637aebddfd055f3f5a50061",
-      "updated_at": "2026-12-23T09:51:24+00:00",
-      "version": "0.20.19-rev1"
+      "sha256": "b794cbdfd258f14d9b2b5a0fd450ad1b456bb41ce7eb237d42dc6aff88de3245",
+      "updated_at": "2026-12-24T09:15:39+00:00",
+      "version": "0.20.20-rev1"
     },
     "zerofeed24": {
       "published_at": "2026-11-27T09:24:43+00:00",
