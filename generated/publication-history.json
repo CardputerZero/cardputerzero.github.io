@@ -1754,9 +1754,9 @@
     },
     "p4wnp1-panel": {
       "published_at": "2026-12-09T10:28:00+00:00",
-      "sha256": "07de13fdf778aff1becfdc79fde5d7353fdf563571562dd93649cb14c6ece3e3",
-      "updated_at": "2026-12-12T15:14:53+00:00",
-      "version": "0.9.14-rev1"
+      "sha256": "a8f9c9053af12b14767e15faae35477270d427447ffbc2000574752e2a4c2ebe",
+      "updated_at": "2026-12-24T23:37:07+00:00",
+      "version": "0.9.15-rev1"
     },
     "packetscope": {
       "published_at": "2026-07-15T07:52:55+00:00",
