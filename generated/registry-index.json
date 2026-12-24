@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T07:56:12+08:00",
+  "generated_at": "2026-12-24T08:42:57+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5107,9 +5107,9 @@
         "github": "MrJoshMurray",
         "display_name": "MrJoshua"
       },
-      "version": "0.1.0-1",
+      "version": "0.2.0-1",
       "published_at": "2026-12-23T10:00:43+00:00",
-      "updated_at": "2026-12-23T10:00:43+00:00",
+      "updated_at": "2026-12-24T00:42:57+00:00",
       "review": {
         "status": "approved"
       },
@@ -5118,10 +5118,10 @@
       "download": {
         "type": "deb",
         "package": "cardspot",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardspot_0.1.0-1_arm64.deb",
-        "md5": "a07f2035e22eafa60aa91d937c1dd837",
-        "sha256": "8d9330875bf7daa7b33069082a8fd97c25cb47cffd3303aa2efa7f6a8325de49",
-        "size": 4125590
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardspot_0.2.0-1_arm64.deb",
+        "md5": "c058f53a91597222527867dbddf61a43",
+        "sha256": "89f306aeed6a170107849762da7de2786ebb79d3b57bd8aa3d239ac9ff4d68ef",
+        "size": 4134222
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, curl, alsa-utils",
       "permissions": {

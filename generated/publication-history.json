@@ -470,9 +470,9 @@
     },
     "cardspot": {
       "published_at": "2026-12-23T10:00:43+00:00",
-      "sha256": "8d9330875bf7daa7b33069082a8fd97c25cb47cffd3303aa2efa7f6a8325de49",
-      "updated_at": "2026-12-23T10:00:43+00:00",
-      "version": "0.1.0-1"
+      "sha256": "89f306aeed6a170107849762da7de2786ebb79d3b57bd8aa3d239ac9ff4d68ef",
+      "updated_at": "2026-12-24T00:42:57+00:00",
+      "version": "0.2.0-1"
     },
     "cardstar": {
       "published_at": "2026-11-27T08:22:18+00:00",
