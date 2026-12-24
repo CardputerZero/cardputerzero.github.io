@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T11:49:20+08:00",
+  "generated_at": "2026-12-24T12:39:37+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -18816,9 +18816,9 @@
         "github": "shrimpapplepro",
         "display_name": "shrimpapplepro"
       },
-      "version": "0.1.8-rev1",
+      "version": "0.1.9-rev1",
       "published_at": "2026-12-03T10:02:05+00:00",
-      "updated_at": "2026-12-23T23:53:37+00:00",
+      "updated_at": "2026-12-24T04:39:37+00:00",
       "review": {
         "status": "approved"
       },
@@ -18827,10 +18827,10 @@
       "download": {
         "type": "deb",
         "package": "phimtho",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/phimtho_0.1.8-rev1_arm64.deb",
-        "md5": "cdedece4795a64a46b48e9725228ff52",
-        "sha256": "eb47204e94f71d66f85abe7787b752170ebfd6436aafec67178e5e3760cb8a01",
-        "size": 1788578
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/phimtho_0.1.9-rev1_arm64.deb",
+        "md5": "83fc4c80a4fdc5c341d2be98b7981e65",
+        "sha256": "9cb3c70148388f9c3996c7b7b6071aa03220f70154541d84d8ae53073fc37f8f",
+        "size": 1790910
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, libcamera0.8 (>= 0.8.0), libcamera-ipa, libv4l-0, fonts-noto-cjk, libfmt10",
       "permissions": {
