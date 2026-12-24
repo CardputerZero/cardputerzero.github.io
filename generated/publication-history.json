@@ -2084,9 +2084,9 @@
     },
     "seesay": {
       "published_at": "2026-11-23T08:24:01+00:00",
-      "sha256": "4029b9ae158a51765affbd6f5719182bd30c367a0824fa696f03dfb5b6f26bfc",
-      "updated_at": "2026-11-23T08:24:01+00:00",
-      "version": "1.0.0-rev1"
+      "sha256": "96fdf330f773e9d638515f734faa311b2156f6ced7beb1dc1d9c591912b9e92c",
+      "updated_at": "2026-12-24T14:23:49+00:00",
+      "version": "1.1.0-rev1"
     },
     "sendcard": {
       "published_at": "2026-12-21T11:42:06+00:00",
