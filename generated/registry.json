@@ -16,7 +16,7 @@
   },
   "install_stats": {
     "schema_version": 1,
-    "as_of": "2026-12-24T06:14:45Z",
+    "as_of": "2026-12-24T18:49:18Z",
     "scope": "since_rollout"
   },
   "apps": [
@@ -29252,7 +29252,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerohero/screenshots/running.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerohero/screenshots/done.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "60040ae4-1252-59f4-8cd7-fac5d7abb0ab",
