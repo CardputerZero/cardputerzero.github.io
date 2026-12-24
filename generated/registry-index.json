@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T03:38:25+08:00",
+  "generated_at": "2026-12-25T06:22:58+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -13950,7 +13950,7 @@
       "share_code": "SMZR",
       "title": "IPTV SmartZeros",
       "summary": "Live TV, guide, catch-up, movies and series from your own Xtream or M3U provider",
-      "description": "IPTV SmartZeros is an IPTV player made for the 320x170 screen and the keyboard of the Cardputer Zero. Add your provider as an Xtream Codes login (server, user name, password) or an M3U / M3U8 playlist link with an optional XMLTV guide, and keep as many profiles as you like.\n\nLive TV shows categories, channel logos and what is on now and next, with a full programme guide and catch-up for channels that keep an archive. Zap with Up/Down, jump to a channel by number, and go back to the last channel with Backspace. Movies and Series come as poster walls with plot, cast, rating and runtime, seasons and episodes, resume points and autoplay of the next episode. Favorites, recently watched and search work across live TV, movies and series.\n\nVideos play on the built-in screen or, with a monitor on the HDMI port, full screen with sound on the monitor or the Cardputer.\n\nSmartZeros provides no channels or content: you need a subscription or playlist from your own provider. Try it without one: start with SMARTZEROS_DEMO=1 for a demo provider. SmartZeros is an unofficial app, not affiliated with or endorsed by IPTV Smarters or any IPTV provider.",
+      "description": "IPTV SmartZeros is an IPTV player made for the 320x170 screen and the keyboard of the Cardputer Zero. Add your provider as an Xtream Codes login (server, user name, password) or an M3U / M3U8 playlist link with an optional XMLTV guide, and keep as many profiles as you like.\n\nLive TV shows categories, channel logos and what is on now and next, with a full programme guide and catch-up for channels that keep an archive. Zap with Up/Down, jump to a channel by number, and go back to the last channel with Backspace. Movies and Series come as poster walls with plot, cast, rating and runtime, seasons and episodes, resume points and autoplay of the next episode. Favorites, recently watched and search work across live TV, movies and series; press / to search inside one category and R to refresh the lists from your provider.\n\nVideos play on the built-in screen or, with a monitor on the HDMI port, full screen with sound on the monitor or the Cardputer, and the monitor stays with the app while you change channels.\n\nSmartZeros provides no channels or content: you need a subscription or playlist from your own provider. Try it without one: start with SMARTZEROS_DEMO=1 for a demo provider. SmartZeros is an unofficial app, not affiliated with or endorsed by IPTV Smarters or any IPTV provider.",
       "locales": {
         "zh-CN": {
           "title": "IPTV SmartZeros",
@@ -13978,9 +13978,9 @@
         "github": "Moo93egy",
         "display_name": "Osama"
       },
-      "version": "0.2.1",
+      "version": "0.3.1",
       "published_at": "2026-12-16T09:39:53+00:00",
-      "updated_at": "2026-12-16T09:39:53+00:00",
+      "updated_at": "2026-12-24T22:22:58+00:00",
       "review": {
         "status": "approved"
       },
@@ -13989,12 +13989,12 @@
       "download": {
         "type": "deb",
         "package": "iptv-smartzeros",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/iptv-smartzeros_0.2.1_arm64.deb",
-        "md5": "a0d2c6e632d146976043aeaceda0dd96",
-        "sha256": "e92bae93b5cfecf23bd63ff47e274c5c4f9a08390b990f3eed3e59b065642efe",
-        "size": 1895250
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/iptv-smartzeros_0.3.1_arm64.deb",
+        "md5": "4e4149a39b8ffcc1e6be13d0f4fab4be",
+        "sha256": "1e3b001d51e91e612c10f23a331856278cb5ad772e57d76ee2b7eade1bb7aba3",
+        "size": 1952522
       },
-      "depends": "libc6 (>= 2.38), libstdc++6 (>= 13), libgcc-s1, libmpv2, libcurl4t64 | libcurl4, libfreetype6, zlib1g",
+      "depends": "libc6 (>= 2.38), libstdc++6 (>= 13), libgcc-s1, libmpv2, libegl1, libgles2, libgbm1, libcurl4t64 | libcurl4, libfreetype6, zlib1g",
       "permissions": {
         "camera": false,
         "microphone": false,
