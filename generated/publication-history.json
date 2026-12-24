@@ -1190,9 +1190,9 @@
     },
     "hamlog": {
       "published_at": "2026-11-20T11:07:29+00:00",
-      "sha256": "a5fb458f88ead818fafd9963ce091116047edaf95ce04f588aa6656e9c4aae18",
-      "updated_at": "2026-11-20T11:07:29+00:00",
-      "version": "0.1.1"
+      "sha256": "e7661d0968177b5ece6517070ac26e468b05234f1ce0970be7755543787ca44b",
+      "updated_at": "2026-12-24T12:48:15+00:00",
+      "version": "0.1.2"
     },
     "hangul-ime": {
       "published_at": "2026-12-09T10:33:12+00:00",
