@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T20:56:16+08:00",
+  "generated_at": "2026-12-24T22:11:39+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -28615,9 +28615,9 @@
         "github": "bizkut",
         "display_name": "bizkut"
       },
-      "version": "0.20.20-rev1",
+      "version": "0.20.23-rev1",
       "published_at": "2026-12-23T09:51:24+00:00",
-      "updated_at": "2026-12-24T09:15:39+00:00",
+      "updated_at": "2026-12-24T14:11:39+00:00",
       "review": {
         "status": "approved"
       },
@@ -28626,10 +28626,10 @@
       "download": {
         "type": "deb",
         "package": "zerodx",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerodx_0.20.20-rev1_arm64.deb",
-        "md5": "543dfbbc29936959ba1df2f2801f5ec3",
-        "sha256": "b794cbdfd258f14d9b2b5a0fd450ad1b456bb41ce7eb237d42dc6aff88de3245",
-        "size": 12119528
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerodx_0.20.23-rev1_arm64.deb",
+        "md5": "899e7792282a692cc6f74eb288c808b5",
+        "sha256": "4e6bf3304a8d09c5b78efa962c38a7b0e61c40e286301a191b78e2a9e74ae900",
+        "size": 12126248
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libusb-1.0-0, libpng16-16t64, libcurl4t64, libsqlite3-0, libjson-c5, libsndfile1, libasound2t64, libfftw3-single3, libglib2.0-0t64, libconfig++11, libxml2, libjansson4, zlib1g",
       "permissions": {
