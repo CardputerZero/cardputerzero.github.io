@@ -44,9 +44,9 @@
     },
     "advance3d": {
       "published_at": "2026-12-10T11:12:57+00:00",
-      "sha256": "6fbc84e636a3774a96e4740b0c3add42d4f13754bdce7aa5e66db6f5db1ce244",
-      "updated_at": "2026-12-23T23:37:36+00:00",
-      "version": "1.4.0"
+      "sha256": "0ee7a117164622418d3051ca35af68602db7df9ffaa43d8404585bdac255d8d6",
+      "updated_at": "2026-12-24T23:15:29+00:00",
+      "version": "1.5.0"
     },
     "advancefileappcz": {
       "published_at": "2026-12-16T11:27:36+00:00",
