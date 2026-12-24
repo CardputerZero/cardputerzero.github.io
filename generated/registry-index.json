@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T03:11:49+08:00",
+  "generated_at": "2026-12-25T03:38:25+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -16325,9 +16325,9 @@
         "github": "justcallmekoko",
         "display_name": "JustCallMeKoko LLC"
       },
-      "version": "0.6.122-rev1",
+      "version": "0.7.0-rev1",
       "published_at": "2026-12-16T10:27:42+00:00",
-      "updated_at": "2026-12-16T10:27:42+00:00",
+      "updated_at": "2026-12-24T19:38:25+00:00",
       "review": {
         "status": "approved"
       },
@@ -16336,12 +16336,12 @@
       "download": {
         "type": "deb",
         "package": "marauder",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/marauder_0.6.122-rev1_arm64.deb",
-        "md5": "fb6963bc115325f9f13f6fd8261c03f4",
-        "sha256": "c173d6fbef5097ee4980748ef61610892e72f3df1bdb9be1bd1944765e558f3a",
-        "size": 3191240
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/marauder_0.7.0-rev1_arm64.deb",
+        "md5": "00fef8bdd68a9e0b37e89da1808761f8",
+        "sha256": "fd7b124b220a2bae86df0585b175bf58a0942a0c3e064910b78b0b9b1a3f9ec6",
+        "size": 3633676
       },
-      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16t64, libjpeg62-turbo, zlib1g, libssl3t64, iw, iproute2, network-manager, hostapd, dnsmasq-base, python3 (>= 3.12), python3-dbus, python3-gi, python3-pexpect, bluez, gpsd, sudo, systemd, udisks2, curl, unzip",
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16t64, libjpeg62-turbo, zlib1g, libssl3t64, openssh-client, iw, iproute2, network-manager, hostapd, dnsmasq-base, python3 (>= 3.12), python3-dbus, python3-gi, python3-pexpect, esptool (>= 4.7), bluez, gpsd, sudo, systemd, udisks2, curl, unzip",
       "permissions": {
         "camera": false,
         "microphone": false,

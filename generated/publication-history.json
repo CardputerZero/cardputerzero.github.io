@@ -1508,9 +1508,9 @@
     },
     "marauder": {
       "published_at": "2026-12-16T10:27:42+00:00",
-      "sha256": "c173d6fbef5097ee4980748ef61610892e72f3df1bdb9be1bd1944765e558f3a",
-      "updated_at": "2026-12-16T10:27:42+00:00",
-      "version": "0.6.122-rev1"
+      "sha256": "fd7b124b220a2bae86df0585b175bf58a0942a0c3e064910b78b0b9b1a3f9ec6",
+      "updated_at": "2026-12-24T19:38:25+00:00",
+      "version": "0.7.0-rev1"
     },
     "matrixzero": {
       "published_at": "2026-11-23T11:20:30+00:00",
