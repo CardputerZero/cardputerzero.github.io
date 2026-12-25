@@ -20,6 +20,7 @@
     "registryUnavailable": "アプリカタログを読み込めません。サポートは利用できます。"
   },
   "actions": {
+    "backToGallery": "作品一覧へ戻る",
     "backToApps": "アプリ一覧へ戻る",
     "copied": "コピー済み",
     "copy": "コピー",

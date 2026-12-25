@@ -20,6 +20,7 @@
     "registryUnavailable": "应用目录暂时无法加载；你仍可以使用帮助与自查。"
   },
   "actions": {
+    "backToGallery": "返回参赛作品",
     "backToApps": "返回应用列表",
     "copied": "已复制",
     "copy": "复制",

@@ -20,6 +20,7 @@
     "registryUnavailable": "The app catalog is temporarily unavailable; Support is still available."
   },
   "actions": {
+    "backToGallery": "Back to gallery",
     "backToApps": "Back to apps",
     "copied": "Copied",
     "copy": "Copy",

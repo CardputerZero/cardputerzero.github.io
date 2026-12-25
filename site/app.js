@@ -97,6 +97,12 @@ const navToggle = document.querySelector("#nav-toggle");
 
 document.addEventListener("DOMContentLoaded", init);
 window.addEventListener("hashchange", () => {
+  // The competition context applies to the original entry only.
+  const url = new URL(location.href);
+  if (url.searchParams.get("from") === "dev-com_pi_tition") {
+    url.searchParams.delete("from");
+    history.replaceState(history.state, "", url);
+  }
   const supportRoute = parseRoute().name === "support";
   const previousScroll = supportRoute ? { left: window.scrollX, top: window.scrollY } : null;
   state.page = 1;
@@ -658,12 +664,14 @@ function renderDetail(id) {
   }
   // Replace the legacy entry so Back returns to the previous page, not the UUID URL.
   if (location.hash !== appHref(app)) history.replaceState(null, "", appHref(app));
+  const fromGallery = new URLSearchParams(location.search).get("from") === "dev-com_pi_tition";
   const screenshots = app.assets.screenshots.length
     ? `<div class="screenshots">${app.assets.screenshots.map((src, index) => `<img class="screenshot" src="${escapeAttr(src)}" alt="${escapeAttr(t("detail.screenshotAlt", { title: localized(app, "title"), number: index + 1 }))}" loading="lazy">`).join("")}</div>`
     : `<p class="markdown-copy">${escapeHtml(t("detail.noScreenshots"))}</p>`;
   const downloadUrl = safeExternalUrl(app.download.url);
   appRoot.innerHTML = `
     <section class="route-panel app-detail">
+      ${fromGallery ? `<a class="button secondary detail-back" href="/dev-com_pi_tition/gallery/">← ${t("actions.backToGallery")}</a>` : ""}
       <a class="button secondary detail-back" href="#/apps">${t("actions.backToApps")}</a>
       <div class="detail-layout">
         <article class="section-panel detail-main">
