@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T19:58:57+08:00",
+  "generated_at": "2026-12-26T22:23:06+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -21166,6 +21166,71 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-js8.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-wspr.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-setup.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "78002854-40a0-5229-9f6a-2f4650e174db",
+      "share_code": "QTOP",
+      "title": "QuadTop",
+      "summary": "Live Betaflight quad monitor over USB, with blackbox log download",
+      "description": "QuadTop shows what a Betaflight quad is doing when you plug it into the Cardputer Zero's USB port. Six pages cover arming blockers, battery, radio link, sticks and switches, attitude, motors, gyro motion, trends and firmware details. It also downloads blackbox logs from onboard flash (not SD cards) to the Cardputer, over USB mass storage or MSP.\n\nHardware needed: a flight controller running Betaflight 4.4 or later and a USB data cable. Tested on a BetaFPV Air75 II, and against Betaflight SITL 4.4.3, 4.5.5, 2025.12.5 and 2026.6.2.\n\nWhat it changes on the quad: only two things, both on the Logs page. Erase wipes the blackbox flash after you type yes. Download can reboot the flight controller into USB mass storage after you confirm, and you replug the quad afterwards. Both are refused while the quad is armed. QuadTop can't arm the quad, spin motors, change settings or flash firmware.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Hardware & IoT",
+        "Radio & Comms"
+      ],
+      "author": {
+        "display_name": "Matt Joyce",
+        "github": "mattjoyce"
+      },
+      "version": "0.1.2",
+      "published_at": "2026-12-26T14:23:06+00:00",
+      "updated_at": "2026-12-26T14:23:06+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/mattjoyce/quadtop",
+      "download": {
+        "type": "deb",
+        "package": "quadtop",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/quadtop_0.1.2_all.deb",
+        "md5": "d79429ccdf9a572bd28e676e9a445f2d",
+        "sha256": "603fcfd855f78d8c6cfe08691e69a21f27a1a822091b9a533488d55dec102dd1",
+        "size": 38864
+      },
+      "depends": "python3 (>= 3.9), udisks2",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quadtop/quadtop_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quadtop/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quadtop/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quadtop/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quadtop/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quadtop/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quadtop/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quadtop/quadtop_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quadtop/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quadtop/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quadtop/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quadtop/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quadtop/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quadtop/screenshots/screenshot-5.png"
       ],
       "install_count": 0
     },

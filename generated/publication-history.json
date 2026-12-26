@@ -1986,6 +1986,12 @@
       "updated_at": "2026-12-06T04:01:21+00:00",
       "version": "0.2.11"
     },
+    "quadtop": {
+      "published_at": "2026-12-26T14:23:06+00:00",
+      "sha256": "603fcfd855f78d8c6cfe08691e69a21f27a1a822091b9a533488d55dec102dd1",
+      "updated_at": "2026-12-26T14:23:06+00:00",
+      "version": "0.1.2"
+    },
     "quartermaster": {
       "published_at": "2026-11-23T11:15:13+00:00",
       "sha256": "8149b80b6bc07e005a6f5b38e1af29937afcb8177c954d7b6d71dc253ebd88a5",
