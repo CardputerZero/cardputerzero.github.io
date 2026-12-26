@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T00:27:37+08:00",
+  "generated_at": "2026-12-27T00:33:24+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -30134,26 +30134,26 @@
       "uuid": "8ad31e18-e4af-50fb-b5ae-60d8d47f48ce",
       "share_code": "KICK",
       "title": "ZeroKick",
-      "summary": "Six-a-side football in 3D, solo or Zero against Zero on Wi-Fi.",
-      "description": "ZeroKick is a quick football game for the Cardputer Zero, drawn on its 3D chip at 60 frames per second.\n\nPick one of 30 countries, five from each continent, or one of 5 big clubs, and play a six-a-side match of two short halves against the computer on three levels. Throw-ins, corners, free kicks and penalties are all there. A draw goes to extra time, where the next goal wins, and then to a penalty shootout.\n\nTwo players, two Zeros: one opens a Wi-Fi match, the other joins. Both must be on the same network; the hotspot of a phone works too. Your own keys always act at once, also when the Wi-Fi is slow.\n\nPlug in an HDMI monitor and the match moves there, sharp and with sound, while the Zero becomes the keypad. Controllers work by USB cable or paired by Bluetooth.\n\nEvery goal is shown again from close to the grass. Play by day, at night or in the rain.\n\nAll clubs and players are invented.\n\nControls: F, Z, X and C or the arrow keys run. With the ball, J passes, K shoots (hold it for power) and I plays a long high ball. Without it, J changes the player, K slides and I calls a team-mate to help. L sprints: hold it, or tap it to keep running. Esc pauses.",
+      "summary": "Six-a-side football in 3D: solo, two on one Zero, or on Wi-Fi.",
+      "description": "ZeroKick is a quick football game for the Cardputer Zero, drawn on its 3D chip at 60 frames per second.\n\nPick one of 30 countries, five from each continent, or one of 5 big clubs, and play a six-a-side match of two short halves against the computer on three levels. Throw-ins, corners, free kicks and penalties are all there. A draw goes to extra time, where the next goal wins, and then to a penalty shootout.\n\nPass and shoot by feel: the longer you hold the key, the further the pass and the harder the shot. Team-mates run behind the defence and offer one-twos, and high balls are headed or volleyed.\n\nOr play the cup: 16 teams in four groups, then quarter-final, semi-final and final. It is saved after every match.\n\nTwo players, one Zero: connect two controllers, through a USB hub or by Bluetooth, and play against each other in the same picture. One controller and the keyboard work too.\n\nTwo players, two Zeros: one opens a Wi-Fi match, the other joins. Both must be on the same network; the hotspot of a phone works too. Your own keys always act at once, also when the Wi-Fi is slow.\n\nPlug in an HDMI monitor and the match moves there, sharp and with sound, while the Zero becomes the keypad. Controllers work by USB cable or paired by Bluetooth, and add moves: through balls, chips over the goalkeeper, close control. Presets for each type, or choose every button yourself.\n\nEvery goal is shown again from close to the grass. Play by day, at night or in the rain.\n\nAll clubs and players are invented.\n\nControls: F, Z, X and C or the arrow keys run. With the ball, J passes (hold it to pass further), K shoots (hold it for power) and I plays a long high ball. Without it, J changes the player (hold it and the closest one goes for the ball), K slides and I calls a team-mate to help. L sprints: hold it, or tap it to keep running. Esc pauses.",
       "locales": {
         "zh-CN": {
           "title": "ZeroKick",
-          "summary": "3D 六人制足球：单人对战电脑，或两台 Zero 通过 Wi-Fi 对战"
+          "summary": "3D 六人制足球：单人对战电脑、同机双人，或两台 Zero 通过 Wi-Fi 对战"
         },
         "ar": {
           "title": "ZeroKick",
-          "summary": "كرة قدم ثلاثية الأبعاد: ضد الكمبيوتر أو بين جهازي Zero عبر Wi-Fi"
+          "summary": "كرة قدم ثلاثية الأبعاد: ضد الكمبيوتر أو لاعبان على جهاز واحد أو بين جهازي Zero عبر Wi-Fi"
         }
       },
       "i18n": {
         "zh-CN": {
           "title": "ZeroKick",
-          "summary": "3D 六人制足球：单人对战电脑，或两台 Zero 通过 Wi-Fi 对战"
+          "summary": "3D 六人制足球：单人对战电脑、同机双人，或两台 Zero 通过 Wi-Fi 对战"
         },
         "ar": {
           "title": "ZeroKick",
-          "summary": "كرة قدم ثلاثية الأبعاد: ضد الكمبيوتر أو بين جهازي Zero عبر Wi-Fi"
+          "summary": "كرة قدم ثلاثية الأبعاد: ضد الكمبيوتر أو لاعبان على جهاز واحد أو بين جهازي Zero عبر Wi-Fi"
         }
       },
       "categories": [
@@ -30163,9 +30163,9 @@
         "github": "Moo93egy",
         "display_name": "Osama"
       },
-      "version": "0.3.1",
+      "version": "0.8.4",
       "published_at": "2026-12-26T11:27:53+00:00",
-      "updated_at": "2026-12-26T11:27:53+00:00",
+      "updated_at": "2026-12-26T16:33:24+00:00",
       "review": {
         "status": "approved"
       },
@@ -30174,10 +30174,10 @@
       "download": {
         "type": "deb",
         "package": "zerokick",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerokick_0.3.1_arm64.deb",
-        "md5": "2af987401502d527fc26002fe03c6be3",
-        "sha256": "2c8d358da8adc167331cce30c3ead168160b35f8020eb9b633ae16f0fe6d03e4",
-        "size": 737852
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerokick_0.8.4_arm64.deb",
+        "md5": "b926626e127a104d59b17687a8747897",
+        "sha256": "eb0adb90ee55a189084f8d49b20c533eb219bdfb60e74a3906afcf9e2004d807",
+        "size": 810040
       },
       "depends": "libc6 (>= 2.38), libegl1, libgles2, libgbm1, libgl1-mesa-dri",
       "permissions": {

@@ -2846,9 +2846,9 @@
     },
     "zerokick": {
       "published_at": "2026-12-26T11:27:53+00:00",
-      "sha256": "2c8d358da8adc167331cce30c3ead168160b35f8020eb9b633ae16f0fe6d03e4",
-      "updated_at": "2026-12-26T11:27:53+00:00",
-      "version": "0.3.1"
+      "sha256": "eb0adb90ee55a189084f8d49b20c533eb219bdfb60e74a3906afcf9e2004d807",
+      "updated_at": "2026-12-26T16:33:24+00:00",
+      "version": "0.8.4"
     },
     "zerokiwix": {
       "published_at": "2026-12-07T12:08:33+00:00",
