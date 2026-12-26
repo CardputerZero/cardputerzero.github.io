@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T01:25:08+08:00",
+  "generated_at": "2026-12-27T01:32:49+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -25236,6 +25236,92 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/transcribezero/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/transcribezero/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/transcribezero/screenshots/screenshot-3.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "773dadeb-d21b-5b6d-859a-9eaa586a5093",
+      "share_code": "TRIP",
+      "title": "Tripmine",
+      "summary": "A toy tripwire made of Wi-Fi: walk through the signal and it goes boom.",
+      "description": "Tripmine is a toy that watches how strong your Wi-Fi signal is. Somebody who walks between the CardputerZero and the other end changes it, and it goes off with an explosion on screen and speaker. No laser, no camera.\n\n- Arm it: it learns the empty room for 3 seconds, then gives you 10 seconds to get away.\n- Live signal graph, trip counter and three sensitivity levels.\n- Arms itself again after every blast.\n- Test key, and a quiet beep you can turn off.\n- No root, no background service.\n\nNo extra hardware needed: join your phone's hotspot and put the phone on the other side of the doorway, or use the Wi-Fi you are already on, with your router as the other end. An ESP8266 board with a small screen as a dedicated other end is optional: the firmware and guide are on GitHub.\n\nGood to know: it is a game, not an alarm or a safety device. It can miss somebody or go off by itself, and it controls nothing outside the app. Nothing is recorded. The only thing it sends is its own status to the optional ESP8266.\n\nKeys: Enter arm or disarm, Z C sensitivity, T test, B beep, I credits, Esc quit.",
+      "locales": {
+        "zh-CN": {
+          "title": "Tripmine",
+          "summary": "用 Wi-Fi 做的玩具绊线：有人穿过信号就会“爆炸”。"
+        },
+        "zh-TW": {
+          "title": "Tripmine",
+          "summary": "用 Wi-Fi 做的玩具絆線：有人穿過訊號就會「爆炸」。"
+        },
+        "ja": {
+          "title": "Tripmine",
+          "summary": "Wi-Fi で作ったおもちゃのトリップワイヤー。電波を横切るとドカン。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Tripmine",
+          "summary": "用 Wi-Fi 做的玩具绊线：有人穿过信号就会“爆炸”。"
+        },
+        "zh-TW": {
+          "title": "Tripmine",
+          "summary": "用 Wi-Fi 做的玩具絆線：有人穿過訊號就會「爆炸」。"
+        },
+        "ja": {
+          "title": "Tripmine",
+          "summary": "Wi-Fi で作ったおもちゃのトリップワイヤー。電波を横切るとドカン。"
+        }
+      },
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "github": "sl01220",
+        "display_name": "sl01220"
+      },
+      "version": "0.1.0",
+      "published_at": "2026-12-26T17:32:49+00:00",
+      "updated_at": "2026-12-26T17:32:49+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/sl01220/tripmine",
+      "download": {
+        "type": "deb",
+        "package": "tripmine",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/tripmine_0.1.0_arm64.deb",
+        "md5": "5f23d76dc2fcacd467221ef23052fa52",
+        "sha256": "1cb3304d9b21f10e49a5f2140aca2374c626fb7acd53d8ee7b63cda576e970b9",
+        "size": 681340
+      },
+      "depends": "pulseaudio-utils",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tripmine/icon-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tripmine/screenshots/3-armed.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tripmine/screenshots/4-detonated.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tripmine/screenshots/2-countdown.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tripmine/screenshots/1-safe.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tripmine/icon-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tripmine/screenshots/3-armed.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tripmine/screenshots/4-detonated.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tripmine/screenshots/2-countdown.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tripmine/screenshots/1-safe.png"
       ],
       "install_count": 0
     },

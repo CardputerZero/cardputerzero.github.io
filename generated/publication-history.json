@@ -2370,6 +2370,12 @@
       "updated_at": "2026-12-01T11:31:58+00:00",
       "version": "0.2.0-1"
     },
+    "tripmine": {
+      "published_at": "2026-12-26T17:32:49+00:00",
+      "sha256": "1cb3304d9b21f10e49a5f2140aca2374c626fb7acd53d8ee7b63cda576e970b9",
+      "updated_at": "2026-12-26T17:32:49+00:00",
+      "version": "0.1.0"
+    },
     "tunerzero": {
       "published_at": "2026-12-01T12:35:54+00:00",
       "sha256": "c3b2a7ac72202907bab06448a7de467e84cc96c421ce51c1e1a81fd9e1bc1848",
