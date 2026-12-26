@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T03:32:37+08:00",
+  "generated_at": "2026-12-27T03:46:46+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -23215,6 +23215,85 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sandeviscam/screenshots/4-step-out.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sandeviscam/screenshots/5-live.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sandeviscam/screenshots/6-set-up.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "08a37635-5d67-5ed1-9ff5-c6fc19e94067",
+      "share_code": "SC55",
+      "title": "SC55 Pocket",
+      "summary": "SC-55 Sound Canvas emulator + GS MIDI player, 1:1 dot-matrix panel",
+      "description": "Turns CardputerZero into a pocket SC-55 Sound Canvas.\n\nThe native engine (masanaohayashi/Nuked-SC55) is compiled straight to aarch64 and runs at a fixed 32000 Hz with no resampling, straight into the ES8389 codec through ALSA (24-bit, zero xruns).\n\nPANEL - faithful SC-55 front panel: silk-screen labels, volume knob, 8 parameter keys, ALL/MUTE lamps, L/R meters and a live 741x268 dot-matrix LCD rendered with the real HD44780 A00 glyphs, scaled 1:1 to the 320x170 screen.\nPLAY - playlist of your MIDI folder (real song titles read from the SMF meta event, Shift-JIS/GBK converted), big timecode, transport bar, speed 50-200%, transpose, loop, 16 channel mutes, favourites folder and sequential or shuffle playback.\nEQ - 10-band graphic EQ with live curve, presets, bypass and preamp/limiter.\nDAC - output sample rate, bit depth, dither, limiter, DC, de-emphasis, width and oversampling.\nDIAG - engine rate, buffer occupancy, xrun counter and frame rate.\n\nRequires user-supplied SC-55 v1.21 ROM files (copyrighted, not shipped) in /usr/share/APPLaunch/share/sc55-rom; the app still starts and browses without them.",
+      "locales": {
+        "zh-CN": {
+          "title": "SC55 口袋音源",
+          "summary": "SC-55 音源模拟器 + GS MIDI 播放器，1:1 点阵面板"
+        },
+        "ja": {
+          "title": "SC55 ポケット",
+          "summary": "SC-55 音源エミュレータ + GS MIDI プレイヤー（1:1 ドットマトリクス）"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "SC55 口袋音源",
+          "summary": "SC-55 音源模拟器 + GS MIDI 播放器，1:1 点阵面板"
+        },
+        "ja": {
+          "title": "SC55 ポケット",
+          "summary": "SC-55 音源エミュレータ + GS MIDI プレイヤー（1:1 ドットマトリクス）"
+        }
+      },
+      "categories": [
+        "Emulators",
+        "Media"
+      ],
+      "author": {
+        "github": "sipjjeo",
+        "display_name": "Michael Wxh"
+      },
+      "version": "3.4.6",
+      "published_at": "2026-12-26T19:46:46+00:00",
+      "updated_at": "2026-12-26T19:46:46+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-2.0-or-later",
+      "source_repo": "https://github.com/sipjjeo/sc55-pocket",
+      "download": {
+        "type": "deb",
+        "package": "sc55-pocket",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sc55-pocket_3.4.6_arm64.deb",
+        "md5": "6a75c575585e2f3b34792d6e88b192e6",
+        "sha256": "52769ab49e5ceb84dff345d67f687aba2b7c3cde97bae86ac0c276dc5c16fe43",
+        "size": 938460
+      },
+      "depends": "libc6 (>= 2.34), libasound2",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sc55-pocket/sc55-pocket-icon-512.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sc55-pocket/screenshots/store_panel.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sc55-pocket/screenshots/store_lcd.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sc55-pocket/screenshots/store_play.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sc55-pocket/screenshots/store_eq.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sc55-pocket/sc55-pocket-icon-512.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sc55-pocket/screenshots/store_panel.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sc55-pocket/screenshots/store_lcd.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sc55-pocket/screenshots/store_play.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sc55-pocket/screenshots/store_eq.png"
       ],
       "install_count": 0
     },

@@ -2166,6 +2166,12 @@
       "updated_at": "2026-12-26T17:44:13+00:00",
       "version": "0.3.0"
     },
+    "sc55-pocket": {
+      "published_at": "2026-12-26T19:46:46+00:00",
+      "sha256": "52769ab49e5ceb84dff345d67f687aba2b7c3cde97bae86ac0c276dc5c16fe43",
+      "updated_at": "2026-12-26T19:46:46+00:00",
+      "version": "3.4.6"
+    },
     "scheff-echolink": {
       "published_at": "2026-11-23T06:58:16+00:00",
       "sha256": "88ba9e0e78553e291aca7a8de5d7213bbd0606f1c54cd18b3421b8793721bbcc",
