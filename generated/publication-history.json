@@ -1784,9 +1784,9 @@
     },
     "piano-zero": {
       "published_at": "2026-11-25T11:57:11+00:00",
-      "sha256": "b61cfb9f3e4cbb77aa92844107a921999ebfc398e11f246c1086817031b48e66",
-      "updated_at": "2026-11-25T14:30:39+00:00",
-      "version": "0.4.0-m5stack1"
+      "sha256": "9f4986027cf22948ec6f620ded0116fe6c923d292afe9ac488edbc87b7c9dc16",
+      "updated_at": "2026-12-26T09:35:00+00:00",
+      "version": "0.5.0-m5stack1"
     },
     "pixelaces": {
       "published_at": "2026-11-19T11:01:11+00:00",
