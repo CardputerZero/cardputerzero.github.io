@@ -6,6 +6,12 @@
       "updated_at": "2026-12-01T05:27:44+00:00",
       "version": "0.1.7"
     },
+    "0lab": {
+      "published_at": "2026-12-26T15:48:11+00:00",
+      "sha256": "f81e051472d665feeee961009665e7353c9df6110de0bc35eb1e94c8704cc735",
+      "updated_at": "2026-12-26T15:48:11+00:00",
+      "version": "0.3.0-rev85"
+    },
     "106-zero": {
       "published_at": "2026-12-02T12:34:45+00:00",
       "sha256": "da66cc27e1fbd485a02fe44cda481fad5f7ba82e0ba9ac4fae2436f60a373257",
