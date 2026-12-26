@@ -1926,6 +1926,12 @@
       "updated_at": "2026-12-16T09:20:42+00:00",
       "version": "0.4.0"
     },
+    "ppk2-profiler": {
+      "published_at": "2026-12-26T11:54:28+00:00",
+      "sha256": "cbfb58b3105e9fdb77b46eb8efa456a739e42abfbeffa875021dd19a2d8c0943",
+      "updated_at": "2026-12-26T11:54:28+00:00",
+      "version": "0.1.0-rev1"
+    },
     "projector-control-cardputer": {
       "published_at": "2026-12-21T11:18:34+00:00",
       "sha256": "57c020c3922d14a0fcfd16644474acf28bdccdee45e8fe777e3e3bd1f56c0d80",

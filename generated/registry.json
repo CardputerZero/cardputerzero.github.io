@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T19:33:42+08:00",
+  "generated_at": "2026-12-26T19:54:28+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -20441,6 +20441,81 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/4-player.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/5-audiobookshelf.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/2-search.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "1cf35530-25be-5513-8e2a-8f6bf98eef07",
+      "share_code": "PPK2",
+      "title": "PPK2 Power Profiler",
+      "summary": "Nordic PPK2 live current charts, supply control and logging on CardputerZero.",
+      "description": "PPK2 Power Profiler turns CardputerZero into a keyboard-driven Nordic Power Profiler for the Nordic Power Profiler Kit II (PPK2).\n\nFeatures:\n- Connect over USB serial with automatic PPK2 detection, port picker (key 5), and device reset (R).\n- Live dynamic chart and a compact Simple mode (key 7 toggles) with average, peak, charge, duration stats and D0-D7 input status.\n- Chart mode with zoom (Up/Down), pan (Left/Right), Y-axis scroll (W/S) and fit-to-screen (A).\n- Config (key 6): SMU / Ampere mode, VDD output on/off, 0.8-5.0 V regulator, sampling rate (100 kHz to 10 Hz), language (English / 中文), theme (dark / light) and auto-connect, with live preview and persistence.\n- Log to the app space on the system disk (L), then browse, open, and delete saved .ppklog files (key 8) in ~/PPK2_Logs; while viewing a log the Out button becomes Exit back to live.\n- Clear samples (DEL), dark/light theme (T), FN+H key help, FN+J screenshot. Hold 4 or ESC to exit.",
+      "locales": {
+        "zh-CN": {
+          "title": "PPK2 功率分析",
+          "summary": "连接 Nordic PPK2，实时查看电流，控制供电并记录到系统盘。",
+          "description": "PPK2 功率分析把 CardputerZero 变成键盘驱动的 Nordic Power Profiler，用于 Nordic Power Profiler Kit II（PPK2）。\n\n主要功能：\n- 通过 USB 串口连接，自动识别 PPK2，按 5 选择串口，按 R 复位设备。\n- 实时动态图表与简洁模式（按 7 切换），显示平均电流、峰值、电荷量、时长与 D0–D7 输入状态。\n- 图表模式支持缩放（↑/↓）、平移（←/→）、Y 轴滚动（W/S）与全览（A）。\n- 配置（按 6）：SMU / Ampere 模式、VDD 输出开关、0.8–5.0 V 稳压、采样率（100 kHz 至 10 Hz）、语言（中文 / English）、主题（深色/浅色）与自动连接，支持实时预览并保存。\n- 记录到系统盘的应用空间（按 L），并可浏览、打开、删除 ~/PPK2_Logs 中已保存的 .ppklog 日志查看曲线（按 8）；查看日志时 Out 按钮变为 Exit 返回实时。\n- 清空采样（DEL）、明暗主题（T）、FN+H 按键帮助、FN+J 截屏；按住 4 或 ESC 退出应用。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "PPK2 功率分析",
+          "summary": "连接 Nordic PPK2，实时查看电流，控制供电并记录到系统盘。",
+          "description": "PPK2 功率分析把 CardputerZero 变成键盘驱动的 Nordic Power Profiler，用于 Nordic Power Profiler Kit II（PPK2）。\n\n主要功能：\n- 通过 USB 串口连接，自动识别 PPK2，按 5 选择串口，按 R 复位设备。\n- 实时动态图表与简洁模式（按 7 切换），显示平均电流、峰值、电荷量、时长与 D0–D7 输入状态。\n- 图表模式支持缩放（↑/↓）、平移（←/→）、Y 轴滚动（W/S）与全览（A）。\n- 配置（按 6）：SMU / Ampere 模式、VDD 输出开关、0.8–5.0 V 稳压、采样率（100 kHz 至 10 Hz）、语言（中文 / English）、主题（深色/浅色）与自动连接，支持实时预览并保存。\n- 记录到系统盘的应用空间（按 L），并可浏览、打开、删除 ~/PPK2_Logs 中已保存的 .ppklog 日志查看曲线（按 8）；查看日志时 Out 按钮变为 Exit 返回实时。\n- 清空采样（DEL）、明暗主题（T）、FN+H 按键帮助、FN+J 截屏；按住 4 或 ESC 退出应用。"
+        }
+      },
+      "categories": [
+        "Hardware & IoT",
+        "Development"
+      ],
+      "author": {
+        "github": "adwuard",
+        "display_name": "Hsuan Han Lai"
+      },
+      "version": "0.1.0-rev1",
+      "published_at": "2026-12-26T11:54:28+00:00",
+      "updated_at": "2026-12-26T11:54:28+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/adwuard/cp_zero_ppk2",
+      "download": {
+        "type": "deb",
+        "package": "ppk2-profiler",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/ppk2-profiler_0.1.0-rev1_arm64.deb",
+        "md5": "b46efb148d5a2aaaef40c5bac8aa31c7",
+        "sha256": "cbfb58b3105e9fdb77b46eb8efa456a739e42abfbeffa875021dd19a2d8c0943",
+        "size": 9294152
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ppk2-profiler/ppk2.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ppk2-profiler/screenshots/simple-dark.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ppk2-profiler/screenshots/chart-dark.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ppk2-profiler/screenshots/power-dark.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ppk2-profiler/screenshots/logs-dark.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ppk2-profiler/screenshots/chart-light.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ppk2-profiler/ppk2.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ppk2-profiler/screenshots/simple-dark.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ppk2-profiler/screenshots/chart-dark.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ppk2-profiler/screenshots/power-dark.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ppk2-profiler/screenshots/logs-dark.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ppk2-profiler/screenshots/chart-light.png"
       ],
       "install_count": 0
     },
