@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T00:49:46+08:00",
+  "generated_at": "2026-12-27T01:25:08+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2885,6 +2885,67 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/screenshots/power_scope.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/screenshots/esp_chip_audit.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bus-studio/screenshots/esp_crash_heap.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "cb912ab6-ad80-5ed6-b7eb-2523184b7c2b",
+      "share_code": "C0RC",
+      "title": "C0BRC",
+      "summary": "把 CardputerZero 变成 iPhone/iPad 的蓝牙视频遥控器：4–7 手动选平台，播放、点赞、收藏、调速。",
+      "description": "C0BRC — CardputerZero Bluetooth Remote Control\r\n\r\n把 CardputerZero（c0）变成一支蓝牙视频遥控器。通过标准 BLE HID 连接 iPhone / iPad，无需在手机上安装 App；不联网、不投屏，也不读取手机内容。\r\n\r\n【怎么用】\r\n1. 在 APPLaunch 打开 C0BRC，首次使用会显示配对页；错过窗口可按 8 进入连接页，再按 Enter。\r\n2. iPhone / iPad 打开“设置 → 蓝牙”，选择“C0 Video Remote”，按提示确认六位配对码。\r\n3. 按屏幕下方 4–7 手动选择视频平台：4 抖音、5 B站、6 YouTube、7 通用媒体；8 打开蓝牙连接页。\r\n4. 按 F / X 翻页或快退快进，Space / Enter 播放暂停，L 点赞，B 收藏，A / S 减速 / 加速。长按 Esc 1.8 秒退出并回到 APPLaunch。\r\n\r\n【按键提示】\r\n顶部状态栏显示蓝牙连接状态。每个动作格左上角是 c0 实体键，右上角带 → 的是实际发给 iPad 的快捷键。未连接或当前平台不支持时，只在 c0 本机提示，不会乱发按键。\r\n\r\n【兼容说明】\r\niOS / iPadOS 不向普通蓝牙外设开放前台 App 信息，所以必须按 4–7 手动选平台，不能自动识别。不同版本、地区的视频 App 快捷键可能不同：B站 iPad 的点赞 / 收藏和 YouTube 的点赞 / 收藏没有稳定默认键，界面会显示“不支持”；B站和 YouTube 的倍速键是桌面版默认映射，实际效果以你的 App 版本为准。默认映射可在 ~/.config/c0-video-remote/profiles.json 覆盖。",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools",
+        "Media"
+      ],
+      "author": {
+        "display_name": "fiddling科技工作室",
+        "github": "BrathonBai"
+      },
+      "version": "0.2.1",
+      "published_at": "2026-12-26T17:25:08+00:00",
+      "updated_at": "2026-12-26T17:25:08+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/BrathonBai/C0BRC",
+      "download": {
+        "type": "deb",
+        "package": "c0-video-remote",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/c0-video-remote_0.2.1_all.deb",
+        "md5": "6d6bbe06370e5e129be3175b5e3cc15a",
+        "sha256": "759420d264f2bbeed1c6e0268402a5fe8ddfe468322e65a796bf21dd3eeb77ae",
+        "size": 134440
+      },
+      "depends": "python3, python3-pil, python3-dbus, python3-gi, bluez, fonts-noto-cjk",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/c0-video-remote/c0-video-remote_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/c0-video-remote/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/c0-video-remote/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/c0-video-remote/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/c0-video-remote/screenshots/screenshot-3.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/c0-video-remote/c0-video-remote_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/c0-video-remote/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/c0-video-remote/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/c0-video-remote/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/c0-video-remote/screenshots/screenshot-3.png"
       ],
       "install_count": 0
     },
