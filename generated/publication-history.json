@@ -1958,9 +1958,9 @@
     },
     "quartermaster": {
       "published_at": "2026-11-23T11:15:13+00:00",
-      "sha256": "7f862072fb40f14a86f81eaefa24f6c3ca875a40cac25f9d7e080cda05a43181",
-      "updated_at": "2026-12-21T20:52:23+00:00",
-      "version": "1.5.12"
+      "sha256": "8149b80b6bc07e005a6f5b38e1af29937afcb8177c954d7b6d71dc253ebd88a5",
+      "updated_at": "2026-12-26T08:33:19+00:00",
+      "version": "1.5.13"
     },
     "quicktap": {
       "published_at": "2026-08-06T05:00:37+00:00",
