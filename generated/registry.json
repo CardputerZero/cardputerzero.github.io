@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T01:40:05+08:00",
+  "generated_at": "2026-12-27T01:44:13+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -22934,6 +22934,96 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-4.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "5de88e35-7e72-51dd-a343-34012f74fbdc",
+      "share_code": "SNDV",
+      "title": "Sandeviscam",
+      "summary": "Slow time down and leave a rainbow trail of yourself, live on the camera.",
+      "description": "Stand your CardputerZero up, step out for a moment, and jump back in. Everything that moves leaves a trail of coloured copies behind, in slow motion, while the world around it turns dark.\n\n1. Stand it up and press OK. It learns the empty room in a few seconds.\n2. You are live. Press OK: time slows to a third and the trail comes out.\n3. Press OK again: it speeds up, races through what it missed and slides back into the live picture.\n\n- Works on anything that moves: people, pets, balls.\n- Up to 36 copies at once, about 30 seconds of slow time before it catches up by itself.\n- Best with good light and a device that does not move. Mirrors, shiny things and strong shadows can leave marks. Very fast movement can show a thin line on the screen.\n\nPrivate: nothing is saved or sent. Slow time is kept in a temporary file that is gone when the app closes. No network, no background service, no root.\n\nNeeds a CardputerZero with a camera. The pictures here show the real app with a drawn test scene in front of it.\n\nAn unofficial fan project, inspired by the Sandevistan in Cyberpunk: Edgerunners. Not made or endorsed by CD PROJEKT RED or Studio Trigger.\n\nKeys: OK (Enter) or Space learn, slow down, catch up. R new room. Esc quit.",
+      "locales": {
+        "zh-CN": {
+          "title": "Sandeviscam",
+          "summary": "让时间变慢，在镜头前留下自己的彩虹残影。"
+        },
+        "zh-TW": {
+          "title": "Sandeviscam",
+          "summary": "讓時間變慢，在鏡頭前留下自己的彩虹殘影。"
+        },
+        "ja": {
+          "title": "Sandeviscam",
+          "summary": "時間を遅くして、カメラの前に虹色の残像を残そう。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Sandeviscam",
+          "summary": "让时间变慢，在镜头前留下自己的彩虹残影。"
+        },
+        "zh-TW": {
+          "title": "Sandeviscam",
+          "summary": "讓時間變慢，在鏡頭前留下自己的彩虹殘影。"
+        },
+        "ja": {
+          "title": "Sandeviscam",
+          "summary": "時間を遅くして、カメラの前に虹色の残像を残そう。"
+        }
+      },
+      "categories": [
+        "Media"
+      ],
+      "author": {
+        "github": "sl01220",
+        "display_name": "sl01220"
+      },
+      "version": "0.3.0",
+      "published_at": "2026-12-26T17:44:13+00:00",
+      "updated_at": "2026-12-26T17:44:13+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/sl01220/sandeviscam",
+      "download": {
+        "type": "deb",
+        "package": "sandeviscam",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sandeviscam_0.3.0_arm64.deb",
+        "md5": "8e562bec69286a51abd40c6a4a4345cb",
+        "sha256": "f78810389c08cf85a3c192b4a1bc61e123e4be996151fc5008a45fa58a2a2152",
+        "size": 386424
+      },
+      "depends": "rpicam-apps-core",
+      "permissions": {
+        "camera": true,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sandeviscam/icon-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sandeviscam/screenshots/1-slow.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sandeviscam/screenshots/2-start.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sandeviscam/screenshots/3-catch-up.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sandeviscam/screenshots/4-step-out.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sandeviscam/screenshots/5-live.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sandeviscam/screenshots/6-set-up.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sandeviscam/icon-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sandeviscam/screenshots/1-slow.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sandeviscam/screenshots/2-start.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sandeviscam/screenshots/3-catch-up.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sandeviscam/screenshots/4-step-out.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sandeviscam/screenshots/5-live.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sandeviscam/screenshots/6-set-up.png"
       ],
       "install_count": 0
     },

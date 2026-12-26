@@ -2142,6 +2142,12 @@
       "updated_at": "2026-12-21T20:31:20+00:00",
       "version": "2.0.1-1"
     },
+    "sandeviscam": {
+      "published_at": "2026-12-26T17:44:13+00:00",
+      "sha256": "f78810389c08cf85a3c192b4a1bc61e123e4be996151fc5008a45fa58a2a2152",
+      "updated_at": "2026-12-26T17:44:13+00:00",
+      "version": "0.3.0"
+    },
     "scheff-echolink": {
       "published_at": "2026-11-23T06:58:16+00:00",
       "sha256": "88ba9e0e78553e291aca7a8de5d7213bbd0606f1c54cd18b3421b8793721bbcc",
