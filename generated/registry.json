@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T01:59:33+08:00",
+  "generated_at": "2026-12-27T02:02:49+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -29794,6 +29794,88 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodx/screenshots/04-fm-stations.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodx/screenshots/05-activity.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodx/screenshots/06-country.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "05aa17a9-590b-5097-9fe6-4a8aab0d9dba",
+      "share_code": "ELVN",
+      "title": "Zero Eleven",
+      "summary": "11-a-side football in 3D: line-ups, tactics, a cup, two players.",
+      "description": "Zero Eleven is an 11-a-side football game for the Cardputer Zero, drawn on its 3D chip. It takes its time: players need room to turn, attacks are built up, and a good through ball is worth more than a sprint.\n\nChoose one of 36 national teams with 18 players each. Every player has a position, a rating and sometimes a gift, such as pace or a hard shot, and plays accordingly.\n\nSet your team up before the match and in the pause: line-up, 16 formations, who goes forward and who stays back, marking, kick takers, and strategies you switch on and off during play. The game remembers it for every team.\n\nPlay a single match on three levels, a cup, training or only a penalty shootout. Offside, cards, throw-ins, corners, free kicks and penalties are all there, and a level match can go to extra time, a golden goal or penalties.\n\nTwo players, one Zero: connect two controllers, through a USB hub or by Bluetooth. One controller and the keyboard work too.\n\nTwo players, two Zeros: one opens a Wi-Fi match, the other joins. Both need the same network and the same version of the game.\n\nPlug in an HDMI monitor and the match moves there, sharp and with sound. Choose between six cameras, five stadiums, day or night, dry or rain. Every goal is shown again.\n\nControls: F, Z, X and C or the arrow keys run. With the ball, J passes (hold it to pass further), K shoots (hold it for power) and I plays a long high ball. Without it, J changes the player (hold it and the closest one goes for the ball), K slides and I calls a team-mate to help. L sprints: hold it, or tap it to keep running. 1 to 4 switch strategies, 5 and 6 move the whole team back or forward. Esc pauses.\n\nThis is an unofficial fan game. Squads follow public squad lists with Z- in front of every name, and the ratings are the author's own estimates. It is not connected to or endorsed by any player, club, association or game publisher.",
+      "locales": {
+        "zh-CN": {
+          "title": "Zero Eleven",
+          "summary": "3D 十一人制足球：阵型与战术、杯赛、同机双人，或两台 Zero 通过 Wi-Fi 对战"
+        },
+        "ar": {
+          "title": "Zero Eleven",
+          "summary": "كرة قدم ثلاثية الأبعاد 11 ضد 11: تشكيلات وخطط وكأس، ولاعبان على جهاز واحد أو عبر Wi-Fi"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Zero Eleven",
+          "summary": "3D 十一人制足球：阵型与战术、杯赛、同机双人，或两台 Zero 通过 Wi-Fi 对战"
+        },
+        "ar": {
+          "title": "Zero Eleven",
+          "summary": "كرة قدم ثلاثية الأبعاد 11 ضد 11: تشكيلات وخطط وكأس، ولاعبان على جهاز واحد أو عبر Wi-Fi"
+        }
+      },
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "github": "Moo93egy",
+        "display_name": "Osama"
+      },
+      "version": "0.5.4",
+      "published_at": "2026-12-26T18:02:49+00:00",
+      "updated_at": "2026-12-26T18:02:49+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "zeroeleven",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroeleven_0.5.4_arm64.deb",
+        "md5": "e4f5264894db0c6c2c1a965a7bc51e6a",
+        "sha256": "d0a5971c76b6b4bf9e6f12c3a69bbabc8ada94bf7d7760a8096ca1119f8b46fd",
+        "size": 881294
+      },
+      "depends": "libc6 (>= 2.38), libegl1, libgles2, libgbm1, libgl1-mesa-dri",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroeleven/zeroeleven-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroeleven/screenshots/01-play.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroeleven/screenshots/02-goal.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroeleven/screenshots/03-replay.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroeleven/screenshots/04-lineup.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroeleven/screenshots/05-cup.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroeleven/screenshots/06-title.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroeleven/zeroeleven-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroeleven/screenshots/01-play.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroeleven/screenshots/02-goal.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroeleven/screenshots/03-replay.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroeleven/screenshots/04-lineup.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroeleven/screenshots/05-cup.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroeleven/screenshots/06-title.png"
       ],
       "install_count": 0
     },

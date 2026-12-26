@@ -2808,6 +2808,12 @@
       "updated_at": "2026-12-24T15:10:25+00:00",
       "version": "0.20.25-rev1"
     },
+    "zeroeleven": {
+      "published_at": "2026-12-26T18:02:49+00:00",
+      "sha256": "d0a5971c76b6b4bf9e6f12c3a69bbabc8ada94bf7d7760a8096ca1119f8b46fd",
+      "updated_at": "2026-12-26T18:02:49+00:00",
+      "version": "0.5.4"
+    },
     "zerofeed24": {
       "published_at": "2026-11-27T09:24:43+00:00",
       "sha256": "23394a9b1fd981732cb351e8fff41b08d129cff62bbb1c5c764e9fc5be0e4f83",
