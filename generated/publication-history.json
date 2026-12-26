@@ -1568,9 +1568,9 @@
     },
     "monster-cyberspace": {
       "published_at": "2026-11-19T10:01:20+00:00",
-      "sha256": "540f91faa19bc30b42d1578d6536de7d19500a1ec8385b2ab9c39885a6f04f02",
-      "updated_at": "2026-12-23T02:40:06+00:00",
-      "version": "4.2.0"
+      "sha256": "d40cbb79c3188ec08f17069c5b36e92226a2c5db3d378f1f56a294e3cb87e855",
+      "updated_at": "2026-12-26T03:53:55+00:00",
+      "version": "4.3.0"
     },
     "mountable": {
       "published_at": "2026-11-18T10:26:42+00:00",
