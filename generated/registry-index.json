@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T02:13:32+08:00",
+  "generated_at": "2026-12-27T02:20:53+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -3856,6 +3856,68 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-clock/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-clock/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-clock/screenshots/screenshot-2.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "f971dea5-965a-5272-aec4-b0780a89cd17",
+      "share_code": "HNYP",
+      "title": "Honeypot",
+      "summary": "Poses as weak devices and catches intruders inside your network.",
+      "description": "Is something inside your network compromised? Honeypot poses as a file server, a database or a camera, under a name worth attacking. Nobody at home has a reason to log in to it, so whoever does is worth a look. It names the device, logs every login, query and command, and tells you on the screen and by Telegram.\n\nIt also sees port scans, network sweeps and a device that poses as your router. Use it only on a network you own or may test.\n\nGh0st OS is recommended for the best performance.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Security"
+      ],
+      "author": {
+        "github": "therezor",
+        "display_name": "therezor"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-26T18:20:53+00:00",
+      "updated_at": "2026-12-26T18:20:53+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/therezor/cardputer-honeypot",
+      "download": {
+        "type": "deb",
+        "package": "cardputer-honeypot",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cardputer-honeypot_1.0.0_arm64.deb",
+        "md5": "0c59589a6c3fe6d1b6be0cc5f140466b",
+        "sha256": "6750704e625ecd75b4304d76d3b4705ccced63181860c6ecac2c3c9db50caf84",
+        "size": 974372
+      },
+      "depends": "ca-certificates, curl, ieee-data, network-manager",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": true,
+        "external_display": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-honeypot/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-honeypot/screenshots/home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-honeypot/screenshots/attacker.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-honeypot/screenshots/log.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-honeypot/screenshots/settings.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-honeypot/screenshots/start.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-honeypot/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-honeypot/screenshots/home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-honeypot/screenshots/attacker.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-honeypot/screenshots/log.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-honeypot/screenshots/settings.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-honeypot/screenshots/start.png"
       ],
       "install_count": 0
     },

@@ -354,6 +354,12 @@
       "updated_at": "2026-12-17T19:08:45+00:00",
       "version": "1.0.5-1"
     },
+    "cardputer-honeypot": {
+      "published_at": "2026-12-26T18:20:53+00:00",
+      "sha256": "6750704e625ecd75b4304d76d3b4705ccced63181860c6ecac2c3c9db50caf84",
+      "updated_at": "2026-12-26T18:20:53+00:00",
+      "version": "1.0.0"
+    },
     "cardputer-kbd": {
       "published_at": "2026-12-23T12:11:55+00:00",
       "sha256": "89a3390376be3c2ffd009c6ab78ffdeaa44e2fb72dbea379d6b4bb266eadafd2",
