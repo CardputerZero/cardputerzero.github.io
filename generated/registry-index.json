@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T19:27:53+08:00",
+  "generated_at": "2026-12-26T19:33:42+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -16451,6 +16451,92 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/screenshots/channel-analyzer.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/screenshots/bluetooth-activity.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/screenshots/wardrive-channels.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "c4083e58-973f-5ffb-956e-25255baec7c9",
+      "share_code": "MXCL",
+      "title": "Matrix Client",
+      "summary": "Encrypted Matrix chat in glowing green, on the CPZ's own screen and keyboard.",
+      "description": "Matrix Client puts your Matrix chats on the CardputerZero: end-to-end encrypted, green on black, with chipped corners.\n\n- Encrypted chats and rooms, by the official matrix-rust-sdk in its strict mode.\n- Check devices by comparing seven color emoji, or type your recovery key.\n- Invites, search, new chats with @name:server.org, rooms with #room:server.org.\n- A short ring and a pop-down for new messages while the app is open.\n- Reads Chinese, Japanese, Korean, Greek and Cyrillic. Emoji in messages are shown as words.\n- No root, no background service, no ads. It runs only while it is open.\n\nYou need a Matrix account with a password, on any server that has https. Once, it asks if you want to join #cardputerzero:matrix.org, an unofficial public space for people with a CardputerZero; no is chosen first.\n\nAn independent app, not made by the Matrix.org Foundation or M5Stack. It has not been audited.\n\nKeys: arrows or F X Z C in lists, Enter opens, Esc goes back, 4 search, 5 new chat, 8 menu.",
+      "locales": {
+        "zh-CN": {
+          "title": "Matrix Client",
+          "summary": "端到端加密的 Matrix 聊天，绿色荧光界面。"
+        },
+        "zh-TW": {
+          "title": "Matrix Client",
+          "summary": "端對端加密的 Matrix 聊天，綠色螢光介面。"
+        },
+        "ja": {
+          "title": "Matrix Client",
+          "summary": "エンドツーエンド暗号化の Matrix チャット。緑の蛍光画面。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Matrix Client",
+          "summary": "端到端加密的 Matrix 聊天，绿色荧光界面。"
+        },
+        "zh-TW": {
+          "title": "Matrix Client",
+          "summary": "端對端加密的 Matrix 聊天，綠色螢光介面。"
+        },
+        "ja": {
+          "title": "Matrix Client",
+          "summary": "エンドツーエンド暗号化の Matrix チャット。緑の蛍光画面。"
+        }
+      },
+      "categories": [
+        "Radio & Comms"
+      ],
+      "author": {
+        "github": "sl01220",
+        "display_name": "sl01220"
+      },
+      "version": "0.1.1",
+      "published_at": "2026-12-26T11:33:42+00:00",
+      "updated_at": "2026-12-26T11:33:42+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/sl01220/matrix-client",
+      "download": {
+        "type": "deb",
+        "package": "matrix-client",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/matrix-client_0.1.1_arm64.deb",
+        "md5": "10b944a1263fc6be55f540d43d91eeed",
+        "sha256": "abd518b477eb3cb909d140991b5ae1cc0198af2c74ab26291b57c630ed8b1f77",
+        "size": 11506086
+      },
+      "depends": "pulseaudio-utils, ca-certificates",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/matrix-client/icon-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/matrix-client/screenshots/1-rooms.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/matrix-client/screenshots/2-chat.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/matrix-client/screenshots/4-check.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/matrix-client/screenshots/3-connect.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/matrix-client/icon-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/matrix-client/screenshots/1-rooms.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/matrix-client/screenshots/2-chat.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/matrix-client/screenshots/4-check.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/matrix-client/screenshots/3-connect.png"
       ],
       "install_count": 0
     },

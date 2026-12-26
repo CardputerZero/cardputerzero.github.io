@@ -1524,6 +1524,12 @@
       "updated_at": "2026-12-24T19:38:25+00:00",
       "version": "0.7.0-rev1"
     },
+    "matrix-client": {
+      "published_at": "2026-12-26T11:33:42+00:00",
+      "sha256": "abd518b477eb3cb909d140991b5ae1cc0198af2c74ab26291b57c630ed8b1f77",
+      "updated_at": "2026-12-26T11:33:42+00:00",
+      "version": "0.1.1"
+    },
     "matrixzero": {
       "published_at": "2026-11-23T11:20:30+00:00",
       "sha256": "e7a79117c6cd39a1ccbf0fa337142ddd23bc26ce692ff438c26179148d82374b",
