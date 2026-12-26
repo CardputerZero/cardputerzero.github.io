@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T01:32:49+08:00",
+  "generated_at": "2026-12-27T01:35:52+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -28216,6 +28216,96 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-print/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-print/screenshots/screenshot-1.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "9c4da196-91a5-55d8-86e4-581dae71ecf3",
+      "share_code": "PNCH",
+      "title": "Zero Punch",
+      "summary": "Punch the air. Rex the boxer scores it, then insults you out loud.",
+      "description": "Hold your CardputerZero tight, punch the air, and find out what Rex thinks of it. The motion sensor estimates how fast your hand was, and Rex, your very rude sparring partner, takes it from there.\n\n- A score from 0 to 999 for every punch, from Pathetic to Brutal.\n- Rex yawns, laughs, flinches, sees stars or goes down, and always has something to say: 66 spoken lines.\n- Stats: speed, push, brake, reach, time to top speed, wrist twist and a speed graph.\n- Top 5 with three-letter names, kept on the device. Beat Rex, or at least Mum.\n- Throw it and he notices. Zero points.\n\nSafety first: DON'T THROW IT. Hold tight, use a wrist strap, unplug every cable, keep 2 m clear around you, and punch only air. Stop if anything hurts. You use it at your own risk: if you fling it, that is on you. The warning screen changes colour slowly.\n\nGood to know: the numbers are estimates for fun, not a real measurement of force. Fast punches go past what the sensor can read; those numbers get a +.\n\nNeeds the motion sensor, so it does not work on the CardputerZero-Lite. No network, no background service, no root. Rex's voice was made with AI (Qwen3-TTS).\n\nKeys: Enter punch, Tab scores or stats, M mute, Esc back or quit.",
+      "locales": {
+        "zh-CN": {
+          "title": "Zero Punch",
+          "summary": "对着空气出拳，拳击手 Rex 给你打分，还会开口损你。"
+        },
+        "zh-TW": {
+          "title": "Zero Punch",
+          "summary": "對著空氣出拳，拳擊手 Rex 幫你打分數，還會開口嗆你。"
+        },
+        "ja": {
+          "title": "Zero Punch",
+          "summary": "空気にパンチ。ボクサーのレックスが採点して、声で煽ってくる。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Zero Punch",
+          "summary": "对着空气出拳，拳击手 Rex 给你打分，还会开口损你。"
+        },
+        "zh-TW": {
+          "title": "Zero Punch",
+          "summary": "對著空氣出拳，拳擊手 Rex 幫你打分數，還會開口嗆你。"
+        },
+        "ja": {
+          "title": "Zero Punch",
+          "summary": "空気にパンチ。ボクサーのレックスが採点して、声で煽ってくる。"
+        }
+      },
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "github": "sl01220",
+        "display_name": "sl01220"
+      },
+      "version": "0.1.0",
+      "published_at": "2026-12-26T17:35:52+00:00",
+      "updated_at": "2026-12-26T17:35:52+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/sl01220/zero-punch",
+      "download": {
+        "type": "deb",
+        "package": "zero-punch",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zero-punch_0.1.0_arm64.deb",
+        "md5": "a14646d3b1f0a0b758a94d1a23c04f1f",
+        "sha256": "6d7540f8263ddb591e36197a252c50444e53601154bb9b486416b28811b5682e",
+        "size": 2502158
+      },
+      "depends": "pulseaudio-utils",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": true,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-punch/icon-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-punch/screenshots/1-home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-punch/screenshots/2-hit-me.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-punch/screenshots/3-pow.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-punch/screenshots/4-brutal.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-punch/screenshots/5-stats.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-punch/screenshots/6-warning.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-punch/icon-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-punch/screenshots/1-home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-punch/screenshots/2-hit-me.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-punch/screenshots/3-pow.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-punch/screenshots/4-brutal.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-punch/screenshots/5-stats.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-punch/screenshots/6-warning.png"
       ],
       "install_count": 0
     },
