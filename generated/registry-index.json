@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T03:46:46+08:00",
+  "generated_at": "2026-12-27T03:54:23+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -7375,6 +7375,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/02-menu.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/03-change-disk.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp64/screenshots/04-basic.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "b649a230-26ea-57ee-9ec4-515ff45db970",
+      "share_code": "DCHT",
+      "title": "Delta Chat",
+      "summary": "Chats over email with Delta Chat on your CardputerZero.",
+      "description": "Delta Chat on the CardputerZero: chats over email with Delta Chat users and ordinary mailboxes. Create a chatmail address or sign in with an existing IMAP/SMTP mailbox, join chats by QR invite, send text and files, edit your profile name and photo, switch or add accounts, and pick color emoji from a grid with name search.\n\nMessages are end-to-end encrypted between Delta Chat users through the Delta Chat core. Outgoing files show sending, sent, read and not sent states. Emoji reactions from contacts appear under each message with counts, and your own reactions are tinted. Press Shift+R in a chat to react to the last message from another user with a picked emoji; picking it again removes the reaction. File bubbles carry a photo, video, audio or file icon, and Files lists every attachment in a chat with open, save and delete actions. Chats show contact and group avatars or a colored letter tile, plus the unread count. A chat profile shows a larger avatar with address, status and freshness, or the group member count. On Gh0st OS the app keeps checking for new messages in the background, posts notifications and shows the unread count on its home-screen icon. It can start automatically behind home at boot and after installation, with a Start automatically switch in its menu and in Settings > Apps; the account, keys and media stay in the app's own folder.\n\nThis is an unofficial Delta Chat client built on the Delta Chat core.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Radio & Comms"
+      ],
+      "author": {
+        "github": "jmas",
+        "display_name": "Olex Maslakov"
+      },
+      "version": "0.1.7",
+      "published_at": "2026-12-26T19:54:23+00:00",
+      "updated_at": "2026-12-26T19:54:23+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/jmas/cpz-delta-chat",
+      "download": {
+        "type": "deb",
+        "package": "cpz-delta-chat",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cpz-delta-chat_0.1.7_arm64.deb",
+        "md5": "c565d5f4ffa6a16a585bf55de8022831",
+        "sha256": "e0ffceac8227a1629c9cb4582a22f1e9c6c48c0fd5d94300d2a186224b205939",
+        "size": 12625570
+      },
+      "depends": "",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-delta-chat/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-delta-chat/screenshots/chats.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-delta-chat/screenshots/chat.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-delta-chat/screenshots/emoji.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-delta-chat/screenshots/compose.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-delta-chat/screenshots/accounts.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-delta-chat/screenshots/profile.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-delta-chat/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-delta-chat/screenshots/chats.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-delta-chat/screenshots/chat.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-delta-chat/screenshots/emoji.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-delta-chat/screenshots/compose.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-delta-chat/screenshots/accounts.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-delta-chat/screenshots/profile.png"
       ],
       "install_count": 0
     },
