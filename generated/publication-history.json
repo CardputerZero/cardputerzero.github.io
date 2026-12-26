@@ -888,6 +888,12 @@
       "updated_at": "2026-12-18T21:50:21+00:00",
       "version": "0.9.0"
     },
+    "dirt-duel": {
+      "published_at": "2026-12-26T11:23:07+00:00",
+      "sha256": "3647f7ef7b5c4378748147d552a72c0a5c09acde3dc194c887e101716627a29f",
+      "updated_at": "2026-12-26T11:23:07+00:00",
+      "version": "0.2.0"
+    },
     "displaymod": {
       "published_at": "2026-11-25T13:27:23+00:00",
       "sha256": "c4f167dd78e4b217e150d0ead614f1191c1c0a4dff9cc74e414cb0cdf2f7c9c5",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T19:19:14+08:00",
+  "generated_at": "2026-12-26T19:23:07+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9622,6 +9622,86 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/defeatist-music-player/screenshots/stations.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/defeatist-music-player/screenshots/podcast.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/defeatist-music-player/screenshots/record.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "c1dae606-1e76-5e52-8bc3-251d245fb936",
+      "share_code": "DIRT",
+      "title": "Dirt Duel",
+      "summary": "Turn-based tank battles for two, over Wi-Fi, on one Zero, or solo.",
+      "description": "Two tanks, twenty weapons, and ground that blasts away.\n\nTake turns to pick ten weapons each, then set your angle and power and fire. Or let the game pick for you and start at once. Every weapon works once and does something different: Hail splits in the air, Mole digs in before it bursts, Roller looks for the lowest spot, Mudpie buries a tank, and Swap makes the two tanks change places.\n\nThe closer the hit, the more points. Tanks never break, so the match is open until the last shot. Hit yourself, and the other player gets the points.\n\nPlay against the computer on three levels, with a friend on the same Cardputer Zero, or between two Cardputer Zeros on the same Wi-Fi network. They find each other by themselves. With two players, a 30 second clock keeps the game moving.\n\nControls: left and right turn the barrel, up and down set the power. F, X, Z and C work as arrows without fn. Tab changes the weapon, M drives, Enter fires, Esc pauses.\n\nFor Wi-Fi play, both devices need the same version of the game, and guest networks that isolate their devices do not work.",
+      "locales": {
+        "zh-CN": {
+          "title": "Dirt Duel",
+          "summary": "回合制坦克对战：20 种武器、可破坏地形，支持 Wi-Fi 双人、同机双人和人机对战"
+        },
+        "ar": {
+          "title": "Dirt Duel",
+          "summary": "معارك دبابات بالأدوار: 20 سلاحًا وأرض قابلة للتدمير، عبر Wi-Fi أو على جهاز واحد أو ضد الكمبيوتر"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Dirt Duel",
+          "summary": "回合制坦克对战：20 种武器、可破坏地形，支持 Wi-Fi 双人、同机双人和人机对战"
+        },
+        "ar": {
+          "title": "Dirt Duel",
+          "summary": "معارك دبابات بالأدوار: 20 سلاحًا وأرض قابلة للتدمير، عبر Wi-Fi أو على جهاز واحد أو ضد الكمبيوتر"
+        }
+      },
+      "categories": [
+        "Games"
+      ],
+      "author": {
+        "github": "Moo93egy",
+        "display_name": "Osama"
+      },
+      "version": "0.2.0",
+      "published_at": "2026-12-26T11:23:07+00:00",
+      "updated_at": "2026-12-26T11:23:07+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+      "download": {
+        "type": "deb",
+        "package": "dirt-duel",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/dirt-duel_0.2.0_arm64.deb",
+        "md5": "9fd108c4fdb6395d39ca2043f396c2f4",
+        "sha256": "3647f7ef7b5c4378748147d552a72c0a5c09acde3dc194c887e101716627a29f",
+        "size": 515062
+      },
+      "depends": "libc6 (>= 2.38)",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dirt-duel/dirt-duel-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dirt-duel/screenshots/01-battle.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dirt-duel/screenshots/02-pick.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dirt-duel/screenshots/03-blast.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dirt-duel/screenshots/04-menu.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dirt-duel/screenshots/05-result.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dirt-duel/dirt-duel-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dirt-duel/screenshots/01-battle.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dirt-duel/screenshots/02-pick.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dirt-duel/screenshots/03-blast.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dirt-duel/screenshots/04-menu.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dirt-duel/screenshots/05-result.png"
       ],
       "install_count": 0
     },
