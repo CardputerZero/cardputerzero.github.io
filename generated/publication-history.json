@@ -528,6 +528,12 @@
       "updated_at": "2026-11-27T23:32:22+00:00",
       "version": "0.7.0"
     },
+    "clawzero": {
+      "published_at": "2026-12-26T10:57:45+00:00",
+      "sha256": "bc4f985dcd999b55652d47dba5eed19f99e62fcc7cfafce0f07387192fff7d3f",
+      "updated_at": "2026-12-26T10:57:45+00:00",
+      "version": "0.1.1"
+    },
     "cnrw": {
       "published_at": "2026-12-09T10:48:42+00:00",
       "sha256": "d3a9fd27e3f65e09b3d11eeff31671ddf6c2cf6ac07c11e668b6bc22c406e644",

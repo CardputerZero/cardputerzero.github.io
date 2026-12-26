@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T17:35:00+08:00",
+  "generated_at": "2026-12-26T18:57:45+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -5817,6 +5817,65 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawputer/screenshots/4-start.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawputer/screenshots/5-history.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawputer/screenshots/6-signin.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "9570b9e3-120e-5ead-afef-df114941265c",
+      "share_code": "CLW0",
+      "title": "ClawZero",
+      "summary": "Lightweight OpenClaw AI companion node with IMX219 camera & telemetry.",
+      "description": "ClawZero turns your M5Stack Cardputer Zero into a lightweight, always-on OpenClaw AI companion node written in Rust (~4 MB RAM footprint). It pairs cleanly with your OpenClaw Gateway so your AI agents can inspect live hardware telemetry and—when explicitly enabled—capture on-demand snapshots from the onboard IMX219 camera.\r\n\r\nKey Features\r\n- Live Hardware Telemetry: Reports battery, system, and device status (device.status and device.info) to your OpenClaw Gateway over a persistent WebSocket connection.\r\n- Opt-In IMX219 Camera (camera.snap): Disabled by default for privacy and toggleable anytime from the Capabilities tab or CLI, pre-calibrated for the Cardputer Zero's upright camera orientation.\r\n- Effortless Pairing: Scan an `openclaw qr` code directly with the smooth live IMX219 viewfinder, browse LAN gateways via hardened mDNS discovery (_openclaw-gw._tcp.local.), or enter a Gateway URL manually.\r\n- Native 320x170 Framebuffer UI: Fast three-tab interface (Status, Connect, Capabilities) with no-Fn navigation (Z/C switch tabs, F/X move, 1/2/3 jump to tabs, Enter select, ESC exit).\r\n- Security-First Architecture: Runs as a dedicated non-root systemd background daemon (`clawzero`) with Ed25519 device identity, TLS pin protection, hardened SRV/A mDNS routing, and zero secrets logged.\r\n\r\nRequirements & Quick Start\r\n1. Run an OpenClaw Gateway (2026.12.17+) with Linux node commands allowed (`device.status`, `device.info`, `camera.snap`).\r\n2. Launch ClawZero from APPLaunch, open the Connect tab, and scan a QR code from `openclaw qr --url wss://<your-gateway>` (or select Discover LAN / Manual URL).\r\n3. Approve the pending pairing request on your OpenClaw Gateway—the background daemon stays connected even after you exit the UI.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Hardware & IoT",
+        "AI"
+      ],
+      "author": {
+        "display_name": "John Greenfield",
+        "github": "johngreenfield"
+      },
+      "version": "0.1.1",
+      "published_at": "2026-12-26T10:57:45+00:00",
+      "updated_at": "2026-12-26T10:57:45+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/johngreenfield/clawzero",
+      "download": {
+        "type": "deb",
+        "package": "clawzero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/clawzero_0.1.1_arm64.deb",
+        "md5": "3cf8f794668f0198cc8b20521ab785d7",
+        "sha256": "bc4f985dcd999b55652d47dba5eed19f99e62fcc7cfafce0f07387192fff7d3f",
+        "size": 1352476
+      },
+      "depends": "",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": true,
+        "camera": true,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawzero/clawzero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawzero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawzero/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawzero/screenshots/screenshot-2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawzero/clawzero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawzero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawzero/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawzero/screenshots/screenshot-2.png"
       ],
       "install_count": 0
     },
