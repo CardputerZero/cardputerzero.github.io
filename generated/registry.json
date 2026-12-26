@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T23:48:11+08:00",
+  "generated_at": "2026-12-27T00:27:37+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2047,7 +2047,7 @@
       "share_code": "BYND",
       "title": "Beyond Earth",
       "summary": "Lead a living pixel-art civilization from its first towns to Mars.",
-      "description": "Beyond Earth is a civilization game about a living world you can zoom into, down to one person.\n\nThe pixel-art map shows four nations with their borders, roads, boats and cities. Day turns to night across the map, and the cities light up. Open a city to watch the town: weather, seasons, traffic, and people who walk between home and work. Meet them one by one, help them, follow their families, send them to the academy or to space, or make them governor.\n\nCities run themselves. You choose what each one works on, build what you want sooner, pick the science to aim for, pass laws, race your rivals to eight great works, answer the events that need a ruler, deal with three rivals (gifts, trade pacts, war and peace) and take one goal at a time: discover Rocketry, launch a satellite, build a Moon base, land a crew on Mars, and found a Mars base that lives on its own.\n\nFour eras play and look differently: Space Age, Age of Dragons, Age of Sail and After the Fall, each with its own words, raids and four-chapter story. Choose the map (continents, islands, one land, ice age) and the kind of rivals. 28 achievements.\n\nMade for the keyboard: arrows (or F X Z C) move, Enter opens, Esc goes back, Space pauses, 1 2 3 set the speed, R opens your realm, H shows help. The game saves itself every minute and when you leave.\n\nNo network, no accounts. In English.",
+      "description": "Beyond Earth is a civilization game about a living world you can zoom into, down to one person.\n\nThe pixel-art map shows four nations with their borders, roads, boats and cities. Day turns to night across the map, and the cities light up. Open a city to watch the town: weather, seasons, traffic, and people who walk between home and work. Meet them one by one, help them, follow their families, send them to the academy or to space, or make them governor.\n\nCities run themselves. You choose what each one works on, build what you want sooner, pick the science to aim for, pass laws, race your rivals to eight great works, answer the events that need a ruler, deal with three rivals (18 things to ask, offer, sign or demand, from a loan to a royal wedding) and take one goal at a time: discover Rocketry, launch a satellite, build a Moon base, land a crew on Mars, and found a Mars base that lives on its own.\n\nThere are eight endings, from a world at peace to a star ship, and your world goes on after each. Ages change the whole world for years: a long winter, a fever, a golden age, rising seas. Battles, burning cities and new towns show on the map, every question has its own painted picture and every ruler a face. A list keeps your five best runs.\n\nFour eras play and look differently: Space Age, Age of Dragons, Age of Sail and After the Fall, each with its own words, raids and six-chapter story. Choose the map (continents, islands, one land, ice age) and the kind of rivals. 32 achievements.\n\nMade for the keyboard: arrows (or F X Z C) move, Enter opens, Esc goes back, Space pauses, 1 2 3 set the speed, R opens your realm, H shows help. The game saves itself every minute and when you leave.\n\nNo network, no accounts. In English.",
       "locales": {
         "zh-CN": {
           "title": "Beyond Earth",
@@ -2075,9 +2075,9 @@
         "github": "Moo93egy",
         "display_name": "Osama"
       },
-      "version": "0.6.0",
+      "version": "0.7.0",
       "published_at": "2026-12-23T12:33:59+00:00",
-      "updated_at": "2026-12-23T12:33:59+00:00",
+      "updated_at": "2026-12-26T16:27:37+00:00",
       "review": {
         "status": "approved"
       },
@@ -2086,10 +2086,10 @@
       "download": {
         "type": "deb",
         "package": "beyond-earth",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/beyond-earth_0.6.0_arm64.deb",
-        "md5": "01f0b354895d38f72dadaffe55d04665",
-        "sha256": "cf63f0c16cd7a7057ccd05674749cc1c6aaf51ef9b53766adc861758e1c13e42",
-        "size": 786794
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/beyond-earth_0.7.0_arm64.deb",
+        "md5": "8518f2e29c08f8cb36fe0b89afc6a070",
+        "sha256": "f0a96f4725caff548a76c96940d5e98e38630f2366c39f5caa33029ed4233b22",
+        "size": 869546
       },
       "depends": "libc6 (>= 2.38), libstdc++6 (>= 13), libgcc-s1",
       "permissions": {
@@ -2107,20 +2107,20 @@
         "screenshots": [
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/04-map.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/05-town.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/08-person-menu.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/18-mars.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/22-dragons.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/31-works.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/13-rival.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/42-ending.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/beyond-earth-256.png",
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/04-map.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/05-town.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/08-person-menu.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/18-mars.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/22-dragons.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/31-works.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/13-rival.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/42-ending.png"
       ],
       "install_count": 0
     },

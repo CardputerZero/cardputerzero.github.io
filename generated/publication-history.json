@@ -188,9 +188,9 @@
     },
     "beyond-earth": {
       "published_at": "2026-12-23T12:33:59+00:00",
-      "sha256": "cf63f0c16cd7a7057ccd05674749cc1c6aaf51ef9b53766adc861758e1c13e42",
-      "updated_at": "2026-12-23T12:33:59+00:00",
-      "version": "0.6.0"
+      "sha256": "f0a96f4725caff548a76c96940d5e98e38630f2366c39f5caa33029ed4233b22",
+      "updated_at": "2026-12-26T16:27:37+00:00",
+      "version": "0.7.0"
     },
     "bitaxezero": {
       "published_at": "2026-11-26T07:58:39+00:00",
