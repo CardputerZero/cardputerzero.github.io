@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T05:22:14+08:00",
+  "generated_at": "2026-12-27T05:55:58+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1112,7 +1112,7 @@
       "share_code": "EMON",
       "title": "AirVibe",
       "summary": "Environmental monitor and weather station",
-      "description": "Native framebuffer (`320x170`) graphical environmental monitor, altimeter, and VOC air quality dashboard built for **M5Stack CardputerZero** and the **M5Stack Unit ENV-Pro** (Bosch BME688 sensor).",
+      "description": "Native framebuffer (`320x170`) graphical environmental monitor, altimeter, and VOC air quality dashboard built for **M5Stack CardputerZero** and the **M5Stack Unit ENV-Pro** (Bosch BME688 sensor). Optional: Cap 1101 to read external sensor data.",
       "locales": {},
       "i18n": {},
       "categories": [
