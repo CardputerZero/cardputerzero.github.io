@@ -1608,6 +1608,12 @@
       "updated_at": "2026-11-23T05:35:12+00:00",
       "version": "0.3.0"
     },
+    "microtheft": {
+      "published_at": "2026-12-26T18:49:02+00:00",
+      "sha256": "a3ffd17cfd0994c0596a69f19fcca7c60a28981f647d36ff41a2d95875137c63",
+      "updated_at": "2026-12-26T18:49:02+00:00",
+      "version": "0.2.0-rev1"
+    },
     "mimo-talk": {
       "published_at": "2026-11-16T12:36:35+00:00",
       "sha256": "12ff19f6b93f943b8b738e795663aac8e043d5d1c6943e442d59c8c67b0b2a42",
