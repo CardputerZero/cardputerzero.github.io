@@ -108,6 +108,12 @@
       "updated_at": "2026-11-18T06:24:22+00:00",
       "version": "0.3.13-1"
     },
+    "airvibe": {
+      "published_at": "2026-12-26T19:28:00+00:00",
+      "sha256": "bc77a5f12538863f306c70d3d2ff6d4215ec28d2d68247ffede6d68a3c86a993",
+      "updated_at": "2026-12-26T19:28:00+00:00",
+      "version": "3.0.0"
+    },
     "amiibo-sim": {
       "published_at": "2026-11-13T09:22:59+00:00",
       "sha256": "fa6340c0bfa99ed493f2fd07e08c842e14c6b7ddc9743f8ae7cb7be1b219b4d8",

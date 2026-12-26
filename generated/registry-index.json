@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T03:25:02+08:00",
+  "generated_at": "2026-12-27T03:28:00+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1104,6 +1104,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airsim-cardputer/screenshots/messages.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airsim-cardputer/screenshots/connection-modes.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airsim-cardputer/screenshots/dial.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "c96bea5a-4837-526d-9765-3838e3f6db61",
+      "share_code": "EMON",
+      "title": "AirVibe",
+      "summary": "Environmental monitor and weather station",
+      "description": "Native framebuffer (`320x170`) graphical environmental monitor, altimeter, and VOC air quality dashboard built for **M5Stack CardputerZero** and the **M5Stack Unit ENV-Pro** (Bosch BME688 sensor).",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Hardware & IoT"
+      ],
+      "author": {
+        "display_name": "ViiFii",
+        "github": "ViiFii"
+      },
+      "version": "3.0.0",
+      "published_at": "2026-12-26T19:28:00+00:00",
+      "updated_at": "2026-12-26T19:28:00+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "Apache License 2.0",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "airvibe",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/airvibe_3.0.0_arm64.deb",
+        "md5": "78e1f1375707667c014681d19cd0faf2",
+        "sha256": "bc77a5f12538863f306c70d3d2ff6d4215ec28d2d68247ffede6d68a3c86a993",
+        "size": 39432
+      },
+      "depends": "python3, python3-pil, python3-smbus | python3-smbus2, i2c-tools, alsa-utils, fonts-dejavu-core",
+      "permissions": {
+        "additional_hardware": true,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airvibe/airvibe_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airvibe/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airvibe/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airvibe/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airvibe/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airvibe/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airvibe/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airvibe/airvibe_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airvibe/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airvibe/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airvibe/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airvibe/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airvibe/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/airvibe/screenshots/screenshot-5.png"
       ],
       "install_count": 0
     },
