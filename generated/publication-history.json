@@ -2892,6 +2892,12 @@
       "updated_at": "2026-12-15T06:57:44+00:00",
       "version": "1.1.0-rev1"
     },
+    "zerolab": {
+      "published_at": "2026-12-26T18:13:32+00:00",
+      "sha256": "a67bd80bd9b8dc783f5480cd97c6b242bb7454b0b45599917e341ba419bef07d",
+      "updated_at": "2026-12-26T18:13:32+00:00",
+      "version": "0.1.0-rev5"
+    },
     "zeroled": {
       "published_at": "2026-11-26T10:41:25+00:00",
       "sha256": "0a9cb3b8a8ab4a36de08d86079af7518e6b3c7d078a33499c86f18d61f633db5",

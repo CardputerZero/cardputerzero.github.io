@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T02:10:17+08:00",
+  "generated_at": "2026-12-27T02:13:32+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -30787,6 +30787,94 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerokiwix/screenshots/downloads-en.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerokiwix/screenshots/library-en.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerokiwix/screenshots/server-en.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "1ba2e7cd-83e0-505b-8004-bec71d32f586",
+      "share_code": "ZLAB",
+      "title": "ZeroLab",
+      "summary": "Pi-hole, Proxmox, Docker, TrueNAS, Home Assistant and more as coloured tiles",
+      "description": "ZeroLab is a homelab dashboard for the CardputerZero. Each service is a coloured tile: its state, a key figure and a short line of detail, refreshed in the background. Tiles are shown in a grid of 6 per page on the built-in screen (9 per page on the external 320x240 screen of the flip-up display kit), or as a list.\n\nWidgets cover Pi-hole (v5 and v6), AdGuard Home, Docker (TCP or unix socket), Uptime Kuma, Proxmox VE, Home Assistant, TrueNAS, Speedtest Tracker, TLS certificate expiry, Sonarr, Radarr, Lidarr, Readarr, Prowlarr, qBittorrent, Jellyseerr and Overseerr, plus generic HTTP and TCP checks. Pi-hole can be paused from the tile; Home Assistant entities can be picked from a list.\n\nServices are described in a JSON file (comments allowed), or added on the device with the Services screen (S): Proxmox, Home Assistant and TrueNAS sign-in creates a token for ZeroLab, and the token is kept in a file readable only by you. Press H for the help, K to test a connection, F2 to change the language, T for the light theme.\n\nInterface in English, French, Japanese and Simplified Chinese.",
+      "locales": {
+        "fr": {
+          "title": "ZeroLab",
+          "summary": "Pi-hole, Proxmox, Docker, TrueNAS, Home Assistant et plus, en tuiles colorées"
+        },
+        "ja": {
+          "title": "ZeroLab",
+          "summary": "Pi-hole、Proxmox、Docker、TrueNAS、Home Assistant など、カラフルなタイルで表示するホームラボ・ダッシュボード"
+        },
+        "zh-CN": {
+          "title": "ZeroLab",
+          "summary": "Pi-hole、Proxmox、Docker、TrueNAS、Home Assistant 等服务，以彩色方块显示"
+        }
+      },
+      "i18n": {
+        "fr": {
+          "title": "ZeroLab",
+          "summary": "Pi-hole, Proxmox, Docker, TrueNAS, Home Assistant et plus, en tuiles colorées"
+        },
+        "ja": {
+          "title": "ZeroLab",
+          "summary": "Pi-hole、Proxmox、Docker、TrueNAS、Home Assistant など、カラフルなタイルで表示するホームラボ・ダッシュボード"
+        },
+        "zh-CN": {
+          "title": "ZeroLab",
+          "summary": "Pi-hole、Proxmox、Docker、TrueNAS、Home Assistant 等服务，以彩色方块显示"
+        }
+      },
+      "categories": [
+        "System Tools"
+      ],
+      "author": {
+        "github": "sukoshi1507",
+        "display_name": "sukoshi1507"
+      },
+      "version": "0.1.0-rev5",
+      "published_at": "2026-12-26T18:13:32+00:00",
+      "updated_at": "2026-12-26T18:13:32+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/sukoshi1507/ZeroLab",
+      "download": {
+        "type": "deb",
+        "package": "zerolab",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerolab_0.1.0-rev5_arm64.deb",
+        "md5": "71148bac3150589257f0e4c0a98b7f3f",
+        "sha256": "a67bd80bd9b8dc783f5480cd97c6b242bb7454b0b45599917e341ba419bef07d",
+        "size": 982508
+      },
+      "depends": "fonts-noto-cjk, curl, openssl",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolab/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolab/screenshots/dashboard-en.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolab/screenshots/dashboard-page2-fr.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolab/screenshots/detail-en.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolab/screenshots/services-en.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolab/screenshots/picker-fr.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolab/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolab/screenshots/dashboard-en.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolab/screenshots/dashboard-page2-fr.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolab/screenshots/detail-en.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolab/screenshots/services-en.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolab/screenshots/picker-fr.png"
       ],
       "install_count": 0
     },
