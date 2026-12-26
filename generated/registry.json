@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T22:45:49+08:00",
+  "generated_at": "2026-12-26T22:52:22+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -18841,6 +18841,92 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/optic-retro/screenshots/2-games.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/optic-retro/screenshots/3-play.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/optic-retro/screenshots/4-keys.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "21b000cb-ce10-57dc-aff5-e492891e7603",
+      "share_code": "OGEN",
+      "title": "ORIGENESIS",
+      "summary": "Pocket synthesizer: 14 sound engines, 64 patches, a looper and a Web editor",
+      "description": "ORIGENESIS turns the Cardputer Zero into a synthesizer you play on its own keyboard.\n\nSounds\n- 64 ready patches: a grand piano, electric pianos, organs, guitars, basses, strings, choirs, leads, pads, bells and percussion.\n- 14 sound engines: VA, FM, Wavetable, Additive, Vector, West Coast, Modal, Grand piano, a singing Voice, Vocoder, Sampler, Tape, Granular and Image Synth.\n- Layer up to three engines in one patch, or split them across the keys. Shape them with envelopes you draw, LFOs and a modulation matrix.\n- Type lyrics and the Voice engine sings them, one syllable for each key.\n- Image Synth plays a picture as sound. Use a photo from the camera, or your own picture file.\n\nPlaying\n- Arpeggiator, step patterns, glitch effects, tape stop and a looper with overdubs.\n- 58 scales, transpose, hold and latch. Tilt the device to move the sound.\n- Seven effects: drive, crush, chorus, tape, comb, delay and reverb.\n- Plug in a USB MIDI keyboard, or use M5Stack's Unit MIDI on the Grove port.\n\nEditing\n- Make and change sounds on the device itself. fn+H shows the keys of the screen you are on.\n- Optional Web editor: open it from a phone or a computer on the same network. It is off until you turn it on, and asks for the PIN shown on the device.\n- Save a patch as a picture with a QR code and share it.\n- English, Japanese, Simplified and Traditional Chinese.\n\nGood to know\n- Hold ESC for about 2.5 seconds to quit.\n- While ORIGENESIS runs it uses the sound card directly, so other apps are not heard. The sound goes back to them when you quit.\n- The Lite model has no camera and no tilt sensor: use picture files, and move the on-screen PAD with the keys.\n- Headphones or a line output bring out the low notes that the small speaker cannot play.\n- Your patches and recordings are kept in the ORIGENESIS folder of your home folder.",
+      "locales": {
+        "ja": {
+          "title": "ORIGENESIS",
+          "summary": "14 種類の音源と 64 の音色を持つポケットシンセサイザー。ルーパーと Web エディター付き",
+          "description": "ORIGENESIS は、Cardputer Zero を、本体のキーボードで弾けるシンセサイザーにするアプリです。\n\n音\n- すぐに弾ける 64 の音色：グランドピアノ、エレクトリックピアノ、オルガン、ギター、ベース、ストリングス、合唱、リード、パッド、ベル、打楽器など。\n- 14 種類の音源：VA、FM、ウェーブテーブル、加算、ベクター、ウエストコースト、モーダル、グランドピアノ、歌う声、ボコーダー、サンプラー、テープ、グラニュラー、画像シンセ。\n- 1 つの音色に 3 つまで音源を重ねたり、鍵盤の範囲で分けたりできます。自分で描くエンベロープ、LFO、モジュレーションマトリクスで音を動かせます。\n- 歌詞を入力すると、鍵盤を押すたびに 1 音節ずつ歌います。\n- 画像シンセは、画像をそのまま音にします。カメラで撮った写真も、手持ちの画像も使えます。\n\n演奏\n- アルペジエーター、ステップパターン、グリッチ、テープストップ、重ね録りできるルーパー。\n- 58 の音階、移調、ホールド、ラッチ。本体を傾けて音を変えることもできます。\n- 7 種類のエフェクト：ドライブ、クラッシュ、コーラス、テープ、コム、ディレイ、リバーブ。\n- USB の MIDI キーボードや、Grove 端子の M5Stack Unit MIDI をつなげます。\n\n編集\n- 音作りは本体だけでできます。fn+H で、今の画面で使えるキーを表示します。\n- Web エディター（使わなくてもかまいません）：同じネットワークのスマートフォンやパソコンから開けます。初めはオフで、オンにしたあと、本体に表示される PIN を入力して使います。\n- 音色を QR コード付きの画像として保存し、人に渡せます。\n- 日本語、英語、簡体字中国語、繁体字中国語に対応。\n\n使う前に\n- 終わるときは、ESC を約 2.5 秒押し続けます。\n- 動いている間はサウンドカードを直接使うので、ほかのアプリの音は出ません。終わると元に戻ります。\n- Lite モデルには、カメラと傾きのセンサーがありません。代わりに、画像ファイルと、キーで動かす画面の PAD を使えます。\n- 小さなスピーカーでは出にくい低い音は、イヤホンや外部のスピーカーでお楽しみください。\n- 作った音色と録音は、ホームフォルダの ORIGENESIS フォルダに保存されます。"
+        },
+        "zh-CN": {
+          "title": "ORIGENESIS",
+          "summary": "口袋合成器：14 种音源引擎、64 个音色，带循环录音和 Web 编辑器",
+          "description": "ORIGENESIS 把 Cardputer Zero 变成一台用自带键盘演奏的合成器。\n\n声音\n- 64 个即开即用的音色：三角钢琴、电钢琴、风琴、吉他、贝斯、弦乐、合唱、主音、铺底、钟声和打击乐等。\n- 14 种音源引擎：VA、FM、波表、加法、矢量、西海岸、模态、三角钢琴、歌唱人声、声码器、采样器、磁带、颗粒和图像合成。\n- 一个音色最多可叠加三个引擎，也可以按键盘音区分开。用自己绘制的包络、LFO 和调制矩阵让声音动起来。\n- 输入歌词后，每按一个键就唱出一个音节。\n- 图像合成把图像直接变成声音，可以使用相机拍的照片，也可以使用自己的图像文件。\n\n演奏\n- 琶音器、步进音序、故障效果、磁带停止，以及可叠加录音的循环录音。\n- 58 种音阶、移调、保持和锁定。倾斜设备也能改变声音。\n- 七种效果：驱动、降比特、合唱、磁带、梳状、延迟和混响。\n- 可连接 USB MIDI 键盘，或接在 Grove 接口上的 M5Stack Unit MIDI。\n\n编辑\n- 无需电脑，直接在设备上制作和修改声音。按 fn+H 可查看当前画面的按键。\n- Web 编辑器（可选）：在同一网络内用手机或电脑打开。默认关闭，开启后需输入设备屏幕上显示的 PIN 码。\n- 可将音色保存为带二维码的图像，方便分享。\n- 支持英语、日语、简体中文和繁体中文。\n\n使用须知\n- 按住 ESC 约 2.5 秒即可退出。\n- 运行时直接使用声卡，因此听不到其他应用的声音；退出后恢复原状。\n- Lite 版没有相机和倾斜传感器，可以改用图像文件，以及用按键移动屏幕上的 PAD。\n- 小扬声器难以表现低音，建议使用耳机或外接音箱。\n- 您制作的音色和录音保存在主目录的 ORIGENESIS 文件夹中。"
+        }
+      },
+      "i18n": {
+        "ja": {
+          "title": "ORIGENESIS",
+          "summary": "14 種類の音源と 64 の音色を持つポケットシンセサイザー。ルーパーと Web エディター付き",
+          "description": "ORIGENESIS は、Cardputer Zero を、本体のキーボードで弾けるシンセサイザーにするアプリです。\n\n音\n- すぐに弾ける 64 の音色：グランドピアノ、エレクトリックピアノ、オルガン、ギター、ベース、ストリングス、合唱、リード、パッド、ベル、打楽器など。\n- 14 種類の音源：VA、FM、ウェーブテーブル、加算、ベクター、ウエストコースト、モーダル、グランドピアノ、歌う声、ボコーダー、サンプラー、テープ、グラニュラー、画像シンセ。\n- 1 つの音色に 3 つまで音源を重ねたり、鍵盤の範囲で分けたりできます。自分で描くエンベロープ、LFO、モジュレーションマトリクスで音を動かせます。\n- 歌詞を入力すると、鍵盤を押すたびに 1 音節ずつ歌います。\n- 画像シンセは、画像をそのまま音にします。カメラで撮った写真も、手持ちの画像も使えます。\n\n演奏\n- アルペジエーター、ステップパターン、グリッチ、テープストップ、重ね録りできるルーパー。\n- 58 の音階、移調、ホールド、ラッチ。本体を傾けて音を変えることもできます。\n- 7 種類のエフェクト：ドライブ、クラッシュ、コーラス、テープ、コム、ディレイ、リバーブ。\n- USB の MIDI キーボードや、Grove 端子の M5Stack Unit MIDI をつなげます。\n\n編集\n- 音作りは本体だけでできます。fn+H で、今の画面で使えるキーを表示します。\n- Web エディター（使わなくてもかまいません）：同じネットワークのスマートフォンやパソコンから開けます。初めはオフで、オンにしたあと、本体に表示される PIN を入力して使います。\n- 音色を QR コード付きの画像として保存し、人に渡せます。\n- 日本語、英語、簡体字中国語、繁体字中国語に対応。\n\n使う前に\n- 終わるときは、ESC を約 2.5 秒押し続けます。\n- 動いている間はサウンドカードを直接使うので、ほかのアプリの音は出ません。終わると元に戻ります。\n- Lite モデルには、カメラと傾きのセンサーがありません。代わりに、画像ファイルと、キーで動かす画面の PAD を使えます。\n- 小さなスピーカーでは出にくい低い音は、イヤホンや外部のスピーカーでお楽しみください。\n- 作った音色と録音は、ホームフォルダの ORIGENESIS フォルダに保存されます。"
+        },
+        "zh-CN": {
+          "title": "ORIGENESIS",
+          "summary": "口袋合成器：14 种音源引擎、64 个音色，带循环录音和 Web 编辑器",
+          "description": "ORIGENESIS 把 Cardputer Zero 变成一台用自带键盘演奏的合成器。\n\n声音\n- 64 个即开即用的音色：三角钢琴、电钢琴、风琴、吉他、贝斯、弦乐、合唱、主音、铺底、钟声和打击乐等。\n- 14 种音源引擎：VA、FM、波表、加法、矢量、西海岸、模态、三角钢琴、歌唱人声、声码器、采样器、磁带、颗粒和图像合成。\n- 一个音色最多可叠加三个引擎，也可以按键盘音区分开。用自己绘制的包络、LFO 和调制矩阵让声音动起来。\n- 输入歌词后，每按一个键就唱出一个音节。\n- 图像合成把图像直接变成声音，可以使用相机拍的照片，也可以使用自己的图像文件。\n\n演奏\n- 琶音器、步进音序、故障效果、磁带停止，以及可叠加录音的循环录音。\n- 58 种音阶、移调、保持和锁定。倾斜设备也能改变声音。\n- 七种效果：驱动、降比特、合唱、磁带、梳状、延迟和混响。\n- 可连接 USB MIDI 键盘，或接在 Grove 接口上的 M5Stack Unit MIDI。\n\n编辑\n- 无需电脑，直接在设备上制作和修改声音。按 fn+H 可查看当前画面的按键。\n- Web 编辑器（可选）：在同一网络内用手机或电脑打开。默认关闭，开启后需输入设备屏幕上显示的 PIN 码。\n- 可将音色保存为带二维码的图像，方便分享。\n- 支持英语、日语、简体中文和繁体中文。\n\n使用须知\n- 按住 ESC 约 2.5 秒即可退出。\n- 运行时直接使用声卡，因此听不到其他应用的声音；退出后恢复原状。\n- Lite 版没有相机和倾斜传感器，可以改用图像文件，以及用按键移动屏幕上的 PAD。\n- 小扬声器难以表现低音，建议使用耳机或外接音箱。\n- 您制作的音色和录音保存在主目录的 ORIGENESIS 文件夹中。"
+        }
+      },
+      "categories": [
+        "Media"
+      ],
+      "author": {
+        "github": "oldtokage-collab",
+        "display_name": "Tokagetchi"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-26T14:52:22+00:00",
+      "updated_at": "2026-12-26T14:52:22+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "origenesis",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/origenesis_1.0.0_arm64.deb",
+        "md5": "b1d7bde7bb65ba7a8a6706104f1eb641",
+        "sha256": "b00688d870c73f66a00b81e07b20618387b199fb69d89f10490f744d042d5502",
+        "size": 26098768
+      },
+      "depends": "libc6 (>= 2.38), libasound2t64 | libasound2, libcamera0.8, libdbus-1-3, libgcc-s1, libjpeg62-turbo, libstdc++6 (>= 13.2)",
+      "permissions": {
+        "camera": true,
+        "microphone": true,
+        "imu": true,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/origenesis/icon_256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/origenesis/screenshots/01_grand_piano.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/origenesis/screenshots/02_play_step.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/origenesis/screenshots/03_image_synth.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/origenesis/screenshots/04_wavetable.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/origenesis/screenshots/05_singing_voice.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/origenesis/screenshots/06_looper.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/origenesis/icon_256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/origenesis/screenshots/01_grand_piano.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/origenesis/screenshots/02_play_step.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/origenesis/screenshots/03_image_synth.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/origenesis/screenshots/04_wavetable.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/origenesis/screenshots/05_singing_voice.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/origenesis/screenshots/06_looper.png"
       ],
       "install_count": 0
     },
