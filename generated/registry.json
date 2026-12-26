@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T03:28:00+08:00",
+  "generated_at": "2026-12-27T03:32:37+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -21783,7 +21783,7 @@
       "share_code": "QSOZ",
       "title": "QSO-Zero",
       "summary": "FT8, FT4, JS8 and WSPR for QRP radios, with rig control and GPS time",
-      "description": "A weak-signal digital-mode station in your pocket. FT8 and FT4 with automatic QSO sequencing, a CQ-only filter and ADIF logging, with optional uploads to QRZ Logbook and Wavelog; a native JS8 implementation that interoperates with JS8Call (all speeds, directed messages, free text, optional auto-replies); WSPR beacon and receive with wsprnet upload when online; FT8, FT4, JS8 and WSPR stations heard are reported to PSKReporter. Controls QRP Labs QMX/QMX+, Xiegu G90/X6100/X6200, Yaesu FT-891 and Icom IC-705 through Hamlib (USB, Digirig or Digirig DR-891), takes UTC and your grid from the LoRa/GPS Cap, and switches to a large layout on an HDMI monitor. Retro-synth look, keyboard driven. Requires an amateur radio licence to transmit. Hold ESC to exit.",
+      "description": "A weak-signal digital-mode station in your pocket. FT8 and FT4 with automatic QSO sequencing, a CQ-only filter and ADIF logging, with optional uploads to QRZ Logbook and Wavelog; a native JS8 implementation that interoperates with JS8Call (all speeds, directed messages, free text, optional auto-replies); WSPR beacon and receive with wsprnet upload when online; FT8, FT4, JS8 and WSPR stations heard are reported to PSKReporter. BCN mode listens to the 18 NCDXF/IARU CW beacons on 20-10 m and maps the ones you hear on each band (receive only). Controls QRP Labs QMX/QMX+, Xiegu G90/X6100/X6200, Yaesu FT-891 and Icom IC-705 through Hamlib (USB, Digirig or Digirig DR-891), takes UTC and your grid from the LoRa/GPS Cap, and switches to a large layout on an HDMI monitor. Retro-synth look, keyboard driven. Requires an amateur radio licence to transmit. Hold ESC to exit.",
       "locales": {
         "zh-CN": {
           "title": "QSO-Zero",
@@ -21811,9 +21811,9 @@
         "display_name": "CzarD0mn",
         "github": "CzarD0mn"
       },
-      "version": "0.2.11",
+      "version": "0.3.0",
       "published_at": "2026-11-25T09:50:05+00:00",
-      "updated_at": "2026-12-06T04:01:21+00:00",
+      "updated_at": "2026-12-26T19:32:37+00:00",
       "review": {
         "status": "approved"
       },
@@ -21822,10 +21822,10 @@
       "download": {
         "type": "deb",
         "package": "qso-zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/qso-zero_0.2.11_arm64.deb",
-        "md5": "60a98d3f6a61a9b1824e11a41ae7bf72",
-        "sha256": "545e08bcba3db47b959fd7c2aeb1f04371fd145c14d0e4567ba761fdf0137d73",
-        "size": 1894552
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/qso-zero_0.3.0_arm64.deb",
+        "md5": "07cc346d32efb4edac00493edf7b9551",
+        "sha256": "c941bb3a0a824888b4e9b50f71ef176dbb397e483644d4939eb591001ddb6950",
+        "size": 1915384
       },
       "depends": "libc6 (>= 2.34), libhamlib-utils",
       "permissions": {

@@ -2042,9 +2042,9 @@
     },
     "qso-zero": {
       "published_at": "2026-11-25T09:50:05+00:00",
-      "sha256": "545e08bcba3db47b959fd7c2aeb1f04371fd145c14d0e4567ba761fdf0137d73",
-      "updated_at": "2026-12-06T04:01:21+00:00",
-      "version": "0.2.11"
+      "sha256": "c941bb3a0a824888b4e9b50f71ef176dbb397e483644d4939eb591001ddb6950",
+      "updated_at": "2026-12-26T19:32:37+00:00",
+      "version": "0.3.0"
     },
     "quadtop": {
       "published_at": "2026-12-26T14:23:06+00:00",
