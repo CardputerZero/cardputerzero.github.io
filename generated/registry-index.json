@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T02:02:49+08:00",
+  "generated_at": "2026-12-27T02:10:17+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -32311,6 +32311,95 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotier-cardputer/screenshots/list-ja.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotier-cardputer/screenshots/list-zh.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotier-cardputer/screenshots/setup-fr.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "6c834176-404a-5c07-be8f-f255b078fd54",
+      "share_code": "ZTOR",
+      "title": "ZeroTorrent",
+      "summary": "Light BitTorrent client: magnets, LocalSend, watched folder, runs screen off",
+      "description": "Download and share torrents on the CardputerZero, from its keyboard or from your phone: type a magnet link, drop a .torrent file in ~/Downloads/torrents/watch, share a .torrent or a magnet link with LocalSend (each transfer is asked on screen), or use the phone page in your browser (off by default, protected by a code).\n\nTransfers go on with the screen off or behind another app. The list shows progress, speeds, peers and time left; the detail screen tells everything about a torrent. Settings: download folder, speed limits (applied at once), peers per torrent, port, UPnP, LocalSend, phone page. Seeding goes on after 100 %. About 16 MB of memory.\n\nThe help is a little demo with the CardputerZero in 3D and its own chiptune. Arrows also without Fn (f x z c). Interface in French, English, Japanese and Simplified Chinese (F2). Engine: librqbit.\n\nMeant for free and legal content, such as Linux images and Creative Commons films.",
+      "locales": {
+        "fr": {
+          "title": "ZeroTorrent",
+          "summary": "Client BitTorrent léger : magnets, LocalSend, dossier surveillé, écran éteint"
+        },
+        "ja": {
+          "title": "ZeroTorrent",
+          "summary": "軽量 BitTorrent クライアント：マグネット、LocalSend、監視フォルダ、画面オフでも継続"
+        },
+        "zh-CN": {
+          "title": "ZeroTorrent",
+          "summary": "轻量 BitTorrent 客户端：磁力链接、LocalSend、监视文件夹，熄屏继续下载"
+        }
+      },
+      "i18n": {
+        "fr": {
+          "title": "ZeroTorrent",
+          "summary": "Client BitTorrent léger : magnets, LocalSend, dossier surveillé, écran éteint"
+        },
+        "ja": {
+          "title": "ZeroTorrent",
+          "summary": "軽量 BitTorrent クライアント：マグネット、LocalSend、監視フォルダ、画面オフでも継続"
+        },
+        "zh-CN": {
+          "title": "ZeroTorrent",
+          "summary": "轻量 BitTorrent 客户端：磁力链接、LocalSend、监视文件夹，熄屏继续下载"
+        }
+      },
+      "categories": [
+        "Media",
+        "System Tools"
+      ],
+      "author": {
+        "github": "sukoshi1507",
+        "display_name": "sukoshi1507"
+      },
+      "version": "0.1.0-rev3",
+      "published_at": "2026-12-26T18:10:17+00:00",
+      "updated_at": "2026-12-26T18:10:17+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/sukoshi1507/zerotorrent",
+      "download": {
+        "type": "deb",
+        "package": "zerotorrent",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerotorrent_0.1.0-rev3_arm64.deb",
+        "md5": "1672b79a1716b6b755f206219c9ed3cb",
+        "sha256": "8d14597ece1681304074c92853fd3ef74afafcb01b522fce797179f2c6dba441",
+        "size": 3215844
+      },
+      "depends": "fonts-noto-cjk",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": true,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotorrent/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotorrent/screenshots/list-en.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotorrent/screenshots/incoming-en.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotorrent/screenshots/detail-en.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotorrent/screenshots/help-title-en.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotorrent/screenshots/help-swarm-en.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotorrent/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotorrent/screenshots/list-en.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotorrent/screenshots/incoming-en.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotorrent/screenshots/detail-en.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotorrent/screenshots/help-title-en.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotorrent/screenshots/help-swarm-en.png"
       ],
       "install_count": 0
     },

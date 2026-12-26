@@ -3018,6 +3018,12 @@
       "updated_at": "2026-12-03T16:47:47+00:00",
       "version": "1.0.6-rev1"
     },
+    "zerotorrent": {
+      "published_at": "2026-12-26T18:10:17+00:00",
+      "sha256": "8d14597ece1681304074c92853fd3ef74afafcb01b522fce797179f2c6dba441",
+      "updated_at": "2026-12-26T18:10:17+00:00",
+      "version": "0.1.0-rev3"
+    },
     "zerotracker": {
       "published_at": "2026-10-19T11:32:16+00:00",
       "sha256": "9f52618d9b374901eb1dc8ac83a436bf41be4fb9ed3016b5719b95bd945a4c34",
