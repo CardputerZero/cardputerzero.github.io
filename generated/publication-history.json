@@ -2208,6 +2208,12 @@
       "updated_at": "2026-07-15T08:38:45+00:00",
       "version": "0.1.0-noirsonance2"
     },
+    "sin-zero": {
+      "published_at": "2026-12-26T19:25:02+00:00",
+      "sha256": "5851ac33f43ab06b022d2af7fae4eba825304b51a1e4911d061f40c5a590e22d",
+      "updated_at": "2026-12-26T19:25:02+00:00",
+      "version": "0.4.5"
+    },
     "slipstream-zero": {
       "published_at": "2026-12-02T09:13:14+00:00",
       "sha256": "a7ba7d239e63f19164e188e9ea0ae5c5cfc3b9ced3cee37697467aa33b388413",

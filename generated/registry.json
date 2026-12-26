@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T02:49:02+08:00",
+  "generated_at": "2026-12-27T03:25:02+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -23600,6 +23600,96 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentryzero/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentryzero/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sentryzero/screenshots/screenshot-4.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "9211eb70-4107-5aa1-a4f0-f669efdfe4ba",
+      "share_code": "SNZR",
+      "title": "Sin Zero",
+      "summary": "Music player with 3D headphone sound and endless music made on the device.",
+      "description": "Your music, in a room around you. Sin Zero plays your own songs with 3D sound for headphones, and makes endless music by itself when you have none.\n\nWHERE YOUR MUSIC GOES\nCopy your songs to the Music folder in your home folder: ~/Music\nEvery folder you make inside it shows up as a folder in the app, for example ~/Music/Lo-fi. No songs come with the app.\nPlays MP3, M4A, AAC, FLAC, ALAC, WAV, AIFF, OGG, OPUS, WMA, APE, WavPack, TTA, Musepack, DSD, AC3 and more.\n\nGET STARTED\n1. Put on headphones and open the app.\n2. Press L to see your songs. Move with F and X, and press Enter to play.\n3. Press B to change the look.\n4. Press Tab for the menu. 3D SOUND is under AUDIO.\n5. Press M for ENDLESS. Pick a kind of music and press Enter.\n\nFEATURES\n- 3D sound: speakers in a room around you, or music that walks around your head.\n- Three looks that move to the beat: ring, disc and lines.\n- ENDLESS: focus, lo-fi, calm, sleep and nature. It is made while it plays and never repeats. Add rain, sea, wind, noise or drums.\n- 10-band EQ with presets, bass, warmth, speed, pitch and loudness.\n- Search, sorting, and song numbers: type 25 to go to song 25.\n- Your last song waits where you left it.\n- Sound tests from 20 Hz to 20 kHz. They are for fun, not medical tests.\n- Battery saver, and the screen can go fully dark while the music plays.\n\nCONTROLS\nQ or Space: play, pause\nW / E: last song, next song\nZ / C: 10 seconds back, forward\n0-9: type a song number\nR: repeat all, repeat this song, off\nJ: shuffle\nS / D: quieter, louder\nA: mute\nB or V: next look\nU / I: darker, brighter\nO: screen off\nTab: menu\nL: songs\nG: search\nM: ENDLESS\nT: sound tests\nK: back to the player\nH: all keys, and Enter there plays the intro again\nIn lists and settings: F Z X C are the arrows, Enter chooses\nEsc: back. Hold it to close the app.\n\nPRIVACY\nNothing is sent anywhere. No account, no background service, no root.",
+      "locales": {
+        "zh-CN": {
+          "title": "Sin Zero",
+          "summary": "带3D耳机音效的音乐播放器，还能在设备上生成无尽的音乐。"
+        },
+        "zh-TW": {
+          "title": "Sin Zero",
+          "summary": "帶3D耳機音效的音樂播放器，還能在裝置上生成無盡的音樂。"
+        },
+        "ja": {
+          "title": "Sin Zero",
+          "summary": "ヘッドホン用3Dサウンドの音楽プレーヤー。端末が終わらない音楽も作ります。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Sin Zero",
+          "summary": "带3D耳机音效的音乐播放器，还能在设备上生成无尽的音乐。"
+        },
+        "zh-TW": {
+          "title": "Sin Zero",
+          "summary": "帶3D耳機音效的音樂播放器，還能在裝置上生成無盡的音樂。"
+        },
+        "ja": {
+          "title": "Sin Zero",
+          "summary": "ヘッドホン用3Dサウンドの音楽プレーヤー。端末が終わらない音楽も作ります。"
+        }
+      },
+      "categories": [
+        "Media"
+      ],
+      "author": {
+        "github": "sl01220",
+        "display_name": "sl01220"
+      },
+      "version": "0.4.5",
+      "published_at": "2026-12-26T19:25:02+00:00",
+      "updated_at": "2026-12-26T19:25:02+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/sl01220/sin-zero",
+      "download": {
+        "type": "deb",
+        "package": "sin-zero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sin-zero_0.4.5_arm64.deb",
+        "md5": "c612ec6402bbeb873a42e4a5fb889e64",
+        "sha256": "5851ac33f43ab06b022d2af7fae4eba825304b51a1e4911d061f40c5a590e22d",
+        "size": 3742610
+      },
+      "depends": "ffmpeg, pulseaudio-utils",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/1-ring.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/2-disc.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/3-lines.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/4-3d-sound.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/5-endless.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/6-folders.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/1-ring.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/2-disc.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/3-lines.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/4-3d-sound.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/5-endless.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/6-folders.png"
       ],
       "install_count": 0
     },
