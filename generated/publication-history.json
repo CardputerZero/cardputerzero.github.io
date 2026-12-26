@@ -3054,6 +3054,12 @@
       "updated_at": "2026-11-20T13:10:00+00:00",
       "version": "1.1.0-1"
     },
+    "zlc": {
+      "published_at": "2026-12-26T17:59:33+00:00",
+      "sha256": "27d03e71cbdd1e461e4cc555c3118943baec3c638c32732675512dd959bff4d5",
+      "updated_at": "2026-12-26T17:59:33+00:00",
+      "version": "0.2.1"
+    },
     "zread": {
       "published_at": "2026-11-23T09:57:23+00:00",
       "sha256": "6c0f6c6c1fb283b65449bd95bacc7c7516b315dfea88f38554788fabc7c836dc",

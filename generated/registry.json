@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T01:54:07+08:00",
+  "generated_at": "2026-12-27T01:59:33+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -32773,6 +32773,88 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ziiro/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ziiro/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ziiro/screenshots/screenshot-2.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "6780fb7e-e570-522f-9bbc-a0460cb398b9",
+      "share_code": "ZLCP",
+      "title": "ZLC",
+      "summary": "Videos, music and streams from SD card, USB drive or network, with VLC's keys",
+      "description": "ZLC is a media player for the 320x170 screen and the keyboard of the Cardputer Zero, with the keys people know from VLC. It finds the videos and songs on the SD card and on a USB stick or SSD, which shows up by itself when you plug it in, and lists them with pictures, lengths and covers.\n\nEverything is on a key or in the Tab menu: subtitles (also from a file, with Arabic), audio tracks, delays, speed, a 10-band equalizer, crop, aspect ratio, zoom, deinterlacing, chapters, A-B loop, go to a time, frame steps, pictures of the screen, repeat, random order, a queue you can save as a playlist, and a sleep timer. Videos go on where you stopped.\n\nOpen network streams, add M3U, PLS and XSPF playlists by link or from a file, and search the free channels that iptv-org lists for each country. Streams can be recorded.\n\nVideos play on the built-in screen or, with a monitor on the HDMI port, full screen there with sound on the monitor or the Cardputer. The Cardputer is then the remote control.\n\nZLC provides no channels or content; free channels come from public lists, and some work only in their own country. ZLC is an unofficial app, not affiliated with or endorsed by VideoLAN, and contains no VLC code or artwork.",
+      "locales": {
+        "zh-CN": {
+          "title": "ZLC",
+          "summary": "播放 SD 卡、U 盘和网络上的视频、音乐与直播流，快捷键与 VLC 相同"
+        },
+        "ar": {
+          "title": "ZLC",
+          "summary": "يشغّل الفيديو والموسيقى والبث من بطاقة SD أو قرص USB أو الشبكة، بمفاتيح VLC نفسها"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "ZLC",
+          "summary": "播放 SD 卡、U 盘和网络上的视频、音乐与直播流，快捷键与 VLC 相同"
+        },
+        "ar": {
+          "title": "ZLC",
+          "summary": "يشغّل الفيديو والموسيقى والبث من بطاقة SD أو قرص USB أو الشبكة، بمفاتيح VLC نفسها"
+        }
+      },
+      "categories": [
+        "Media"
+      ],
+      "author": {
+        "github": "Moo93egy",
+        "display_name": "Osama"
+      },
+      "version": "0.2.1",
+      "published_at": "2026-12-26T17:59:33+00:00",
+      "updated_at": "2026-12-26T17:59:33+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+      "download": {
+        "type": "deb",
+        "package": "zlc",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zlc_0.2.1_arm64.deb",
+        "md5": "8abe3523370a4cdfc1af412e7f93d77d",
+        "sha256": "27d03e71cbdd1e461e4cc555c3118943baec3c638c32732675512dd959bff4d5",
+        "size": 2159994
+      },
+      "depends": "libc6 (>= 2.38), libstdc++6 (>= 13), libgcc-s1, libmpv2, libegl1, libgles2, libgbm1, libcurl4t64 | libcurl4, libfreetype6",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zlc/zlc-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zlc/screenshots/01-videos.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zlc/screenshots/02-player.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zlc/screenshots/03-menu.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zlc/screenshots/04-music.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zlc/screenshots/05-countries.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zlc/screenshots/06-hdmi.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zlc/zlc-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zlc/screenshots/01-videos.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zlc/screenshots/02-player.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zlc/screenshots/03-menu.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zlc/screenshots/04-music.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zlc/screenshots/05-countries.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zlc/screenshots/06-hdmi.png"
       ],
       "install_count": 0
     },
