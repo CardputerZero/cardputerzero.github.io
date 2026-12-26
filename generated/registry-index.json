@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T22:52:22+08:00",
+  "generated_at": "2026-12-26T23:00:52+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -6968,6 +6968,91 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-wallpaper/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-wallpaper/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-wallpaper/screenshots/screenshot-2.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "73d300f3-ad65-555f-aebb-010632e16580",
+      "share_code": "ZKVM",
+      "title": "ZeroKVM",
+      "summary": "Pocket Rust IP-KVM: Web console, MCP server, BLE/OTG/CH9329 HID & Voice AI.",
+      "description": "ZeroKVM turns M5Stack CardputerZero into an ultra-lightweight, pocket-sized hardware IP-KVM and AI computer controller in a single zero-root Rust binary (<25 MB RAM).\n\nRecommended Hardware Modes (CardputerZero Single-USB Aware):\n1. HDMI Capture + Bluetooth BLE HID (Recommended, HOST switch): Plug a UVC USB HDMI capture dongle (MS2109/MS2130) into left USB-A, 5V power into right USB-C2, and pair \"ZeroKVM\" via standard BLE HOGP (0x1812) for driverless keyboard + relative & absolute mouse on macOS, Windows, Linux, and iOS.\n2. HDMI Capture + CH340/CH9329 Cable (Full-Wired Pro, HOST switch): Plug HDMI capture into USB-A, connect the CH340 end (via USB-C-to-A adapter or Hub) into USB-C1 and the CH9329 end into the target PC for BIOS/UEFI wired control.\n3. Rear Camera + USB-C2 OTG HID (No-Capture-Card Fallback, SLAVE switch): Auto-enables native Linux USB OTG keyboard & absolute mouse over a single USB-C data cable to the target PC, while using CardputerZero's rear IMX219 camera (180° upright + screen ROI crop).\n\nTrilingual Web Console & Standard MCP Server:\n- Web KVM (http://<ip>:8080): Full Chinese / Japanese / English UI, Step 1 (Video) + Step 2 (HID) combo panel with single-USB conflict guard, photorealistic trilingual wiring diagrams, live MJPEG stream, mouse/keyboard capture, macros, and client-disconnect auto-recovery.\n- Native MCP Endpoint (http://<ip>:8080/mcp): Standard Streamable HTTP JSON-RPC 2.0 MCP server ready for Claude Code, Cursor, Codex, and OpenCode.\n\nExperimental Skydive-Style Voice AI Module:\n- Press Space or 4 on CardputerZero to speak into the built-in ES8389 mic (+29 dB studio preamp & VAD). Uses OpenAI-compatible ASR + Vision LLM with OS-aware shortcuts (auto-detects macOS Cmd vs Windows/Linux Ctrl, or lock Target OS in Settings) and a safety confirmation gate for destructive actions.",
+      "locales": {
+        "zh-CN": {
+          "title": "ZeroKVM",
+          "summary": "口袋纯 Rust IP-KVM：三语 Web 控屏、MCP、BLE/OTG/CH9329 键鼠与语音 AI。",
+          "description": "ZeroKVM 将 CardputerZero 化身为超轻量单二进制口袋硬件 IP-KVM（零 root、内存占用 <25MB）：\n\n- 推荐硬件组合（内置单 USB 控制器互斥保护）：\n  1. 首选推荐 — HDMI 采集卡 + 蓝牙 BLE HID（HOST 开关）：左侧 USB-A 插常见 MS2109/MS2130 HDMI 采集卡，标准 BLE HOGP (0x1812) 无线键盘 + 相对/绝对坐标鼠标，原生支持 macOS / Windows / Linux / iOS。\n  2. 全有线专业 — HDMI 采集卡 + CH340/CH9329 专用线（HOST 开关）：CH340 端经 C 转 A 插左侧 USB-C1，CH9329 端插被控电脑，支持 BIOS/UEFI。\n  3. 无采集卡备选 — 后置摄像头 + USB-C2 OTG 原生键鼠（SLAVE 开关）：1 根 USB-C 数据线直连被控电脑并自动激活原生 OTG 键鼠，后置 IMX219 摄像头观测屏幕（支持 180° 翻转与 ROI 框选裁剪）。\n- 中日英三语 Web 控制台 + 棚拍真机接线图（http://<设备IP>:8080）：Step 1 视频源 + Step 2 HID 自由组合、断线自动重连提示、实时硬件检测灯。\n- 标准 Streamable HTTP MCP 服务端（/mcp）：Claude Code / Cursor / Codex 开箱即用，可截屏并物理操控目标电脑。\n- 实验性语音 AI 控机（类 Skydive / DeskDive）：按 Space 或 4 键语音发令，支持自动识别 macOS（Cmd）/ Windows（Ctrl）快捷键或手动锁定目标系统，并带高危操作二次确认安全门。"
+        },
+        "ja": {
+          "title": "ZeroKVM",
+          "summary": "Rust製ポケットIP-KVM：Web操作・MCP・BLE/OTG/CH9329 HID・音声AI対応。",
+          "description": "CardputerZero を超軽量 Rust 単一バイナリのポケット IP-KVM に変えるアプリ（日中英3言語 UI・実機配線ガイド付き）。\n\n1. 推奨：USB-A HDMI キャプチャ + 標準 Bluetooth BLE HID (HOGP 0x1812、macOS/Win/Linux/iOS キーボード＆絶対/相対マウス対応)。\n2. 有線プロ：USB-A HDMI キャプチャ + CH340/CH9329 ケーブル（BIOS/UEFI 対応）。\n3. 予備：背面カメラ + USB-C2 OTG 有線 HID。\n\nWeb コンソール (http://<ip>:8080)、標準 Streamable HTTP MCP (/mcp)、OS 自動判定（macOS Cmd / Win Ctrl）対応の音声 AI 操作を搭載。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "ZeroKVM",
+          "summary": "口袋纯 Rust IP-KVM：三语 Web 控屏、MCP、BLE/OTG/CH9329 键鼠与语音 AI。",
+          "description": "ZeroKVM 将 CardputerZero 化身为超轻量单二进制口袋硬件 IP-KVM（零 root、内存占用 <25MB）：\n\n- 推荐硬件组合（内置单 USB 控制器互斥保护）：\n  1. 首选推荐 — HDMI 采集卡 + 蓝牙 BLE HID（HOST 开关）：左侧 USB-A 插常见 MS2109/MS2130 HDMI 采集卡，标准 BLE HOGP (0x1812) 无线键盘 + 相对/绝对坐标鼠标，原生支持 macOS / Windows / Linux / iOS。\n  2. 全有线专业 — HDMI 采集卡 + CH340/CH9329 专用线（HOST 开关）：CH340 端经 C 转 A 插左侧 USB-C1，CH9329 端插被控电脑，支持 BIOS/UEFI。\n  3. 无采集卡备选 — 后置摄像头 + USB-C2 OTG 原生键鼠（SLAVE 开关）：1 根 USB-C 数据线直连被控电脑并自动激活原生 OTG 键鼠，后置 IMX219 摄像头观测屏幕（支持 180° 翻转与 ROI 框选裁剪）。\n- 中日英三语 Web 控制台 + 棚拍真机接线图（http://<设备IP>:8080）：Step 1 视频源 + Step 2 HID 自由组合、断线自动重连提示、实时硬件检测灯。\n- 标准 Streamable HTTP MCP 服务端（/mcp）：Claude Code / Cursor / Codex 开箱即用，可截屏并物理操控目标电脑。\n- 实验性语音 AI 控机（类 Skydive / DeskDive）：按 Space 或 4 键语音发令，支持自动识别 macOS（Cmd）/ Windows（Ctrl）快捷键或手动锁定目标系统，并带高危操作二次确认安全门。"
+        },
+        "ja": {
+          "title": "ZeroKVM",
+          "summary": "Rust製ポケットIP-KVM：Web操作・MCP・BLE/OTG/CH9329 HID・音声AI対応。",
+          "description": "CardputerZero を超軽量 Rust 単一バイナリのポケット IP-KVM に変えるアプリ（日中英3言語 UI・実機配線ガイド付き）。\n\n1. 推奨：USB-A HDMI キャプチャ + 標準 Bluetooth BLE HID (HOGP 0x1812、macOS/Win/Linux/iOS キーボード＆絶対/相対マウス対応)。\n2. 有線プロ：USB-A HDMI キャプチャ + CH340/CH9329 ケーブル（BIOS/UEFI 対応）。\n3. 予備：背面カメラ + USB-C2 OTG 有線 HID。\n\nWeb コンソール (http://<ip>:8080)、標準 Streamable HTTP MCP (/mcp)、OS 自動判定（macOS Cmd / Win Ctrl）対応の音声 AI 操作を搭載。"
+        }
+      },
+      "categories": [
+        "Hardware & IoT",
+        "AI"
+      ],
+      "author": {
+        "display_name": "Zhu Zhe",
+        "github": "zhuzhe1983"
+      },
+      "version": "0.1.10-m5stack1",
+      "published_at": "2026-12-26T15:00:52+00:00",
+      "updated_at": "2026-12-26T15:00:52+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/zhuzhe1983/cp0-ZeroKVM",
+      "download": {
+        "type": "deb",
+        "package": "cp0-zerokvm",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-zerokvm_0.1.10-m5stack1_arm64.deb",
+        "md5": "de5637320781541e396bdb20099c6d2d",
+        "sha256": "ec29d8088b62bfdc209a2a3b495869de8ca02dc1668ea61be91b915c4ff81f0a",
+        "size": 2076028
+      },
+      "depends": "libc6",
+      "permissions": {
+        "camera": true,
+        "microphone": true,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": true,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-zerokvm/cp0-zerokvm.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-zerokvm/screenshots/01_monitor.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-zerokvm/screenshots/02_fullscreen_kbd.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-zerokvm/screenshots/03_voice_ai.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-zerokvm/screenshots/04_wiring_hdmi_ble.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-zerokvm/screenshots/05_wiring_otg_cam.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-zerokvm/cp0-zerokvm.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-zerokvm/screenshots/01_monitor.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-zerokvm/screenshots/02_fullscreen_kbd.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-zerokvm/screenshots/03_voice_ai.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-zerokvm/screenshots/04_wiring_hdmi_ble.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-zerokvm/screenshots/05_wiring_otg_cam.png"
       ],
       "install_count": 0
     },

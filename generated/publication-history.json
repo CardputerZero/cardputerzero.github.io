@@ -642,6 +642,12 @@
       "updated_at": "2026-12-08T07:50:32+00:00",
       "version": "0.1.2"
     },
+    "cp0-zerokvm": {
+      "published_at": "2026-12-26T15:00:52+00:00",
+      "sha256": "ec29d8088b62bfdc209a2a3b495869de8ca02dc1668ea61be91b915c4ff81f0a",
+      "updated_at": "2026-12-26T15:00:52+00:00",
+      "version": "0.1.10-m5stack1"
+    },
     "cp64": {
       "published_at": "2026-12-01T06:16:44+00:00",
       "sha256": "996e76fb7fa55781520399b925f0566a7c014c1c1a9f2fd8550cbcf033f4b6b4",
