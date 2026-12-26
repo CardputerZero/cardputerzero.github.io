@@ -870,6 +870,12 @@
       "updated_at": "2026-11-27T16:34:29+00:00",
       "version": "0.9.2"
     },
+    "dabtimer-zero": {
+      "published_at": "2026-12-26T11:58:57+00:00",
+      "sha256": "d1eb32c2f3c3f9cccb32195dd9ae0c628ea10cc267f3c49eb674ae3effe07d6f",
+      "updated_at": "2026-12-26T11:58:57+00:00",
+      "version": "2.0.2"
+    },
     "dalicam": {
       "published_at": "2026-11-23T12:36:29+00:00",
       "sha256": "81414092bbaae3f4399667d463ed6355bfceb39e251ec5f1c3a5436b2f82d46d",

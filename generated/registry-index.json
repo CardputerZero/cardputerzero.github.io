@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T19:54:28+08:00",
+  "generated_at": "2026-12-26T19:58:57+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9381,6 +9381,71 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/czx/screenshots/01-launcher.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/czx/screenshots/02-g800-hud.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/czx/screenshots/03-menu.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "09acebf1-6daa-59cd-bd67-c98888db5d3c",
+      "share_code": "DABZ",
+      "title": "DabTimer Zero",
+      "summary": "Three-phase timer for CardputerZero with spoken countdown and OBS link",
+      "description": "DabTimer Zero is a three-phase heat, cool, and dab timer for the M5Stack CardputerZero running Linux with APPLaunch. Choose Low & Slow, Balanced, or Big Clouds, or set each phase from 0 to 999 seconds. Start, pause, resume, and reset from the built-in keyboard.\r\n\r\nWith sound enabled, DabTimer Zero speaks the last five seconds of each phase. Longer phases play a start cue, and the timer plays a completion cue. Press M to mute. The current timer is saved locally and restored after a restart.\r\n\r\nThe optional local link lets a paired phone or browser control the same timer. Pair with a QR code or six-digit code, and add a read-only timer overlay to OBS. The timer works offline; OBS is optional.\r\n\r\nRequires a Linux CardputerZero with APPLaunch. Audio uses aplay from alsa-utils. The original ESP32 Cardputer and Cardputer ADV use a different platform.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Creative & Office",
+        "Lifestyle"
+      ],
+      "author": {
+        "display_name": "dag nazty",
+        "github": "dagnazty"
+      },
+      "version": "2.0.2",
+      "published_at": "2026-12-26T11:58:57+00:00",
+      "updated_at": "2026-12-26T11:58:57+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "dabtimer-zero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/dabtimer-zero_2.0.2_all.deb",
+        "md5": "782638274eeba0bbd199d7c790ec2acd",
+        "sha256": "d1eb32c2f3c3f9cccb32195dd9ae0c628ea10cc267f3c49eb674ae3effe07d6f",
+        "size": 202496
+      },
+      "depends": "python3 (>= 3.10), python3-pil (>= 9.2), python3-qrcode, fonts-dejavu-core",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": true,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dabtimer-zero/dabtimer-zero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dabtimer-zero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dabtimer-zero/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dabtimer-zero/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dabtimer-zero/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dabtimer-zero/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dabtimer-zero/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dabtimer-zero/dabtimer-zero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dabtimer-zero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dabtimer-zero/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dabtimer-zero/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dabtimer-zero/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dabtimer-zero/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dabtimer-zero/screenshots/screenshot-5.png"
       ],
       "install_count": 0
     },
