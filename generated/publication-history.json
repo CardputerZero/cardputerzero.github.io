@@ -2892,6 +2892,12 @@
       "updated_at": "2026-11-27T04:08:01+00:00",
       "version": "0.1.1-1"
     },
+    "zerolink": {
+      "published_at": "2026-12-26T17:54:07+00:00",
+      "sha256": "cb111f056712d3b3484fe5a0732e1cae8b3e75079d2af9053962a2e7d916acae",
+      "updated_at": "2026-12-26T17:54:07+00:00",
+      "version": "0.6.0"
+    },
     "zeromount-cardputer": {
       "published_at": "2026-12-01T08:05:58+00:00",
       "sha256": "b992d3e95bc4c2e4e14397d4a63a63e919a753e553d2233f637a4146f6c08165",

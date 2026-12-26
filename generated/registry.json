@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T01:44:13+08:00",
+  "generated_at": "2026-12-27T01:54:07+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -30763,6 +30763,83 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroled/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroled/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroled/screenshots/screenshot-2.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "696ee766-c5db-57da-875c-317024b5d973",
+      "share_code": "ZLNK",
+      "title": "ZeroLink",
+      "summary": "Pair your Android phone: Wi-Fi setup, app installs, files and device info.",
+      "description": "ZeroLink connects the Cardputer Zero to its Android companion app.\n\nOpen ZeroLink on the device and scan the code on its screen with the ZeroLink app on your phone. Then, from the phone:\n\n- Set up Wi-Fi over Bluetooth, without typing the password on the small keyboard\n- Browse the store, and install and update apps\n- Send files and .deb packages from any app's share menu\n- Install .deb files from your own GitHub repositories\n- See processor, memory, storage, battery, temperature and network\n\niPhone and iPad need no app: press ENTER on the pairing page, scan the code with the camera, and Safari opens a page with the same screens as the Android app, over the same Wi-Fi.\n\nOn the device itself an info screen shows the installed packages and apps, storage, memory, swap, processor and temperature.\n\nKeys on the device: left and right change the page, up and down choose a paired phone, DEL removes it. Hold ESC for 3 seconds to close ZeroLink completely, with its background service, until you open it again. Press ESC and then ENTER to leave the screen only, so that the phone can still connect.\n\nENTER on the pairing page switches between the codes for Android and for iPhone.\n\nThe connection is encrypted end to end between phone and device, and nothing goes through a server. A small background service runs as the normal user, never as root. Steps that need root, such as installing an app, ask for the password of the device's user.\n\nThe Android app is needed: https://github.com/Moo93egy/cardputer-zero-apps/raw/main/dist/ZeroLink.apk",
+      "locales": {
+        "ar": {
+          "title": "ZeroLink",
+          "summary": "اربط هاتفك الأندرويد: إعداد الواي فاي وتثبيت التطبيقات والملفات ومعلومات الجهاز"
+        },
+        "zh-CN": {
+          "title": "ZeroLink",
+          "summary": "连接安卓手机：蓝牙配网、安装应用、传文件、查看设备信息"
+        }
+      },
+      "i18n": {
+        "ar": {
+          "title": "ZeroLink",
+          "summary": "اربط هاتفك الأندرويد: إعداد الواي فاي وتثبيت التطبيقات والملفات ومعلومات الجهاز"
+        },
+        "zh-CN": {
+          "title": "ZeroLink",
+          "summary": "连接安卓手机：蓝牙配网、安装应用、传文件、查看设备信息"
+        }
+      },
+      "categories": [
+        "System Tools",
+        "Radio & Comms"
+      ],
+      "author": {
+        "github": "Moo93egy",
+        "display_name": "Osama"
+      },
+      "version": "0.6.0",
+      "published_at": "2026-12-26T17:54:07+00:00",
+      "updated_at": "2026-12-26T17:54:07+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+      "download": {
+        "type": "deb",
+        "package": "zerolink",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerolink_0.6.0_arm64.deb",
+        "md5": "5f2b39c04864aea3cee705845fc2256e",
+        "sha256": "cb111f056712d3b3484fe5a0732e1cae8b3e75079d2af9053962a2e7d916acae",
+        "size": 3214308
+      },
+      "depends": "bluez, network-manager, sudo, systemd, ca-certificates",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": true,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolink/zerolink-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolink/screenshots/02-info.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolink/screenshots/01-pair.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolink/screenshots/03-iphone.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolink/zerolink-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolink/screenshots/02-info.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolink/screenshots/01-pair.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolink/screenshots/03-iphone.png"
       ],
       "install_count": 0
     },
