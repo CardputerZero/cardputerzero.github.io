@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T22:23:06+08:00",
+  "generated_at": "2026-12-26T22:45:49+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2394,6 +2394,67 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bonsaigt/screenshots/02-detail.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bonsaigt/screenshots/03-ime-wubi.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bonsaigt/screenshots/04-ai-chat.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "1ac219cd-25b9-5645-a0a7-8dbc828fc24c",
+      "share_code": "BRCN",
+      "title": "bruce-cn",
+      "summary": "Bruce 安全工具箱简体中文版 — Wi-Fi、BLE、RF、RFID、GPS、网络与 SMB 工具",
+      "description": "基于 BruceDevices/CardputerZero 开源项目制作的简体中文汉化版（bruce-cn），仅 2.9 MB 轻量安装包。\r\n\r\n源码仓库：https://github.com/wwhebian-sudo/bruce-cn\r\n\r\n主要特性：\r\n- 完整汉化主菜单、导航栏、设置、终端、Wi-Fi、BLE、RFID、Sub-GHz/RF、Nmap、GPS 与 Evil Portal 等界面与子菜单\r\n- 内置 Inter + Noto Sans SC（子集化，1.06 MB）+ LVGL 符号三级字体回退，中英文与图标清晰显示\r\n- 修复上游 BLE 广播（Apple 配对 / Apple 操作等）因阻塞式 HCI read 导致卡死的问题\r\n- 为 Sub-GHz / RF「扫描 / 捕获」页面新增「保存」按钮，可直接导出 .sub 文件供重放\r\n- 独立资源目录与图标（share/images/bruce_cn.png），可与官方英文版共存\r\n\r\n基于上游 BruceDevices/CardputerZero (pr3y) 修改与汉化，遵循 AGPL-3.0-only 开源许可。\r\n仅供合法授权的安全测试、CTF 竞赛与技术研究使用。",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools",
+        "Security"
+      ],
+      "author": {
+        "display_name": "wwhebian-sudo (原版: pr3y)",
+        "github": "wwhebian-sudo"
+      },
+      "version": "0.2.0-cn1",
+      "published_at": "2026-12-26T14:45:49+00:00",
+      "updated_at": "2026-12-26T14:45:49+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "AGPL-3.0",
+      "source_repo": "https://github.com/wwhebian-sudo/bruce-cn",
+      "download": {
+        "type": "deb",
+        "package": "bruce-cn",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/bruce-cn_0.2.0-cn1_arm64.deb",
+        "md5": "096c96f41ef299b4d8bba97204cbcc34",
+        "sha256": "1b05892653c8ba4187e9fd0c60d136e2cfc6f334e4ea23125c02d5ab69f95c4c",
+        "size": 3026632
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, libfmt10",
+      "permissions": {
+        "additional_hardware": true,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bruce-cn/bruce-cn_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bruce-cn/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bruce-cn/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bruce-cn/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bruce-cn/screenshots/screenshot-3.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bruce-cn/bruce-cn_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bruce-cn/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bruce-cn/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bruce-cn/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bruce-cn/screenshots/screenshot-3.png"
       ],
       "install_count": 0
     },
