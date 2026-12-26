@@ -680,9 +680,9 @@
     },
     "cpz-delta-chat": {
       "published_at": "2026-12-26T19:54:23+00:00",
-      "sha256": "e0ffceac8227a1629c9cb4582a22f1e9c6c48c0fd5d94300d2a186224b205939",
-      "updated_at": "2026-12-26T19:54:23+00:00",
-      "version": "0.1.7"
+      "sha256": "ab3942e7f647ecc7ca3177cbcec8779c6bc783de2f6ffbe46e96d9bc45b315c1",
+      "updated_at": "2026-12-26T21:22:14+00:00",
+      "version": "0.1.8"
     },
     "cpz-extkb": {
       "published_at": "2026-12-23T12:19:12+00:00",
