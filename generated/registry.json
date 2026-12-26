@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T05:55:58+08:00",
+  "generated_at": "2026-12-27T06:46:32+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -17549,8 +17549,8 @@
       "uuid": "f94dffad-a4d8-5327-91b4-05eea0af998a",
       "share_code": "MTHF",
       "title": "MicroTheft",
-      "summary": "A tiny open-world driving game for CardputerZero.",
-      "description": "# Micro Theft Zero\r\n\r\nA tiny open city, now running on CardputerZero!\r\n\r\n**Micro Theft Zero** brings the original Micro Theft ESP32 game to CardputerZero, transforming a small open-city driving game into a native application for the device's 320×170 display and built-in keyboard.\r\n\r\nOriginally developed for an ESP32-C3 with a round 240×240 display and rotary encoder, this port preserves the original gameplay, artwork, menus, city environments, and road layouts while replacing the Arduino hardware layer with native CardputerZero controls, display rendering, and persistent storage.\r\n\r\nExplore the city, cruise the streets, navigate menus, and switch between different driving views. It's a surprisingly big little city for such a small device!\r\n\r\n## Features\r\n\r\n- **Open City Exploration:** Explore a freely rendered city featuring buildings, roads, sky, ground, and an interactive HUD.\r\n- **Native Widescreen Graphics:** City environments, maps, menus, and overlays redesigned for the CardputerZero's 320×170 display.\r\n- **Multiple Driving Views:** Includes 2D and 3D road cameras, city views, and a full-screen map.\r\n- **Keyboard Controls:** Native CardputerZero keyboard support with familiar directional controls.\r\n- **Performance Optimized:** City gameplay runs at 30 FPS, while road gameplay runs at 60 FPS.\r\n- **Battery Indicator:** Displays device battery status directly in the main menu.\r\n- **Persistent Settings:** Game preferences are saved locally and retained between sessions.\r\n- **Desktop Emulator Support:** SDL keyboard support makes it possible to run and test the game on a desktop as well.\r\n\r\n## Controls\r\n\r\n| Action | Keys |\r\n|---|---|\r\n| Move / Steer / Change Lanes | Arrow Keys, A / D, W / S |\r\n| Select / Pause / Confirm | Enter or Space |\r\n| Back / Resume / Quit | Esc or Backspace |\r\n\r\n**Additional Controls:** Holding directional keys repeats inputs for menu navigation and steering. Esc pauses while driving, navigates backward through menus, resumes paused games, and exits from the main menu or intro.\r\n\r\nA complete little city adventure, rebuilt for CardputerZero!\r\nOriginal source code by mtesp32",
+      "summary": "Drive, walk, and tune the radio in a tiny open-city.",
+      "description": "# Micro Theft Zero \r\n\r\nMicro Theft Zero is a miniature open-city driving and arcade game for the M5Stack CardputerZero, adapted from the original Micro Theft ESP32 project.\r\n\r\nThe original game remains intact, retaining its familiar gameplay, city environments, driving mechanics, graphics, menus, and overall feel. We've expanded the experience with our own addition: **Street Mode**, a new layer of gameplay that takes the open city beyond driving.\r\n\r\nIn Street Mode, you can step out of your vehicle, explore on foot, steal parked cars, hijack moving vehicles, interact with pedestrians, and deal with different driver personalities. Traffic reacts to your actions, sometimes stopping, fleeing, or even attempting to run you down. Getting caught has consequences, and you'll find new locations around town with their own activities and services.\r\n\r\n**New activities include:**\r\n- An arcade.\r\n- A paint shop for customizing vehicle colors.\r\n- A diner to restore health.\r\n- A safe house to clear wanted levels and replenish boost.\r\n- An impound lot to recover confiscated vehicles.\r\n\r\nThe driving experience also includes several live-streaming radio stations, so you can listen while cruising around town.\r\n\r\nFeatures include multiple driving views, a full-screen city map, synthesized sound effects, persistent settings, battery monitoring, and keyboard controls designed specifically for the CardputerZero.\r\n\r\nMicro Theft Zero combines the original miniature open-city game with our own Street Mode expansion.\r\n\r\nOriginal source code by mtesp32",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -17561,9 +17561,9 @@
         "display_name": "coreymillia",
         "github": "Coreymillia"
       },
-      "version": "0.2.0-rev1",
+      "version": "0.2.1-rev1",
       "published_at": "2026-12-26T18:49:02+00:00",
-      "updated_at": "2026-12-26T18:49:02+00:00",
+      "updated_at": "2026-12-26T22:46:32+00:00",
       "review": {
         "status": "approved"
       },
@@ -17572,12 +17572,12 @@
       "download": {
         "type": "deb",
         "package": "microtheft",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/microtheft_0.2.0-rev1_arm64.deb",
-        "md5": "28135da2e530b26c2d7e3253a53b2b54",
-        "sha256": "a3ffd17cfd0994c0596a69f19fcca7c60a28981f647d36ff41a2d95875137c63",
-        "size": 779768
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/microtheft_0.2.1-rev1_arm64.deb",
+        "md5": "11451a241dbff1360aacbb9db5a48257",
+        "sha256": "3cd8eccacc9c126df6594ab2db6dbf3f4c316be435ba240e94257fdfeb266363",
+        "size": 839856
       },
-      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g",
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, libasound2",
       "permissions": {
         "additional_hardware": false,
         "background_service": false,
@@ -17585,7 +17585,7 @@
         "external_display": false,
         "imu": false,
         "microphone": false,
-        "network": false
+        "network": true
       },
       "risk_flags": [],
       "assets": {
