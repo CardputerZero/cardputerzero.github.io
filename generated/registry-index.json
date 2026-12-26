@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T04:17:52+08:00",
+  "generated_at": "2026-12-27T04:47:46+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -13178,8 +13178,8 @@
       "uuid": "119948ff-de3f-5d4c-9db6-b7c77860d1e1",
       "share_code": "GNSS",
       "title": "GNSS Info",
-      "summary": "GNSS status and GPX tracks for the Cap LoRa-1262: sky plot, signals, fix, NMEA",
-      "description": "Everything the Cap LoRa-1262 GNSS receiver (AT6668) reports, on twelve pages: an overview, a dashboard with large numbers, a sky plot, C/N0 bars for every satellite, per-system statistics (GPS, GLONASS, Galileo, BeiDou, QZSS, SBAS), fix quality with DOP ratings and time to first fix, the position in eight formats (DEG, DMS, DDM, UTM, MGRS, locator, Plus Code, geohash), GNSS time with GPS week and the system clock offset, a trip meter, a 15-minute history graph and the raw NMEA sentences.\r\n\r\nRecords GPX tracks: 7 on the Trip page starts and stops a recording (a point every second while moving, every 30 s while standing). The file is valid GPX after every write, so a flat battery costs at most the last 10 seconds. Optionally the raw NMEA is saved next to it. Files stay on the device in ~/.local/share/gnss-info/tracks/.\r\n\r\nIt says what is wrong when something is: no data, a port that cannot be opened, MeshZero's radio using the same port, or a receiver that another app has switched to position-only output. In that case it asks the receiver to send satellite data again ($PCAS03, not saved in the receiver). Dark and light theme; settings for units, coordinate format and start page.\r\n\r\nKeys: 4/5 pages, 6/7 page actions (7 on Trip records a track), 8 theme, hold Esc to exit.",
+      "summary": "GNSS status for Cap LoRa-1262, Grove and USB: sky, signals, compass, GPX tracks",
+      "description": "Everything your GNSS receiver reports, on fourteen pages. It reads the Cap LoRa-1262 (AT6668) without any setting; receivers on the Grove port (UART) or on USB are chosen in Settings, with the baud rate found automatically. The pages: an overview, a dashboard with large numbers, a sky plot, C/N0 bars for every satellite, per-system statistics (GPS, GLONASS, Galileo, BeiDou, QZSS, SBAS), fix quality with DOP ratings and time to first fix, the position in eight formats (DEG, DMS, DDM, UTM, MGRS, locator, Plus Code, geohash), GNSS time with GPS week and the system clock offset, a trip meter, a sketch of your way with a scale (no map behind it), a compass, a 15-minute history graph and the raw NMEA sentences.\r\n\r\nThe compass needs the BMM150 magnetometer, which only some CardputerZero units have; without it the page is not there. It shows true or magnetic north and keeps its calibration.\r\n\r\nRecords GPX tracks: 7 on the Trip page starts and stops a recording (a point every second while moving, every 30 s while standing). The file is valid GPX after every write, so a flat battery costs at most the last 10 seconds. Optionally the raw NMEA is saved next to it. Files stay on the device in ~/.local/share/gnss-info/tracks/.\r\n\r\nIt says what is wrong when something is: no data, a port that cannot be opened, MeshZero's radio using the same port, or a receiver that another app has switched to position-only output. In that case it asks the receiver to send satellite data again ($PCAS03, not saved in the receiver). Dark and light theme; settings for receiver, baud rate, units, coordinate format and start page.\r\n\r\nKeys: 4/5 pages, 6/7 page actions (7 on Trip or Track records a track), 8 theme, hold Esc to exit.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -13190,9 +13190,9 @@
         "display_name": "FoxKyong",
         "github": "FoxKyong"
       },
-      "version": "1.1.1-rev1",
+      "version": "1.2.0-rev1",
       "published_at": "2026-12-16T04:17:13+00:00",
-      "updated_at": "2026-12-20T21:00:48+00:00",
+      "updated_at": "2026-12-26T20:47:46+00:00",
       "review": {
         "status": "approved"
       },
@@ -13201,10 +13201,10 @@
       "download": {
         "type": "deb",
         "package": "gnss-info",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/gnss-info_1.1.1-rev1_arm64.deb",
-        "md5": "ad1da073806c09e798936df640ebd6ba",
-        "sha256": "889133f498c5c7cb0f8fc7a22f22365651353cc51c477ee62d78f01ef43218e7",
-        "size": 904590
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/gnss-info_1.2.0-rev1_arm64.deb",
+        "md5": "87e1ac9294f918be309b7a8ef7578639",
+        "sha256": "3325becf8ea26ab63d5c9033938a669029ed04a971a0532eecd4f4af5d32308b",
+        "size": 969530
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, fonts-noto-cjk, fonts-dejavu-mono",
       "permissions": {
@@ -13212,7 +13212,7 @@
         "background_service": false,
         "camera": false,
         "external_display": false,
-        "imu": false,
+        "imu": true,
         "microphone": false,
         "network": false
       },
