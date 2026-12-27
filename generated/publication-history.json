@@ -1550,9 +1550,9 @@
     },
     "m-pocket": {
       "published_at": "2026-11-19T11:54:48+00:00",
-      "sha256": "25f83e2723b51902ce2f11105921f145617dfb03f22677705a7ecdf14bda7204",
-      "updated_at": "2026-12-23T02:01:49+00:00",
-      "version": "0.4.0~beta1"
+      "sha256": "fa9f5d48a7cad79fa80409c5be04cbfc6c861c81533a3dc058088e3f16301330",
+      "updated_at": "2026-12-27T19:05:50+00:00",
+      "version": "0.4.5~beta1"
     },
     "m8c-cardputerzero": {
       "published_at": "2026-12-23T09:00:12+00:00",

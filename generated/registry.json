@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T00:20:03+08:00",
+  "generated_at": "2026-12-28T03:05:50+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -16733,9 +16733,9 @@
         "display_name": "DavisW9",
         "github": "DavisW9"
       },
-      "version": "0.4.0~beta1",
+      "version": "0.4.5~beta1",
       "published_at": "2026-11-19T11:54:48+00:00",
-      "updated_at": "2026-12-23T02:01:49+00:00",
+      "updated_at": "2026-12-27T19:05:50+00:00",
       "review": {
         "status": "approved"
       },
@@ -16744,10 +16744,10 @@
       "download": {
         "type": "deb",
         "package": "m-pocket",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/m-pocket_0.4.0.beta1_arm64.deb",
-        "md5": "6877b3d756121682935937f15acceac5",
-        "sha256": "25f83e2723b51902ce2f11105921f145617dfb03f22677705a7ecdf14bda7204",
-        "size": 834170
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/m-pocket_0.4.5.beta1_arm64.deb",
+        "md5": "0a3f08637f99dc56227a0cdd470fdd56",
+        "sha256": "fa9f5d48a7cad79fa80409c5be04cbfc6c861c81533a3dc058088e3f16301330",
+        "size": 840156
       },
       "depends": "libc6 (>= 2.38), libstdc++6 (>= 11), libgcc-s1, python3 (>= 3.9), python3-pil, ca-certificates",
       "permissions": {
