@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T06:34:32+08:00",
+  "generated_at": "2026-12-28T06:39:34+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -21566,8 +21566,8 @@
       "uuid": "3a954013-e0ca-5ab9-bde1-e96cb7c886b1",
       "share_code": "QUIZ",
       "title": "Pub Quiz",
-      "summary": "Pub quiz party: the CP0 is quizmaster, phones answer. Tunes, covers, flags",
-      "description": "Pub Quiz turns the CardputerZero into the quizmaster of a proper pub quiz. Everyone answers on their own phone: scan the QR code and play in the browser, nothing to install, iPhone or Android.\n\nTHE QUIZ\n• Pick up to six rounds from 12 topics: General Knowledge, Music, Film & TV, Sport & Leisure, History, Geography, Science & Nature, Food & Drink, Arts & Literature, Society & Culture, Video Games and Animals\n• About 2,000 questions built in. Update questions adds more from free online sources and keeps them on the CP0, so a quiz needs no internet\n• Music rounds: name that tune and who's singing (clips play on the phones after a 3, 2, 1), name the year, which came out first, a pixelated album cover that sharpens as time runs out, which cover goes with a song, and which song is on an album\n• Flags of the world, true or false, and pick-all-that-apply questions\n\nTHE PARTY\n• Host on your Wi-Fi or on the CP0's own hotspot: no router or internet needed. Up to 16 teams\n• The CP0 runs the quiz, or hands the set-up to a quizmaster's phone that sees who's answered and runs the show\n• Fast fingers scoring (quicker answers and streaks score more) or plain pub rules, a point a question\n• Answers can be changed until time's up; a pint glass empties as the seconds count down\n• Stats after every question (who got it, who was fastest, who's on fire), round winners, a final podium and awards\n• The quizmaster can pause the quiz at any point\n• Late arrivals join in for the next quiz\n• A traditional pub look: chalkboard, oak panelling, brass and beer mats, with game-show sounds\n• HDMI out shows the whole quiz on a TV\n\nCONTROLS (CP0)\n• Lobby: Z / C round topic, N add a round, F / X questions, T time, S scoring, Q choose the quizmaster's phone, ENTER start\n• During the quiz: P pause, ENTER skip ahead, ESC twice end\n\nGETTING STARTED\n• You need at least one phone, tablet or computer with a web browser to play: the CP0 asks the questions, the phones answer them. No add-on modules needed\n• Choose Host on this Wi-Fi or Host on CP0 hotspot, and let everyone scan the QR code\n• To host a hotspot on Gh0st OS, first turn Isolation off for Pub Quiz (Settings > Apps) and set the hotspot name and password once (Settings > Hotspot). On the standard system the app asks for the admin password instead\n\nQuestions: Open Trivia DB (CC BY-SA 4.0) and The Trivia API (CC BY-NC 4.0). Clips and covers: Deezer. Song years: MusicBrainz. Flags: flagcdn.",
+      "summary": "Pub quiz party: the CP0 is quizmaster, phones answer. Tunes, pictures, flags",
+      "description": "Pub Quiz turns the CardputerZero into the quizmaster of a proper pub quiz. Everyone answers on their own phone: scan the QR code and play in the browser, nothing to install, iPhone or Android.\n\nTHE QUIZ\n• Pick up to six rounds from 12 topics: General Knowledge, Music, Film & TV, Sport & Leisure, History, Geography, Science & Nature, Food & Drink, Arts & Literature, Society & Culture, Video Games and Animals\n• About 2,000 questions built in. Update questions adds more from free online sources and keeps them on the CP0, so a quiz needs no internet\n• Music rounds: name that tune and who's singing (clips play on the phones after a 3, 2, 1), name the year, which came out first, a pixelated album cover that sharpens as time runs out, which cover goes with a song, and which song is on an album\n• Picture questions: name the animal, the landmark, the famous face, the band, the TV show, the country from its outline, or who painted it\n• Flags of the world, true or false, and pick-all-that-apply questions\n\nTHE PARTY\n• Host on your Wi-Fi or on the CP0's own hotspot: no router or internet needed. Up to 16 teams\n• The CP0 runs the quiz, or hands the set-up to a quizmaster's phone that sees who's answered and runs the show\n• Fast fingers scoring (quicker answers and streaks score more) or plain pub rules, a point a question\n• Answers can be changed until time's up; a pint glass empties as the seconds count down\n• Stats after every question (who got it, who was fastest, who's on fire), round winners, a final podium and awards\n• The quizmaster can pause the quiz at any point\n• Late arrivals join in for the next quiz\n• A traditional pub look: chalkboard, oak panelling, brass and beer mats, with game-show sounds\n• HDMI out shows the whole quiz on a TV\n\nCONTROLS (CP0)\n• Lobby: Z / C round topic, N add a round, F / X questions, T time, S scoring, Q choose the quizmaster's phone, ENTER start\n• During the quiz: P pause, ENTER skip ahead, ESC twice end\n\nGETTING STARTED\n• You need at least one phone, tablet or computer with a web browser to play: the CP0 asks the questions, the phones answer them. No add-on modules needed\n• Choose Host on this Wi-Fi or Host on CP0 hotspot, and let everyone scan the QR code\n• To host a hotspot on Gh0st OS, first turn Isolation off for Pub Quiz (Settings > Apps) and set the hotspot name and password once (Settings > Hotspot). On the standard system the app asks for the admin password instead\n\nQuestions: Open Trivia DB (CC BY-SA 4.0) and The Trivia API (CC BY-NC 4.0). Clips and covers: Deezer. Song years: MusicBrainz. Flags: flagcdn.",
       "locales": {
         "zh-CN": {
           "title": "酒吧问答",
@@ -21587,9 +21587,9 @@
         "github": "MrGJones",
         "display_name": "Glenn Jones"
       },
-      "version": "1.0.3",
+      "version": "1.1.5",
       "published_at": "2026-12-23T08:46:45+00:00",
-      "updated_at": "2026-12-27T19:46:32+00:00",
+      "updated_at": "2026-12-27T22:39:34+00:00",
       "review": {
         "status": "approved"
       },
@@ -21598,10 +21598,10 @@
       "download": {
         "type": "deb",
         "package": "pub-quiz",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pub-quiz_1.0.3_arm64.deb",
-        "md5": "176688539b19eaedfcfbe5964bf9f9f4",
-        "sha256": "8e9005689766b320047e4a3f6918e930d128ac0c534a8c7d7d69f355427b70c9",
-        "size": 4373290
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pub-quiz_1.1.5_arm64.deb",
+        "md5": "59fb5ab99d06ecf1463c0cd97b3ff149",
+        "sha256": "10ae79f8d4b258bbcba80fdec1eafb079f05c077460d38afc47a69aa6ba7d1c8",
+        "size": 6067704
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g",
       "permissions": {

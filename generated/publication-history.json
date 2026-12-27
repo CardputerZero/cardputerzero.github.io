@@ -2024,9 +2024,9 @@
     },
     "pub-quiz": {
       "published_at": "2026-12-23T08:46:45+00:00",
-      "sha256": "8e9005689766b320047e4a3f6918e930d128ac0c534a8c7d7d69f355427b70c9",
-      "updated_at": "2026-12-27T19:46:32+00:00",
-      "version": "1.0.3"
+      "sha256": "10ae79f8d4b258bbcba80fdec1eafb079f05c077460d38afc47a69aa6ba7d1c8",
+      "updated_at": "2026-12-27T22:39:34+00:00",
+      "version": "1.1.5"
     },
     "pulse-clash": {
       "published_at": "2026-12-16T07:58:14+00:00",
