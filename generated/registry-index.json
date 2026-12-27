@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T12:41:02+08:00",
+  "generated_at": "2026-12-27T16:43:59+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -17550,7 +17550,7 @@
       "share_code": "MTHF",
       "title": "MicroTheft",
       "summary": "Drive, walk, and tune the radio in a tiny open-city.",
-      "description": "# Micro Theft Zero \r\n\r\nMicro Theft Zero is a miniature open-city driving and arcade game for the M5Stack CardputerZero, adapted from the original Micro Theft ESP32 project.\r\n\r\nThe original game remains intact, retaining its familiar gameplay, city environments, driving mechanics, graphics, menus, and overall feel. We've expanded the experience with our own addition: **Street Mode**, a new layer of gameplay that takes the open city beyond driving.\r\n\r\nIn Street Mode, you can step out of your vehicle, explore on foot, steal parked cars, hijack moving vehicles, interact with pedestrians, and deal with different driver personalities. Traffic reacts to your actions, sometimes stopping, fleeing, or even attempting to run you down. Getting caught has consequences, and you'll find new locations around town with their own activities and services.\r\n\r\n**New activities include:**\r\n- An arcade.\r\n- A paint shop for customizing vehicle colors.\r\n- A diner to restore health.\r\n- A safe house to clear wanted levels and replenish boost.\r\n- An impound lot to recover confiscated vehicles.\r\n\r\nThe driving experience also includes several live-streaming radio stations, so you can listen while cruising around town.\r\n\r\nFeatures include multiple driving views, a full-screen city map, synthesized sound effects, persistent settings, battery monitoring, and keyboard controls designed specifically for the CardputerZero.\r\n\r\nMicro Theft Zero combines the original miniature open-city game with our own Street Mode expansion.\r\n\r\nOriginal source code by mtesp32",
+      "description": "Micro Theft Zero brings the original Micro Theft ESP32 game to the M5Stack CardputerZero, preserving the original gameplay, artwork, menus, driving mechanics, and overall experience while adding our own substantial expansion: **Street Mode**.\r\n\r\nThe original Free City experience remains intact, with its familiar driving, traffic, multiple camera views, and open-city exploration. Street Mode adds an entirely new way to play. Step out of your vehicle, walk the streets, steal parked cars, hijack moving vehicles, interact with pedestrians, and encounter drivers with different personalities. Some will stop, others will flee, and some might actually try to run you down!\r\n\r\nExplore new locations and discover additional activities, including an arcade with playable Tetris against the CPU, a vehicle paint shop, diner, safe house, and impound lot. Watch your health, manage your coins, avoid getting caught, and deal with the consequences of your actions.\r\n\r\nTake a drive with the built-in radio PRESS R for radio, featuring live-streaming stations PRESS T to change stations, plus original synthesized sound effects and background music. Switch stations, adjust volume, or turn the radio off while driving.\r\n\r\n**Features include:**\r\n- Original Free City gameplay preserved.\r\n- Our expanded Street Mode with walking, vehicle theft, carjacking, and pedestrian interactions.\r\n- Reactive traffic with different driver personalities.\r\n- Five-health-point system, wanted levels, coins, and vehicle impound.\r\n- Multiple in-game locations and activities, including Tetris.\r\n- Goals\r\n- Three live-streaming radio stations.\r\n- Original 2D and 3D driving views.\r\n- Full-screen city map and native CardputerZero 320x170 graphics.\r\n- Synthesized sound effects, persistent settings, and battery monitoring.\r\n- Optimized performance with 30 FPS city rendering and 60 FPS road gameplay.\r\n- Auto saved gameplay\r\n\r\nA miniature open-world driving game with an entirely new layer of street-level gameplay, built for the CardputerZero.\r\n\r\n**Original Micro Theft project and artwork retained under the MIT license. Street Mode and additional CardputerZero adaptations are our own expansion.**\r\n\r\nOriginal source code by mtesp32",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -17561,9 +17561,9 @@
         "display_name": "coreymillia",
         "github": "Coreymillia"
       },
-      "version": "0.2.1-rev1",
+      "version": "0.2.2-rev1",
       "published_at": "2026-12-26T18:49:02+00:00",
-      "updated_at": "2026-12-26T22:46:32+00:00",
+      "updated_at": "2026-12-27T08:43:59+00:00",
       "review": {
         "status": "approved"
       },
@@ -17572,10 +17572,10 @@
       "download": {
         "type": "deb",
         "package": "microtheft",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/microtheft_0.2.1-rev1_arm64.deb",
-        "md5": "11451a241dbff1360aacbb9db5a48257",
-        "sha256": "3cd8eccacc9c126df6594ab2db6dbf3f4c316be435ba240e94257fdfeb266363",
-        "size": 839856
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/microtheft_0.2.2-rev1_arm64.deb",
+        "md5": "5dfe78ff19eed5f257aa7a865f71b231",
+        "sha256": "353deee3c83bfde35f458578b3580609045ad36dadff1e26698958612c17fe8a",
+        "size": 875880
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, libasound2",
       "permissions": {
