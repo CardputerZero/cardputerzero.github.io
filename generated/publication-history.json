@@ -932,9 +932,9 @@
     },
     "defeatist-music-player": {
       "published_at": "2026-12-17T11:38:38+00:00",
-      "sha256": "84c09d27f34f27719d481ed6deeae79639776238028c35e5a7e9fb646a7e8633",
-      "updated_at": "2026-12-18T21:50:21+00:00",
-      "version": "0.9.0"
+      "sha256": "07b3d34f99ff3de2b393e5aa88a1776038c8a85ab7395ac6dfaa715d8ee28eba",
+      "updated_at": "2026-12-28T16:12:56+00:00",
+      "version": "0.10.0"
     },
     "dirt-duel": {
       "published_at": "2026-12-26T11:23:07+00:00",
