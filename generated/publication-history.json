@@ -3020,9 +3020,9 @@
     },
     "zeroshark": {
       "published_at": "2026-12-23T10:15:39+00:00",
-      "sha256": "808d892d61a838416b1574df4608e139fe42eb00b4a788a5dc2e14034561275c",
-      "updated_at": "2026-12-27T15:29:48+00:00",
-      "version": "0.2.0"
+      "sha256": "4da066fafde647b1fcb04c0d304cb5f8212dca472ee38393b91b83d7827a3f68",
+      "updated_at": "2026-12-28T14:54:34+00:00",
+      "version": "0.3.0"
     },
     "zerosky": {
       "published_at": "2026-11-02T10:11:44+00:00",

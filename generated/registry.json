@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T22:15:55+08:00",
+  "generated_at": "2026-12-28T22:54:34+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -32260,7 +32260,7 @@
       "share_code": "ZSHK",
       "title": "ZeroShark",
       "summary": "Capture and inspect network packets live; save .pcap files to SD or USB.",
-      "description": "ZeroShark turns the Cardputer Zero into a pocket network analyzer, in the style of Wireshark.\n\nPlug a network cable into the Ethernet port (or a USB Ethernet adapter), pick the interface and start capturing. Packets appear live in a colour-coded packet list that uses Wireshark's default colouring rules: TCP, UDP, HTTP, ARP, ICMP, TCP resets and errors are easy to tell apart. Open a packet to see its protocol layers as a foldable tree, with the bytes of the selected field highlighted in a hex and ASCII view.\n\nTwo themes: Wireshark's light look, or a dark theme with dark versions of the colouring rules (Settings > Theme). The toolbar shows the capture state (REC, LIVE, STOPPED), its running time and a packets-per-second sparkline.\n\nDecoded protocols: Ethernet, 802.1Q VLAN, ARP, IPv4, IPv6, ICMP, ICMPv6, IGMP, TCP (flags, options), UDP, DNS, mDNS, LLMNR, DHCP, DHCPv6, NTP, HTTP, SSDP, TLS (with the server name of a Client Hello), QUIC, SSH, NetBIOS, SNMP, Syslog, LLDP, STP, EAPOL, GRE, Linux cooked captures and 802.11 radiotap.\n\nCapture filters and display filters use the pcap (BPF) language, with shortcuts such as dns, http, tls, dhcp, ip.addr==10.0.0.2 and tcp.port==443. Press A to follow one conversation.\n\nCaptures are saved while you capture as standard .pcap files, on the SD card (~/Captures) or on a USB stick, SSD or card reader (in its ZeroShark folder), ready to open in Wireshark on a computer. Long captures can be split every 10 MB to 1 GB, and a capture can stop by itself after a time or a number of packets. Unmounted drives are mounted from the app and can be ejected safely. Saved captures can be opened again on the device.\n\nStatistics show a capture summary, the protocol hierarchy and endpoints with share bars, conversations and a packets-per-second graph with a scale.\n\nNo cable at hand? Pick the demo interface to see sample traffic.\n\nThe installer allows the app to capture without root (cap_net_raw and cap_net_admin on its own binary). Capture only on networks you are allowed to monitor.\n\nZeroShark is an unofficial app, not affiliated with or endorsed by the Wireshark Foundation. Wireshark is a registered trademark of the Wireshark Foundation.",
+      "description": "ZeroShark turns the Cardputer Zero into a pocket network analyzer, in the style of Wireshark.\n\nPlug a network cable into the Ethernet port (or a USB Ethernet adapter), pick the interface and start capturing. Packets appear live in a colour-coded packet list that uses Wireshark's default colouring rules: TCP, UDP, HTTP, ARP, ICMP, TCP resets and errors are easy to tell apart. Open a packet to see its protocol layers as a foldable tree, with the bytes of the selected field highlighted in a hex and ASCII view.\n\nTwo themes: Wireshark's light look, or a dark theme with dark versions of the colouring rules (Settings > Theme). The toolbar shows the capture state (REC, LIVE, STOPPED), its running time and a packets-per-second sparkline.\n\nDecoded protocols: Ethernet, 802.1Q VLAN, ARP, IPv4, IPv6, ICMP, ICMPv6, IGMP, TCP (flags, options), UDP, DNS, mDNS, LLMNR, DHCP, DHCPv6, NTP, HTTP, SSDP, TLS (with the server name of a Client Hello), QUIC, SSH, NetBIOS, SNMP, Syslog, LLDP, STP, EAPOL, GRE, Linux cooked captures and 802.11 radiotap.\n\nCapture filters and display filters use the pcap (BPF) language, with shortcuts such as dns, http, tls, dhcp, ip.addr==10.0.0.2 and tcp.port==443. Press A to follow one conversation.\n\nCaptures are saved while you capture as standard .pcap files, on the SD card (~/Captures) or on a USB stick, SSD or card reader (in its ZeroShark folder), ready to open in Wireshark on a computer. Long captures can be split every 10 MB to 1 GB, and a capture can stop by itself after a time or a number of packets. Unmounted drives are mounted from the app and can be ejected safely. Saved captures can be opened again on the device.\n\nNetwork tap: put the Zero between two devices, with one cable in the built-in Ethernet port and one in a USB Ethernet adapter (pick any two ports). ZeroShark joins the two ports in a silent bridge: the devices keep talking to each other, both directions are captured, and the Zero itself sends nothing (no address, no DHCP, no IPv6, no STP). LLDP and PROFINET DCP frames pass too. A short listen first refuses to join two ports on the same network (a loop), and the ports are put back as they were when the tap stops, the app closes or crashes. The devices lose their connection when the tap stops or the Zero turns off.\n\nStatistics show a capture summary, the protocol hierarchy and endpoints with share bars, conversations and a packets-per-second graph with a scale.\n\nNo cable at hand? Pick the demo interface to see sample traffic.\n\nThe installer allows the app to capture without root (cap_net_raw and cap_net_admin on its own binary). Capture only on networks you are allowed to monitor.\n\nZeroShark is an unofficial app, not affiliated with or endorsed by the Wireshark Foundation. Wireshark is a registered trademark of the Wireshark Foundation.",
       "locales": {
         "zh-CN": {
           "title": "ZeroShark",
@@ -32289,9 +32289,9 @@
         "github": "Moo93egy",
         "display_name": "Osama"
       },
-      "version": "0.2.0",
+      "version": "0.3.0",
       "published_at": "2026-12-23T10:15:39+00:00",
-      "updated_at": "2026-12-27T15:29:48+00:00",
+      "updated_at": "2026-12-28T14:54:34+00:00",
       "review": {
         "status": "approved"
       },
@@ -32300,10 +32300,10 @@
       "download": {
         "type": "deb",
         "package": "zeroshark",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroshark_0.2.0_arm64.deb",
-        "md5": "13a7dd41021d6bc8d62b9fab2bc349ca",
-        "sha256": "808d892d61a838416b1574df4608e139fe42eb00b4a788a5dc2e14034561275c",
-        "size": 1888946
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zeroshark_0.3.0_arm64.deb",
+        "md5": "0373bdaf0a5eed45909d4ac6c8cfdf55",
+        "sha256": "4da066fafde647b1fcb04c0d304cb5f8212dca472ee38393b91b83d7827a3f68",
+        "size": 1972734
       },
       "depends": "libc6 (>= 2.38), libstdc++6 (>= 13), libgcc-s1, libfreetype6, libpcap0.8t64 | libpcap0.8, libcap2-bin",
       "permissions": {
@@ -32324,7 +32324,7 @@
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/03-details.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/08-protocols.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/07-filtered.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/12-settings.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/13-tap.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/zeroshark-256.png",
@@ -32334,7 +32334,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/03-details.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/08-protocols.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/07-filtered.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/12-settings.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/13-tap.png"
       ],
       "install_count": 0
     },
