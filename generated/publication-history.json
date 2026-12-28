@@ -1364,9 +1364,9 @@
     },
     "iptv-smartzeros": {
       "published_at": "2026-12-16T09:39:53+00:00",
-      "sha256": "4affc98c156e9bc20956a623a2817930502c4e02fd8e37da482a172029c39324",
-      "updated_at": "2026-12-25T16:43:29+00:00",
-      "version": "0.4.1"
+      "sha256": "f9210a1a0ef269ec3d0e5db3e2987d4ae0b953fbd98d9c8215709a961c41f07d",
+      "updated_at": "2026-12-28T14:57:41+00:00",
+      "version": "0.4.2"
     },
     "ir-studio": {
       "published_at": "2026-12-21T12:10:30+00:00",

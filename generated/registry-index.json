@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T22:54:34+08:00",
+  "generated_at": "2026-12-28T22:57:41+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -14646,9 +14646,9 @@
         "github": "Moo93egy",
         "display_name": "Osama"
       },
-      "version": "0.4.1",
+      "version": "0.4.2",
       "published_at": "2026-12-16T09:39:53+00:00",
-      "updated_at": "2026-12-25T16:43:29+00:00",
+      "updated_at": "2026-12-28T14:57:41+00:00",
       "review": {
         "status": "approved"
       },
@@ -14657,10 +14657,10 @@
       "download": {
         "type": "deb",
         "package": "iptv-smartzeros",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/iptv-smartzeros_0.4.1_arm64.deb",
-        "md5": "14bd20c81ee2d0a17c13f8aaaf09af66",
-        "sha256": "4affc98c156e9bc20956a623a2817930502c4e02fd8e37da482a172029c39324",
-        "size": 2257898
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/iptv-smartzeros_0.4.2_arm64.deb",
+        "md5": "d76d4120c8f916c09d3d632c60c873ac",
+        "sha256": "f9210a1a0ef269ec3d0e5db3e2987d4ae0b953fbd98d9c8215709a961c41f07d",
+        "size": 2258838
       },
       "depends": "libc6 (>= 2.38), libstdc++6 (>= 13), libgcc-s1, libmpv2, libegl1, libgles2, libgbm1, libcurl4t64 | libcurl4, libfreetype6, zlib1g",
       "permissions": {
