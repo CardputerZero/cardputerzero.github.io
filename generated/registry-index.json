@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T03:28:19+08:00",
+  "generated_at": "2026-12-29T03:31:28+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9442,21 +9442,21 @@
         "display_name": "H4W9",
         "github": "H4W9"
       },
-      "version": "0.4.1",
+      "version": "0.4.2",
       "published_at": "2026-11-20T10:46:03+00:00",
-      "updated_at": "2026-11-25T19:08:56+00:00",
+      "updated_at": "2026-12-28T19:31:28+00:00",
       "review": {
         "status": "approved"
       },
       "license": "MIT",
-      "source_repo": "https://github.com/H4W9/CardputerZero_Mail",
+      "source_repo": "https://github.com/H4W9/CardputerZero_DisplayMOD",
       "download": {
         "type": "deb",
         "package": "czmail",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/czmail_0.4.1_all.deb",
-        "md5": "46acb5aa1af7cf7f722e84f63e5afc8d",
-        "sha256": "5acbe7ee3a5a0a53497a67bed514e3afbe2da22af1db9b59f1ad6fc615a9df58",
-        "size": 56246
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/czmail_0.4.2_all.deb",
+        "md5": "524f045caff977e71e9b99d4b1c2ce6a",
+        "sha256": "cc9ed06fb7bdb9ce6d003c94400b85271d59f6e19ff12644dd1f501d6e259dc5",
+        "size": 56480
       },
       "depends": "python3 (>= 3.9), python3-pil, fonts-dejavu-core",
       "permissions": {
@@ -9504,21 +9504,21 @@
         "display_name": "H4W9",
         "github": "H4W9"
       },
-      "version": "0.1.2",
+      "version": "0.1.3",
       "published_at": "2026-11-27T12:41:39+00:00",
-      "updated_at": "2026-11-27T12:41:39+00:00",
+      "updated_at": "2026-12-28T19:31:28+00:00",
       "review": {
         "status": "approved"
       },
       "license": "MIT",
-      "source_repo": "https://github.com/H4W9/CardputerZero_PDFViewer",
+      "source_repo": "https://github.com/H4W9/CardputerZero_DisplayMOD",
       "download": {
         "type": "deb",
         "package": "czpdf",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/czpdf_0.1.2_all.deb",
-        "md5": "8a1a341ce9969936ca85cbb0b2c77b71",
-        "sha256": "ddff1962673773f26c0b07db89b03052f960551f21270067857ce951d6800a0a",
-        "size": 34466
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/czpdf_0.1.3_all.deb",
+        "md5": "c3a5b575c7b061964d9703dd58e01f67",
+        "sha256": "5a17857332f513cedd9f20ea43cb3cb997ef306b1bcb2f4a91465823ebdb059f",
+        "size": 34712
       },
       "depends": "python3 (>= 3.9), python3-pil, fonts-dejavu-core, python3-pymupdf | python3-fitz | poppler-utils",
       "permissions": {

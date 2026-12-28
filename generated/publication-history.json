@@ -878,15 +878,15 @@
     },
     "czmail": {
       "published_at": "2026-11-20T10:46:03+00:00",
-      "sha256": "5acbe7ee3a5a0a53497a67bed514e3afbe2da22af1db9b59f1ad6fc615a9df58",
-      "updated_at": "2026-11-25T19:08:56+00:00",
-      "version": "0.4.1"
+      "sha256": "cc9ed06fb7bdb9ce6d003c94400b85271d59f6e19ff12644dd1f501d6e259dc5",
+      "updated_at": "2026-12-28T19:31:28+00:00",
+      "version": "0.4.2"
     },
     "czpdf": {
       "published_at": "2026-11-27T12:41:39+00:00",
-      "sha256": "ddff1962673773f26c0b07db89b03052f960551f21270067857ce951d6800a0a",
-      "updated_at": "2026-11-27T12:41:39+00:00",
-      "version": "0.1.2"
+      "sha256": "5a17857332f513cedd9f20ea43cb3cb997ef306b1bcb2f4a91465823ebdb059f",
+      "updated_at": "2026-12-28T19:31:28+00:00",
+      "version": "0.1.3"
     },
     "czproxy": {
       "published_at": "2026-11-16T12:00:42+00:00",
