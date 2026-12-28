@@ -944,9 +944,9 @@
     },
     "displaymod": {
       "published_at": "2026-11-25T13:27:23+00:00",
-      "sha256": "c4f167dd78e4b217e150d0ead614f1191c1c0a4dff9cc74e414cb0cdf2f7c9c5",
-      "updated_at": "2026-12-02T15:50:51+00:00",
-      "version": "3.3.17"
+      "sha256": "5a29fc252830304a77d93d5936af658898abaf6fd3e9792ecf4bff118e5dde68",
+      "updated_at": "2026-12-28T19:28:19+00:00",
+      "version": "3.3.19"
     },
     "doodycalls": {
       "published_at": "2026-11-13T16:14:12+00:00",
