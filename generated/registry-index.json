@@ -16,7 +16,7 @@
   },
   "install_stats": {
     "schema_version": 1,
-    "as_of": "2026-12-28T06:46:26Z",
+    "as_of": "2026-12-28T22:34:01Z",
     "scope": "since_rollout"
   },
   "apps": [
@@ -701,7 +701,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancepaintercz/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancepaintercz/screenshots/screenshot-2.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "3db392b7-9618-515d-88ab-e49d847d00e2",
@@ -8025,7 +8025,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-6-sheet.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/crazero-golf/screenshots/store-7-party.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "99a52e46-4649-5e7e-9fb8-e204006aab08",
@@ -21843,7 +21843,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qigua/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qigua/screenshots/screenshot-3.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "8e598ee9-4753-541b-9e87-72d0329b1650",
