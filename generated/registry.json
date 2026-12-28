@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T00:33:24+08:00",
+  "generated_at": "2026-12-29T00:36:31+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -13393,9 +13393,9 @@
         "github": "ak-rex",
         "display_name": "AK-Rex"
       },
-      "version": "0.3",
+      "version": "0.4",
       "published_at": "2026-12-23T10:45:00+00:00",
-      "updated_at": "2026-12-23T10:45:00+00:00",
+      "updated_at": "2026-12-28T16:36:31+00:00",
       "review": {
         "status": "approved"
       },
@@ -13404,10 +13404,10 @@
       "download": {
         "type": "deb",
         "package": "gps-client",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/gps-client_0.3_arm64.deb",
-        "md5": "19732cb1733bc714bd9904fefaa22d34",
-        "sha256": "b046a2076da3a760259f72bca493cba22818ba39e0d1d7d1fae3c53e621a34b1",
-        "size": 750764
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/gps-client_0.4_arm64.deb",
+        "md5": "93bcd8c1442232cd9a9fc866e96f2b35",
+        "sha256": "fd7a24399dd5b2ee7f8fb8f94d6c138579f82d1c6ec22d12bb521156ae316117",
+        "size": 752660
       },
       "depends": "libc6 (>= 2.38), libsdl2-2.0-0, libcurl4t64",
       "permissions": {
