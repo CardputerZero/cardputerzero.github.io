@@ -44,9 +44,9 @@
     },
     "adsb-radar": {
       "published_at": "2026-12-23T11:02:40+00:00",
-      "sha256": "9cd8b0c97318567e38c1e421b4de97fa71b4822eca9f6d343fdbbeb83be06b15",
-      "updated_at": "2026-12-23T11:02:40+00:00",
-      "version": "0.9"
+      "sha256": "b03b5d6c0e8831b1a718b7cd67f920b048343421260cdde8adf65ed10b6ab5aa",
+      "updated_at": "2026-12-28T16:33:24+00:00",
+      "version": "1.0"
     },
     "advance3d": {
       "published_at": "2026-12-10T11:12:57+00:00",
