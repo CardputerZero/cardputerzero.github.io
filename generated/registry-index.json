@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T06:59:02+08:00",
+  "generated_at": "2026-12-28T08:23:01+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -9911,7 +9911,7 @@
       "share_code": "DLCM",
       "title": "DaliCam",
       "summary": "AI Image/Video edit/Generate, Voice Chatbot, Listing Mode, +VS CPU Tetris",
-      "description": "DaliCam is an AI-powered camera, image generation, voice or text chatbot, and entertainment app for CardputerZero, with a companion browser-based WebUI.\r\n\r\nPRESS Fn+H for HELP!\r\nPress Fn+Q for the WebUI QR code or to view the IP address to enter on your PC on a shared network you trust. SET PASSWORD on first use. Its still on display as of right now. password is \"dali\"\r\n\r\nCapture photos, apply creative filters, generate and edit AI images, or explore a variety of AI-powered chat experiences. DaliCam supports image generation through **Google Gemini, OpenAI, and Meta**, with chatbot support for **Gemini, OpenAI, Meta, and DeepSeek**.\r\n\r\n### Features\r\n\r\n- **AI Image Studio:** Generate and edit images using multiple AI providers, creative styles, and custom prompts.\r\n- **Camera & FX Filters:** Capture photos and apply built-in effects, including Thermal, Neon, Comic, VHS, Game Boy, Noir, and more.\r\n- **AI Chatbot:** Chat with customizable AI personas, save conversations, and optionally enable voice input and spoken replies.\r\n- **Chatbot Games:** Play interactive word games, mysteries, survival adventures, detective stories, and other AI-driven experiences.\r\n- **Illustrated Adventures:** Explore interactive AI-generated adventures with new illustrations as the story unfolds. Photo/Portrait Adventure you must capture or upload your own photograph as the starting point.\r\nInsert yourself as the main character in the story.\r\n- **Tetris vs CPU:** Play a standalone Tetris game against an AI opponent. \r\nYou can remap it via WebUI. Wall kicks and T-Spins enabled. Good luck. \r\n- **AI Gallery & Screensavers:** Browse generated artwork and enjoy animated screensavers, camera previews, and slideshow modes.\r\n- **Online Listings:** Turn item photographs into ready-to-use store listings through the WebUI.\r\n- **Video Tools:** Create and manage AI-generated videos through the browser-based Video Editor and Gallery.\r\n\r\n### Flexible AI Usage\r\n\r\n Bring your own API keys and pay the AI providers directly for what you use. Choose one provider or use multiple providers together. You don't have to configure or pay for services you don't need.\r\n\r\nGenerate one image, experiment with a few, or create as many as your budget allows. You control the providers, models, and usage. Optional AI features can be used independently rather than requiring every service to be configured.\r\n\r\n### Device + WebUI\r\n\r\nDaliCam is designed to run directly on CardputerZero, with a companion WebUI accessible from a phone or computer on the same network. The WebUI provides additional controls for settings, galleries, uploads, remote camera capture, chatbot games, video tools, and online listings.\r\n\r\nDaliCam brings photography, AI creativity, interactive entertainment, and practical tools together in one application.",
+      "description": "DaliCam is an AI-powered camera, image generation, voice or text chatbot, and entertainment app for CardputerZero, with a companion browser-based WebUI.\r\n\r\nPRESS Fn+H for HELP!\r\nPress Fn+Q for the WebUI QR code or to view the IP address to enter on your PC on a shared network you TRUST. SET PASSWORD on first use. Its still on display as of right now. password is \"dali\"\r\n\r\nCapture photos, apply creative filters, generate and edit AI images, or explore a variety of AI-powered chat experiences. DaliCam supports image generation through **Google Gemini, OpenAI, and Meta**, with chatbot support for **Gemini, OpenAI, Meta, and DeepSeek**.\r\n\r\n### Features\r\n\r\n- **AI Image Studio:** Generate and edit images using multiple AI providers, creative styles, and custom prompts.\r\n- **Camera & FX Filters:** Capture photos and apply built-in effects, including Thermal, Neon, Comic, VHS, Game Boy, Noir, and more.\r\n- **AI Chatbot:** Chat with customizable AI personas, save conversations, and optionally enable voice input and spoken replies.\r\n- **Chatbot Games:** Play interactive word games, mysteries, survival adventures, detective stories, and other AI-driven experiences.\r\n- **Illustrated choose your own Adventures:** Explore interactive AI-generated adventures with new illustrations as the story unfolds. Photo/Portrait Adventure you must capture or upload your own photograph as the starting point.\r\nInsert yourself as the main character in the story.\r\n- **Tetris vs CPU:** Play a standalone Tetris game against an AI opponent. \r\nYou can remap it via WebUI. Wall kicks and T-Spins enabled. Good luck. \r\n- **AI Gallery & Screensavers:** Browse generated artwork and enjoy animated screensavers, camera previews, and slideshow modes.\r\n- **Online Listings:** Turn item photographs into ready-to-use store listings through the WebUI.\r\n- **Video Tools:** Create and manage AI-generated videos through the browser-based Video Editor and Gallery.\r\n- **Optional free offline chatbot. Downloadable in SETTINGS under Falcon for Falcon H1 90m. Lightweight short answers, takes a few seconds to load after the first prompt.\r\n- **NEW READ only mode, disables screensaver and voice, with font size selection and messages pinned at the beginning of the reply. \r\n\r\n### Flexible AI Usage\r\n\r\n Bring your own API keys and pay the AI providers directly for what you use. Choose one provider or use multiple providers together. You don't have to configure or pay for services you don't need.\r\n\r\nGenerate one image, experiment with a few, or create as many as your budget allows. You control the providers, models, and usage. Optional AI features can be used independently rather than requiring every service to be configured.\r\n\r\n### Device + WebUI\r\n\r\nDaliCam is designed to run directly on CardputerZero, with a companion WebUI accessible from a phone or computer on the same network. The WebUI provides additional controls for settings, galleries, uploads, remote camera capture, chatbot games, video tools, and online listings.\r\n\r\nDaliCam brings photography, AI creativity, interactive entertainment, and practical tools together in one application.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -9922,9 +9922,9 @@
         "display_name": "coreymillia",
         "github": "Coreymillia"
       },
-      "version": "0.2.0-rev1",
+      "version": "0.2.1-rev1",
       "published_at": "2026-11-23T12:36:29+00:00",
-      "updated_at": "2026-12-23T06:47:07+00:00",
+      "updated_at": "2026-12-28T00:23:01+00:00",
       "review": {
         "status": "approved"
       },
@@ -9933,12 +9933,12 @@
       "download": {
         "type": "deb",
         "package": "dalicam",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/dalicam_0.2.0-rev1_arm64.deb",
-        "md5": "c1cefe7ab977e72f0aa6cdb74e47e68e",
-        "sha256": "81414092bbaae3f4399667d463ed6355bfceb39e251ec5f1c3a5436b2f82d46d",
-        "size": 2940828
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/dalicam_0.2.1-rev1_arm64.deb",
+        "md5": "bc6380951e6622260ebd319f14fa76dc",
+        "sha256": "6b0aead448bf20074d586530ae0b7afbb97cc164d236014ccfe7df16c8844662",
+        "size": 17848426
       },
-      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, pulseaudio-utils",
+      "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g, pulseaudio-utils, libssl3t64 | libssl3, libzstd1",
       "permissions": {
         "additional_hardware": false,
         "background_service": false,
@@ -9956,7 +9956,8 @@
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dalicam/screenshots/screenshot-1.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dalicam/screenshots/screenshot-2.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dalicam/screenshots/screenshot-3.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dalicam/screenshots/screenshot-4.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dalicam/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dalicam/screenshots/screenshot-5.png"
         ]
       },
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dalicam/dalicam_icon.png",
@@ -9965,7 +9966,8 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dalicam/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dalicam/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dalicam/screenshots/screenshot-3.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dalicam/screenshots/screenshot-4.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dalicam/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dalicam/screenshots/screenshot-5.png"
       ],
       "install_count": 0
     },
