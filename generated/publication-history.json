@@ -2324,9 +2324,9 @@
     },
     "streetghost": {
       "published_at": "2026-12-26T19:57:05+00:00",
-      "sha256": "3d0b3851979931ab4bb05311bb9b662809c8266f41befb264149ae4b9f6c3183",
-      "updated_at": "2026-12-26T19:57:05+00:00",
-      "version": "0.9.0"
+      "sha256": "984235eb5d518662a38d9d0bdf33f40c8071ac5f5b19a172f27ed016cfa538da",
+      "updated_at": "2026-12-29T05:49:21+00:00",
+      "version": "0.9.5"
     },
     "subghz": {
       "published_at": "2026-11-16T18:03:20+00:00",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T13:43:38+08:00",
+  "generated_at": "2026-12-29T13:49:21+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -24877,9 +24877,9 @@
         "display_name": "LWG Labs",
         "github": "lwglabs"
       },
-      "version": "0.9.0",
+      "version": "0.9.5",
       "published_at": "2026-12-26T19:57:05+00:00",
-      "updated_at": "2026-12-26T19:57:05+00:00",
+      "updated_at": "2026-12-29T05:49:21+00:00",
       "review": {
         "status": "approved"
       },
@@ -24888,10 +24888,10 @@
       "download": {
         "type": "deb",
         "package": "streetghost",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/streetghost_0.9.0_all.deb",
-        "md5": "f260ea6d21b54e9bdaca3c5c8152f0af",
-        "sha256": "3d0b3851979931ab4bb05311bb9b662809c8266f41befb264149ae4b9f6c3183",
-        "size": 653588
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/streetghost_0.9.5_all.deb",
+        "md5": "a9020f52576105828e23d42a12851093",
+        "sha256": "984235eb5d518662a38d9d0bdf33f40c8071ac5f5b19a172f27ed016cfa538da",
+        "size": 655568
       },
       "depends": "python3, python3-pil, python3-numpy, iw, iproute2, network-manager, ca-certificates, python3-dbus, bluez",
       "permissions": {
