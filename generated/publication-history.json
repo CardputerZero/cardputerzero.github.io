@@ -1610,9 +1610,9 @@
     },
     "meshterm": {
       "published_at": "2026-10-13T10:08:17+00:00",
-      "sha256": "70d286d1e2617b22b2a077b2a201e8ceefee82cfd6b006aebc76909517809a5e",
-      "updated_at": "2026-12-28T02:56:20+00:00",
-      "version": "1.0.5-1"
+      "sha256": "736af7d9c85c51572a66590ac1d262b80ea7fb044324d7ce2a2e1b1b1515d1c4",
+      "updated_at": "2026-12-29T19:45:38+00:00",
+      "version": "1.0.6-1"
     },
     "meshzero": {
       "published_at": "2026-11-16T14:43:03+00:00",
