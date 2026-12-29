@@ -2228,9 +2228,9 @@
     },
     "sin-zero": {
       "published_at": "2026-12-26T19:25:02+00:00",
-      "sha256": "05fd02858536f37e28dffd13ba3ff6e0a24bd2261408da738b7a37f03449ee64",
-      "updated_at": "2026-12-27T01:48:47+00:00",
-      "version": "0.8.1"
+      "sha256": "aea3ede93847aabe96a4fe0bc089e818cf6da5c772ca98656556a5ee66aa7901",
+      "updated_at": "2026-12-29T12:30:16+00:00",
+      "version": "0.10.3"
     },
     "slipstream-zero": {
       "published_at": "2026-12-02T09:13:14+00:00",
