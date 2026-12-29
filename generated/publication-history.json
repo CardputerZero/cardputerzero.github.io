@@ -548,9 +548,9 @@
     },
     "claude-zero": {
       "published_at": "2026-12-18T09:26:25+00:00",
-      "sha256": "03e089ce354f406853a90c689a687353283ef5455f21e57382e7d8e4ef5aca76",
-      "updated_at": "2026-12-24T07:20:39+00:00",
-      "version": "0.1.7-rev1"
+      "sha256": "e7cd99b5d793c3fe69f876af16b28f30e5751c2e14d088a05321925c4274bf62",
+      "updated_at": "2026-12-29T08:20:35+00:00",
+      "version": "0.1.8-rev1"
     },
     "clawputer": {
       "published_at": "2026-11-27T08:05:35+00:00",
