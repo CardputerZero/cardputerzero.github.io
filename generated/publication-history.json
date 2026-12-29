@@ -1334,9 +1334,9 @@
     },
     "icomzero": {
       "published_at": "2026-11-19T11:46:56+00:00",
-      "sha256": "d9c92d2dcbc4039d81c7716c473bfb4b98a9aab17cf02afc7362423cb332a0f9",
-      "updated_at": "2026-12-29T03:56:45+00:00",
-      "version": "0.30.3"
+      "sha256": "1601f730dea639ea368cfcb1943f9089ffff238f2210674eb979bb8b07dda458",
+      "updated_at": "2026-12-29T05:43:38+00:00",
+      "version": "0.30.4"
     },
     "icon-takeover": {
       "published_at": "2026-07-23T05:39:45+00:00",

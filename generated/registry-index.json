@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T11:56:45+08:00",
+  "generated_at": "2026-12-29T13:43:38+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -14262,9 +14262,9 @@
         "github": "unagisan69",
         "display_name": "unagisan69"
       },
-      "version": "0.30.3",
+      "version": "0.30.4",
       "published_at": "2026-11-19T11:46:56+00:00",
-      "updated_at": "2026-12-29T03:56:45+00:00",
+      "updated_at": "2026-12-29T05:43:38+00:00",
       "review": {
         "status": "approved"
       },
@@ -14273,10 +14273,10 @@
       "download": {
         "type": "deb",
         "package": "icomzero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/icomzero_0.30.3_arm64.deb",
-        "md5": "be465ffa693ad6fb536ca52c2f92b66b",
-        "sha256": "d9c92d2dcbc4039d81c7716c473bfb4b98a9aab17cf02afc7362423cb332a0f9",
-        "size": 2319888
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/icomzero_0.30.4_arm64.deb",
+        "md5": "f6c5d46ef348367b8b168c498bbbc149",
+        "sha256": "1601f730dea639ea368cfcb1943f9089ffff238f2210674eb979bb8b07dda458",
+        "size": 2320578
       },
       "depends": "libc6, python3, python3-pil, python3-numpy, python3-paho-mqtt, fonts-dejavu-core, iw, sudo, alsa-utils, libasound2-plugins, pipewire-pulse",
       "permissions": {
