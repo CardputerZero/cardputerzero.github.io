@@ -16,7 +16,7 @@
   },
   "install_stats": {
     "schema_version": 1,
-    "as_of": "2026-12-28T22:34:01Z",
+    "as_of": "2026-12-29T07:15:14Z",
     "scope": "since_rollout"
   },
   "apps": [
@@ -6696,7 +6696,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ir-master/screenshots/screenshot-1.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "95228722-8e2a-5e71-a0d5-223b2fed506f",
@@ -25778,7 +25778,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timeline/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/timeline/screenshots/screenshot-4.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "c05fb1f6-af67-5afd-bd8e-6a1b213b1dbd",
