@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T14:59:06+08:00",
+  "generated_at": "2026-12-29T15:39:42+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -21589,9 +21589,9 @@
         "github": "MrGJones",
         "display_name": "Glenn Jones"
       },
-      "version": "1.1.5",
+      "version": "1.1.6",
       "published_at": "2026-12-23T08:46:45+00:00",
-      "updated_at": "2026-12-27T22:39:34+00:00",
+      "updated_at": "2026-12-29T07:39:42+00:00",
       "review": {
         "status": "approved"
       },
@@ -21600,10 +21600,10 @@
       "download": {
         "type": "deb",
         "package": "pub-quiz",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pub-quiz_1.1.5_arm64.deb",
-        "md5": "59fb5ab99d06ecf1463c0cd97b3ff149",
-        "sha256": "10ae79f8d4b258bbcba80fdec1eafb079f05c077460d38afc47a69aa6ba7d1c8",
-        "size": 6067704
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/pub-quiz_1.1.6_arm64.deb",
+        "md5": "84fb009fb40623d2245ee49cd41c326a",
+        "sha256": "09e3f5d7fb239c697767d9d7e1159e96157a101f681e2d1ce82c992dc6f22cdd",
+        "size": 6069862
       },
       "depends": "libc6, libstdc++6, libgcc-s1, libfreetype6, libpng16-16, libjpeg62-turbo, zlib1g",
       "permissions": {
