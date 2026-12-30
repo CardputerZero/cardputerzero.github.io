@@ -2930,9 +2930,9 @@
     },
     "zerohero": {
       "published_at": "2026-11-27T07:44:01+00:00",
-      "sha256": "a6c97575675e33984027347fccd33effcb1c7978c4632428e49550194281155f",
-      "updated_at": "2026-12-16T15:26:48+00:00",
-      "version": "1.0.3"
+      "sha256": "011526eaf6ad2edc9dfe8fa62c050586894f321fbb1d750cb3dd31d5d1ce9dd9",
+      "updated_at": "2026-12-30T09:39:21+00:00",
+      "version": "1.0.8"
     },
     "zeroimmich": {
       "published_at": "2026-12-08T11:50:11+00:00",
