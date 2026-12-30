@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T17:39:21+08:00",
+  "generated_at": "2026-12-30T19:17:15+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -6186,6 +6186,88 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawzero/screenshots/screenshot-2.png"
       ],
       "install_count": 1
+    },
+    {
+      "uuid": "7870ff78-cde7-5c2a-b2fc-1c2dd508320f",
+      "share_code": "CSZR",
+      "title": "CloudStream ZR",
+      "summary": "Films and series from sources you choose, on screen or HDMI (unofficial)",
+      "description": "CloudStream ZR is an unofficial app: it is not made, endorsed by or affiliated with the CloudStream project.\n\nCloudStream ZR brings a phone style streaming app to the 320x170 screen and the keyboard of the Cardputer Zero: rows of posters on the home page, one search over all your sources, pages with plot, rating, seasons and episodes, and a library that remembers where you stopped.\n\nIt comes with one source: films in the public domain from the Internet Archive. You can add more with the address of a repository made for the CloudStream app, typed on the Zero or sent from your phone through a QR code. Extensions whose authors also built them for other systems than Android run on the Zero, closed off from your files; Android-only ones are listed but cannot run. CloudStream ZR ships with no repositories and recommends none. Only use sources that are allowed to share what they show.\n\nVideos play on the built-in screen or, with a monitor on the HDMI port, full screen with sound on the monitor or the Cardputer. Subtitles, several links per title and autoplay of the next episode are included.",
+      "locales": {
+        "zh-CN": {
+          "title": "CloudStream ZR",
+          "summary": "从你选择的来源观看电影和剧集，支持内置屏幕或 HDMI（非官方应用）"
+        },
+        "ar": {
+          "title": "CloudStream ZR",
+          "summary": "أفلام ومسلسلات من المصادر التي تختارها، على الشاشة أو HDMI (تطبيق غير رسمي)"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "CloudStream ZR",
+          "summary": "从你选择的来源观看电影和剧集，支持内置屏幕或 HDMI（非官方应用）"
+        },
+        "ar": {
+          "title": "CloudStream ZR",
+          "summary": "أفلام ومسلسلات من المصادر التي تختارها، على الشاشة أو HDMI (تطبيق غير رسمي)"
+        }
+      },
+      "categories": [
+        "Media"
+      ],
+      "author": {
+        "github": "Moo93egy",
+        "display_name": "Osama"
+      },
+      "version": "0.4.0",
+      "published_at": "2026-12-30T11:17:15+00:00",
+      "updated_at": "2026-12-30T11:17:15+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT AND GPL-3.0-only",
+      "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+      "download": {
+        "type": "deb",
+        "package": "cloudstream-zr",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cloudstream-zr_0.4.0_arm64.deb",
+        "md5": "d45c03c11be1bf0680b89f336151959b",
+        "sha256": "4a00ff8960fb82df99d618302b7e3721cf00343325e2fe2b6592e386bc384210",
+        "size": 20655432
+      },
+      "depends": "libc6 (>= 2.38), libstdc++6 (>= 13), libgcc-s1, libmpv2, libegl1, libgles2, libgbm1, libcurl4t64 | libcurl4, libfreetype6, bubblewrap, openjdk-21-jre-headless | java21-runtime-headless",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cloudstream-zr/cloudstream-zr-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cloudstream-zr/screenshots/02-home-rows.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cloudstream-zr/screenshots/03-film.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cloudstream-zr/screenshots/06-search.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cloudstream-zr/screenshots/16-extension-series.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cloudstream-zr/screenshots/10-repository.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cloudstream-zr/screenshots/17-library.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cloudstream-zr/cloudstream-zr-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cloudstream-zr/screenshots/02-home-rows.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cloudstream-zr/screenshots/03-film.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cloudstream-zr/screenshots/06-search.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cloudstream-zr/screenshots/16-extension-series.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cloudstream-zr/screenshots/10-repository.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cloudstream-zr/screenshots/17-library.png"
+      ],
+      "install_count": 0
     },
     {
       "uuid": "935846ec-6ef7-5dfe-bd44-64cf230b9dff",

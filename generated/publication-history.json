@@ -564,6 +564,12 @@
       "updated_at": "2026-12-26T10:57:45+00:00",
       "version": "0.1.1"
     },
+    "cloudstream-zr": {
+      "published_at": "2026-12-30T11:17:15+00:00",
+      "sha256": "4a00ff8960fb82df99d618302b7e3721cf00343325e2fe2b6592e386bc384210",
+      "updated_at": "2026-12-30T11:17:15+00:00",
+      "version": "0.4.0"
+    },
     "cnrw": {
       "published_at": "2026-12-09T10:48:42+00:00",
       "sha256": "d3a9fd27e3f65e09b3d11eeff31671ddf6c2cf6ac07c11e668b6bc22c406e644",
