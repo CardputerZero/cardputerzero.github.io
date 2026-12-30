@@ -110,9 +110,9 @@
     },
     "airvibe": {
       "published_at": "2026-12-26T19:28:00+00:00",
-      "sha256": "daf1b220cbf6ff41d453665fb25e883fa0d43d802c490e4624df72f5ab25e8fc",
-      "updated_at": "2026-12-30T18:29:50+00:00",
-      "version": "3.1.0"
+      "sha256": "9eeaa08d0d08b4ecc4d34b468c6e99c9681bfb5388953ec1e267615f49a7f133",
+      "updated_at": "2026-12-30T18:40:01+00:00",
+      "version": "3.2.0"
     },
     "amiibo-sim": {
       "published_at": "2026-11-13T09:22:59+00:00",
