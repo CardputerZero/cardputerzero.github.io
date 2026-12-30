@@ -2670,6 +2670,12 @@
       "updated_at": "2026-12-30T12:17:19+00:00",
       "version": "0.4.17"
     },
+    "xangi-cardputer-zero": {
+      "published_at": "2026-12-30T12:30:01+00:00",
+      "sha256": "0fed92771a0e36ac135c24dce8d17b33b823467accb242f3a3383ca8776b6a7f",
+      "updated_at": "2026-12-30T12:30:01+00:00",
+      "version": "1.0.0-1"
+    },
     "xiang": {
       "published_at": "2026-11-23T10:42:54+00:00",
       "sha256": "f2b575e3025e8e20ea3e62873b73477da801b59213dd153377d3eb7a4d95e3a0",

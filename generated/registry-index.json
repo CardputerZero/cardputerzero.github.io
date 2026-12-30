@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T20:17:19+08:00",
+  "generated_at": "2026-12-30T20:30:01+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -28593,6 +28593,63 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/x6x00zero/screenshots/home.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/x6x00zero/screenshots/waterfall.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "76830dfa-7d84-5f55-ac5c-696367fdd9da",
+      "share_code": "XNGI",
+      "title": "xangi AI client",
+      "summary": "xangi AI client with Cloud STT, live camera Q&A, and SSE streaming.",
+      "description": "A lightweight 320x170 Framebuffer AI assistant client for M5Stack CardputerZero connecting to a host xangi instance.\r\n\r\nKey Features:\r\n- Real-time SSE streaming with compact 320x170 RGB565 rendering\r\n- Push-to-Talk (F1) Cloud STT voice input (Groq / Gemini / OpenAI) with Voice AutoSend\r\n- Auto-detected CSI / USB camera with live viewfinder (Ctrl+P) to send photos with text or voice comments\r\n- Automatic power-save mode on idle timeout (wakes on any physical key)\r\n- Multi-device ID tracking and automatic i2c-1 bus self-recovery guard\r\n- Instant 3-language switching (English / Japanese / Simplified Chinese) and API key setup in Settings\r\n\r\nRequires a host running xangi (companion plugin: github.com/yutacar/xangi-cardputer-zero-plugin).",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Hardware & IoT",
+        "AI"
+      ],
+      "author": {
+        "display_name": "yutacar",
+        "github": "yutacar"
+      },
+      "version": "1.0.0-1",
+      "published_at": "2026-12-30T12:30:01+00:00",
+      "updated_at": "2026-12-30T12:30:01+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/yutacar/xangi-cardputer-zero",
+      "download": {
+        "type": "deb",
+        "package": "xangi-cardputer-zero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/xangi-cardputer-zero_1.0.0-1_arm64.deb",
+        "md5": "bde395c83d8d01862159b9259f141a11",
+        "sha256": "0fed92771a0e36ac135c24dce8d17b33b823467accb242f3a3383ca8776b6a7f",
+        "size": 61596
+      },
+      "depends": "python3, python3-pil, python3-evdev, python3-numpy, alsa-utils, fonts-noto-cjk",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": true,
+        "external_display": false,
+        "imu": false,
+        "microphone": true,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/xangi-cardputer-zero/xangi-cardputer-zero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/xangi-cardputer-zero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/xangi-cardputer-zero/screenshots/screenshot-1.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/xangi-cardputer-zero/xangi-cardputer-zero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/xangi-cardputer-zero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/xangi-cardputer-zero/screenshots/screenshot-1.png"
       ],
       "install_count": 0
     },
