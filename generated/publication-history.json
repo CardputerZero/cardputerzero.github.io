@@ -1158,6 +1158,12 @@
       "updated_at": "2026-12-17T11:50:06+00:00",
       "version": "0.1.0-rev1"
     },
+    "fosfene": {
+      "published_at": "2026-12-30T11:58:54+00:00",
+      "sha256": "89b84d0f5ced3db71e1f8bfa953baa6ed46e5eb8d318f3aa683084848d198c27",
+      "updated_at": "2026-12-30T11:58:54+00:00",
+      "version": "1.6.0"
+    },
     "fpv-checklist": {
       "published_at": "2026-11-25T13:27:23+00:00",
       "sha256": "c6bdf2cff812ba6658fdc7a9112278afab7a24826adbdb6d3d2737349ba8fd9d",

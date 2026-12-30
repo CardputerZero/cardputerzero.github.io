@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T19:55:36+08:00",
+  "generated_at": "2026-12-30T19:58:54+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -12756,6 +12756,71 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/footage-offload/screenshots/listing-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/footage-offload/screenshots/listing-2.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "b887df39-d0be-5298-a47f-f38a2c975cc7",
+      "share_code": "FOSF",
+      "title": "Fosfene",
+      "summary": "A pocket video synth: play live visuals that move with the music",
+      "description": "Fosfene turns the CardputerZero into a small video synth. It draws in real time on the built-in screen, listens to the music in the room through the microphone, and you play it from the keyboard. No internet and no accessories needed.\n\nSCENES\n1 plasma, 2 tunnel, 3 echo (a ring shaped by the sound, with feedback trails), 4 stars, 5 fire, 6 kaleidoscope, 7 blobs, 8 spectrum, 9 ridges (the sound as a mountain range), 0 aurora. With ALT the same keys give ten more: 1 orbit, 2 solids (a turning cube and octahedron), 3 rain, 4 drops (ripples on water), 5 cells, 6 flow, 7 scope (an oscilloscope), 8 city, 9 fractal, 0 storm.\n\nEFFECTS\nHold A strobe, S invert, D mirror, F zoom, G glitch. With ALT the same keys are trails, pixels, tiles, waves and colour cycle. Hold several to stack them, or press FN with them to leave them on. BACKSPACE turns them all off. Pick a scene, colours and effects, then take your hands off: the combination goes on by itself.\n\nSEQUENCES\nENTER adds what you see as a step, TAB plays the steps in a loop, E lets you order them and choose length and transition: cut, fade, wipe, melt, through. Four sequences, saved by themselves.\n\nMORE KEYS\nP changes palette (five of them), SHIFT+P makes up random colours. SPACE taps the tempo for when the room is quiet. Z X C V or tilting the device move the picture. T turns tilt on and off, M the microphone. Hold BACKSPACE for three seconds to put everything back to normal. H shows the help, ESC quits.\n\nWARNING: the strobe flashes up to three times a second, and other effects can change the picture abruptly. The storm scene's lightning lights the sky at most once a second. Do not use them near anyone sensitive to flashing light.\n\nPRIVACY: sound is only analysed in memory, never saved or sent. M stops the capture.\n\nTilt needs the built-in motion sensor. Without it, use Z X C V.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Media",
+        "Creative & Office"
+      ],
+      "author": {
+        "github": "Santein",
+        "display_name": "Santein"
+      },
+      "version": "1.6.0",
+      "published_at": "2026-12-30T11:58:54+00:00",
+      "updated_at": "2026-12-30T11:58:54+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-3.0-only",
+      "source_repo": "https://github.com/Santein/fosfene",
+      "download": {
+        "type": "deb",
+        "package": "fosfene",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/fosfene_1.6.0_arm64.deb",
+        "md5": "d5798888f6303323dc781dc7e758244a",
+        "sha256": "89b84d0f5ced3db71e1f8bfa953baa6ed46e5eb8d318f3aa683084848d198c27",
+        "size": 53656
+      },
+      "depends": "libc6, alsa-utils",
+      "permissions": {
+        "camera": false,
+        "microphone": true,
+        "imu": true,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fosfene/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fosfene/screenshots/kaleidoscope.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fosfene/screenshots/echo.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fosfene/screenshots/blobs.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fosfene/screenshots/tunnel.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fosfene/screenshots/fire.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fosfene/screenshots/spectrum.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fosfene/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fosfene/screenshots/kaleidoscope.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fosfene/screenshots/echo.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fosfene/screenshots/blobs.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fosfene/screenshots/tunnel.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fosfene/screenshots/fire.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/fosfene/screenshots/spectrum.png"
       ],
       "install_count": 0
     },
