@@ -2258,9 +2258,9 @@
     },
     "sin-zero": {
       "published_at": "2026-12-26T19:25:02+00:00",
-      "sha256": "aea3ede93847aabe96a4fe0bc089e818cf6da5c772ca98656556a5ee66aa7901",
-      "updated_at": "2026-12-29T12:30:16+00:00",
-      "version": "0.10.3"
+      "sha256": "b50653fb27e8ec347333504c1f15b7fd096359e33487402debc95d063311d24f",
+      "updated_at": "2026-12-30T11:26:53+00:00",
+      "version": "0.13.0"
     },
     "slipstream-zero": {
       "published_at": "2026-12-02T09:13:14+00:00",
@@ -2711,6 +2711,12 @@
       "sha256": "d9e2df55d2ea11ad04138f8ce81feb7d52d2323df618722996fe53649afbbe7b",
       "updated_at": "2026-12-21T15:46:55+00:00",
       "version": "1.0.0"
+    },
+    "zero-launcher-switcher": {
+      "published_at": "2026-12-30T11:26:53+00:00",
+      "sha256": "f814cb8804d3f19fab3d65199d673f3f46621c09058e6b650070977172eed216",
+      "updated_at": "2026-12-30T11:26:53+00:00",
+      "version": "2026.12.27.104131.r44+56cd87dd"
     },
     "zero-music": {
       "published_at": "2026-11-08T08:19:24+00:00",

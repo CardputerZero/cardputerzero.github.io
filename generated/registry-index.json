@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T19:23:53+08:00",
+  "generated_at": "2026-12-30T19:26:53+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -24238,7 +24238,7 @@
       "share_code": "SNZR",
       "title": "Sin Zero",
       "summary": "Music player with 3D headphone sound and endless music made on the device.",
-      "description": "Your music, in a room around you. Sin Zero plays your own songs with 3D sound for headphones, and makes endless music by itself when you have none.\n\nWHERE YOUR MUSIC GOES\nCopy your songs to the Music folder in your home folder: ~/Music\nEvery folder you make inside it shows up as a folder in the app, for example ~/Music/Lo-fi. No songs come with the app.\nPlays MP3, M4A, AAC, FLAC, ALAC, WAV, AIFF, OGG, OPUS, WMA, APE, WavPack, TTA, Musepack, DSD, AC3 and more.\n\nGET STARTED\n1. Put on headphones and open the app.\n2. Press L to see your songs. Move with F and X, and press Enter to play.\n3. Press B to change the look.\n4. Press Tab for the menu. 3D SOUND is under AUDIO.\n5. Press M for ENDLESS. Pick a kind of music and press Enter.\n\nFEATURES\n- 3D sound: speakers in a room around you, or music that walks around your head.\n- Four looks: ring, disc and lines move to the beat, and album art fills the whole screen.\n- Playlists: press Del while a song plays to add it to one. They are in the menu under SONGS.\n- ENDLESS: focus, lo-fi, calm, sleep and nature. It is made while it plays and never repeats. Add rain, sea, wind, noise or drums.\n- YouTube: press Y, type a song, press Enter and it plays. It needs Wi-Fi.\n- Ready-made sounds on one key: flat, slowed, nightcore, 8D, concert, bass, voice, old tape and late night.\n- Sleep timer: the music stops by itself.\n- 10-band EQ with presets, bass, warmth, speed, pitch and loudness.\n- Search, sorting, and song numbers: type 25 to go to song 25.\n- DJ: turn the CardputerZero like a record and the song rewinds or scratches with it. It needs the motion sensor, so not on the Lite.\n- Your last song waits where you left it.\n- Sound tests from 20 Hz to 20 kHz. They are for fun, not medical tests.\n- Battery saver, and the screen can go fully dark while the music plays.\n\nCONTROLS\nQ, Space or Enter: play, pause\nDel: add the song to a playlist, or take it out\nW / E: last song, next song\nZ / C: 10 seconds back, forward\n0-9: type a song number\nR: repeat all, repeat this song, off\nJ: shuffle\nP: DJ, turn the device like a record\nN: sound presets\nG: sleep timer\nS / D: quieter, louder\nA: mute\nB or V: next look\nU / I: darker, brighter\nO: screen off\nTab: menu\nL: songs\nG: search\nM: ENDLESS\nY: YouTube\nT: sound tests\nK: back to the player\nH: all keys, and Enter there plays the intro again\nIn lists and settings: F Z X C are the arrows, Enter chooses\nIn a playlist: B adds songs, Del twice takes one out. On its name in the menu: R renames it, Del twice deletes it. Your songs stay.\nEsc: back. Hold it to close the app.\n\nCREDITS\nIn the menu (Tab), last entry. The 3D sound is made from the KEMAR head measurements by Bill Gardner and Keith Martin, MIT Media Lab.\n\nPRIVACY\nThe app only goes online when you use the YouTube page. Your search words and the songs you pick go to YouTube, and the newest yt-dlp comes from its GitHub page. Not made by or connected to YouTube. Nothing else is sent anywhere. No account, no background service, no root.",
+      "description": "Your music, in a room around you. Sin Zero plays your own songs with 3D sound for headphones, and makes endless music by itself when you have none.\n\nWHERE YOUR MUSIC GOES\nCopy your songs to the Music folder in your home folder: ~/Music\nEvery folder you make inside it shows up as a folder in the app, for example ~/Music/Lo-fi. No songs come with the app.\nPlays MP3, M4A, AAC, FLAC, ALAC, WAV, AIFF, OGG, OPUS, WMA, APE, WavPack, TTA, Musepack, DSD, AC3 and more.\n\nGET STARTED\n1. Put on headphones and open the app.\n2. Press L to see your songs. Move with F and X, and press Enter to play.\n3. Press B to change the look.\n4. Press Tab for the menu. 3D SOUND is under AUDIO.\n5. Press M for ENDLESS. Pick a kind of music and press Enter.\n\nFEATURES\n- 3D sound: speakers in a room around you, or music that walks around your head.\n- Four looks: ring, disc and lines move to the beat, and album art fills the whole screen.\n- Playlists: press Del while a song plays to add it to one. They are in the menu under SONGS.\n- ENDLESS: focus, lo-fi, calm, sleep and nature. It is made while it plays and never repeats. Add rain, sea, wind, noise or drums.\n- YouTube: press Y, type a song, press Enter and it plays. It needs Wi-Fi.\n- Radio: press Tab, pick RADIO, and play stations from all over the world. Press G to search a name, a genre or a country, and save the ones you like. It needs Wi-Fi.\n- Ready-made sounds on one key: flat, slowed, nightcore, 8D, concert, bass, voice, old tape and late night.\n- Sleep timer: the music stops by itself.\n- 10-band EQ with presets, bass, warmth, speed, pitch and loudness.\n- Search, sorting, and song numbers: type 25 to go to song 25.\n- DJ: turn the CardputerZero like a record and the song rewinds or scratches with it. It needs the motion sensor, so not on the Lite.\n- Your last song waits where you left it.\n- Sound tests from 20 Hz to 20 kHz. They are for fun, not medical tests.\n- Headset buttons on headphones with a wire: back, play and next. Set them up under SCREEN, Headset button, Enter. For this it watches the microphone line of the headset. No sound is kept or sent.\n- Battery saver, and the screen can go fully dark while the music plays.\n\nCONTROLS\nQ, Space or Enter: play, pause\nDel: add the song to a playlist, or take it out\nW / E: last song, next song (or station)\nZ / C: 10 seconds back, forward\n0-9: type a song number\nR: repeat all, repeat this song, off\nJ: shuffle\nP: DJ, turn the device like a record\nN: sound presets\nG: sleep timer\nS / D: quieter, louder\nA: mute\nB or V: next look\nU / I: darker, brighter\nO: screen off\nTab: menu\nL: songs\nG: search\nM: ENDLESS\nY: YouTube\nT: sound tests\nK: back to the player\nH: all keys, and Enter there plays the intro again\nOn the RADIO page: Enter searches and plays, Tab saves or removes a station. Del does it while the station plays\nIn lists and settings: F Z X C are the arrows, Enter chooses\nIn a playlist: B adds songs, Del twice takes one out. On its name in the menu: R renames it, Del twice deletes it. Your songs stay.\nEsc: back. Hold it to close the app.\n\nCREDITS\nIn the menu (Tab), last entry. The 3D sound is made from the KEMAR head measurements by Bill Gardner and Keith Martin, MIT Media Lab.\n\nPRIVACY\nThe app only goes online when you use the YouTube page or the radio. Your search words and the songs you pick go to YouTube, and the newest yt-dlp comes from its GitHub page. Not made by or connected to YouTube. The list of radio stations comes from radio-browser.info: your search words and which station you play go there. Playing connects to the station. Nothing else is sent anywhere. No account, no background service, no root.",
       "locales": {
         "zh-CN": {
           "title": "Sin Zero",
@@ -24274,9 +24274,9 @@
         "github": "sl01220",
         "display_name": "sl01220"
       },
-      "version": "0.10.3",
+      "version": "0.13.0",
       "published_at": "2026-12-26T19:25:02+00:00",
-      "updated_at": "2026-12-29T12:30:16+00:00",
+      "updated_at": "2026-12-30T11:26:53+00:00",
       "review": {
         "status": "approved"
       },
@@ -24285,15 +24285,15 @@
       "download": {
         "type": "deb",
         "package": "sin-zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sin-zero_0.10.3_arm64.deb",
-        "md5": "1353606d1a0367d8490e89e50c01f485",
-        "sha256": "aea3ede93847aabe96a4fe0bc089e818cf6da5c772ca98656556a5ee66aa7901",
-        "size": 3920994
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sin-zero_0.13.0_arm64.deb",
+        "md5": "fb471097c9bb80d9e3f7807643ab3614",
+        "sha256": "b50653fb27e8ec347333504c1f15b7fd096359e33487402debc95d063311d24f",
+        "size": 3982346
       },
-      "depends": "ffmpeg, pulseaudio-utils, python3, ca-certificates",
+      "depends": "ffmpeg, pulseaudio-utils, alsa-utils, python3, ca-certificates",
       "permissions": {
         "camera": false,
-        "microphone": false,
+        "microphone": true,
         "imu": true,
         "network": true,
         "additional_hardware": false,
@@ -28848,6 +28848,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-joystick/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-joystick/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-joystick/screenshots/screenshot-5.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "4de29eb4-4fd0-514e-bfb5-ba030f2075ac",
+      "share_code": "HZYZ",
+      "title": "Zero Launcher Switcher",
+      "summary": "一个新的启动器，配置管理员凭据，一键将完整 Zero 启动器部署到系统，并随时切换到它。",
+      "description": "Zero Launcher Switcher 是 Cardputer Zero 应用商店中的独立部署与切换工具，用于把功能完整的 Zero 启动器安装到设备。\r\n\r\n 输入管理员用户名（root 或当前系统用户）及密码，即可执行完整部署：安装启动器、特权助手、开机自动启动配置、桌面入口和切换脚本。部署完成后，点击“切换到启动器”即可退出官方 APPLaunch 并进入 Zero Launcher。\r\n\r\n 主要特性：\r\n - 图形化配置管理员账号与密码，密码仅用于本次系统授权，不保存、不写入日志\r\n - 一键完整部署 Zero Launcher，效果与手动项目部署一致\r\n - 部署完成后可在应用内直接切换到 Zero Launcher\r\n - 自动配置 tty1 登录启动与桌面入口\r\n - 支持 root 或当前管理员用户通过 su / sudo 授权\r\n - 部署前会校验账号、密码及系统服务状态，失败时给出明确提示\r\n  - 界面简洁，支持中英文显示\r\n \r\n  部署后的 Zero Launcher 提供设置、网络、蓝牙、SSH、终端、存储管理、电池信息、主题与 UI 缩放、自动锁屏等完整功能。",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools"
+      ],
+      "author": {
+        "display_name": "hzy",
+        "github": "hzykiss"
+      },
+      "version": "2026.12.27.104131.r44+56cd87dd",
+      "published_at": "2026-12-30T11:26:53+00:00",
+      "updated_at": "2026-12-30T11:26:53+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/hzykiss/CardputerZero-Launcher",
+      "download": {
+        "type": "deb",
+        "package": "zero-launcher-switcher",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zero-launcher-switcher_2026.12.27.104131.r44+56cd87dd_arm64.deb",
+        "md5": "ae6b2022c3f7ee8bd55b9aa97002167d",
+        "sha256": "f814cb8804d3f19fab3d65199d673f3f46621c09058e6b650070977172eed216",
+        "size": 806256
+      },
+      "depends": "",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": true,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-launcher-switcher/zero-launcher-switcher_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-launcher-switcher/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-launcher-switcher/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-launcher-switcher/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-launcher-switcher/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-launcher-switcher/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-launcher-switcher/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-launcher-switcher/zero-launcher-switcher_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-launcher-switcher/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-launcher-switcher/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-launcher-switcher/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-launcher-switcher/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-launcher-switcher/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-launcher-switcher/screenshots/screenshot-5.png"
       ],
       "install_count": 0
     },
