@@ -16,7 +16,7 @@
   },
   "install_stats": {
     "schema_version": 1,
-    "as_of": "2026-12-29T20:01:54Z",
+    "as_of": "2026-12-30T06:38:13Z",
     "scope": "since_rollout"
   },
   "apps": [
@@ -136,7 +136,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/0lab/screenshots/track-type.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/0lab/screenshots/mixer.png"
       ],
-      "install_count": 0
+      "install_count": 4
     },
     {
       "uuid": "9692ab29-c34f-5512-912a-da1fc9a2cf97",
@@ -525,7 +525,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/adsb-radar/screenshots/4-settings.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/adsb-radar/screenshots/5-about.png"
       ],
-      "install_count": 2
+      "install_count": 4
     },
     {
       "uuid": "0ebeb625-a3d2-5439-ba40-4df05004e318",
@@ -642,7 +642,7 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/advancefileappcz/screenshots/screenshot-0.png"
       ],
-      "install_count": 0
+      "install_count": 3
     },
     {
       "uuid": "09bb5bfd-0608-5ebd-8f52-721b9903b167",
@@ -1288,7 +1288,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/aprszero/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/aprszero/screenshots/screenshot-3.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "8ad1e185-43a4-5870-80a0-b10559e40191",
@@ -2186,7 +2186,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/13-rival.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/beyond-earth/screenshots/42-ending.png"
       ],
-      "install_count": 1
+      "install_count": 2
     },
     {
       "uuid": "964b2e9a-1c79-52a9-a89a-d509e1902e17",
@@ -2580,7 +2580,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bruce-cn/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bruce-cn/screenshots/screenshot-3.png"
       ],
-      "install_count": 3
+      "install_count": 5
     },
     {
       "uuid": "3e957833-e113-513b-8e4c-3650776680eb",
@@ -2643,7 +2643,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/brucecardputerzero/screenshots/04-terminal.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/brucecardputerzero/screenshots/05-theme.png"
       ],
-      "install_count": 1
+      "install_count": 3
     },
     {
       "uuid": "9ccf6b2c-9035-5d75-b00e-bc8aaa523fca",
@@ -2799,7 +2799,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-studio/screenshots/honeypot.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/bt-studio/screenshots/classic_sdp.png"
       ],
-      "install_count": 1
+      "install_count": 3
     },
     {
       "uuid": "6037d42a-fd90-54cb-8f7a-ae0dfae93246",
@@ -3707,7 +3707,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardmesh/screenshots/screenshot-5.png"
       ],
-      "install_count": 1
+      "install_count": 3
     },
     {
       "uuid": "10fc98bf-bf86-58d7-b71a-fffbc1c67e81",
@@ -3983,7 +3983,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-honeypot/screenshots/settings.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-honeypot/screenshots/start.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "46ffddfa-4624-5808-85fb-d8e1aebfe8db",
@@ -4187,7 +4187,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/freekey.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cardputer-morse/screenshots/settings.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "b2e4c2fa-7bf9-55f1-bd5b-17a25e070428",
@@ -6185,7 +6185,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawzero/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/clawzero/screenshots/screenshot-2.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "935846ec-6ef7-5dfe-bd44-64cf230b9dff",
@@ -7511,7 +7511,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-extkb/screenshots/custom_map.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-extkb/screenshots/devices_test.png"
       ],
-      "install_count": 1
+      "install_count": 2
     },
     {
       "uuid": "e924e280-f9e5-5cad-b789-d33c46286513",
@@ -7578,7 +7578,7 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-hdmi-cast/screenshots/main.png"
       ],
-      "install_count": 1
+      "install_count": 2
     },
     {
       "uuid": "1e821de5-d1aa-52ea-8887-752b4d908cff",
@@ -7640,7 +7640,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-leeksearch/screenshots/masked.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-leeksearch/screenshots/offline.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "a908d129-9437-51d7-b0dc-3de56dc0e14c",
@@ -8862,7 +8862,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-calcputer/screenshots/history.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cz-calcputer/screenshots/help.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "798a2c0e-b5c1-5dd2-adfa-10a8f542868c",
@@ -9487,7 +9487,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/czmail/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/czmail/screenshots/screenshot-4.png"
       ],
-      "install_count": 1
+      "install_count": 2
     },
     {
       "uuid": "ef80462d-7ed9-5cf0-9032-f7fe33807d6c",
@@ -9551,7 +9551,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/czpdf/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/czpdf/screenshots/screenshot-5.png"
       ],
-      "install_count": 1
+      "install_count": 2
     },
     {
       "uuid": "0448ec2f-07c3-5159-b096-4e6e1aa55dc3",
@@ -10290,7 +10290,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/displaymod/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/displaymod/screenshots/screenshot-4.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "257010ed-e97a-52cf-b6fb-e0b9f792cba9",
@@ -10419,7 +10419,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/doom-zero-dev0/screenshots/05-rejection-skull.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/doom-zero-dev0/screenshots/06-training-first-capture.png"
       ],
-      "install_count": 1
+      "install_count": 2
     },
     {
       "uuid": "06cc946c-3407-50e0-92bc-8b8851e8af24",
@@ -10744,7 +10744,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dweebs-pets/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/dweebs-pets/screenshots/screenshot-5.png"
       ],
-      "install_count": 0
+      "install_count": 2
     },
     {
       "uuid": "539b8eae-dcc5-5162-b6be-e8b599e4ba32",
@@ -11868,7 +11868,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flightzero/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flightzero/screenshots/screenshot-5.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "0d3c2edd-d89a-5736-8133-f15d1088845f",
@@ -11933,7 +11933,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flint/screenshots/35_rf_spectrum.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flint/screenshots/20_codegotchi.png"
       ],
-      "install_count": 1
+      "install_count": 2
     },
     {
       "uuid": "bc16135f-4c05-5abf-a610-c06ae5f3545a",
@@ -12051,7 +12051,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flipperlink/screenshots/screenshot-0.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/flipperlink/screenshots/screenshot-1.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "f56c0db6-adef-56e9-9b17-9b8e836da06d",
@@ -13109,7 +13109,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ghostwatch/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ghostwatch/screenshots/screenshot-4.png"
       ],
-      "install_count": 1
+      "install_count": 2
     },
     {
       "uuid": "f40f68dc-711b-5070-8c13-93b04225a948",
@@ -13239,7 +13239,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gnss-info/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gnss-info/screenshots/screenshot-5.png"
       ],
-      "install_count": 3
+      "install_count": 6
     },
     {
       "uuid": "e6522b2c-97c7-5c6b-a4cb-f5a5d6849363",
@@ -13440,7 +13440,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gps-client/screenshots/5-signal.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/gps-client/screenshots/6-log.png"
       ],
-      "install_count": 2
+      "install_count": 4
     },
     {
       "uuid": "ec19d265-1b72-560e-bf87-c713a8f8e14e",
@@ -14309,7 +14309,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/icomzero/screenshots/ft8.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/icomzero/screenshots/map.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "8e98d876-bfb7-5375-bb66-206593173c18",
@@ -14758,7 +14758,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ir-studio/screenshots/probe.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ir-studio/screenshots/rx.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "c9e1bbe6-8a7f-51cf-9ccf-a0748d9b8fb4",
@@ -14900,7 +14900,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kali-cyberdeck-installer/screenshots/04-confirm-replace.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/kali-cyberdeck-installer/screenshots/05-dualboot-ready.png"
       ],
-      "install_count": 2
+      "install_count": 3
     },
     {
       "uuid": "99f3cf49-2c07-5af8-8e18-9b62374b3d34",
@@ -15128,7 +15128,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/keezero/screenshots/web.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/keezero/screenshots/unlock.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "89c5a210-7b94-5277-8be4-fda808061bf6",
@@ -16235,7 +16235,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/loki/screenshots/01-scene.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/loki/screenshots/02-menu.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "76b9b061-1c50-50ed-a858-d4a02a28e2c7",
@@ -16296,7 +16296,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/lokictl/screenshots/3-map.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/lokictl/screenshots/4-speed.png"
       ],
-      "install_count": 0
+      "install_count": 2
     },
     {
       "uuid": "7964a94b-1863-5350-84ac-168e829e2e9b",
@@ -16495,7 +16495,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/lora-tunnel/screenshots/messages.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/lora-tunnel/screenshots/home.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "a1163339-fe16-598e-bb8d-d43729392687",
@@ -16778,7 +16778,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/m-pocket/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/m-pocket/screenshots/screenshot-3.png"
       ],
-      "install_count": 1
+      "install_count": 2
     },
     {
       "uuid": "f1b4ce3a-2075-543d-b1b3-7dac98774031",
@@ -17040,7 +17040,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/screenshots/bluetooth-activity.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/marauder/screenshots/wardrive-channels.png"
       ],
-      "install_count": 2
+      "install_count": 7
     },
     {
       "uuid": "c4083e58-973f-5ffb-956e-25255baec7c9",
@@ -17252,7 +17252,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshcore-companion/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshcore-companion/screenshots/screenshot-3.png"
       ],
-      "install_count": 1
+      "install_count": 2
     },
     {
       "uuid": "52de58f5-d2c5-58ba-abc9-615104f2a898",
@@ -17317,7 +17317,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshcore-zero/screenshots/nodes.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshcore-zero/screenshots/repeater-settings.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "f9d1b561-f6ba-5f12-8648-9c581558cfc1",
@@ -17481,7 +17481,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshterm/screenshots/map.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshterm/screenshots/livefeed.png"
       ],
-      "install_count": 2
+      "install_count": 6
     },
     {
       "uuid": "018b3637-eaea-5345-b901-a2ea4221f34c",
@@ -17545,7 +17545,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshzero/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/meshzero/screenshots/screenshot-5.png"
       ],
-      "install_count": 1
+      "install_count": 2
     },
     {
       "uuid": "f94dffad-a4d8-5327-91b4-05eea0af998a",
@@ -18640,7 +18640,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nfc-studio/screenshots/emu.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/nfc-studio/screenshots/scan.png"
       ],
-      "install_count": 1
+      "install_count": 3
     },
     {
       "uuid": "e2ad67bd-dd90-5b72-9163-4e78e99a53ef",
@@ -19908,7 +19908,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/piano-zero/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/piano-zero/screenshots/screenshot-5.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "e2b1ce5f-8a6d-5928-a85e-a79318ca9efb",
@@ -21921,7 +21921,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-wspr.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/qso-zero/screenshots/screenshot-setup.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "78002854-40a0-5229-9f6a-2f4650e174db",
@@ -22069,7 +22069,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/logs-mesh.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/quartermaster/screenshots/recon.png"
       ],
-      "install_count": 13
+      "install_count": 17
     },
     {
       "uuid": "0d8c7199-27ab-5d74-bd9a-daf679926221",
@@ -22393,7 +22393,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/radiofieldkitzero/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/radiofieldkitzero/screenshots/screenshot-3.png"
       ],
-      "install_count": 1
+      "install_count": 2
     },
     {
       "uuid": "9f2460ef-3aa6-5cfa-8d6d-754ea2fd1eb6",
@@ -22664,7 +22664,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/raspyjack/screenshots/03-cctv.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/raspyjack/screenshots/04-subghz.png"
       ],
-      "install_count": 7
+      "install_count": 10
     },
     {
       "uuid": "8b25c195-7825-5506-9333-3605c44974b7",
@@ -22920,7 +22920,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/screenshots/03.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rfid/screenshots/04.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "490ebf28-8142-5724-aab3-2df4060c3e43",
@@ -23193,7 +23193,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-music/screenshots/screenshot-4.png"
       ],
-      "install_count": 1
+      "install_count": 2
     },
     {
       "uuid": "5de88e35-7e72-51dd-a343-34012f74fbdc",
@@ -23626,7 +23626,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/seesay/screenshots/seesay-result.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/seesay/screenshots/seesay-keys.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "efb21374-513b-5f97-bc13-5b2fe0e428b2",
@@ -23901,7 +23901,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/5-playlists.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/6-endless.png"
       ],
-      "install_count": 1
+      "install_count": 2
     },
     {
       "uuid": "3cef3bcf-6dbd-5104-bd29-54970ea95bce",
@@ -24787,7 +24787,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/strawberry-video-player/screenshots/5-no-videos.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/strawberry-video-player/screenshots/6-help.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "29cd529f-dfe1-5143-9125-fb1bfcd6a162",
@@ -24924,7 +24924,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/streetghost/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/streetghost/screenshots/screenshot-5.png"
       ],
-      "install_count": 1
+      "install_count": 3
     },
     {
       "uuid": "dd79418e-9951-58ff-9cf0-2cd298b38b3a",
@@ -24989,7 +24989,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/subghz/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/subghz/screenshots/screenshot-5.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "20ab12fc-9cb3-51ca-9ff8-b24dae213a9e",
@@ -26247,7 +26247,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ultimate-flasher-cardputerzero/screenshots/flashing.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/ultimate-flasher-cardputerzero/screenshots/serial-console.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "f5b3c353-a32c-5797-b00c-7f7389511f67",
@@ -26507,7 +26507,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/usb-quarantine/screenshots/verdict-changed-dark.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/usb-quarantine/screenshots/picker-dark.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "c6237924-1681-51c1-93a4-89fafae50ddb",
@@ -26868,7 +26868,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/virtualt/screenshots/03-machine.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/virtualt/screenshots/04-basic-result.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "fdfc77e2-bb06-5555-b55e-6eaa79f32bd4",
@@ -27583,7 +27583,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-studio/screenshots/motion.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wifi-studio/screenshots/heatmap.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "d52b006b-d37b-5ac7-a68e-080232e590c5",
@@ -27764,7 +27764,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/worldradioapp/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/worldradioapp/screenshots/screenshot-2.png"
       ],
-      "install_count": 1
+      "install_count": 2
     },
     {
       "uuid": "09eb74c8-6ca4-5acf-a8f7-79f8eaf36f52",
@@ -28185,7 +28185,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-boards/screenshots/5-checkers.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-boards/screenshots/6-backgammon.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "4da006ec-b0f9-53b8-ab26-b60b120ea595",
@@ -28612,7 +28612,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-net-mon/screenshots/5-port.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-net-mon/screenshots/6-airscn.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "c06ef16b-2272-5c10-81b0-4a562f8a2e14",
@@ -28822,7 +28822,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-one/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-one/screenshots/screenshot-3.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "56daaf35-e388-512a-894d-bec804ce75b4",
@@ -29027,7 +29027,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-ssh/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-ssh/screenshots/screenshot-2.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "998e3f81-530a-5018-af4d-b3325ef03587",
@@ -30068,7 +30068,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodesk/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodesk/screenshots/screenshot-2.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "01c292f7-6973-5424-80ff-cc1e71add8cc",
@@ -30810,7 +30810,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerogotchi/screenshots/auto-acidburn.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerogotchi/screenshots/wardriving-zero-cool.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "76a8c0b8-1609-5d80-b18d-42c93927b04a",
@@ -30959,7 +30959,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerohero/screenshots/running.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerohero/screenshots/done.png"
       ],
-      "install_count": 3
+      "install_count": 4
     },
     {
       "uuid": "60040ae4-1252-59f4-8cd7-fac5d7abb0ab",
@@ -31503,7 +31503,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolink/screenshots/01-pair.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerolink/screenshots/03-iphone.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "50960cef-8e87-5acc-9c20-92d4dea36450",
@@ -32062,7 +32062,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroremote/screenshots/remote.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroremote/screenshots/launcher.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "5d82b0b9-5a8a-5a5d-99fd-25bbeb42cfdd",
@@ -32127,7 +32127,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosdr/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerosdr/screenshots/screenshot-5.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "9ea34795-0dc2-520d-a73e-7d5c1b604ec0",
@@ -32336,7 +32336,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/07-filtered.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroshark/screenshots/13-tap.png"
       ],
-      "install_count": 2
+      "install_count": 4
     },
     {
       "uuid": "0c1808a0-6a5d-54df-95fc-b1060d126167",
@@ -32981,7 +32981,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotorrent/screenshots/help-title-en.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotorrent/screenshots/help-swarm-en.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "4d339b7d-1e4a-5f12-a0b2-857b7fbd515c",
@@ -33214,7 +33214,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotube/screenshots/player.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerotube/screenshots/account.png"
       ],
-      "install_count": 0
+      "install_count": 2
     },
     {
       "uuid": "b3325ce0-ff85-51da-94a4-70b39f485476",
@@ -33467,7 +33467,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerowave/screenshots/modes.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerowave/screenshots/config.png"
       ],
-      "install_count": 1
+      "install_count": 2
     },
     {
       "uuid": "4b8fef88-d3f8-5358-85c1-17cb6f927872",
@@ -33607,7 +33607,7 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zlc/screenshots/05-countries.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zlc/screenshots/06-hdmi.png"
       ],
-      "install_count": 0
+      "install_count": 1
     },
     {
       "uuid": "12245846-1d50-5759-9338-1c3c91acdae3",
