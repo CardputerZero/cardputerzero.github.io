@@ -192,6 +192,12 @@
       "updated_at": "2026-12-23T16:09:57+00:00",
       "version": "0.5.2"
     },
+    "benchdeck": {
+      "published_at": "2026-12-30T12:46:23+00:00",
+      "sha256": "ee7c94fd083d74a6139f6471ed034eb0f6c5f6f0eed8c9eb9f97acb62a88c3ef",
+      "updated_at": "2026-12-30T12:46:23+00:00",
+      "version": "1.0.0"
+    },
     "beyond-earth": {
       "published_at": "2026-12-23T12:33:59+00:00",
       "sha256": "f0a96f4725caff548a76c96940d5e98e38630f2366c39f5caa33029ed4233b22",
