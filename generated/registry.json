@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T19:38:22+08:00",
+  "generated_at": "2026-12-30T19:55:36+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -26061,6 +26061,88 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/telega/screenshots/voice.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/telega/screenshots/editor.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/telega/screenshots/menu.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "27e57f7d-9242-5ff5-ae90-59ea7f266243",
+      "share_code": "THPR",
+      "title": "ThermoPrint",
+      "summary": "Print text and images on Fichero D11S and Cat thermal printers",
+      "description": "Natywna aplikacja graficzna na Cardputer Zero do drukowania tekstu i obrazów na drukarce etykiet Fichero D11S oraz drukarkach Cat. Edytor tekstu z polskimi znakami, podgląd wydruku, filtry obrazów (dopasowanie, obrót, jasność, kontrast, negatyw, próg, dithering), trzy motywy, język polski i angielski. Obsługa wyłącznie z klawiatury, bez dotyku.",
+      "locales": {
+        "pl": {
+          "title": "ThermoPrint",
+          "summary": "Drukuj tekst i obrazy na Fichero D11S oraz drukarkach Cat"
+        },
+        "en": {
+          "title": "ThermoPrint",
+          "summary": "Print text and images on Fichero D11S and Cat thermal printers"
+        }
+      },
+      "i18n": {
+        "pl": {
+          "title": "ThermoPrint",
+          "summary": "Drukuj tekst i obrazy na Fichero D11S oraz drukarkach Cat"
+        },
+        "en": {
+          "title": "ThermoPrint",
+          "summary": "Print text and images on Fichero D11S and Cat thermal printers"
+        }
+      },
+      "categories": [
+        "Hardware & IoT"
+      ],
+      "author": {
+        "github": "Liptoon",
+        "display_name": "Publius"
+      },
+      "version": "0.4.1",
+      "published_at": "2026-12-30T11:55:36+00:00",
+      "updated_at": "2026-12-30T11:55:36+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Liptoon/cardputerzero-thermoprint",
+      "download": {
+        "type": "deb",
+        "package": "thermoprint",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/thermoprint_0.4.1_arm64.deb",
+        "md5": "e257cb21c58c176c8af1b10febc8ddda",
+        "sha256": "3a77f6a65be298413153f34e8801d3601e28d77b42bafb4f6cccf9fce20c88ea",
+        "size": 2899014
+      },
+      "depends": "",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/thermoprint/thermoprint.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/thermoprint/screenshots/01-start-graphite-pl.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/thermoprint/screenshots/02-text-edit-pl.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/thermoprint/screenshots/03-text-preview-pl.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/thermoprint/screenshots/04-image-graphite-pl.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/thermoprint/screenshots/05-settings-graphite-pl.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/thermoprint/screenshots/06-print-progress-pl.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/thermoprint/thermoprint.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/thermoprint/screenshots/01-start-graphite-pl.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/thermoprint/screenshots/02-text-edit-pl.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/thermoprint/screenshots/03-text-preview-pl.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/thermoprint/screenshots/04-image-graphite-pl.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/thermoprint/screenshots/05-settings-graphite-pl.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/thermoprint/screenshots/06-print-progress-pl.png"
       ],
       "install_count": 0
     },
