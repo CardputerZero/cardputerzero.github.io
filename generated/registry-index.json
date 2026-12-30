@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T20:51:17+08:00",
+  "generated_at": "2026-12-30T20:58:41+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -24445,7 +24445,7 @@
       "share_code": "SNZR",
       "title": "Sin Zero",
       "summary": "Music player with 3D headphone sound and endless music made on the device.",
-      "description": "Your music, in a room around you. Sin Zero plays your own songs with 3D sound for headphones, and makes endless music by itself when you have none.\n\nWHERE YOUR MUSIC GOES\nCopy your songs to the Music folder in your home folder: ~/Music\nEvery folder you make inside it shows up as a folder in the app, for example ~/Music/Lo-fi. No songs come with the app.\nPlays MP3, M4A, AAC, FLAC, ALAC, WAV, AIFF, OGG, OPUS, WMA, APE, WavPack, TTA, Musepack, DSD, AC3 and more.\n\nGET STARTED\n1. Put on headphones and open the app.\n2. Press L to see your songs. Move with F and X, and press Enter to play.\n3. Press B to change the look.\n4. Press Tab for the menu. 3D SOUND is under AUDIO.\n5. Press M for ENDLESS. Pick a kind of music and press Enter.\n\nFEATURES\n- 3D sound: speakers in a room around you, or music that walks around your head.\n- Four looks: ring, disc and lines move to the beat, and album art fills the whole screen.\n- Playlists: press Del while a song plays to add it to one. They are in the menu under SONGS.\n- ENDLESS: focus, lo-fi, calm, sleep and nature. It is made while it plays and never repeats. Add rain, sea, wind, noise or drums.\n- YouTube: press Y, type a song, press Enter and it plays. It needs Wi-Fi.\n- Radio: press Tab, pick RADIO, and play stations from all over the world. Press G to search a name, a genre or a country, and save the ones you like. It needs Wi-Fi.\n- Ready-made sounds on one key: flat, slowed, nightcore, 8D, concert, bass, voice, old tape and late night.\n- Sleep timer: the music stops by itself.\n- 10-band EQ with presets, bass, warmth, speed, pitch and loudness.\n- Search, sorting, and song numbers: type 25 to go to song 25.\n- DJ: turn the CardputerZero like a record and the song rewinds or scratches with it. It needs the motion sensor, so not on the Lite.\n- Your last song waits where you left it.\n- Sound tests from 20 Hz to 20 kHz. They are for fun, not medical tests.\n- Headset buttons on headphones with a wire: back, play and next. Set them up under SCREEN, Headset button, Enter. For this it watches the microphone line of the headset. No sound is kept or sent.\n- Battery saver, and the screen can go fully dark while the music plays.\n\nCONTROLS\nQ, Space or Enter: play, pause\nDel: add the song to a playlist, or take it out\nW / E: last song, next song (or station)\nZ / C: 10 seconds back, forward\n0-9: type a song number\nR: repeat all, repeat this song, off\nJ: shuffle\nP: DJ, turn the device like a record\nN: sound presets\nG: sleep timer\nS / D: quieter, louder\nA: mute\nB or V: next look\nU / I: darker, brighter\nO: screen off\nTab: menu\nL: songs\nG: search\nM: ENDLESS\nY: YouTube\nT: sound tests\nK: back to the player\nH: all keys, and Enter there plays the intro again\nOn the RADIO page: Enter searches and plays, Tab saves or removes a station. Del does it while the station plays\nIn lists and settings: F Z X C are the arrows, Enter chooses\nIn a playlist: B adds songs, Del twice takes one out. On its name in the menu: R renames it, Del twice deletes it. Your songs stay.\nEsc: back. Hold it to close the app.\n\nCREDITS\nIn the menu (Tab), last entry. The 3D sound is made from the KEMAR head measurements by Bill Gardner and Keith Martin, MIT Media Lab.\n\nPRIVACY\nThe app only goes online when you use the YouTube page or the radio. Your search words and the songs you pick go to YouTube, and the newest yt-dlp comes from its GitHub page. Not made by or connected to YouTube. The list of radio stations comes from radio-browser.info: your search words and which station you play go there. Playing connects to the station. Nothing else is sent anywhere. No account, no background service, no root.",
+      "description": "Your music, in a room around you. Sin Zero plays your own songs with 3D sound for headphones, and makes endless music by itself when you have none.\n\nWHERE YOUR MUSIC GOES\nCopy your songs to the Music folder in your home folder: ~/Music\nEvery folder you make inside it shows up as a folder in the app, for example ~/Music/Lo-fi. No songs come with the app.\nPlays MP3, M4A, AAC, FLAC, ALAC, WAV, AIFF, OGG, OPUS, WMA, APE, WavPack, TTA, Musepack, DSD, AC3 and more.\n\nGET STARTED\n1. Put on headphones and open the app.\n2. Press L to see your songs. Move with F and X, and press Enter to play.\n3. Press B to change the look.\n4. Press Tab for the menu. 3D SOUND is under AUDIO.\n5. Press M for ENDLESS. Pick a kind of music and press Enter.\n\nFEATURES\n- 3D sound: speakers in a room around you, or music that walks around your head.\n- Four looks: ring, disc and lines move to the beat, and album art fills the whole screen.\n- Playlists: press Del while a song plays to add it to one. They are in the menu under SONGS.\n- ENDLESS: focus, lo-fi, calm, sleep and nature. It is made while it plays and never repeats. Add rain, sea, wind, noise or drums.\n- YouTube: press Y, type a song, press Enter and it plays. It needs Wi-Fi.\n- Radio: press Tab, pick RADIO, and play stations from all over the world. Press G to search a name, a genre or a country, and save the ones you like. It needs Wi-Fi.\n- Ready-made sounds on one key: flat, slowed, nightcore, 8D, concert, bass, voice, old tape and late night.\n- Sleep timer: the music stops by itself.\n- 10-band EQ with presets, bass, warmth, speed, pitch and loudness.\n- Songs blend into each other, and silence at their start and end is left out. Both can be turned off under AUDIO, SONG CHANGE.\n- Headphone tuning: pick yours out of 6028 under AUDIO, HEADPHONES, and the app evens out their sound.\n- On Gh0st OS the music plays on behind other apps.\n- Search, sorting, and song numbers: type 25 to go to song 25.\n- DJ: turn the CardputerZero like a record and the song rewinds or scratches with it. It needs the motion sensor, so not on the Lite.\n- Your last song waits where you left it.\n- Sound tests from 20 Hz to 20 kHz. They are for fun, not medical tests.\n- Headset buttons on headphones with a wire: back, play and next. Set them up under SCREEN, Headset button, Enter. For this it watches the microphone line of the headset. No sound is kept or sent.\n- Battery saver, and the screen can go fully dark while the music plays.\n\nCONTROLS\nQ, Space or Enter: play, pause\nDel: add the song to a playlist, or take it out\nW / E: last song, next song (or station)\nZ / C: 10 seconds back, forward\n0-9: type a song number\nR: repeat all, repeat this song, off\nJ: shuffle\nP: DJ, turn the device like a record\nN: sound presets\nG: sleep timer\nS / D: quieter, louder\nA: mute\nB or V: next look\nU / I: darker, brighter\nO: screen off\nTab: menu\nL: songs\nG: search\nM: ENDLESS\nY: YouTube\nT: sound tests\nK: back to the player\nH: all keys, and Enter there plays the intro again\nOn the RADIO page: Enter searches and plays, Tab saves or removes a station. Del does it while the station plays\nIn lists and settings: F Z X C are the arrows, Enter chooses\nIn a playlist: B adds songs, Del twice takes one out. On its name in the menu: R renames it, Del twice deletes it. Your songs stay.\nEsc: back. Hold it to close the app.\n\nCREDITS\nIn the menu (Tab), last entry. The 3D sound is made from the KEMAR head measurements by Bill Gardner and Keith Martin, MIT Media Lab. The headphone tuning comes from AutoEq by Jaakko Pasanen.\n\nPRIVACY\nThe app only goes online when you use the YouTube page or the radio. Your search words and the songs you pick go to YouTube, and the newest yt-dlp comes from its GitHub page. Not made by or connected to YouTube. The list of radio stations comes from radio-browser.info: your search words and which station you play go there. Playing connects to the station. Nothing else is sent anywhere. No account and no root. On Gh0st OS the app keeps running behind other apps until you close it.",
       "locales": {
         "zh-CN": {
           "title": "Sin Zero",
@@ -24481,9 +24481,9 @@
         "github": "sl01220",
         "display_name": "sl01220"
       },
-      "version": "0.13.0",
+      "version": "0.14.0",
       "published_at": "2026-12-26T19:25:02+00:00",
-      "updated_at": "2026-12-30T11:26:53+00:00",
+      "updated_at": "2026-12-30T12:58:41+00:00",
       "review": {
         "status": "approved"
       },
@@ -24492,10 +24492,10 @@
       "download": {
         "type": "deb",
         "package": "sin-zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sin-zero_0.13.0_arm64.deb",
-        "md5": "fb471097c9bb80d9e3f7807643ab3614",
-        "sha256": "b50653fb27e8ec347333504c1f15b7fd096359e33487402debc95d063311d24f",
-        "size": 3982346
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sin-zero_0.14.0_arm64.deb",
+        "md5": "dcba7e24b3e1e1101f87e9feb49646ea",
+        "sha256": "72a4aabbb9be449f02e7da0b2a82c9eb950128f951719151709b59f394ba82c9",
+        "size": 4335750
       },
       "depends": "ffmpeg, pulseaudio-utils, alsa-utils, python3, ca-certificates",
       "permissions": {
@@ -24504,7 +24504,7 @@
         "imu": true,
         "network": true,
         "additional_hardware": false,
-        "background_service": false,
+        "background_service": true,
         "external_display": false
       },
       "risk_flags": [],
@@ -24513,9 +24513,9 @@
         "screenshots": [
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/1-ring.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/2-dj.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/3-disc.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/4-album-art.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/5-playlists.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/3-album-art.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/4-radio.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/5-headphones.png",
           "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/6-endless.png"
         ]
       },
@@ -24523,9 +24523,9 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/1-ring.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/2-dj.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/3-disc.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/4-album-art.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/5-playlists.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/3-album-art.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/4-radio.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/5-headphones.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sin-zero/screenshots/6-endless.png"
       ],
       "install_count": 2
