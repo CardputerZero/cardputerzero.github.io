@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T20:46:23+08:00",
+  "generated_at": "2026-12-30T20:51:17+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -25818,6 +25818,65 @@
       "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tablo-zero/icon.png",
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tablo-zero/screenshots/channels.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "e6167e04-2089-5c76-8915-4b7e7041ae88",
+      "share_code": "TTNK",
+      "title": "Tagtinker",
+      "summary": "Native 1.25 MHz PP4 infrared ESL toolkit for Cardputer Zero (C11)",
+      "description": "Native Linux C11 port of TagTinker / TagTinker-Enhanced (EE 0.3) for M5Stack Cardputer Zero (BCM2837 / CM0).\r\n\r\nFeatures:\r\n- Jitter-free 1.25 MHz PP4 infrared carrier on GPIO12 using hardware PWM0 + DMA (no LIRC, no external MCU).\r\n- Native 320x170 LCD + keyboard UI (F/X: navigate, Z/C: adjust, Enter/Space: send, Esc: back/quit).\r\n- Persistent known barcodes (~/.config/tagtinker/barcodes.txt) and automatic BMP scan with live 152x152 preview.\r\n- Full CLI (info, ping, wakeup, debug, led, page, image, multi-target, --dry-run).\r\n\r\nPermissions note:\r\n- Driving GPIO12 PWM0+DMA via /dev/mem requires root privileges.\r\n- Without root, the UI launches normally from APPLaunch (navigation, barcode list, BMP preview) and warns if IR root rights are missing.\r\n- To enable hardware IR: run `sudo tagtinker ui` from terminal, or add `/etc/sudoers.d/tagtinker` for passwordless IR subcommands (see README).",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools",
+        "Other"
+      ],
+      "author": {
+        "display_name": "matcha-0x2A",
+        "github": "matcha-0x2A"
+      },
+      "version": "0.3.3",
+      "published_at": "2026-12-30T12:51:17+00:00",
+      "updated_at": "2026-12-30T12:51:17+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-3.0-only",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "tagtinker",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/tagtinker_0.3.3_arm64.deb",
+        "md5": "923746e34db470471263d77303138c14",
+        "sha256": "b00dfa7603c5afcfea32837dd5ef88b2130e14a36346d732dc3da074f5c9c0b1",
+        "size": 22696
+      },
+      "depends": "libc6",
+      "permissions": {
+        "additional_hardware": false,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tagtinker/tagtinker_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tagtinker/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tagtinker/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tagtinker/screenshots/screenshot-2.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tagtinker/tagtinker_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tagtinker/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tagtinker/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/tagtinker/screenshots/screenshot-2.png"
       ],
       "install_count": 0
     },

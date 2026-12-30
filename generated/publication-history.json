@@ -2400,6 +2400,12 @@
       "updated_at": "2026-12-09T21:17:44+00:00",
       "version": "0.1.3"
     },
+    "tagtinker": {
+      "published_at": "2026-12-30T12:51:17+00:00",
+      "sha256": "b00dfa7603c5afcfea32837dd5ef88b2130e14a36346d732dc3da074f5c9c0b1",
+      "updated_at": "2026-12-30T12:51:17+00:00",
+      "version": "0.3.3"
+    },
     "tailputerzero": {
       "published_at": "2026-11-20T10:11:10+00:00",
       "sha256": "41c2d539e7397f2e44f5ba1c3cac5c0f6a8699b1710301fe562042df1f48cf95",
