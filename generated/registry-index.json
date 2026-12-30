@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T14:53:28+08:00",
+  "generated_at": "2026-12-30T15:51:47+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -6626,6 +6626,93 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ime/screenshots/01_japanese_input.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-ime/screenshots/02_conversion.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "f760b66b-ad80-5c13-b4b3-59c4bbf4d327",
+      "share_code": "IMUL",
+      "title": "IMU",
+      "summary": "5-material skeuomorphic spirit level with XYZ auto-rotation & level sound.",
+      "description": "IMU turns CardputerZero into a museum-grade physical spirit level powered directly by the built-in BMI270 accelerometer at 60 FPS.\n\nHighlights:\n- 5 Cohesive Material Families (key 4 / Z / C): Wood (oiled American walnut + solid brass end-caps + amber-honey vials), Tool Plastic (safety-yellow ABS + black ribbed rubber bumpers + reflective grey monochrome LCD + neon green vials), Brass (pure satin-brushed solid brass + knurled collars + pale celadon-emerald vials), Aluminum (CNC-milled 6061 silver billet + engraved mm ruler ticks + machinist cobalt-blue vials), and Carbon Fiber (2x2 matte twill woven carbon + dark titanium frame + vermilion ticks + sapphire cyan vials).\n- Consistent 3-Axis XYZ Auto-Orientation (key 5 / Tab): every material seamlessly switches across Z-Flat 2D Bullseye (320x170), X-Horizontal Bar (0° / 180° ceiling flip), and Y-Vertical Plumb (90° / 270° portrait 170x320) with Schmitt hysteresis — or lock any axis manually.\n- Real Fluid Bubble Physics & Optical Glass: second-order alcohol-damped bubble motion, total-internal-reflection meniscus rim, Fresnel specular arcs, caustic light reflections, etched target rings over the moving bubble, and faceted emerald LEVEL jewel.\n- Smart Acoustic Guidance (key 8 / M): crystal glass chime on ±0.35° level lock (with re-arm hysteresis), motion-gated rising proximity ticks as you actively tilt near 0° (silent when stationary), and crisp tactile switch detents.",
+      "locales": {
+        "zh-CN": {
+          "title": "IMU",
+          "summary": "超拟物 5 材质气泡水平仪（木质/塑料/黄铜/铝材/碳纤维），XYZ 自动切换与找平音效。",
+          "description": "IMU 充分调用 CardputerZero 内置 BMI270 传感器，以 60 FPS 原生帧缓冲渲染呈现 5 大经典实体材质风格的气泡水平仪，每种材质均保持 Z 平放 / X 水平 / Y 垂直三方向视觉完全一致：\n\n1. 木质（Wood）：油润胡桃木机身 + 拉丝实心黄铜护角与一字铜螺丝 + 琥珀蜂蜜色玻璃水准泡。\n2. 工具塑料（Plastic）：高可视安全黄工程 ABS + 黑色防滑橡胶防撞护边 + 真实反射灰绿单色液晶屏 + 荧光黄绿气泡。\n3. 黄铜（Brass）：纯拉丝实心复古黄铜 + 滚花铜表圈与水准管套环 + 淡翡翠测绘液 + 飘动副微泡。\n4. 铝材（Aluminum）：6061 CNC 精铣本色航空银铝 + 激光雕刻毫米刻度尺 + 钴冰蓝机加工精密水准泡。\n5. 碳纤维（Carbon）：2×2 哑光斜纹编织碳纤维面板 + 深钛边框 + 朱红精密刻度 + 蓝绿宝石反光槽。\n\n支持平放 2D 牛眼 / 水平 0°·180° 倒置翻转 / 垂直 90°·270° 竖屏铅垂全自动切换（5 键 / Tab 可手动锁定）、6 键短按归零 / 长按校准、7 键冻结、8 键智能防爆音听觉找平引导。"
+        },
+        "ja": {
+          "title": "IMU",
+          "summary": "超スキューモーフィック5素材水準器（木製・樹脂・真鍮・アルミ・カーボン）。XYZ自動切替対応。",
+          "description": "CardputerZero 内蔵 BMI270 で動作する 60 FPS ネイティブ Rust 製水準器。木製・工具プラスチック・真鍮・CNCアルミ・2x2綾織カーボンの5素材すべてで平置き(Z)・水平(X)・垂直(Y)の3方向が統一デザインで自動切替します。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "IMU",
+          "summary": "超拟物 5 材质气泡水平仪（木质/塑料/黄铜/铝材/碳纤维），XYZ 自动切换与找平音效。",
+          "description": "IMU 充分调用 CardputerZero 内置 BMI270 传感器，以 60 FPS 原生帧缓冲渲染呈现 5 大经典实体材质风格的气泡水平仪，每种材质均保持 Z 平放 / X 水平 / Y 垂直三方向视觉完全一致：\n\n1. 木质（Wood）：油润胡桃木机身 + 拉丝实心黄铜护角与一字铜螺丝 + 琥珀蜂蜜色玻璃水准泡。\n2. 工具塑料（Plastic）：高可视安全黄工程 ABS + 黑色防滑橡胶防撞护边 + 真实反射灰绿单色液晶屏 + 荧光黄绿气泡。\n3. 黄铜（Brass）：纯拉丝实心复古黄铜 + 滚花铜表圈与水准管套环 + 淡翡翠测绘液 + 飘动副微泡。\n4. 铝材（Aluminum）：6061 CNC 精铣本色航空银铝 + 激光雕刻毫米刻度尺 + 钴冰蓝机加工精密水准泡。\n5. 碳纤维（Carbon）：2×2 哑光斜纹编织碳纤维面板 + 深钛边框 + 朱红精密刻度 + 蓝绿宝石反光槽。\n\n支持平放 2D 牛眼 / 水平 0°·180° 倒置翻转 / 垂直 90°·270° 竖屏铅垂全自动切换（5 键 / Tab 可手动锁定）、6 键短按归零 / 长按校准、7 键冻结、8 键智能防爆音听觉找平引导。"
+        },
+        "ja": {
+          "title": "IMU",
+          "summary": "超スキューモーフィック5素材水準器（木製・樹脂・真鍮・アルミ・カーボン）。XYZ自動切替対応。",
+          "description": "CardputerZero 内蔵 BMI270 で動作する 60 FPS ネイティブ Rust 製水準器。木製・工具プラスチック・真鍮・CNCアルミ・2x2綾織カーボンの5素材すべてで平置き(Z)・水平(X)・垂直(Y)の3方向が統一デザインで自動切替します。"
+        }
+      },
+      "categories": [
+        "Hardware & IoT",
+        "System Tools"
+      ],
+      "author": {
+        "display_name": "Zhu Zhe",
+        "github": "zhuzhe1983"
+      },
+      "version": "0.2.1-m5stack1",
+      "published_at": "2026-12-30T07:51:47+00:00",
+      "updated_at": "2026-12-30T07:51:47+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/zhuzhe1983/cp0-IMU",
+      "download": {
+        "type": "deb",
+        "package": "cp0-imu",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-imu_0.2.1-m5stack1_arm64.deb",
+        "md5": "6f3ef1ddb811a49a4c1cdf093cfa7b54",
+        "sha256": "a5fe0b341467fab5d705d08f5ce2766344e7800b16012b151e9e92be38d11739",
+        "size": 358968
+      },
+      "depends": "libc6",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": true,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-imu/cp0-imu.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-imu/screenshots/01_wood_x_horiz.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-imu/screenshots/02_plastic_x_horiz.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-imu/screenshots/03_brass_z_flat.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-imu/screenshots/04_aluminum_x_horiz.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-imu/screenshots/05_carbon_x_horiz.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-imu/screenshots/02_plastic_z_flat.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-imu/cp0-imu.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-imu/screenshots/01_wood_x_horiz.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-imu/screenshots/02_plastic_x_horiz.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-imu/screenshots/03_brass_z_flat.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-imu/screenshots/04_aluminum_x_horiz.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-imu/screenshots/05_carbon_x_horiz.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-imu/screenshots/02_plastic_z_flat.png"
       ],
       "install_count": 0
     },

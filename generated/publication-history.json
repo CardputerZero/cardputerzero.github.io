@@ -612,6 +612,12 @@
       "updated_at": "2026-12-09T11:57:30+00:00",
       "version": "0.1.4"
     },
+    "cp0-imu": {
+      "published_at": "2026-12-30T07:51:47+00:00",
+      "sha256": "a5fe0b341467fab5d705d08f5ce2766344e7800b16012b151e9e92be38d11739",
+      "updated_at": "2026-12-30T07:51:47+00:00",
+      "version": "0.2.1-m5stack1"
+    },
     "cp0-ir-master": {
       "published_at": "2026-12-08T11:42:43+00:00",
       "sha256": "f1ee394b35e4b744a21dab02daecf09e4c83aa832b5d95908bf70235221fa166",
