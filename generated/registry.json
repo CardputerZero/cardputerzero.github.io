@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T19:30:17+08:00",
+  "generated_at": "2026-12-30T19:38:22+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -30553,6 +30553,77 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroday/screenshots/pet.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroday/screenshots/clock.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zeroday/screenshots/terminal.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "56d0d986-4b64-5422-8055-75d84417c4ad",
+      "share_code": "ZDCK",
+      "title": "ZeroDeck",
+      "summary": "Original 320x170 tactical pocket multi-tool HUD for CardputerZero.",
+      "description": "An original 320x170 tactical pocket multi-tool running natively on /dev/fb0 (RGB565) with tca8418c evdev input (F/Z/X/C direct arrow keys, no Fn required). Includes 4 switchable themes, animated radar dashboard, 2x5 app launcher, 7-segment chrono/stopwatch/Pomodoro, passive WiFi/BLE radar, read-only .sub/.ir/.nfc signal analyzer, file vault, HW diagnostics (EXT 14P/Grove pinout, I2C scan, 46-key test), safe macro linter, toolbox (base converter, RNG, Snake) and settings.",
+      "locales": {
+        "zh-CN": {
+          "title": "ZeroDeck 零号甲板",
+          "summary": "专为 CardputerZero 打造的 320×170 原创战术口袋工具箱。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "ZeroDeck 零号甲板",
+          "summary": "专为 CardputerZero 打造的 320×170 原创战术口袋工具箱。"
+        }
+      },
+      "categories": [
+        "System Tools",
+        "Hardware & IoT"
+      ],
+      "author": {
+        "display_name": "wwhebian-sudo",
+        "github": "wwhebian-sudo"
+      },
+      "version": "1.0.0",
+      "published_at": "2026-12-30T11:38:22+00:00",
+      "updated_at": "2026-12-30T11:38:22+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/wwhebian-sudo/ZeroDeck",
+      "download": {
+        "type": "deb",
+        "package": "zerodeck",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zerodeck_1.0.0_arm64.deb",
+        "md5": "2a9abeffd9aff05cda745f69ba9b3076",
+        "sha256": "8e5cd6a60b701bf77dbbb8f80e7b11d842583d0068762fb559575ba399658180",
+        "size": 25264
+      },
+      "depends": "python3, python3-pil, fonts-noto-cjk | fonts-wqy-microhei",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodeck/zerodeck.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodeck/screenshots/01_dashboard.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodeck/screenshots/02_launcher.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodeck/screenshots/03_chrono.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodeck/screenshots/04_net_radar.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodeck/zerodeck.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodeck/screenshots/01_dashboard.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodeck/screenshots/02_launcher.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodeck/screenshots/03_chrono.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zerodeck/screenshots/04_net_radar.png"
       ],
       "install_count": 0
     },
