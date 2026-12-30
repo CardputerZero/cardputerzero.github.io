@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T19:58:54+08:00",
+  "generated_at": "2026-12-30T20:17:19+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -28519,6 +28519,80 @@
       "screenshots": [
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wx-radar/screenshots/radar.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/wx-radar/screenshots/forecast.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "829c2fef-0e41-5711-a557-c9adf5037c29",
+      "share_code": "X6ZR",
+      "title": "x6x00zero",
+      "summary": "X6100/X6200 waterfall, CW decode, FT8/FT4 contacts, map and log.",
+      "description": "Control a Xiegu X6100 or X6200 running OpenX6X00 from Cardputer Zero. Enable Browser Remote on the radio, select the profile in Settings and choose Pair Remote. Enter the code shown on the radio. Use a trusted network. Radio and CW listening also require TCI.\n\nTune bands, view the waterfall, decode CW, map stations and record contacts. FT8 and FT4 run on the radio. The Log view reads OpenX6X00 contacts. Enable QRZ to submit newly confirmed app contacts. OpenX6X00 handles Wavelog. Press W for the digital waterfall and Tab for the menu. Online reports, updates and optional QRZ or Wavelog sync require internet access.\n\nOpening FT8 or FT4 and changing digital bands can transmit RF automatically through the internal tuner. Check the antenna and authorized band first. Monitor the radio and verify SWR. Use Tab for manual tuning or T in paired Radio/CW. Fn+A mutes the radio and Fn+S/D adjust its volume.\n\nAuto CQ, Call CQ, Call selected and Reply / continue can transmit repeatedly, even after Wi-Fi disconnects. Set your licensed call, grid, power and clock on the radio. Verify the antenna, frequency and radio power setting before starting. Press Space to request Stop and confirm RX on the radio. Mode or band changes can retune the radio. Voice and CW are receive only.\n\nDigital transmission is experimental. A live 5 W FT8 CQ completed on an X6100. FT4 transmission and X6200 hardware remain untested. With optional administrator setup, Linux startup attempts to disable Wi-Fi power saving and saves that preference for active NetworkManager profiles.",
+      "locales": {
+        "zh-CN": {
+          "title": "x6x00zero",
+          "summary": "适用于 OpenX6X00 的 X6100/X6200 接收、瀑布图、CW、FT8/FT4 收发及日志。"
+        },
+        "ja": {
+          "title": "x6x00zero",
+          "summary": "OpenX6X00 搭載 X6100/X6200 用の受信、ウォーターフォール、CW 解読・FT8/FT4 交信とログ。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "x6x00zero",
+          "summary": "适用于 OpenX6X00 的 X6100/X6200 接收、瀑布图、CW、FT8/FT4 收发及日志。"
+        },
+        "ja": {
+          "title": "x6x00zero",
+          "summary": "OpenX6X00 搭載 X6100/X6200 用の受信、ウォーターフォール、CW 解読・FT8/FT4 交信とログ。"
+        }
+      },
+      "categories": [
+        "Radio & Comms"
+      ],
+      "author": {
+        "github": "unagisan69",
+        "display_name": "unagisan69"
+      },
+      "version": "0.4.17",
+      "published_at": "2026-12-30T12:17:19+00:00",
+      "updated_at": "2026-12-30T12:17:19+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-3.0-only",
+      "source_repo": "https://github.com/unagisan69/x6x00zero",
+      "download": {
+        "type": "deb",
+        "package": "x6x00zero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/x6x00zero_0.4.17_arm64.deb",
+        "md5": "a03b576f2a3e85989159ca718a18773d",
+        "sha256": "491d77e87e6841764cfaa116f80fc53a37109429c995e6c25c20e9957f46cbbb",
+        "size": 2324808
+      },
+      "depends": "libc6, python3, python3-pil, python3-websocket, python3-numpy, python3-paho-mqtt, fonts-dejavu-core, iw, sudo, alsa-utils, libasound2-plugins, pipewire-pulse",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/x6x00zero/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/x6x00zero/screenshots/home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/x6x00zero/screenshots/waterfall.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/x6x00zero/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/x6x00zero/screenshots/home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/x6x00zero/screenshots/waterfall.png"
       ],
       "install_count": 0
     },
