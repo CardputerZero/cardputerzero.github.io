@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T19:26:53+08:00",
+  "generated_at": "2026-12-30T19:30:17+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -23550,6 +23550,67 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rush-hour/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rush-hour/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/rush-hour/screenshots/screenshot-3.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "b9c4830c-d811-5b4f-a7bf-7f0643cfca34",
+      "share_code": "SMAP",
+      "title": "SaM Maps",
+      "summary": "Offline-capable GPS maps and turn-by-turn navigation, with Android Auto",
+      "description": "SaM Maps turns your M5Stack CardputerZero into a pocket navigator. With the Cap LoRa-1262 GNSS module attached, it shows your live position from GPS, GLONASS, Galileo and BeiDou on an OpenStreetMap map that pans and zooms smoothly.\r\n\r\nSearch for places, addresses or coordinates, sorted by distance.\r\nTurn-by-turn directions for walking, cycling and driving, with ETA, arrival alerts and automatic rerouting.\r\nNearby: find fuel, food, cafés, ATMs, hospitals, pharmacies, parking and more.\r\nOffline trips: save a route and its map area, then navigate with no internet. You can also add your own .mbtiles maps.\r\nSaved places, history and GPX track recording, with a trip computer.\r\nGNSS status screen with signal bars, accuracy and heading.\r\nAndroid Auto (experimental): plug your Android phone in by USB to show its Google Maps view on the CardputerZero screen.\r\nRuns without root and is fully keyboard-driven. Free software under GPL-3.0-or-later.\r\n\r\nRequires the Cap LoRa-1262 for GPS. Online search, routing and map download need a network connection. Android Auto needs a USB data cable and your user in the plugdev group. Android Auto is a trademark of Google LLC.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Creative & Office",
+        "Lifestyle"
+      ],
+      "author": {
+        "display_name": "Sanchit Minda",
+        "github": "sanchitminda"
+      },
+      "version": "0.1.0-1",
+      "published_at": "2026-12-30T11:30:17+00:00",
+      "updated_at": "2026-12-30T11:30:17+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "GPL-3.0",
+      "source_repo": "https://github.com/sanchitminda/",
+      "download": {
+        "type": "deb",
+        "package": "sam-maps",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sam-maps_0.1.0-1_arm64.deb",
+        "md5": "378851ed2ba25916df9b96bf4b206956",
+        "sha256": "9af962c330379e4def9a33dd38964488daf84860147be615668d9f5d7fc247a3",
+        "size": 458884
+      },
+      "depends": "libc6, libstdc++6, libfreetype6, libcjson1, libcurl4t64 | libcurl4, libsqlite3-0, libusb-1.0-0, libssl3t64 | libssl3, fonts-dejavu-core",
+      "permissions": {
+        "additional_hardware": true,
+        "background_service": false,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-maps/sam-maps_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-maps/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-maps/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-maps/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-maps/screenshots/screenshot-3.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-maps/sam-maps_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-maps/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-maps/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-maps/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/sam-maps/screenshots/screenshot-3.png"
       ],
       "install_count": 0
     },
