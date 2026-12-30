@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T15:51:47+08:00",
+  "generated_at": "2026-12-30T15:55:21+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -6563,6 +6563,87 @@
       "install_count": 0
     },
     {
+      "uuid": "b70d5ce6-e1c6-5253-8579-7d1c454e4808",
+      "share_code": "CLC0",
+      "title": "Calculator Classic",
+      "summary": "Classic 44-key scientific calculator with trig/log functions & key sounds.",
+      "description": "Calculator Classic preserves the original full-keypad scientific calculator edition for M5Stack CardputerZero.\n\nHighlights:\n- Full Visual 44-Key Scientific Grid: iOS-inspired dark charcoal & bright orange accent buttons displaying numbers, operators, parentheses, trig (sin/cos/tan/asin/acos/atan/sinh/cosh/tanh), logarithms (ln/log), powers (x^2/x^3/x^y/10^x/e^x), sqrt, 1/x, factorial (!), abs, pi, e, Rand, Ans, and 2nd-function shift.\n- Native CardputerZero Hardware Keyboard Support: direct numeric & operator entry with dynamic TCA8418 keymap loading (/usr/share/keymaps/tca8418_keypad_m5stack_keymap.map), directional navigation across the on-screen button matrix, short Backspace to delete, long Backspace to clear.\n- Melodic Key Feedback: subtle musical tone cues per digit and operator key.\n- Coexists cleanly alongside the built-in minimal Calculator without package or file conflicts.",
+      "locales": {
+        "zh-CN": {
+          "title": "经典科学计算器",
+          "summary": "经典 44 键可视化科学计算器：三角/对数/幂运算、Deg/Rad 与按键音效。",
+          "description": "经典科学计算器（Calculator Classic）保留并升级了 CardputerZero 最早期的满屏 44 键科学计算器版本，并与系统极简版计算器独立共存、互不冲突。\n\n主要特性：\n- 经典 iOS 风格 4×11 可视化按键矩阵：深灰与橙色高对比功能键，支持三角/反三角/双曲函数、ln/log 对数、平方/立方/任意幂、阶乘、倒数、绝对值、π/e、随机数 Rand、Ans 上次结果及 2nd 切换。\n- 完整适配 CardputerZero 实体键盘：支持数字与运算符直接输入、自动加载 TCA8418 符号键位映射、方向键在虚拟按键间移动高亮选中、短按退格删除、长按清空。\n- 轻脆音阶按键反馈：数字键与功能键配有柔和提示音。"
+        },
+        "ja": {
+          "title": "Calculator Classic",
+          "summary": "クラシック44キー関数電卓。三角関数・対数・べき乗・TCA8418キーマップ対応。",
+          "description": "CardputerZero 初期のフルキーパッド関数電卓を最新ファームウェア（panel-mipi-dbid / TCA8418）対応で復活させたクラシック版。三角・対数・べき乗・階乗・Ans・2nd シフトに対応します。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "经典科学计算器",
+          "summary": "经典 44 键可视化科学计算器：三角/对数/幂运算、Deg/Rad 与按键音效。",
+          "description": "经典科学计算器（Calculator Classic）保留并升级了 CardputerZero 最早期的满屏 44 键科学计算器版本，并与系统极简版计算器独立共存、互不冲突。\n\n主要特性：\n- 经典 iOS 风格 4×11 可视化按键矩阵：深灰与橙色高对比功能键，支持三角/反三角/双曲函数、ln/log 对数、平方/立方/任意幂、阶乘、倒数、绝对值、π/e、随机数 Rand、Ans 上次结果及 2nd 切换。\n- 完整适配 CardputerZero 实体键盘：支持数字与运算符直接输入、自动加载 TCA8418 符号键位映射、方向键在虚拟按键间移动高亮选中、短按退格删除、长按清空。\n- 轻脆音阶按键反馈：数字键与功能键配有柔和提示音。"
+        },
+        "ja": {
+          "title": "Calculator Classic",
+          "summary": "クラシック44キー関数電卓。三角関数・対数・べき乗・TCA8418キーマップ対応。",
+          "description": "CardputerZero 初期のフルキーパッド関数電卓を最新ファームウェア（panel-mipi-dbid / TCA8418）対応で復活させたクラシック版。三角・対数・べき乗・階乗・Ans・2nd シフトに対応します。"
+        }
+      },
+      "categories": [
+        "System Tools",
+        "Education"
+      ],
+      "author": {
+        "display_name": "Zhu Zhe",
+        "github": "zhuzhe1983"
+      },
+      "version": "1.0.1-m5stack1",
+      "published_at": "2026-12-30T07:55:21+00:00",
+      "updated_at": "2026-12-30T07:55:21+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/zhuzhe1983/cp0-Calculator0",
+      "download": {
+        "type": "deb",
+        "package": "cp0-calculator0",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-calculator0_1.0.1-m5stack1_arm64.deb",
+        "md5": "e254eb8a48c8c4c50867a763411e9ddf",
+        "sha256": "ac19ae2f8ca007b137359e942360f59557109f59b823616af782ce985461771d",
+        "size": 475292
+      },
+      "depends": "libc6, libstdc++6, libgcc-s1",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-calculator0/cp0-calculator0.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-calculator0/screenshots/01-idle.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-calculator0/screenshots/02-sin30.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-calculator0/screenshots/03-formula.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-calculator0/cp0-calculator0.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-calculator0/screenshots/01-idle.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-calculator0/screenshots/02-sin30.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-calculator0/screenshots/03-formula.png"
+      ],
+      "install_count": 0
+    },
+    {
       "uuid": "1a7aa8ef-d9bc-5c25-b234-ffaf53770c30",
       "share_code": "JPIM",
       "title": "JP Terminal",
@@ -7186,6 +7267,176 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-snow/screenshots/decor.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-snow/screenshots/manage.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-snow/screenshots/enable.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "cf293f87-810a-5f54-b26f-9641bef3ac68",
+      "share_code": "TAPE",
+      "title": "TAPE",
+      "summary": "4-skin skeuomorphic retro cassette recorder with live VU & 3D tape rack.",
+      "description": "TAPE transforms CardputerZero into a tactile, hyper-skeuomorphic retro cassette and reel-to-reel studio tape recorder running at 60 FPS on the native 320x170 framebuffer.\n\nHighlights:\n- 4 Cohesive Physical Deck Skins (key 8, persisted across launches):\n  1. WALKMAN — Satin brushed silver aluminum Sony Walkman deck, smoked glass window with spinning dual hubs & brown oxide tape pack, warm cream backlit analog VU needle, glowing red REC LED, and classic Walkman orange accent stripe.\n  2. REEL — Oiled American walnut hardwood cheeks + champagne brushed aluminum Nagra/Revox faceplate, dual rotating precision 3-spoke metallic open reels with dynamically shifting tape-pack radii, warm amber backlit analog VU gauge, and rolling 4-digit mechanical drum tape counter.\n  3. TDK — Full-screen macro translucent smoky-clear TDK SA-90 cassette shell with exposed brown oxide coils, rotating white 6-tooth spoked hubs, textured cream paper index label, and 18-segment green-yellow-red LED VU bar with peak hold.\n  4. MCINTOSH — Glossy jet-black glass studio deck with brushed silver side rails, iconic dual glowing electric-blue backlit analog VU needle meters, emerald-trimmed cassette bay, and glowing cyan 7-segment digital timecode.\n- Skeuomorphic 3D Cassette Rack Library (key 7): browse recordings stored in ~/Recordings/cp0-tape/ as physical 3D J-card cassette spines inside a skin-matched carrying case / walnut cabinet / acrylic rack / studio drawer. The selected tape physically slides outward with a drop shadow; double-press 6 within 2 seconds for safe deletion.\n- Real Audio Recording & Playback: captures 24 kHz 16-bit mono PCM WAV via PipeWire (pw-cat) or ALSA (arecord/aplay) with real-time 20ms RMS/peak VU metering, ES8389-safe peak limiting (<= 0.80 playback, <= 0.22 mechanical deck clicks), pause/resume, +/-5s seek, and safe WAV header finalization on exit.\n- Natural Hardware Controls: 4 Rec, 5 Play, 6 Stop (Del in List), 7 List/Deck, 8 Skin, Space (Play/Pause), Enter (Record/Stop on Deck; Load & Play in List), Up/Down/W/S (switch tape / browse rack), Left/Right/Z/C (rewind/fast-forward -5s/+5s or page list), Esc/Q (back / clean exit).",
+      "locales": {
+        "zh-CN": {
+          "title": "TAPE",
+          "summary": "超拟物复古磁带录音机（Walkman/盘式/TDK/麦景图），实时VU与立体磁带架。",
+          "description": "TAPE 将 CardputerZero 化身为 60 FPS 原生帧缓冲渲染的超拟物复古磁带与盘式录音机，提供 4 套全物理材质皮肤（8 键切换并持久化保存）：\n\n1. WALKMAN：拉丝航空银索尼随身听机身、烟熏玻璃磁带窗与旋转磁带盘、暖黄背光指针 VU 表、红色 REC 宝石灯与经典橙银条纹。\n2. REEL：油润胡桃木侧板 + 香槟金拉丝 Nagra/Revox 盘式机面板、随进度真实变化的双 3 辐金属开盘卷轴、暖琥珀背光模拟 VU 表与 4 位机械滚轮计数器。\n3. TDK：全屏微距半透明烟熏 TDK SA-90 磁带壳、深棕磁粉卷带与白色 6 齿卷轴、做旧米白纸质标签及顶部 18 段绿黄红峰值 LED 电平条。\n4. MCINTOSH：亮黑钢化玻璃与银铝侧轨麦景图工作室卡座、标志性双电光蓝背光模拟 VU 指针表、翠绿边框磁带窗与青绿 7 段数码时间码。\n\n按 7 键进入与当前皮肤材质完全一致的 3D 物理磁带收纳架，选中的磁带会向右拉出并带立体阴影；支持 PipeWire/ALSA 真实 24kHz WAV 录音与回放、实时电平表驱动、±5 秒快进快退与 6 键双击安全删除。"
+        },
+        "ja": {
+          "title": "TAPE",
+          "summary": "超スキューモーフィック4スキン・カセット録音機。リアルタイムVU＆3Dテープ棚付。",
+          "description": "CardputerZero 向け 60 FPS ネイティブ Rust 製レトロカセット＆オープンリール録音機。Walkman シルバー・ウォールナット製オープンリール・TDK 透明カセット・McIntosh ブルー VU デッキの4スキンと、各スキンに調和する立体3Dカセット収納ラックを搭載。PipeWire / ALSA による 24kHz WAV 録音・再生とリアルタイム VU メーターに対応。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "TAPE",
+          "summary": "超拟物复古磁带录音机（Walkman/盘式/TDK/麦景图），实时VU与立体磁带架。",
+          "description": "TAPE 将 CardputerZero 化身为 60 FPS 原生帧缓冲渲染的超拟物复古磁带与盘式录音机，提供 4 套全物理材质皮肤（8 键切换并持久化保存）：\n\n1. WALKMAN：拉丝航空银索尼随身听机身、烟熏玻璃磁带窗与旋转磁带盘、暖黄背光指针 VU 表、红色 REC 宝石灯与经典橙银条纹。\n2. REEL：油润胡桃木侧板 + 香槟金拉丝 Nagra/Revox 盘式机面板、随进度真实变化的双 3 辐金属开盘卷轴、暖琥珀背光模拟 VU 表与 4 位机械滚轮计数器。\n3. TDK：全屏微距半透明烟熏 TDK SA-90 磁带壳、深棕磁粉卷带与白色 6 齿卷轴、做旧米白纸质标签及顶部 18 段绿黄红峰值 LED 电平条。\n4. MCINTOSH：亮黑钢化玻璃与银铝侧轨麦景图工作室卡座、标志性双电光蓝背光模拟 VU 指针表、翠绿边框磁带窗与青绿 7 段数码时间码。\n\n按 7 键进入与当前皮肤材质完全一致的 3D 物理磁带收纳架，选中的磁带会向右拉出并带立体阴影；支持 PipeWire/ALSA 真实 24kHz WAV 录音与回放、实时电平表驱动、±5 秒快进快退与 6 键双击安全删除。"
+        },
+        "ja": {
+          "title": "TAPE",
+          "summary": "超スキューモーフィック4スキン・カセット録音機。リアルタイムVU＆3Dテープ棚付。",
+          "description": "CardputerZero 向け 60 FPS ネイティブ Rust 製レトロカセット＆オープンリール録音機。Walkman シルバー・ウォールナット製オープンリール・TDK 透明カセット・McIntosh ブルー VU デッキの4スキンと、各スキンに調和する立体3Dカセット収納ラックを搭載。PipeWire / ALSA による 24kHz WAV 録音・再生とリアルタイム VU メーターに対応。"
+        }
+      },
+      "categories": [
+        "Media",
+        "Creative & Office"
+      ],
+      "author": {
+        "display_name": "Zhu Zhe",
+        "github": "zhuzhe1983"
+      },
+      "version": "0.1.2-m5stack1",
+      "published_at": "2026-12-30T07:55:21+00:00",
+      "updated_at": "2026-12-30T07:55:21+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/zhuzhe1983/cp0-TAPE",
+      "download": {
+        "type": "deb",
+        "package": "cp0-tape",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-tape_0.1.2-m5stack1_arm64.deb",
+        "md5": "b06d95435c64690ec022a9be11c24ab7",
+        "sha256": "01e9404ec75f2920749d855626a9aaa45ecc0583601b979958d7b66a1de7a7d5",
+        "size": 343416
+      },
+      "depends": "libc6",
+      "permissions": {
+        "camera": false,
+        "microphone": true,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tape/cp0-tape.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tape/screenshots/01_walkman_rec.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tape/screenshots/02_reel_play.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tape/screenshots/03_tdk_rec.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tape/screenshots/04_mcintosh_play.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tape/screenshots/05_list_walkman.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tape/screenshots/06_list_walnut.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tape/cp0-tape.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tape/screenshots/01_walkman_rec.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tape/screenshots/02_reel_play.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tape/screenshots/03_tdk_rec.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tape/screenshots/04_mcintosh_play.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tape/screenshots/05_list_walkman.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tape/screenshots/06_list_walnut.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "b920179e-eec6-52de-8429-9902dbd91826",
+      "share_code": "TMPO",
+      "title": "TEMPO",
+      "summary": "4-skin vintage mechanical metronome with sample-accurate audio & tap tempo.",
+      "description": "TEMPO turns CardputerZero into a museum-grade vintage mechanical and studio metronome rendered natively at 60 FPS with sample-accurate real-time audio locked 1:1 to the visual pendulum.\n\nHighlights:\n- 4 Cohesive Skeuomorphic Skins (key 8): Wittner (lacquered mahogany cabinet, inlaid satin brass arc scale 40–208, sliding trapezoid weight moving realistically with BPM, warm amber downbeat lamp), Brass (brushed antique solid brass horology faceplate, meshing escapement gears ticking on every beat, ruby pivot jewel, blued-steel needle across ivory enamel dial, knurled crown, emerald jewel), Braun (Dieter Rams matte off-white aluminum studio faceplate, crisp matte-black needle, iconic yellow/orange/green tactile accents, perforated speaker grilles, reflective monochrome LCD), and Nixie (dark gunmetal beatbox with 3 glowing warm-orange IN-18 Nixie tubes, sweeping cyan-green VFD pendulum arc, physical beat indicator lamps, and rotating machined aluminum BPM knob).\n- Sample-Accurate Zero-Jitter Audio Engine: persistent 24 kHz streaming PCM via PipeWire (ALSA fallback) driven directly by exact audio sample count with zero OS sleep drift and ES8389-safe headroom.\n- 4 Distinct Acoustic Click Voices (key 7): Wittner hollow mahogany Woodblock (with downbeat brass bell ping), alternating Brass Clockwork tick-tock, crisp studio Rimshot, and pure musical Beep.\n- Musical Controls: Space / 4 to Play/Stop immediately, Enter / 5 for instant Tap Tempo (40–208 BPM), 6 to cycle time signatures (4/4, 3/4, 6/8, 2/4, 5/4, Free), Left/Right (Z/C, -/=) for ±1 BPM, Up/Down (W/S) for ±5 BPM, and automatic settings persistence.",
+      "locales": {
+        "zh-CN": {
+          "title": "TEMPO",
+          "summary": "超拟物4风格复古机械节拍器（威特纳胡桃木/黄铜钟表/博朗/辉光管），采样级零抖动音频。",
+          "description": "TEMPO 将 CardputerZero 化作 60 FPS 原生帧缓冲渲染的博物馆级复古机械与工作室节拍器，内置 4 大经典实体风格（8 键切换）：\n\n1. WITTNER（威特纳胡桃木）：清漆红木琴箱 + 镶嵌拉丝黄铜弧形刻度板（40–208）+ 随 BPM 真实上下滑动的梯形黄铜重锤摆杆 + 暖琥珀强拍指示灯。\n2. BRASS（实心黄铜钟表）：复古拉丝黄铜表盘 + 每拍真实啮合跳动的镂空擒纵齿轮与红宝石轴眼 + 象牙珐琅刻度盘与烤蓝钢针 + 滚花上弦表冠 + 翡翠强拍宝石灯。\n3. BRAUN（博朗工作室）：迪特·拉姆斯极简暖灰哑光铝面板 + 经典黄橙绿三色触控圆点与精密穿孔扬声器网罩 + 反射式灰绿单色液晶屏。\n4. NIXIE（辉光管节拍盒）：哑光深枪灰机身 + 3 支发光暖橙 IN-18 辉光数码管 + 扫动青绿 VFD 荧光摆弧 + 实体强弱拍指示灯 + 随 BPM 同步旋转的精铣铝旋钮。\n\n支持空格 / 4 键一键启停、回车 / 5 键实时 Tap Tempo 测速、6 键切换 6 种拍号（4/4、3/4、6/8、2/4、5/4、Free）、7 键切换 4 种零削波实体音色（木鱼、钟表、边击、蜂鸣），所有设置自动持久化保存。"
+        },
+        "ja": {
+          "title": "TEMPO",
+          "summary": "4種スキンの超スキューモーフィック機械式メトロノーム。サンプル精度音声＆タップテンポ対応。",
+          "description": "CardputerZero 向けに 60 FPS ネイティブ Rust で構築されたヴィンテージ機械式メトロノーム。Wittner マホガニー、真鍮クロックワーク、Braun スタジオ、ニキシー管＆VFD ビートボックスの4スキンに加え、サンプル精度のリアルタイムPCM音源、タップテンポ、6種の拍子、4種のクリック音色を備えています。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "TEMPO",
+          "summary": "超拟物4风格复古机械节拍器（威特纳胡桃木/黄铜钟表/博朗/辉光管），采样级零抖动音频。",
+          "description": "TEMPO 将 CardputerZero 化作 60 FPS 原生帧缓冲渲染的博物馆级复古机械与工作室节拍器，内置 4 大经典实体风格（8 键切换）：\n\n1. WITTNER（威特纳胡桃木）：清漆红木琴箱 + 镶嵌拉丝黄铜弧形刻度板（40–208）+ 随 BPM 真实上下滑动的梯形黄铜重锤摆杆 + 暖琥珀强拍指示灯。\n2. BRASS（实心黄铜钟表）：复古拉丝黄铜表盘 + 每拍真实啮合跳动的镂空擒纵齿轮与红宝石轴眼 + 象牙珐琅刻度盘与烤蓝钢针 + 滚花上弦表冠 + 翡翠强拍宝石灯。\n3. BRAUN（博朗工作室）：迪特·拉姆斯极简暖灰哑光铝面板 + 经典黄橙绿三色触控圆点与精密穿孔扬声器网罩 + 反射式灰绿单色液晶屏。\n4. NIXIE（辉光管节拍盒）：哑光深枪灰机身 + 3 支发光暖橙 IN-18 辉光数码管 + 扫动青绿 VFD 荧光摆弧 + 实体强弱拍指示灯 + 随 BPM 同步旋转的精铣铝旋钮。\n\n支持空格 / 4 键一键启停、回车 / 5 键实时 Tap Tempo 测速、6 键切换 6 种拍号（4/4、3/4、6/8、2/4、5/4、Free）、7 键切换 4 种零削波实体音色（木鱼、钟表、边击、蜂鸣），所有设置自动持久化保存。"
+        },
+        "ja": {
+          "title": "TEMPO",
+          "summary": "4種スキンの超スキューモーフィック機械式メトロノーム。サンプル精度音声＆タップテンポ対応。",
+          "description": "CardputerZero 向けに 60 FPS ネイティブ Rust で構築されたヴィンテージ機械式メトロノーム。Wittner マホガニー、真鍮クロックワーク、Braun スタジオ、ニキシー管＆VFD ビートボックスの4スキンに加え、サンプル精度のリアルタイムPCM音源、タップテンポ、6種の拍子、4種のクリック音色を備えています。"
+        }
+      },
+      "categories": [
+        "Media",
+        "Education"
+      ],
+      "author": {
+        "display_name": "Zhu Zhe",
+        "github": "zhuzhe1983"
+      },
+      "version": "0.1.0-m5stack1",
+      "published_at": "2026-12-30T07:55:21+00:00",
+      "updated_at": "2026-12-30T07:55:21+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/zhuzhe1983/cp0-TEMPO",
+      "download": {
+        "type": "deb",
+        "package": "cp0-tempo",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cp0-tempo_0.1.0-m5stack1_arm64.deb",
+        "md5": "3e8ca5bbea60c7749d3fc5d0a071b360",
+        "sha256": "64e03b1ac78911e6f22b6fefcd6aa4b4739b17563aa7d5e1922c717d3dd25323",
+        "size": 367448
+      },
+      "depends": "libc6",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": false,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tempo/cp0-tempo.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tempo/screenshots/01_wittner.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tempo/screenshots/02_brass.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tempo/screenshots/03_braun.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tempo/screenshots/04_nixie.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tempo/cp0-tempo.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tempo/screenshots/01_wittner.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tempo/screenshots/02_brass.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tempo/screenshots/03_braun.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cp0-tempo/screenshots/04_nixie.png"
       ],
       "install_count": 0
     },
