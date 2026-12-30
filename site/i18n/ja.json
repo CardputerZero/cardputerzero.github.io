@@ -20,7 +20,6 @@
     "registryUnavailable": "アプリカタログを読み込めません。サポートは利用できます。"
   },
   "actions": {
-    "backToGallery": "作品一覧へ戻る",
     "backToApps": "アプリ一覧へ戻る",
     "copied": "コピー済み",
     "copy": "コピー",
@@ -67,6 +66,8 @@
     "commentsSlow": "コメントを読み込めません。再読み込みしてください。",
     "commentsRetry": "コメントを再読み込み",
     "install": "インストール情報",
+    "downloadsHelp": "ダウンロード数の集計方法",
+    "downloadsNote": "集計開始以来、端末ごとに1回だけカウントします。再ダウンロードや更新、アンインストールで数は変わりません。",
     "installLead": "デバイスの Store に共有コードを入力してアプリを検索してください。インストール前に権限と実行要件を確認してください。",
     "permissions": "権限と実行要件",
     "risks": "リスク情報",
@@ -82,6 +83,7 @@
   },
   "fields": {
     "author": "作者",
+    "downloads": "ダウンロード",
     "download": "ダウンロード URL",
     "license": "ライセンス",
     "updated": "更新日",
@@ -89,6 +91,7 @@
     "version": "バージョン",
     "website": "作者サイト",
     "package": "パッケージ名",
+    "sizeShort": "サイズ",
     "size": "パッケージサイズ",
     "sourceRepo": "ソースリポジトリ",
     "shareCode": "共有コード"
@@ -159,11 +162,12 @@
   },
   "search": {
     "label": "アプリ検索",
-    "placeholder": "名前 / 作者 / コード"
+    "placeholder": "Share Code / パッケージ名 / 作者 / ..."
   },
   "sort": {
     "label": "並び替え",
     "name": "名前",
+    "downloads": "ダウンロード数順",
     "published": "新着公開",
     "updated": "最近更新"
   },

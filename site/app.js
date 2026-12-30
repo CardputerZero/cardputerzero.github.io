@@ -1,8 +1,8 @@
 const REGISTRY_URL = "generated/registry.json";
 // The app grid renders 3 columns, so page sizes are multiples of 3 to keep
 // full rows. The user's choice persists in localStorage.
-const DEFAULT_PAGE_SIZE = 12;
-const PAGE_SIZE_OPTIONS = [12, 24, 48];
+const PAGE_SIZE_OPTIONS = [30, 60, 90];
+const DEFAULT_PAGE_SIZE = PAGE_SIZE_OPTIONS[0];
 const PAGE_SIZE_STORAGE_KEY = "cz_apps_page_size";
 const APP_CATEGORIES = [
   "System Tools", "Development", "Hardware & IoT", "Security", "Radio & Comms",
@@ -97,12 +97,6 @@ const navToggle = document.querySelector("#nav-toggle");
 
 document.addEventListener("DOMContentLoaded", init);
 window.addEventListener("hashchange", () => {
-  // The competition context applies to the original entry only.
-  const url = new URL(location.href);
-  if (url.searchParams.get("from") === "dev-com_pi_tition") {
-    url.searchParams.delete("from");
-    history.replaceState(history.state, "", url);
-  }
   const supportRoute = parseRoute().name === "support";
   const previousScroll = supportRoute ? { left: window.scrollX, top: window.scrollY } : null;
   state.page = 1;
@@ -205,6 +199,7 @@ function normalizeApp(app) {
     i18n: app.i18n || {},
     published_at: app.published_at || "",
     updated_at: app.updated_at || "",
+    install_count: Number.isSafeInteger(app.install_count) && app.install_count >= 0 ? app.install_count : null,
     source_repo: app.source_repo || app.source?.repository || "",
     review: app.review || { status: app.review_status || "approved" },
     download: app.download || {},
@@ -405,6 +400,46 @@ function renderRegistryPanel() {
   `;
 }
 
+// Both rows can wrap when the viewport or language changes.
+let storeBarsHeight = 0;
+
+function measureStoreToolbar() {
+  const toolbar = appRoot.querySelector(".store-toolbar");
+  if (!toolbar) return;
+  const navHeight = document.querySelector(".header").offsetHeight;
+  toolbar.style.top = `${navHeight}px`;
+  storeBarsHeight = navHeight + toolbar.offsetHeight;
+  document.documentElement.style.setProperty("--store-bars-height", `${storeBarsHeight}px`);
+}
+
+function revealBelowToolbar(element) {
+  if (element.getBoundingClientRect().top < storeBarsHeight) {
+    element.scrollIntoView({ block: "start", behavior: "instant" });
+  }
+}
+
+window.addEventListener("resize", measureStoreToolbar);
+
+// A tall sidebar travels with the page until its leading or trailing edge fits.
+let previousScrollY = 0;
+let filtersTop = 0;
+
+function positionFilters() {
+  const filters = document.querySelector("#filters");
+  if (!filters || window.innerWidth < 1024) return;
+
+  const gap = 16;
+  const upperEdge = storeBarsHeight + gap;
+  const lowerEdge = window.innerHeight - filters.offsetHeight - gap;
+  const delta = window.scrollY - previousScrollY;
+  previousScrollY = window.scrollY;
+  filtersTop = Math.min(upperEdge, Math.max(lowerEdge, filtersTop - delta));
+  filters.style.setProperty("--filters-top", `${filtersTop}px`);
+}
+
+window.addEventListener("scroll", positionFilters, { passive: true });
+window.addEventListener("resize", positionFilters);
+
 function renderAppsPage() {
   const existingFilters = document.querySelector("#filters");
   const filtersScrollTop = existingFilters?.scrollTop || 0;
@@ -420,29 +455,26 @@ function renderAppsPage() {
 
   appRoot.innerHTML = `
     <section class="route-panel apps-page">
-      <div class="section-head">
-        <div>
+      <header class="store-toolbar results-head">
+        <div class="results-title">
           <h1>${t("apps.title")}</h1>
+          <span>${t("apps.results", { count: filtered.length })}</span>
         </div>
-      </div>
+        <div class="results-actions">
+          <button class="button secondary filter-toggle" id="filter-toggle" type="button">${t("filters.open")}</button>
+          <label class="visually-hidden" for="sort-select">${t("sort.label")}</label>
+          <select class="select" id="sort-select">
+            ${option("updated", t("sort.updated"), state.sort)}
+            ${option("published", t("sort.published"), state.sort)}
+            ${option("downloads", t("sort.downloads"), state.sort)}
+            ${option("name", t("sort.name"), state.sort)}
+          </select>
+        </div>
+      </header>
+      <div class="active-filters">${renderActiveFilters()}</div>
       <div class="list-layout">
         ${renderFilters()}
         <section class="apps-results">
-          <div class="results-head">
-            <div>
-              <h2>${t("apps.results", { count: filtered.length })}</h2>
-              <div class="active-filters">${renderActiveFilters()}</div>
-            </div>
-            <div class="results-actions">
-              <button class="button secondary filter-toggle" id="filter-toggle" type="button">${t("filters.open")}</button>
-              <label class="visually-hidden" for="sort-select">${t("sort.label")}</label>
-              <select class="select" id="sort-select">
-                ${option("updated", t("sort.updated"), state.sort)}
-                ${option("published", t("sort.published"), state.sort)}
-                ${option("name", t("sort.name"), state.sort)}
-              </select>
-            </div>
-          </div>
           ${pageApps.length ? `<div class="app-grid">${pageApps.map((app) => renderAppCard(app)).join("")}</div>` : `<div class="empty">${t("apps.empty")}</div>`}
           ${renderPagination(totalPages, filtered.length)}
         </section>
@@ -450,7 +482,13 @@ function renderAppsPage() {
     </section>
   `;
 
+  measureStoreToolbar();
+  if (state.restoreQueryFocus && window.innerWidth >= 1024 && pageApps[0]?.share_code
+      && pageApps[0].share_code === state.query.trim().toUpperCase()) {
+    revealBelowToolbar(document.querySelector(".apps-results"));
+  }
   document.querySelector("#filters").scrollTop = filtersScrollTop;
+  positionFilters();
   bindFilterEvents();
 }
 
@@ -483,7 +521,9 @@ function renderFilters() {
 function bindFilterEvents() {
   document.querySelector("#filter-toggle")?.addEventListener("click", () => {
     state.filtersOpen = !state.filtersOpen;
-    document.querySelector("#filters").classList.toggle("open", state.filtersOpen);
+    const filters = document.querySelector("#filters");
+    filters.classList.toggle("open", state.filtersOpen);
+    if (state.filtersOpen) revealBelowToolbar(filters);
   });
 
   const queryInput = document.querySelector("#apps-query");
@@ -516,6 +556,7 @@ function bindFilterEvents() {
     state.sort = event.target.value;
     state.page = 1;
     renderAppsPage();
+    revealBelowToolbar(document.querySelector(".apps-results"));
   });
 
   document.querySelector("#clear-filters").addEventListener("click", () => {
@@ -539,6 +580,7 @@ function bindFilterEvents() {
     localStorage.setItem(PAGE_SIZE_STORAGE_KEY, String(state.pageSize));
     state.page = 1;
     renderAppsPage();
+    document.querySelector(".apps-results").scrollIntoView({ block: "start" });
   });
 
   restoreQueryInputFocus();
@@ -579,7 +621,11 @@ function updateSetFilter(set, value, enabled) {
 
 function getFilteredApps() {
   const query = state.query.trim().toLowerCase();
-  return state.apps.filter((app) => {
+  const code = query.toUpperCase();
+  // A full share code is a direct lookup, even when other filters are active.
+  const exactMatch = code && state.apps.find((app) => app.share_code === code);
+  const results = state.apps.filter((app) => {
+    if (app === exactMatch) return false;
     const text = [
       app.uuid, app.share_code, app.download.package,
       app.author.github, app.author.display_name, app.author.website,
@@ -593,9 +639,14 @@ function getFilteredApps() {
     if (![...state.permissions].every((permission) => hasPermission(app, permission))) return false;
     return true;
   }).sort(sortApps);
+  if (exactMatch) results.unshift(exactMatch);
+  return results;
 }
 
 function sortApps(a, b) {
+  if (state.sort === "downloads" && a.install_count !== b.install_count) {
+    return (b.install_count ?? -1) - (a.install_count ?? -1);
+  }
   if (state.sort === "published") return dateTimeValue(b.published_at) - dateTimeValue(a.published_at);
   if (state.sort === "name") return localized(a, "title").localeCompare(localized(b, "title"), state.locale);
   return dateTimeValue(b.updated_at) - dateTimeValue(a.updated_at);
@@ -622,7 +673,11 @@ function renderAppCard(app, showUpdated = false) {
         </div>
         <div class="app-package-meta">
           <div class="app-package-field"><span class="card-meta-label">${escapeHtml(t("fields.version"))}</span><span class="card-meta-value">${escapeHtml(app.version || "—")}</span></div>
-          <div class="app-package-field"><span class="card-meta-label">${escapeHtml(t("fields.size"))}</span><span class="card-meta-value">${escapeHtml(formatFileSize(app.download.size))}</span></div>
+          <div class="app-package-field"><span class="card-meta-label">${escapeHtml(t("fields.sizeShort"))}</span><span class="card-meta-value">${escapeHtml(formatFileSize(app.download.size))}</span></div>
+          <div class="app-package-field" title="${escapeAttr(t("detail.downloadsNote"))}">
+            <span class="card-meta-label">${escapeHtml(t("fields.downloads"))}</span>
+            <span class="card-meta-value">${formatDownloads(app)}</span>
+          </div>
         </div>
         <p class="app-summary">${escapeHtml(localized(app, "summary"))}</p>
         <div class="app-taxonomy">
@@ -664,15 +719,15 @@ function renderDetail(id) {
   }
   // Replace the legacy entry so Back returns to the previous page, not the UUID URL.
   if (location.hash !== appHref(app)) history.replaceState(null, "", appHref(app));
-  const fromGallery = new URLSearchParams(location.search).get("from") === "dev-com_pi_tition";
   const screenshots = app.assets.screenshots.length
     ? `<div class="screenshots">${app.assets.screenshots.map((src, index) => `<img class="screenshot" src="${escapeAttr(src)}" alt="${escapeAttr(t("detail.screenshotAlt", { title: localized(app, "title"), number: index + 1 }))}" loading="lazy">`).join("")}</div>`
     : `<p class="markdown-copy">${escapeHtml(t("detail.noScreenshots"))}</p>`;
   const downloadUrl = safeExternalUrl(app.download.url);
   appRoot.innerHTML = `
     <section class="route-panel app-detail">
-      ${fromGallery ? `<a class="button secondary detail-back" href="/dev-com_pi_tition/gallery/">← ${t("actions.backToGallery")}</a>` : ""}
-      <a class="button secondary detail-back" href="#/apps">${t("actions.backToApps")}</a>
+      <header class="store-toolbar">
+        <a class="button secondary detail-back" href="#/apps">${t("actions.backToApps")}</a>
+      </header>
       <div class="detail-layout">
         <article class="section-panel detail-main">
           <div class="detail-hero">
@@ -712,6 +767,14 @@ function renderDetail(id) {
             ${meta(t("fields.package"), app.download.package || "—")}
             ${meta(t("fields.version"), app.version || "—")}
             ${meta(t("fields.size"), formatFileSize(app.download.size))}
+            <div class="meta-row">
+              <span class="downloads-label">
+                ${escapeHtml(t("fields.downloads"))}
+                <button type="button" class="downloads-help" popovertarget="downloads-note" aria-label="${escapeAttr(t("detail.downloadsHelp"))}">?</button>
+              </span>
+              <strong>${formatDownloads(app)}</strong>
+              <div id="downloads-note" popover>${escapeHtml(t("detail.downloadsNote"))}</div>
+            </div>
             ${meta(t("fields.updated"), formatDate(app.updated_at))}
             ${metaExternalLink(t("fields.sourceRepo"), app.source_repo ? urlDisplayText(app.source_repo) : t("detail.notProvided"), app.source_repo)}
             ${meta(t("fields.license"), app.license || t("detail.notProvided"))}
@@ -730,6 +793,7 @@ function renderDetail(id) {
       ${renderComments()}
     </section>
   `;
+  measureStoreToolbar();
   bindCopyButtons();
   mountGiscus(app);
 }
@@ -752,6 +816,10 @@ function renderComments() {
 
 function metaText(label, value) {
   return `<div class="meta-row"><span>${escapeHtml(label)}</span><div class="meta-value">${escapeHtml(value)}</div></div>`;
+}
+
+function formatDownloads(app) {
+  return app.install_count === null ? "—" : app.install_count.toLocaleString(state.locale);
 }
 
 function formatFileSize(value) {
@@ -879,11 +947,9 @@ function renderDocumentSource(doc) {
 function renderDocuments() {
   appRoot.innerHTML = `
     <section class="route-panel documents-index">
-      <div class="section-head">
-        <div>
-          <h1>${t("documents.title")}</h1>
-        </div>
-      </div>
+      <header class="store-toolbar">
+        <h1>${t("documents.title")}</h1>
+      </header>
       <section class="notice-panel">
         <div>
           <h2>${t("documents.portal.title")}</h2>
@@ -897,6 +963,7 @@ function renderDocuments() {
       </section>
     </section>
   `;
+  measureStoreToolbar();
 }
 
 function renderDocumentCard(doc, headingTag = "h2") {
@@ -920,7 +987,9 @@ async function renderDocument(slug) {
 
   appRoot.innerHTML = `
     <section class="route-panel document-page">
-      <a class="button secondary document-back" href="#/documents">${t("documents.back")}</a>
+      <header class="store-toolbar">
+        <a class="button secondary document-back" href="#/documents">${t("documents.back")}</a>
+      </header>
       <div class="document-layout">
         <aside class="doc-toc" aria-label="${escapeAttr(t("documents.toc"))}">
           <p class="eyebrow">${t("documents.toc")}</p>
@@ -932,6 +1001,7 @@ async function renderDocument(slug) {
       </div>
     </section>
   `;
+  measureStoreToolbar();
 
   try {
     const markdown = await loadMarkdown(path);

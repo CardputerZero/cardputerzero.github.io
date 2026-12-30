@@ -20,7 +20,6 @@
     "registryUnavailable": "The app catalog is temporarily unavailable; Support is still available."
   },
   "actions": {
-    "backToGallery": "Back to gallery",
     "backToApps": "Back to apps",
     "copied": "Copied",
     "copy": "Copy",
@@ -67,6 +66,8 @@
     "commentsSlow": "Comments are temporarily unavailable. Please retry.",
     "commentsRetry": "Reload comments",
     "install": "Install information",
+    "downloadsHelp": "How downloads are counted",
+    "downloadsNote": "Each device counts once since tracking began. Repeat downloads, updates and uninstalls do not change the count.",
     "installLead": "Enter the share code in the device Store to find this app. Review permissions and requirements before installing.",
     "permissions": "Permissions and requirements",
     "risks": "Risk notes",
@@ -82,6 +83,7 @@
   },
   "fields": {
     "author": "Author",
+    "downloads": "Downloads",
     "download": "Download URL",
     "license": "License",
     "updated": "Updated",
@@ -89,6 +91,7 @@
     "version": "Version",
     "website": "Author Website",
     "package": "Package",
+    "sizeShort": "Size",
     "size": "Package size",
     "sourceRepo": "Source repository",
     "shareCode": "Share code"
@@ -159,11 +162,12 @@
   },
   "search": {
     "label": "Search apps",
-    "placeholder": "Name / Author / ID"
+    "placeholder": "Share Code / Package / Author / ..."
   },
   "sort": {
     "label": "Sort",
     "name": "Name",
+    "downloads": "Most downloaded",
     "published": "Newest published",
     "updated": "Recently updated"
   },
