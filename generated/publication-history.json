@@ -2060,9 +2060,9 @@
     },
     "quartermaster": {
       "published_at": "2026-11-23T11:15:13+00:00",
-      "sha256": "905c55e9ab2f5bec765aa533dbfb08e29b1a916f281bee7b11982e3aa9fd1b39",
-      "updated_at": "2026-12-28T22:51:58+00:00",
-      "version": "1.5.15"
+      "sha256": "c803f33432ab8f0ab02f81b9b080b106d09e5239259fc917486d490a948afa2c",
+      "updated_at": "2026-12-30T06:53:28+00:00",
+      "version": "1.5.16"
     },
     "quicktap": {
       "published_at": "2026-08-06T05:00:37+00:00",
