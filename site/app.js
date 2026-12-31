@@ -326,9 +326,9 @@ function renderHome() {
       </header>
       <div class="home-grid">
         <div class="home-feature">
-          <figure class="home-banner">
-            <img src="assets/home-apps.png" width="2400" height="1000" alt="${escapeAttr(t("home.bannerAlt"))}" fetchpriority="high">
-          </figure>
+          <a class="home-banner" href="https://cardputer.cc/com_pi_tition/">
+            <img src="assets/home-competition.png" width="2454" height="1410" alt="${escapeAttr(t("home.bannerAlt"))}" fetchpriority="high">
+          </a>
           <div class="home-actions">
             <a class="button" href="#/apps">
               <span class="home-action-role">${t("home.usersRole")}</span>

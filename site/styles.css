@@ -391,20 +391,17 @@ body:has(.store-toolbar) .header {
 }
 
 .home-banner {
-  position: relative;
   min-width: 0;
-  aspect-ratio: 2400 / 1000;
-  margin: 0;
-  overflow: hidden;
+}
+
+.home-banner:focus-visible {
+  outline: 2px solid var(--color-accent-strong);
+  outline-offset: -2px;
 }
 
 .home-banner img {
-  position: absolute;
-  inset: 0;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
+  height: auto;
 }
 
 .home-page .registry-panel {
@@ -2422,11 +2419,6 @@ code {
     padding: 12px;
     font-size: 18px;
     line-height: 24px;
-  }
-
-  .home-banner {
-    min-height: 0;
-    aspect-ratio: 3 / 2;
   }
 
   .home-page .registry-panel {
