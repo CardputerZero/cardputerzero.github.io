@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T19:25:22+08:00",
+  "generated_at": "2026-12-31T21:51:42+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -2111,7 +2111,7 @@
       "share_code": "BDK1",
       "title": "BenchDeck",
       "summary": "Pocket PC telemetry screen, macro deck, serial monitor & I2C/net diagnostics",
-      "description": "BenchDeck turns your Cardputer Zero into a versatile desk and lab companion with EN/ZH bilingual UI.\n\nModes (keys 1-4):\n1. STAT: 3-bar CPU / GPU (+temp) / Memory dashboard with live sparkline, CPU & GPU model names, and automatic local device telemetry fallback when no PC is connected.\n2. MACRO: Multi-profile macro key deck (CODE / DESK / LAB) with tactile visual flash feedback for hotkeys, media keys, screen lock and local diagnostics.\n3. SER: Portable USB serial monitor (/dev/ttyUSB*, /dev/ttyACM*) with baud switcher, HEX mode, keyword error alerts and AT presets.\n4. NET: Built-in bilingual Web Console (:8090) with visual macro key editor, one-key Ping and I2C bus scanner.\n\nControls: L to switch EN/ZH, T to cycle themes, M to mute, hold ESC (0.8s) to exit cleanly.",
+      "description": "BenchDeck turns your Cardputer Zero into a versatile desk and lab companion with EN/ZH bilingual UI.\r\n\r\nModes (keys 1-4):\r\n1. STAT: 3-bar CPU / GPU (+temp) / Memory dashboard with live sparkline, CPU & GPU model names, and automatic local device telemetry fallback when no PC is connected.\r\n2. MACRO: Multi-profile macro key deck (CODE / DESK / LAB) with tactile visual flash feedback for hotkeys, media keys, screen lock and local diagnostics.\r\n3. SER: Portable USB serial monitor (/dev/ttyUSB*, /dev/ttyACM*) with baud switcher, HEX mode, keyword error alerts and AT presets.\r\n4. NET: Built-in bilingual Web Console (:8090) with visual macro key editor, one-key Ping and I2C bus scanner.\r\n\r\nControls: L to switch EN/ZH, T to cycle themes, M to mute, hold ESC (0.8s) to exit cleanly.",
       "locales": {
         "en": {
           "title": "BenchDeck",
@@ -2138,7 +2138,7 @@
       ],
       "author": {
         "github": "wwhebian-sudo",
-        "display_name": "BenchDeck Team"
+        "display_name": "Hebian"
       },
       "version": "1.0.0",
       "published_at": "2026-12-30T12:46:23+00:00",
@@ -2158,32 +2158,32 @@
       },
       "depends": "python3, python3-pil, python3-numpy, python3-evdev, python3-serial, python3-psutil",
       "permissions": {
-        "camera": false,
-        "microphone": false,
-        "imu": false,
-        "network": true,
         "additional_hardware": false,
         "background_service": false,
-        "external_display": false
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
       },
       "risk_flags": [],
       "assets": {
-        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/benchdeck.png",
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/benchdeck_icon.png",
         "screenshots": [
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/stat_v1.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/macro.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/serial.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/net.png",
-          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/alert.png"
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/screenshot-4.png"
         ]
       },
-      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/benchdeck.png",
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/benchdeck_icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/stat_v1.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/macro.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/serial.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/net.png",
-        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/alert.png"
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/benchdeck/screenshots/screenshot-4.png"
       ],
       "install_count": 1
     },
