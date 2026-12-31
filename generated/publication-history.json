@@ -2234,9 +2234,9 @@
     },
     "scheff-zello": {
       "published_at": "2026-11-23T06:55:06+00:00",
-      "sha256": "e8aa576c58e109fedad481b15b5db17aaecda9e1394107827407cda650200c9f",
-      "updated_at": "2026-12-27T02:16:35+00:00",
-      "version": "5.0.1"
+      "sha256": "6e87e35fe2f93216118eeafe8c0797ed3c0fba9e14010444c320aced163a871b",
+      "updated_at": "2026-12-31T02:27:31+00:00",
+      "version": "5.1.0"
     },
     "screenexpansion": {
       "published_at": "2026-12-21T11:37:12+00:00",
