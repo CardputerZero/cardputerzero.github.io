@@ -1940,9 +1940,9 @@
     },
     "platy-aprs": {
       "published_at": "2026-12-16T08:44:19+00:00",
-      "sha256": "d929bba4ee9b211a6c48164dea5007bad672438bbd76140b98316217320b7b03",
-      "updated_at": "2026-12-27T20:21:50+00:00",
-      "version": "1.3.0"
+      "sha256": "28abbe52d3d7b038eba8c4a43645f00ccb37d29356d2cae5ffef64befaa21cf1",
+      "updated_at": "2026-12-31T17:32:48+00:00",
+      "version": "1.3.1"
     },
     "pm3zero": {
       "published_at": "2026-12-17T11:46:31+00:00",
