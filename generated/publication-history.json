@@ -1838,9 +1838,9 @@
     },
     "okou": {
       "published_at": "2026-11-27T09:16:33+00:00",
-      "sha256": "ac3b2cd9cce6727f33e591b8e00d41e1dab4395bab321ae77c0da6288a954323",
-      "updated_at": "2026-11-27T23:56:22+00:00",
-      "version": "0.3.0"
+      "sha256": "26732a9d41592950200b189ec7303d9e35c9fa9b13c89dcb67a5baa5ef4ee735",
+      "updated_at": "2026-12-31T11:25:22+00:00",
+      "version": "0.5.0"
     },
     "oneapp": {
       "published_at": "2026-12-16T06:06:18+00:00",
