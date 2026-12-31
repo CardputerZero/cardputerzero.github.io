@@ -2211,11 +2211,6 @@ code {
     justify-content: center;
   }
 
-  :root {
-    --mobile-gutter-left: max(20px, env(safe-area-inset-left, 0px));
-    --mobile-gutter-right: max(20px, env(safe-area-inset-right, 0px));
-  }
-
   #app:has(> .home-page) {
     padding-block: 24px 48px;
   }
@@ -2256,8 +2251,20 @@ code {
     padding: 8px;
   }
 
-  .shell,
   .app-shell {
+    width: auto;
+    margin-left: var(--mobile-gutter-left);
+    margin-right: var(--mobile-gutter-right);
+  }
+}
+
+@media (max-width: 879px) {
+  :root {
+    --mobile-gutter-left: max(20px, env(safe-area-inset-left, 0px));
+    --mobile-gutter-right: max(20px, env(safe-area-inset-right, 0px));
+  }
+
+  .shell {
     width: auto;
     margin-left: var(--mobile-gutter-left);
     margin-right: var(--mobile-gutter-right);
@@ -2308,6 +2315,8 @@ code {
     position: absolute;
     z-index: 4;
     top: 64px;
+    max-height: calc(100dvh - 64px);
+    overflow-y: auto;
     left: var(--mobile-gutter-left);
     right: var(--mobile-gutter-right);
     display: none;
@@ -2330,7 +2339,9 @@ code {
     min-height: 40px;
     text-align: center;
   }
+}
 
+@media (max-width: 1023px) {
   .compact-select {
     max-width: 96px;
     min-height: 36px;
@@ -2374,7 +2385,9 @@ code {
     width: 18px;
     height: 18px;
   }
+}
 
+@media (max-width: 767px) {
   .app-shell {
     padding-top: 18px;
   }
