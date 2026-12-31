@@ -8,9 +8,9 @@
     },
     "0lab": {
       "published_at": "2026-12-26T15:48:11+00:00",
-      "sha256": "526a15435523cb5962d5bb9f9e6874f625ef6ff8f934aa1b4dbce5feef65385a",
-      "updated_at": "2026-12-31T00:43:32+00:00",
-      "version": "0.5.3"
+      "sha256": "cede24910e8c7c96c64a26c3ad780f1dfd3a84dbc5a58fc2c1b41eb5e4ef128c",
+      "updated_at": "2026-12-31T16:52:04+00:00",
+      "version": "0.5.6"
     },
     "106-zero": {
       "published_at": "2026-12-02T12:34:45+00:00",
