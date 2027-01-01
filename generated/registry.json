@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T16:27:19+08:00",
+  "generated_at": "2027-01-01T16:49:44+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -1118,27 +1118,28 @@
       "locales": {},
       "i18n": {},
       "categories": [
-        "Hardware & IoT"
+        "Hardware & IoT",
+        "Radio & Comms"
       ],
       "author": {
         "display_name": "ViiFii",
         "github": "ViiFii"
       },
-      "version": "3.2.0",
+      "version": "3.3.0",
       "published_at": "2026-12-26T19:28:00+00:00",
-      "updated_at": "2026-12-30T18:40:01+00:00",
+      "updated_at": "2027-01-01T08:49:44+00:00",
       "review": {
         "status": "approved"
       },
-      "license": "Apache License 2.0",
-      "source_repo": "",
+      "license": "MIT",
+      "source_repo": "https://github.com/ViiFii/ViiFii-AirVibe-for-M5Stack-CardputerZero",
       "download": {
         "type": "deb",
         "package": "airvibe",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/airvibe_3.2.0_arm64.deb",
-        "md5": "d67c9cb10bd0afb2fd8c46474a651f50",
-        "sha256": "9eeaa08d0d08b4ecc4d34b468c6e99c9681bfb5388953ec1e267615f49a7f133",
-        "size": 40408
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/airvibe_3.3.0_arm64.deb",
+        "md5": "85e35de0ca42fb12447e5fa03b3cca29",
+        "sha256": "7bb770adbf1e22eb009628f347433c82715bcae4879d98bd9a5e420043008e64",
+        "size": 41030
       },
       "depends": "python3, python3-pil, python3-smbus | python3-smbus2, i2c-tools, alsa-utils, fonts-dejavu-core",
       "permissions": {
