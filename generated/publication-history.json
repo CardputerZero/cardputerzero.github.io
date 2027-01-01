@@ -2744,9 +2744,9 @@
     },
     "zero-imx": {
       "published_at": "2026-11-27T09:29:41+00:00",
-      "sha256": "8e0baff108d910325e97c5893e31cd24eec7266b403085093ff3675e76ee5c46",
-      "updated_at": "2026-12-18T09:34:36+00:00",
-      "version": "0.14.0"
+      "sha256": "c622fcdde241aeedff12dec36733412bed9c9cf30a83960b955fdcb886e00b36",
+      "updated_at": "2027-01-01T12:08:25+00:00",
+      "version": "0.14.1"
     },
     "zero-joystick": {
       "published_at": "2026-12-21T12:02:51+00:00",
