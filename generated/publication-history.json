@@ -290,9 +290,9 @@
     },
     "camillia": {
       "published_at": "2026-11-19T09:58:01+00:00",
-      "sha256": "2294b11ca16127620e557a35d2ec016ae5b2317b1efb7a13bd912e9469ae08be",
-      "updated_at": "2026-12-31T03:44:04+00:00",
-      "version": "8.4.0"
+      "sha256": "a86897c424d38eb910a01d6cd385132695bc47b40dcf12ded1d6d786f1764cca",
+      "updated_at": "2027-01-01T01:40:13+00:00",
+      "version": "8.4.1"
     },
     "camstreamemu": {
       "published_at": "2026-07-15T07:52:55+00:00",
