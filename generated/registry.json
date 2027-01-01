@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T05:38:05+08:00",
+  "generated_at": "2027-01-02T07:28:37+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -6250,7 +6250,7 @@
         "background_service": true,
         "camera": true,
         "external_display": false,
-        "imu": false,
+        "imu": true,
         "microphone": true,
         "network": true
       },
