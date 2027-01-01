@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T16:49:44+08:00",
+  "generated_at": "2027-01-01T18:35:16+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -24486,9 +24486,9 @@
         "github": "sl01220",
         "display_name": "sl01220"
       },
-      "version": "0.16.0",
+      "version": "0.16.1",
       "published_at": "2026-12-26T19:25:02+00:00",
-      "updated_at": "2027-01-01T01:33:54+00:00",
+      "updated_at": "2027-01-01T10:35:16+00:00",
       "review": {
         "status": "approved"
       },
@@ -24497,10 +24497,10 @@
       "download": {
         "type": "deb",
         "package": "sin-zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sin-zero_0.16.0_arm64.deb",
-        "md5": "290a072c6d77555d98aac4e7b48aaa42",
-        "sha256": "ad70c4439d934c8c113322d232731c5916cfaf0df537e9b290509421b0d4420c",
-        "size": 4346446
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/sin-zero_0.16.1_arm64.deb",
+        "md5": "93bd98e85e46a6ad5a1b4ff901185e89",
+        "sha256": "513f9aa43d8c687a6ff775518f9ad9d7e32ebed7f40473ed1f9a8d5b6c34c06e",
+        "size": 4345856
       },
       "depends": "ffmpeg, pulseaudio-utils, alsa-utils, python3, ca-certificates",
       "permissions": {
