@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T02:40:27+08:00",
+  "generated_at": "2027-01-02T03:30:56+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -22593,9 +22593,9 @@
         "github": "valleytechsolutions",
         "display_name": "Valleytech Solutions"
       },
-      "version": "1.5.19",
+      "version": "1.5.20",
       "published_at": "2026-11-23T11:15:13+00:00",
-      "updated_at": "2027-01-01T10:49:23+00:00",
+      "updated_at": "2027-01-01T19:30:56+00:00",
       "review": {
         "status": "approved"
       },
@@ -22604,10 +22604,10 @@
       "download": {
         "type": "deb",
         "package": "quartermaster",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/quartermaster_1.5.19_all.deb",
-        "md5": "770d6b3a666c4b95ab3d35226224d4ab",
-        "sha256": "151acfdf8f2aa04bd6700a3101f8f683b50001d67d85224848d775c6bdf45463",
-        "size": 7405700
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/quartermaster_1.5.20_all.deb",
+        "md5": "12802bfb63b48bd2905c59e2bf361231",
+        "sha256": "666a36c5ff71c956aab282536704dfb94dc28a22a2bae31fe4a8a41f1554ab86",
+        "size": 7411932
       },
       "depends": "python3 (>= 3.11), python3-pil, python3-numpy, python3-serial, python3-dbus, iw, iproute2, ca-certificates, network-manager, adduser, bluez, alsa-utils, rtl-sdr, libusb-1.0-0, python3-spidev, python3-smbus | python3-smbus2, python3-libgpiod, python3-cryptography, usb-modeswitch, firmware-realtek | gh0st-wifi, firmware-mediatek | gh0st-wifi, firmware-atheros | gh0st-wifi",
       "permissions": {
