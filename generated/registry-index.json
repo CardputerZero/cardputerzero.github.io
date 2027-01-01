@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T13:55:39+08:00",
+  "generated_at": "2027-01-01T15:24:36+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -22787,8 +22787,8 @@
       "uuid": "308619e4-d365-58a7-84a3-48878b9f58c0",
       "share_code": "RHZ0",
       "title": "Rabbit Hole Zero",
-      "summary": "Explore radio, electronics and technology, one rabbit hole at a time.",
-      "description": "Welcome to Rabbit Hole Zero!\r\n\r\nBuilt for the curious. Powered by discovery.\r\n\r\nRabbit Hole Zero is designed to make technology approachable, educational and fun for everyone, regardless of experience.\r\n\r\nThis initial developer preview introduces:\r\n\r\n• Beginner friendly technology guides\r\n• Interactive Morse code learning\r\n• Antenna and frequency guides\r\n• Hardware expansion information\r\n• Simple keyboard navigation\r\n\r\nFuture updates aim to introduce live radio exploration, NFC and RFID, LoRa communication, GPS, wireless discovery and guided experiments.\r\n\r\nFollow the development journey on YouTube at Bears Down a Rabbit Hole.\r\n\r\nNo engineering degree required. Just curiosity.\r\n\r\nExplore everything. Understand more. Stay curious.\r\n\r\nVersion 0.1.0 is an early development preview. Hardware integrations are still under development.",
+      "summary": "Pocket field lab: GPS, Wi-Fi, BLE, real discoveries and skill trees.",
+      "description": "Rabbit Hole Zero v0.5.2 — Built for the curious. Powered by discovery.\r\n\r\nStart with guided lessons or choose tools freely. Follow three skill trees — Space, Wireless and Navigation — and complete nine discoveries using live measurements. Earn XP, ranks and 13 achievement badges as you go.\r\n\r\nExplore GPS: live readings, interactive Sky View, satellite signal comparisons, waypoints, tracks and GPX export (compatible GPS hardware required). Learn about Wi-Fi channels and signal strength using your own hotspot, and explore Bluetooth LE advertisements and RSSI with your own devices. Launch the separately installed M5Stack LoRa companion app when supported. Hardware Center, antenna guides and Morse code lessons help newcomers build confidence.\r\n\r\nAn optional AI Guide accepts typed educational questions; it requires your own configured API credential and internet connection. Offline lessons work without it. GPS and radio capabilities depend on accessories, environment and permissions. Use your own equipment and respect local rules.\r\n\r\nFree educational app by Bear Down A Rabbit Hole. Open the AppStore and enter share code RHZ0. Explore everything. Understand more. Stay curious.",
       "locales": {},
       "i18n": {},
       "categories": [
@@ -22799,9 +22799,9 @@
         "display_name": "Bear Down A Rabbit Hole",
         "github": "bearsretro"
       },
-      "version": "0.4.4",
+      "version": "0.5.2",
       "published_at": "2026-12-21T11:59:32+00:00",
-      "updated_at": "2026-12-21T20:15:05+00:00",
+      "updated_at": "2027-01-01T07:24:36+00:00",
       "review": {
         "status": "approved"
       },
@@ -22810,17 +22810,17 @@
       "download": {
         "type": "deb",
         "package": "rabbit-hole-zero",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/rabbit-hole-zero_0.4.4_all.deb",
-        "md5": "cd1bfb9f6f109b12e00b99c736721d02",
-        "sha256": "1b078a3ee1e4046fabc55a3744fa3b3809d2be64acde3222ee9ccce69f932012",
-        "size": 17600
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/rabbit-hole-zero_0.5.2_all.deb",
+        "md5": "0e775fd42ff5f307e977f46a01c1d156",
+        "sha256": "bf7a3e90694225b91540366cb91b7a0abfe8be586c0cc456e0fe029523b4746b",
+        "size": 25968
       },
       "depends": "python3, python3-pil",
       "permissions": {
-        "additional_hardware": false,
-        "background_service": true,
+        "additional_hardware": true,
+        "background_service": false,
         "camera": false,
-        "external_display": true,
+        "external_display": false,
         "imu": false,
         "microphone": false,
         "network": true

@@ -2126,9 +2126,9 @@
     },
     "rabbit-hole-zero": {
       "published_at": "2026-12-21T11:59:32+00:00",
-      "sha256": "1b078a3ee1e4046fabc55a3744fa3b3809d2be64acde3222ee9ccce69f932012",
-      "updated_at": "2026-12-21T20:15:05+00:00",
-      "version": "0.4.4"
+      "sha256": "bf7a3e90694225b91540366cb91b7a0abfe8be586c0cc456e0fe029523b4746b",
+      "updated_at": "2027-01-01T07:24:36+00:00",
+      "version": "0.5.2"
     },
     "rad-pomo": {
       "published_at": "2026-12-03T10:52:33+00:00",
