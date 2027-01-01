@@ -566,9 +566,9 @@
     },
     "clawzero": {
       "published_at": "2026-12-26T10:57:45+00:00",
-      "sha256": "d80756dd875478eefd1f2f40739cf9d38aaa10fc5b85312f7f9fc7cc54494726",
-      "updated_at": "2026-12-30T15:49:37+00:00",
-      "version": "0.2.0"
+      "sha256": "ea4993d49a6646088e8014878ab659f81192ac4a0c7c82e84cc882513daaa6ea",
+      "updated_at": "2027-01-01T18:40:27+00:00",
+      "version": "0.3.1"
     },
     "cloudstream-zr": {
       "published_at": "2026-12-30T11:17:15+00:00",
