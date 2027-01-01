@@ -50,9 +50,9 @@
     },
     "advance3d": {
       "published_at": "2026-12-10T11:12:57+00:00",
-      "sha256": "5638964ae3bf87edb059734fc3f8f0aba21cc869d6dc7acd79b1bb64fe62c08b",
-      "updated_at": "2026-12-31T07:42:36+00:00",
-      "version": "1.9.0"
+      "sha256": "d9826b29eca66a302974df32d5e370ce1ede94960390d65272a8b30a5bb55fd9",
+      "updated_at": "2027-01-01T08:12:47+00:00",
+      "version": "2.0.0"
     },
     "advancefileappcz": {
       "published_at": "2026-12-16T11:27:36+00:00",
