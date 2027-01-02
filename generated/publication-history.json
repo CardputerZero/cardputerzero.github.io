@@ -750,6 +750,12 @@
       "updated_at": "2026-12-27T12:32:54+00:00",
       "version": "0.1.4"
     },
+    "cpz-torrents": {
+      "published_at": "2027-01-02T16:49:32+00:00",
+      "sha256": "3ac389f9f722636c3c2008a73fa6952fda92f67e7fb1aaf4aa33c9da39f14674",
+      "updated_at": "2027-01-02T16:49:32+00:00",
+      "version": "0.1.0"
+    },
     "cpzcat": {
       "published_at": "2026-12-14T10:02:30+00:00",
       "sha256": "e35683989ad8e2d8267b00a7a1ae3d50506558c53bdb0dbf8881e1f436a16fb6",

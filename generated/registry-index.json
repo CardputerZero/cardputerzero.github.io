@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T22:18:50+08:00",
+  "generated_at": "2027-01-03T00:49:32+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -8268,6 +8268,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-soulseek/screenshots/menu.png"
       ],
       "install_count": 1
+    },
+    {
+      "uuid": "f718cb8f-121e-5ca0-800c-72880f0d27e6",
+      "share_code": "TRNT",
+      "title": "Torrents",
+      "summary": "Download and seed torrents on your CardputerZero.",
+      "description": "Torrents is a BitTorrent client for the CardputerZero.\n\nWhy it exists: the CardputerZero is a pocket Linux computer with Wi-Fi, a card slot, a battery and a keyboard. It can fetch a Linux image, a document bundle or media over BitTorrent and keep sharing it back without a desktop running. Torrents brings that workflow to Gh0st with a small Transmission-like interface: one transfer list, one detail page, one Add screen and a short settings list.\n\nWhat it does:\n- Adds magnet links, HTTP and HTTPS .torrent URLs, local .torrent files, and .torrent files opened from Files.\n- Pastes a link from the shared clipboard with Alt+V or Ctrl+V, or lets you type it into the Add field.\n- Picks a .torrent file in Files with Ctrl+O, starting in Downloads.\n- Downloads and seeds finished files until paused or until the seed ratio is reached.\n- Pauses, resumes, removes a torrent from the list, or deletes its files after a held confirmation.\n- Limits download and upload speed, changes the download folder, sets the seed ratio and the peer port.\n- Runs behind another app or while the device is locked, and remembers torrents and their progress across starts.\n\nThe engine is librqbit, written in Rust, on a background runtime thread; the interface runs on Gh0st SDK v1.\n\nDemo video: https://youtu.be/ZMsxSAQ5AL8",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Other"
+      ],
+      "author": {
+        "github": "jmas",
+        "display_name": "Olex Maslakov"
+      },
+      "version": "0.1.0",
+      "published_at": "2027-01-02T16:49:32+00:00",
+      "updated_at": "2027-01-02T16:49:32+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/jmas/cpz-torrents",
+      "download": {
+        "type": "deb",
+        "package": "cpz-torrents",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cpz-torrents_0.1.0_arm64.deb",
+        "md5": "abf71daa950506e85175710cb6315d93",
+        "sha256": "3ac389f9f722636c3c2008a73fa6952fda92f67e7fb1aaf4aa33c9da39f14674",
+        "size": 2215816
+      },
+      "depends": "ca-certificates",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-torrents/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-torrents/screenshots/list.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-torrents/screenshots/detail.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-torrents/screenshots/add.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-torrents/screenshots/settings.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-torrents/screenshots/empty.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-torrents/screenshots/delete-dialog.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-torrents/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-torrents/screenshots/list.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-torrents/screenshots/detail.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-torrents/screenshots/add.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-torrents/screenshots/settings.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-torrents/screenshots/empty.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-torrents/screenshots/delete-dialog.png"
+      ],
+      "install_count": 0
     },
     {
       "uuid": "990ece1a-3ee4-5d26-952b-90095588754e",
