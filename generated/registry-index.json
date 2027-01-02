@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-03T00:49:32+08:00",
+  "generated_at": "2027-01-03T00:59:58+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -8330,6 +8330,70 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-torrents/screenshots/settings.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-torrents/screenshots/empty.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-torrents/screenshots/delete-dialog.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "d1a4010b-e0de-5ac9-91e7-21dc2487807a",
+      "share_code": "WBRD",
+      "title": "Web Reader",
+      "summary": "Read web pages as clean text on your CardputerZero.",
+      "description": "Web Reader reads web pages as clean text on the CardputerZero panel. Enter an address or search words: URLs open directly, ordinary text searches DuckDuckGo HTML. Choose Full page to render all visible content or Reader to keep the article with Readability, and pick Small, Normal or Large reading text. Headings, quotes, code blocks and tables have clear styling, and Google News and DuckDuckGo result links open the real destination.\n\nClick links directly in the article, or move through links and media with Tab, Shift+Tab and Enter; holding Tab repeats forward. Images, video and audio render as inline framed objects with alt text and open by click. ICO images in page content render as small inline icons without a frame or alt text, load in the background and stay clickable. Images decode PNG, JPEG, WebP and ICO, with a gallery viewer, zoom up to 16x, panning and saving the original file; images that cannot be shown can be saved to Downloads. Audio and direct videos download and open in Media. Find in page marks the current match strongly, and Copy page text copies plain text without URLs or Markdown.\n\nForms can be filled and submitted (GET and POST), with required fields marked and blocked before sending if empty. Back and Forward restore reading positions, and menu chips and the app menu work on every screen. Downloads show progress and percentages, can be cancelled, and files open in their app. Bookmarks and history persist and show domain and date. A 32 MiB disk cache tries the network first and opens a cached page with an OFFLINE marker only when the request fails offline.\n\nIt uses a desktop browser User-Agent and normal browser headers, keeps cookies for the session, and needs the network permission. Google, Bing, Brave, Startpage, Ecosia, Mojeek, Yandex and Yahoo search pages ask whether to use DuckDuckGo HTML instead. Pages that require JavaScript, including Cloudflare browser checks, are explained instead of showing a bare error.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "Other"
+      ],
+      "author": {
+        "github": "jmas",
+        "display_name": "Olex Maslakov"
+      },
+      "version": "0.2.7",
+      "published_at": "2027-01-02T16:59:58+00:00",
+      "updated_at": "2027-01-02T16:59:58+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/jmas/cpz-web-reader",
+      "download": {
+        "type": "deb",
+        "package": "cpz-web-reader",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/cpz-web-reader_0.2.7_arm64.deb",
+        "md5": "44b7b9bc2c1c8ab7868cc55de010283c",
+        "sha256": "4a3d732000499793abb87f29dfd30812b3757bfc264b62450a06cc27b52821d3",
+        "size": 1343772
+      },
+      "depends": "curl",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-web-reader/icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-web-reader/screenshots/start.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-web-reader/screenshots/article.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-web-reader/screenshots/find.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-web-reader/screenshots/links.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-web-reader/screenshots/downloads.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-web-reader/screenshots/form.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-web-reader/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-web-reader/screenshots/start.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-web-reader/screenshots/article.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-web-reader/screenshots/find.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-web-reader/screenshots/links.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-web-reader/screenshots/downloads.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/cpz-web-reader/screenshots/form.png"
       ],
       "install_count": 0
     },
