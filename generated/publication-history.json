@@ -3120,6 +3120,12 @@
       "updated_at": "2027-01-01T21:38:05+00:00",
       "version": "0.5.3-rev1"
     },
+    "zerorouter": {
+      "published_at": "2027-01-02T17:15:31+00:00",
+      "sha256": "f29e66ca406b1cccf82e5bf8dc7ec5043eb67aceca04fbe31ea081663e2d48f3",
+      "updated_at": "2027-01-02T17:15:31+00:00",
+      "version": "0.1.1"
+    },
     "zerosdr": {
       "published_at": "2026-07-15T08:20:17+00:00",
       "sha256": "52b75a190db1e53cb298bbf986a7056a18499684dd01afbc152c9030dee4589b",
