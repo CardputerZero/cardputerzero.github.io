@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T16:27:09+08:00",
+  "generated_at": "2027-01-02T17:48:52+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -15426,9 +15426,9 @@
         "display_name": "Lwrless",
         "github": "Lwrless"
       },
-      "version": "0.1.17-1",
+      "version": "0.1.18-1",
       "published_at": "2026-12-01T07:57:05+00:00",
-      "updated_at": "2026-12-23T22:55:04+00:00",
+      "updated_at": "2027-01-02T09:48:52+00:00",
       "review": {
         "status": "approved"
       },
@@ -15437,12 +15437,12 @@
       "download": {
         "type": "deb",
         "package": "kali-cyberdeck-installer",
-        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/kali-cyberdeck-installer_0.1.17-1_arm64.deb",
-        "md5": "1400d279d151d907896266b9527a1003",
-        "sha256": "5b4f83fe9d1af380374e1e11b40a220c6f563ca04332114aced476d5a8c6dd5f",
-        "size": 83188
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/kali-cyberdeck-installer_0.1.18-1_arm64.deb",
+        "md5": "7b7660044a02e8d2219a51e3a6a82cd8",
+        "sha256": "54c506f279bd76278d6966d678dd24d35d0c9138c3cb876caabe1ee15a256142",
+        "size": 88536
       },
-      "depends": "libc6 (>= 2.36), bash, coreutils, util-linux, curl, ca-certificates, xz-utils, e2fsprogs, dosfstools, initramfs-tools, openssl, python3, sudo",
+      "depends": "libc6 (>= 2.36), bash, coreutils, util-linux, curl, ca-certificates, xz-utils, e2fsprogs, fdisk, dosfstools, initramfs-tools | linux-initramfs-tool, openssl, python3, sudo",
       "permissions": {
         "camera": false,
         "microphone": false,
