@@ -2742,6 +2742,12 @@
       "updated_at": "2026-11-23T11:23:24+00:00",
       "version": "1.0.0-1"
     },
+    "zero-flasher": {
+      "published_at": "2027-01-02T13:59:00+00:00",
+      "sha256": "f4b4ee5b0fbc4491ed63dcc10905aa3eeed98976ee4527aeaa354834a54003aa",
+      "updated_at": "2027-01-02T13:59:00+00:00",
+      "version": "1.7.0"
+    },
     "zero-imx": {
       "published_at": "2026-11-27T09:29:41+00:00",
       "sha256": "c622fcdde241aeedff12dec36733412bed9c9cf30a83960b955fdcb886e00b36",

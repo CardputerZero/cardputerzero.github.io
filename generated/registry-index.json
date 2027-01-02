@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T17:48:52+08:00",
+  "generated_at": "2027-01-02T21:59:00+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -29208,6 +29208,77 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-cellular/screenshots/screenshot-4.png"
       ],
       "install_count": 2
+    },
+    {
+      "uuid": "a401d31c-f0f9-5214-b157-960c9a2cea32",
+      "share_code": "ZFLS",
+      "title": "Zero Flasher",
+      "summary": "Portable ESP32 firmware flasher with full M5Burner catalog for CardputerZero.",
+      "description": "Turn M5Stack CardputerZero into a pocket M5Burner! Runs natively on /dev/fb_lcd (320x170 RGB565) with FreeType CJK rendering and F/Z/X/C keyboard controls (Tab EN/ZH toggle on Home). Includes all 31 M5Burner categories and 2,611+ real firmwares sorted by downloads, daily automatic GitHub Actions sync, Tab online refresh & live keyword search, curl download with offline caching, local/TF-card .bin flashing, fast USB-CDC stub mode (@ 115200 + zlib) with automatic --no-stub fallback, real-time progress bar, and Q safe abort.",
+      "locales": {
+        "zh-CN": {
+          "title": "Zero 刷机",
+          "summary": "口袋版 M5Burner，全系 31 分类 2600+ 固件下载与 ESP32 刷机工具。"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Zero 刷机",
+          "summary": "口袋版 M5Burner，全系 31 分类 2600+ 固件下载与 ESP32 刷机工具。"
+        }
+      },
+      "categories": [
+        "System Tools",
+        "Hardware & IoT"
+      ],
+      "author": {
+        "display_name": "wwhebian-sudo",
+        "github": "wwhebian-sudo"
+      },
+      "version": "1.7.0",
+      "published_at": "2027-01-02T13:59:00+00:00",
+      "updated_at": "2027-01-02T13:59:00+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/wwhebian-sudo/zero-flasher",
+      "download": {
+        "type": "deb",
+        "package": "zero-flasher",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zero-flasher_1.7.0_arm64.deb",
+        "md5": "09b9d49127ee992dc32e1118139c37bd",
+        "sha256": "f4b4ee5b0fbc4491ed63dcc10905aa3eeed98976ee4527aeaa354834a54003aa",
+        "size": 226318
+      },
+      "depends": "libfreetype6, curl",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-flasher/zero-flasher.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-flasher/screenshots/01_home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-flasher/screenshots/02_categories.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-flasher/screenshots/03_online_list.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-flasher/screenshots/04_tools.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-flasher/zero-flasher.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-flasher/screenshots/01_home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-flasher/screenshots/02_categories.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-flasher/screenshots/03_online_list.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zero-flasher/screenshots/04_tools.png"
+      ],
+      "install_count": 0
     },
     {
       "uuid": "4ca3d02e-d4de-5afe-9236-56d8f13abcdd",
