@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-03T01:15:31+08:00",
+  "generated_at": "2027-01-03T01:28:58+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -26880,6 +26880,71 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/transcribezero/screenshots/screenshot-1.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/transcribezero/screenshots/screenshot-2.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/transcribezero/screenshots/screenshot-3.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "47f95668-54bd-520b-9d53-23d8da70a29e",
+      "share_code": "TRZ0",
+      "title": "Travel Router Zero",
+      "summary": "Share travel Wi-Fi or Ethernet with a private hotspot, wired devices, or both.",
+      "description": "Turn a hotel Wi-Fi or Ethernet connection into a private network for your phone, laptop and other devices. Choose the internet connection under Input, then choose a hotspot, wired Ethernet, or both under Output. Set the hotspot name and password and press Start connection. Connection info gives you a Wi-Fi QR code. The map shows which side each device is on, and Devices shows connected clients and traffic rates. Stop connection restores the previous network. You can also leave sharing running when you exit.\r\n\r\nHardware and travel setup\r\nThe built-in Wi-Fi works on its own for Ethernet in and hotspot out, or Wi-Fi in and Ethernet out. For Wi-Fi on both sides, the recommended upgrade is the TP-Link Archer T2UB Nano (AC600). Set the Cardputer’s USB switch to Host, use the TP-Link for hotel Wi-Fi and leave the built-in radio free for your private hotspot. Wired and wireless clients can share the same connection. If the hotel requires a sign-in page, start in Direct uplink mode, join from a phone or laptop and finish the hotel login before enabling Home VPN.\r\n\r\nRoute traffic through home with Tailscale\r\n1. Install Tailscale on the Cardputer and an always-on home PC. Sign both into the same Tailscale network. On the Cardputer, run “sudo tailscale up” if it needs sign-in, then “tailscale status” to check that the home PC appears.\r\n2. On the Windows PC, enable Run as exit node in Tailscale. In the Tailscale admin console, open Machines, choose the PC, open Edit exit node and enable Allow exit node routing. Keep the PC awake. Enable Run unattended if it should work after you sign out.\r\n3. On the Cardputer, select Connection options → Network mode → Private router. Under Home VPN → Choose exit node, pick the home PC and start sharing. During a session, use Settings → Home VPN → Choose exit node → Use selected node. Look for VPN VIA HOME. Devices connected to the Cardputer can use the tunnel without installing Tailscale. If the home PC goes offline, choose Client internet → Use direct uplink to resume travel internet.\r\n\r\nShare a folder from SD or USB\r\nOpen Connection options → File sharing before starting, or Settings → File sharing while connected. Select Choose folder, browse to the SD or USB folder, and select Use this folder. Choose Read only or Upload & download, then Apply settings. On a connected device, scan Connection info → File share → Show QR code or enter the displayed address in a browser. All devices on the private output can use the selected access mode. If port 8080 is occupied, change Browser port and use the updated address.\r\n\r\nShare a Windows folder from home\r\n1. Connect Home VPN and sign the Windows file host into the same Tailscale network. The exit node and file host can be the same PC. On the Cardputer, run “tailscale ip -4” to get the address the Windows firewall should allow.\r\n2. Follow the Windows setup guide below. Run Set-Up-Home-Share.ps1 in administrator PowerShell on the PC to share one folder, create a dedicated account and allow SMB from the Cardputer’s Tailscale address. Choose ReadWrite if uploads are needed. No port forwarding on your home router is required.\r\n3. In File sharing → Choose folder → Home PC (Tailscale) → Add PC share, enter the Windows PC’s Tailscale IPv4, its SMB share name (for example TravelFiles), the PC-qualified username and its password. Save profile → Use this folder, choose the access mode and apply. Clients use the same File share address or QR code as for local storage.\r\nWindows helper and worked example: https://github.com/bfeliberty/cardputer-zero-travel-router/blob/v1.3.4/docs/file-sharing.md\r\n\r\nPermissions and modes\r\nAt launch, press Enter to allow router controls. If prompted, enter your Cardputer login password. Sharing starts when you choose Start connection. Private router mode includes optional DNS ad blocking. Transparent bridge mode extends a wired LAN over Wi-Fi and disables Home VPN, filtering and file sharing. Travel Router Zero and the standalone Travel Router have separate settings and can be installed together. Use one at a time.",
+      "locales": {},
+      "i18n": {},
+      "categories": [
+        "System Tools",
+        "Radio & Comms"
+      ],
+      "author": {
+        "display_name": "Brian Feliberty",
+        "github": "bfeliberty"
+      },
+      "version": "1.3.4-1",
+      "published_at": "2027-01-02T17:28:58+00:00",
+      "updated_at": "2027-01-02T17:28:58+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "",
+      "download": {
+        "type": "deb",
+        "package": "travelrouter-zero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/travelrouter-zero_1.3.4-1_all.deb",
+        "md5": "29a7a8492dbd599942e8df801cbc2d8d",
+        "sha256": "1419451b09f20290545f0d25560963fb1705b5ddf2b49abf16f53e911c832fef",
+        "size": 315490
+      },
+      "depends": "python3 (>= 3.11), python3-pil (>= 9.2), python3-qrcode, python3-dbus, iproute2, iw, network-manager, dnsmasq-base, hostapd, nftables, curl, sudo, systemd, util-linux, udisks2, cifs-utils",
+      "permissions": {
+        "additional_hardware": true,
+        "background_service": true,
+        "camera": false,
+        "external_display": false,
+        "imu": false,
+        "microphone": false,
+        "network": true
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/travelrouter-zero/travelrouter-zero_icon.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/travelrouter-zero/screenshots/screenshot-0.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/travelrouter-zero/screenshots/screenshot-1.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/travelrouter-zero/screenshots/screenshot-2.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/travelrouter-zero/screenshots/screenshot-3.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/travelrouter-zero/screenshots/screenshot-4.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/travelrouter-zero/screenshots/screenshot-5.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/travelrouter-zero/travelrouter-zero_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/travelrouter-zero/screenshots/screenshot-0.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/travelrouter-zero/screenshots/screenshot-1.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/travelrouter-zero/screenshots/screenshot-2.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/travelrouter-zero/screenshots/screenshot-3.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/travelrouter-zero/screenshots/screenshot-4.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/travelrouter-zero/screenshots/screenshot-5.png"
       ],
       "install_count": 0
     },
