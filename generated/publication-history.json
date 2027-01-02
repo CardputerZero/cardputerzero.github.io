@@ -2052,6 +2052,12 @@
       "updated_at": "2026-12-16T09:20:42+00:00",
       "version": "0.4.0"
     },
+    "portalpass": {
+      "published_at": "2027-01-02T17:07:57+00:00",
+      "sha256": "af1b0dabae7d8f9f90274c615371cbc75c46289a21762a8888a9282f84d7236c",
+      "updated_at": "2027-01-02T17:07:57+00:00",
+      "version": "0.1.2"
+    },
     "ppk2-profiler": {
       "published_at": "2026-12-26T11:54:28+00:00",
       "sha256": "cbfb58b3105e9fdb77b46eb8efa456a739e42abfbeffa875021dd19a2d8c0943",

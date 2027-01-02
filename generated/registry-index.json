@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-03T00:59:58+08:00",
+  "generated_at": "2027-01-03T01:07:57+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -21961,6 +21961,88 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/podshelf/screenshots/2-search.png"
       ],
       "install_count": 1
+    },
+    {
+      "uuid": "b2e8b030-2835-572a-87fd-6a3ece331d03",
+      "share_code": "PTPS",
+      "title": "PortalPass",
+      "summary": "Sign in to Wi-Fi with a login page, and see why it fails.",
+      "description": "PortalPass signs in to Wi-Fi networks that show a login page first, such as at work, in hotels and on campus, with your own account.\n\nIt finds the login page, draws its form with fields made for the small screen, sends it and checks that the internet answers. It asks the Wi-Fi's own name server, so it also works when a VPN such as Tailscale has taken over name lookups, a common reason why the login button does nothing in a browser.\n\nWhen something is wrong, it says what: a server that does not answer, a certificate that is not trusted, a wrong clock, addresses that clash with a VPN, a login that is not encrypted, or the portal's own error message.\n\nPages built with scripts open in the installed Chromium, drawn on the small screen and used with the keyboard or a pointer.\n\nA report of every step is saved in ~/PortalPass, without passwords, typed names, cookies or tokens. A login is only remembered if you ask, readable by your user account only, and only offered on the same Wi-Fi for the same server.\n\nFor logins with your own account. PortalPass does not get around a portal.",
+      "locales": {
+        "zh-CN": {
+          "title": "PortalPass",
+          "summary": "登录需要网页认证的 Wi-Fi，并说明失败原因"
+        },
+        "ar": {
+          "title": "PortalPass",
+          "summary": "سجّل الدخول إلى شبكات Wi-Fi ذات صفحة تسجيل، واعرف سبب الفشل"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "PortalPass",
+          "summary": "登录需要网页认证的 Wi-Fi，并说明失败原因"
+        },
+        "ar": {
+          "title": "PortalPass",
+          "summary": "سجّل الدخول إلى شبكات Wi-Fi ذات صفحة تسجيل، واعرف سبب الفشل"
+        }
+      },
+      "categories": [
+        "System Tools"
+      ],
+      "author": {
+        "github": "Moo93egy",
+        "display_name": "Osama"
+      },
+      "version": "0.1.2",
+      "published_at": "2027-01-02T17:07:57+00:00",
+      "updated_at": "2027-01-02T17:07:57+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+      "download": {
+        "type": "deb",
+        "package": "portalpass",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/portalpass_0.1.2_arm64.deb",
+        "md5": "7e41dd47f417fe8fedc50709daa4ca84",
+        "sha256": "af1b0dabae7d8f9f90274c615371cbc75c46289a21762a8888a9282f84d7236c",
+        "size": 1979434
+      },
+      "depends": "libc6 (>= 2.38), libstdc++6 (>= 13), libgcc-s1, libcurl4t64 | libcurl4, libfreetype6, libpng16-16t64 | libpng16-16, libssl3t64 | libssl3",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": false,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/portalpass/portalpass-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/portalpass/screenshots/01-status.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/portalpass/screenshots/03-sign-in.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/portalpass/screenshots/02-cause.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/portalpass/screenshots/05-online.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/portalpass/screenshots/04-refused.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/portalpass/screenshots/06-report.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/portalpass/portalpass-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/portalpass/screenshots/01-status.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/portalpass/screenshots/03-sign-in.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/portalpass/screenshots/02-cause.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/portalpass/screenshots/05-online.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/portalpass/screenshots/04-refused.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/portalpass/screenshots/06-report.png"
+      ],
+      "install_count": 0
     },
     {
       "uuid": "1cf35530-25be-5513-8e2a-8f6bf98eef07",
