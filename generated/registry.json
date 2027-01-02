@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-03T01:07:57+08:00",
+  "generated_at": "2027-01-03T01:12:34+08:00",
   "registry_id": "cardputerzero-appstore",
   "device_targets": [
     "CardputerZero"
@@ -35211,6 +35211,88 @@
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zsynth/screenshots/screenshot-3.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zsynth/screenshots/screenshot-4.png",
         "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zsynth/screenshots/screenshot-5.png"
+      ],
+      "install_count": 0
+    },
+    {
+      "uuid": "7f067953-c600-5960-a754-8e3e2e7763e4",
+      "share_code": "ZTTY",
+      "title": "Zutty",
+      "summary": "Terminal for USB serial consoles, SSH, Telnet and raw TCP, with saved sessions.",
+      "description": "Zutty is a terminal for switches, routers, controllers and servers, in the manner of PuTTY.\n\nConnections:\n- Serial: console cables and USB-serial adapters. Any speed, 5 to 8 data bits, all parities, XON/XOFF and RTS/CTS, break, DTR and RTS. It can find the speed by itself, and carries on after the cable was unplugged.\n- SSH: with a password or a key, a host in between, tunnels, keepalives, and outdated encryption for old devices, allowed per session.\n- Telnet and raw TCP.\nNetwork connections work over Wi-Fi and Ethernet.\n\nTerminal: 256 and true colours, line drawing, 2000 lines to scroll back, five letter sizes from 80 columns to very large, 80 x 24 for full-screen menus, five colour schemes, copy and paste, and logs to the SD card or a USB drive. Several sessions can stay open at once.\n\nSessions are saved in a list, and PuTTY sessions can be imported from a .reg file.\n\nSecurity: passwords are never saved, ssh asks for them each time. For logging in without one, make a key pair on the Zero, with a passphrase if you like. The keys stay in ~/.ssh. Zutty shows the fingerprint of a new host, and warns when the key of a known host has changed. Telnet and raw connections are not encrypted.\n\nSet the side switch to Host for USB adapters.\n\nSSH uses the system's OpenSSH. Zutty is an unofficial app, not affiliated with or endorsed by the makers of PuTTY. It is also not the Zutty terminal for X11 that Debian has: this package is called zutty-zero, and both can be installed.",
+      "locales": {
+        "zh-CN": {
+          "title": "Zutty",
+          "summary": "USB 串口、SSH、Telnet 和原始 TCP 终端，可保存会话"
+        },
+        "ar": {
+          "title": "Zutty",
+          "summary": "طرفية لمنافذ USB التسلسلية وSSH وTelnet وTCP الخام، مع حفظ الجلسات"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "title": "Zutty",
+          "summary": "USB 串口、SSH、Telnet 和原始 TCP 终端，可保存会话"
+        },
+        "ar": {
+          "title": "Zutty",
+          "summary": "طرفية لمنافذ USB التسلسلية وSSH وTelnet وTCP الخام، مع حفظ الجلسات"
+        }
+      },
+      "categories": [
+        "System Tools"
+      ],
+      "author": {
+        "github": "Moo93egy",
+        "display_name": "Osama"
+      },
+      "version": "0.1.1",
+      "published_at": "2027-01-02T17:12:34+00:00",
+      "updated_at": "2027-01-02T17:12:34+00:00",
+      "review": {
+        "status": "approved"
+      },
+      "license": "MIT",
+      "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+      "download": {
+        "type": "deb",
+        "package": "zutty-zero",
+        "url": "https://github.com/CardputerZero/packages/releases/download/apt-pool/zutty-zero_0.1.1_arm64.deb",
+        "md5": "b67f18a7560649aaea4f5d3a16daf74f",
+        "sha256": "046ba8f90e5a18c4494ea6e3cfe66d7116228d97c40970a5a68855683c55ac3e",
+        "size": 1922814
+      },
+      "depends": "libc6 (>= 2.38), libstdc++6 (>= 13), libgcc-s1, libfreetype6, openssh-client",
+      "permissions": {
+        "camera": false,
+        "microphone": false,
+        "imu": false,
+        "network": true,
+        "additional_hardware": true,
+        "background_service": false,
+        "external_display": false
+      },
+      "risk_flags": [],
+      "assets": {
+        "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zutty-zero/zutty-zero-256.png",
+        "screenshots": [
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zutty-zero/screenshots/02-serial.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zutty-zero/screenshots/08-colours.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zutty-zero/screenshots/01-home.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zutty-zero/screenshots/07-ssh.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zutty-zero/screenshots/03-menu.png",
+          "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zutty-zero/screenshots/12-new-serial.png"
+        ]
+      },
+      "icon": "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zutty-zero/zutty-zero-256.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zutty-zero/screenshots/02-serial.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zutty-zero/screenshots/08-colours.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zutty-zero/screenshots/01-home.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zutty-zero/screenshots/07-ssh.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zutty-zero/screenshots/03-menu.png",
+        "https://raw.githubusercontent.com/CardputerZero/packages/main/pool/main/zutty-zero/screenshots/12-new-serial.png"
       ],
       "install_count": 0
     }

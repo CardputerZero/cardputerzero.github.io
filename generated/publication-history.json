@@ -3257,6 +3257,12 @@
       "sha256": "0841e556f5173aea823812e2f7c5528e90ebb01fdd57b3f62ac6d8eba3354314",
       "updated_at": "2026-11-19T11:49:42+00:00",
       "version": "1.0.0"
+    },
+    "zutty-zero": {
+      "published_at": "2027-01-02T17:12:34+00:00",
+      "sha256": "046ba8f90e5a18c4494ea6e3cfe66d7116228d97c40970a5a68855683c55ac3e",
+      "updated_at": "2027-01-02T17:12:34+00:00",
+      "version": "0.1.1"
     }
   },
   "schema_version": 1
